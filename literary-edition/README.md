@@ -1,5 +1,5 @@
 # Crônicas Literary Edition — Central editorial
-**Estado atual: prólogo e capítulo 1 aprovados; capítulo 2 V0.2 preservado após pedido de continuidade; capítulo 3 V0.1 entregue para leitura. 23.679 palavras produzidas.**
+**Estado atual: prólogo e capítulo 1 aprovados; capítulo 2 V0.2 preservado; capítulo 3 V0.2 ampliado para leitura. 25.836 palavras e 117 páginas.**
 
 Esta seção existe exclusivamente na branch `literary-edition/book-i`. É uma adaptação literária separada, não uma fonte canônica do RPG. Não abrir PR para main ou story-archive. Fontes de RPG somente leitura. A rotina do RPG e Eidoryn são independentes.
 
@@ -65,3 +65,9 @@ Leia esta central, o contrato (a diretriz V0.4 prevalece), o feedback, a versão
 - [Manuscrito V0.1](book-i/drafts/03-capitulo-3-v0.1.md), 5.332 palavras.
 - [Auditoria](book-i/evidence/03-capitulo-3-review-v0.1.json). Edição acumulada 108 páginas; 84 anteriores preservadas. PDF entregue na conversa; binário não arquivado.
 - Próxima etapa: aguardar avaliação ou instrução autoral; recuperar arco de Kael e diplomacia. Capítulo 2 V0.2 mantido sem presumir aprovação explícita.
+
+## Capítulo 3 V0.2 — expansão e qualidade narrativa
+- [Manuscrito revisado](book-i/drafts/03-capitulo-3-v0.2.md), 7.489 palavras.
+- [Auditoria](book-i/evidence/03-capitulo-3-review-v0.2.json).
+- [Padrão permanente de qualidade e registro de mistérios](NARRATIVE_QUALITY_STANDARD.md).
+- Edição acumulada 117 páginas; prefixo de 84 páginas preservado. PDFs entregues na conversa; binários não arquivados. Aguardar decisão autoral; meta de 9,9 não certificada.
