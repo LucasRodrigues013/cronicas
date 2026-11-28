@@ -160,7 +160,7 @@ class ApprovedEditorialFeedback(unittest.TestCase):
         req,raw,pin=self.fixture()
         with tempfile.TemporaryDirectory() as t:
             root=Path(t);p=root/"requests"/(req["delivery_id"]+".json");p.parent.mkdir()
-            base={"authority":{"choice_sha256":"choice","policy_sha256":pin},"preparation_sha256":"old"}
+            base={"authority":{"choice_sha256":"choice","policy_sha256":pin},"preparation_sha256":"old","memory":{"missing":[]}}
             def prepare(*args):return dict(base)
             with (patch.object(r,"preparation",side_effect=prepare),
                   patch("worldroot.character_design.bind_request",return_value=None),
@@ -237,3 +237,80 @@ class CompoundHistoricalReview(unittest.TestCase):
         req["r36_component_review"]=spec
         spec["requirements"]["transport"][0]["claim"]="different claim"
         with self.assertRaises(ValueError):review_requirement_components(".",req)
+
+
+class IntegratedScenePreparation(unittest.TestCase):
+    def test_integrated_preparation_and_legacy(self):
+        from collections import defaultdict
+        from worldroot import r33_runtime as r
+        from worldroot import r36_history_advisory as h
+        from worldroot import memory_continuity as m
+        req,raw,pin=ApprovedEditorialFeedback().fixture()
+        compound,body=CompoundHistoricalReview().fixture()
+        req["head"]["sequence"]=50
+        req["requirements"].extend(compound["requirements"])
+        req["reviewed"]["transport"]=compound["r36_component_review"]["requirements"]["transport"][1]["reference"]
+        req["scene_plan"][0]["ids"].append("transport")
+        req["domain_review"]={k:{"applicable":k in ("event","author_rule"),"reason":"synthetic"} for k in m.DOMAINS}
+        auth={"choice_sha256":"choice","policy_sha256":pin}
+        # Actual R33 and R31 coverage, real policy, synthetic archive, indexed R36.
+        lines=body.splitlines()
+        groups=[{"id":f"g{i}","source":"SYNTHETIC-EP","interval":[i,i],
+                 "source_sha256":"fixture","anchor":h.sha(line),
+                 "authority":"HISTORICAL_RESPONSE_NOT_CANON_CERTIFIED",
+                 "visibility":"EDITORIAL_ONLY_NO_CHARACTER_INJECTION","role":"Response",
+                 "candidate_ids":[],"macro":0} for i,line in enumerate(lines,1)]
+        pack={"groups":groups,"pack_sha256":"fixture"}
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);p=root/"requests"/(req["delivery_id"]+".json");p.parent.mkdir()
+            canon=root/"canon/HEAD.json";canon.parent.mkdir();canon.write_text(json.dumps(req["head"]))
+            closure=root/"canon/episodes/LVI-C09-PI-D579-AUTHOR-SOURCE.json";closure.parent.mkdir();closure.write_text("{}")
+            def advisory(root,request):return h.retrieve(root,request,pack)
+            with (patch.object(r,"author_context",return_value=auth),
+                  patch.object(m,"read_verified_sources",return_value=(None,[])),
+                  patch.object(m,"load_canonical",return_value=([{"id":"SYNTHETIC-EP","text":body}],[])),
+                  patch("worldroot.character_design.load_design",return_value=None),
+                  patch("worldroot.character_design.source_bodies",return_value={}),
+                  patch("worldroot.character_design.bind_request",return_value=None),
+                  patch("worldroot.live_codex.bind_request",return_value={"scene_context":{"scenes":[{"scene":1,"source_status":"EDITORIAL_REGISTRY_ONLY_GRAPH_NOT_READY"}]}}),
+                  patch.object(h.g,"verify_db"),
+                  patch.object(h,"BASE_CLOSURE",h.blob(closure.read_bytes())),
+                  patch.object(h.codex,"load_registry",return_value=({},h.BINDING)),
+                  patch.object(h.codex,"all_records",return_value=[]),
+                  patch.object(h,"index",return_value=({},{})),
+                  patch.object(h,"candidates",return_value=[]),
+                  patch.object(h,"source_data",return_value=({"SYNTHETIC-EP":(lines,["Response"]*len(lines),"fixture")},defaultdict(set))),
+                  patch.object(h,"configured",side_effect=advisory)):
+                p.write_text(json.dumps(req))
+                legacy=r.prepare_from_request(root,req)
+                saved=root/"preparations"/(req["delivery_id"]+".json")
+                old=json.loads(saved.read_text());saved.unlink()
+                self.assertNotIn("scene_review_context",legacy)
+                req["r36_editorial_feedback"]={"mode":"APPROVED_POLICY_ONLY","policy_sha256":pin}
+                req["r36_component_review"]=compound["r36_component_review"]
+                p.write_text(json.dumps(req))
+                result=r.prepare_from_request(root,req);new=json.loads(saved.read_text())
+                self.assertEqual(new["memory"],old["memory"])
+                self.assertEqual(new["historical_editorial_recovery"]["requirements"],old["historical_editorial_recovery"]["requirements"])
+                ctx=result["scene_review_context"];self.assertEqual(ctx,new["scene_review_context"])
+                self.assertEqual(len(ctx["scenes"]),4)
+                scene=ctx["scenes"][0];self.assertEqual(scene["codex_scene"],1)
+                self.assertEqual(scene["requirements"][0]["editorial_rule"]["status"],"PLANNED")
+                item=scene["requirements"][1]
+                self.assertGreater(item["historical_candidates"]["count"],0)
+                self.assertEqual(item["component_review"]["unresolved_ids"],["full"])
+                self.assertEqual(item["component_review"]["anchored_ids"],["local","delivery"])
+                self.assertFalse(ctx["knowledge_injection"])
+                self.assertNotIn('"claim"',json.dumps(ctx));self.assertNotIn('"directive"',json.dumps(ctx))
+                self.assertEqual(r.prepare_from_request(root,req)["result"],"IDEMPOTENT")
+                self.assertEqual(r.scene_review_context(req,new),ctx)
+                absent=dict(new);absent.pop("historical_editorial_recovery")
+                self.assertEqual(r.scene_review_context(req,absent)["scenes"][0]["requirements"][1]["historical_candidates"]["status"],"NOT_CONFIGURED")
+                print("R36 integrated preparation: legacy scene routing=0; candidate scenes=4; preserved historical results; 4 approved directives; 2 anchored components; 1 unresolved")
+
+    def test_held_policy_stays_held(self):
+        from worldroot.r33_runtime import scene_review_context
+        req={"requirements":[{"id":"p","role":"AuthorPolicy","critical":True}],"scene_plan":[{"scene":1,"ids":["p"]}],
+             "r36_editorial_feedback":{}}
+        packet={"memory":{"missing":[]},"editorial_feedback":{"rules":[{"requirement_id":"p","rule_id":"P05","stance":"MANTER","status":"held","scenes":[]}]}}
+        self.assertEqual(scene_review_context(req,packet)["scenes"][0]["requirements"][0]["editorial_rule"]["status"],"HELD")
