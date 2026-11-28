@@ -27,3 +27,7 @@ Capítulo 2 V0.2 inclui conselho do capitão e sinal de trégua, sem reunião co
 
 ## Estado após capítulo 3 V0.1
 Preservar prólogo V0.5, capítulo 1 V0.5 e capítulo 2 V0.2 integralmente. Capítulo 3 inclui escolha de nome de Varo, acampamento, contagem, reconhecimento e chegada de mensageiro; não resolve quatro batedores nem identidade dos cavaleiros. Conectar mistérios sem antecipar respostas, conservar pistas e distinguir fatos e hipóteses. Próxima unidade somente conforme nova instrução autoral; consultar capítulo 4 original e arco de Kael. Meta 9,9 permanece, não certificada. Ver book-i/evidence/03-capitulo-3-review-v0.1.json.
+
+
+## Diretriz prioritária — capítulo 3 V0.2 e qualidade global
+Consultar NARRATIVE_QUALITY_STANDARD.md antes de cada capítulo. Usar objetivo dramático, experiências concretas, consequências, vozes distintas, pistas rastreáveis e recompensa narrativa; capítulos principais de 6–8 mil palavras quando justificado, sem enchimento ou imposição que ultrapasse a meta de 120–150 mil palavras. Estrutura de 26 capítulos permanece proposta. Preservar prólogo e capítulos 1 e 2. Capítulo 3 V0.2 aguardando decisão; não antecipar destino dos batedores, identidade dos cavaleiros ou criação de Kael. Meta 9,9 não certificada, não inflar notas. Ver book-i/evidence/03-capitulo-3-review-v0.2.json.
