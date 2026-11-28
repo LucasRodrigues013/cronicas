@@ -45,3 +45,60 @@ class ShadowContract(unittest.TestCase):
     def test_no_baseline_failure_no_claim(self):
         row={"case_id":"a","source_sha256":"a"*64,"direction":"avoid","baseline":"PASS","candidate":"UNKNOWN"}
         self.assertIsNone(compare_experiment([row])["paired_failure_reduction"])
+
+
+class RetrievalOptimization(unittest.TestCase):
+    def test_sparse_group_work_and_order(self):
+        from worldroot.r36_history_advisory import _group_postings,_matching_groups
+        rows=[({"id":str(i)},[],{f"term{i}",f"bucket{i%13}"}) for i in range(3387)]
+        postings=_group_postings(rows)
+        queries=[{f"term{i*83}",f"term{i*83+1}"} for i in range(39)]
+        visits=0
+        for q in queries+[set(),{"missing"},{"bucket2"},{"term0","bucket2","term1"}]:
+            actual=list(_matching_groups(rows,postings,q))
+            self.assertEqual(actual,[r for r in rows if q&r[2]])
+            if q in queries:visits+=len(actual)
+        self.assertEqual(visits,78)
+        print(f"R36 maturity synthetic: group visits baseline={3387*39}, candidate={visits}; index groups={len(rows)}")
+
+    def test_complete_advisory_matches_original_scan(self):
+        import worldroot.r36_history_advisory as h
+        lines=["amber river", "amber river", "amber talvez river", "silver hill",
+               "amber secret river", "## Escolhas", "amber hidden", "## Scene", "amber bridge"]
+        roles=["Response"]*len(lines)
+        groups=[]
+        for i,line in enumerate(lines,1):
+            groups.append({"id":f"g{i}","source":"synthetic","interval":[i,i],
+                "source_sha256":"synthetic-source","anchor":h.sha(line),
+                "authority":"HISTORICAL_RESPONSE_NOT_CANON_CERTIFIED",
+                "visibility":"EDITORIAL_ONLY_NO_CHARACTER_INJECTION",
+                "role":"Response","candidate_ids":[],"macro":0})
+        head={"sequence":50}
+        request={"project":h.PROJECT,"head":head,"requirements":[
+            {"id":str(i),"query":q,"critical":True}
+            for i,q in enumerate(["amber river","silver","unknown","amber","", "amber bridge"])]}
+        pack={"groups":groups,"pack_sha256":"synthetic-pack"}
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            p=root/"canon/episodes/LVI-C09-PI-D579-AUTHOR-SOURCE.json"
+            p.parent.mkdir(parents=True);p.write_text("{}")
+            with (
+                patch.object(h.g,"load",return_value=head),
+                patch.object(h.g,"verify_db"),
+                patch.object(h,"BASE_CLOSURE",h.blob(p.read_bytes())),
+                patch.object(h.codex,"load_registry",return_value=({},h.BINDING)),
+                patch.object(h.codex,"all_records",return_value=[]),
+                patch.object(h,"index",return_value=({},{})),
+                patch.object(h,"candidates",return_value=[]),
+                patch.object(h,"source_data",return_value=({"synthetic":(lines,roles,"synthetic-source")},{"synthetic":{5}}))
+            ):
+                for mode in (None,"fusion","coverage"):
+                    actual=h.retrieve(root,request,pack,shadow_mode=mode)
+                    with patch.object(h,"_matching_groups",side_effect=lambda rows,postings,q:iter(rows)):
+                        baseline=h.retrieve(root,request,pack,shadow_mode=mode)
+                    self.assertEqual(actual,baseline)
+                    self.assertEqual(actual["blocked_groups"]["closed_nonpublic_anchor"],1)
+                    self.assertFalse(actual["knowledge_injection"])
+                    self.assertFalse(actual["canon_changed"])
+                    self.assertNotIn("secret",json.dumps(actual))
+                    self.assertNotIn("hidden",json.dumps(actual))
