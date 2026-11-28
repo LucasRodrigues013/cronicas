@@ -102,3 +102,79 @@ class RetrievalOptimization(unittest.TestCase):
                     self.assertFalse(actual["canon_changed"])
                     self.assertNotIn("secret",json.dumps(actual))
                     self.assertNotIn("hidden",json.dumps(actual))
+
+
+class ApprovedEditorialFeedback(unittest.TestCase):
+    def fixture(self):
+        from worldroot.editorial_guard import POLICY_PATH
+        from hashlib import sha256
+        raw=POLICY_PATH.read_text(encoding="utf-8")
+        pin=sha256(raw.encode()).hexdigest()
+        lines=raw.splitlines(keepends=True)
+        req={"schema":"worldroot-r33-request-v1","project":"CRONICAS_DE_UM_NOVO_MUNDO",
+             "delivery_id":"SYNTHETIC-001","head":{"episode_id":"OLD-001"},"choice_sha256":"choice",
+             "requirements":[],"reviewed":{},"domain_review":{},"scene_plan":[]}
+        for i,rule in enumerate(("P04","P05","P28","P129"),1):
+            lo=next(n for n,line in enumerate(lines,1) if line.strip()==f'"id": "{rule}",')
+            hi=next(n for n in range(lo,len(lines)+1) if lines[n-1].lstrip().startswith('"directive":'))
+            req["requirements"].append({"id":rule,"domain":"author_rule","role":"AuthorPolicy","critical":True,"query":rule})
+            req["reviewed"][rule]={"source":"AUTHOR_POLICY","status":"REVIEWED_SUPPORTED",
+                "line_start":lo,"line_end":hi,"anchor_sha":sha256("".join(lines[lo-1:hi]).encode()).hexdigest(),"claim":rule}
+            req["scene_plan"].append({"scene":i,"purpose":"synthetic","ids":[rule]})
+        return req,raw,pin
+
+    def opt(self,req,pin):
+        req["r36_editorial_feedback"]={"mode":"APPROVED_POLICY_ONLY","policy_sha256":pin}
+
+    def test_actual_policy_projection_and_legacy(self):
+        from worldroot.r36_adaptive import approved_policy_brief,verify_policy_brief
+        req,raw,pin=self.fixture()
+        self.assertIsNone(approved_policy_brief(req,raw,pin))
+        self.opt(req,pin)
+        out=approved_policy_brief(req,raw,pin)
+        self.assertEqual([r["rule_id"] for r in out["rules"]],["P04","P05","P28","P129"])
+        self.assertEqual([r["stance"] for r in out["rules"]],["MANTER","MANTER","MELHORAR","MELHORAR"])
+        self.assertEqual([r["scenes"] for r in out["rules"]],[[1],[2],[3],[4]])
+        self.assertTrue(all(r["directive"] and r["source_ids"] for r in out["rules"]))
+        self.assertNotIn("quote",json.dumps(out))
+        self.assertFalse(out["proposal_incorporation_executed"])
+        self.assertEqual(verify_policy_brief(req,raw,pin,out,{"editorial_feedback_sha256":out["brief_sha256"]}),out["brief_sha256"])
+        with self.assertRaises(ValueError):verify_policy_brief(req,raw,pin,out,{})
+        print("R36 editorial actual policy / synthetic plan: legacy direct briefs=0; candidate directives=4; preserve=2; improve=2")
+
+    def test_held_and_tamper(self):
+        from worldroot.r36_adaptive import approved_policy_brief,verify_policy_brief
+        req,raw,pin=self.fixture();self.opt(req,pin)
+        req["r34_intent"]={"dimensions":{"fixture":{"requirement_id":"P05","rule":"P05","status":"held","scenes":[]}}}
+        out=approved_policy_brief(req,raw,pin)
+        self.assertEqual(out["rules"][1]["status"],"held")
+        self.assertEqual(out["rules"][1]["scenes"],[])
+        out["rules"][0]["directive"]="changed"
+        with self.assertRaises(ValueError):verify_policy_brief(req,raw,pin,out,{"editorial_feedback_sha256":out["brief_sha256"]})
+        with self.assertRaises(ValueError):approved_policy_brief(req,raw,"0"*64)
+        req["reviewed"]["P05"]["anchor_sha"]="0"*64
+        with self.assertRaises(ValueError):approved_policy_brief(req,raw,pin)
+
+    def test_r33_preparation_consumer(self):
+        from worldroot import r33_runtime as r
+        req,raw,pin=self.fixture()
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);p=root/"requests"/(req["delivery_id"]+".json");p.parent.mkdir()
+            base={"authority":{"choice_sha256":"choice","policy_sha256":pin},"preparation_sha256":"old"}
+            def prepare(*args):return dict(base)
+            with (patch.object(r,"preparation",side_effect=prepare),
+                  patch("worldroot.character_design.bind_request",return_value=None),
+                  patch("worldroot.live_codex.bind_request",return_value=None),
+                  patch("worldroot.r36_history_advisory.configured",return_value=None)):
+                p.write_text(json.dumps(req))
+                legacy=r.prepare_from_request(root,req)
+                self.assertNotIn("editorial_feedback",legacy)
+                saved=root/"preparations"/(req["delivery_id"]+".json")
+                self.assertNotIn("editorial_feedback",json.loads(saved.read_text()))
+                saved.unlink()
+                self.opt(req,pin);p.write_text(json.dumps(req))
+                candidate=r.prepare_from_request(root,req)
+                packet=json.loads(saved.read_text())
+                self.assertEqual(packet["editorial_feedback"],candidate["editorial_feedback"])
+                self.assertEqual(len(candidate["editorial_feedback"]["rules"]),4)
+                self.assertEqual(r.prepare_from_request(root,req)["result"],"IDEMPOTENT")

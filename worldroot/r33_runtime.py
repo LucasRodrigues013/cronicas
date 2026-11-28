@@ -102,10 +102,15 @@ def prepare_from_request(root,request):
     from .r36_history_advisory import configured
     advisory=configured(root,request)
     if advisory is not None:packet["historical_editorial_recovery"]=advisory
+    from .r36_adaptive import approved_policy_brief
+    if "r36_editorial_feedback" in request:
+        packet["editorial_feedback"]=approved_policy_brief(request,POLICY_PATH.read_text(encoding="utf-8"),packet["authority"]["policy_sha256"])
     packet.pop("preparation_sha256")
     packet["request_sha256"]=digest(request)
     packet["preparation_sha256"]=digest(packet)
-    return {"result":persist(Path(root)/"preparations"/(ident+".json"),packet),"preparation_sha256":packet["preparation_sha256"],"delivery_id":ident,"canon_changed":False}
+    result={"result":persist(Path(root)/"preparations"/(ident+".json"),packet),"preparation_sha256":packet["preparation_sha256"],"delivery_id":ident,"canon_changed":False}
+    if "editorial_feedback" in packet:result["editorial_feedback"]=packet["editorial_feedback"]
+    return result
 def verify_submission(root,head,payload):
     ident=payload["delivery_id"];check_id(ident)
     packet=read(Path(root)/"preparations"/(ident+".json"))
@@ -118,6 +123,9 @@ def verify_submission(root,head,payload):
     check_binding(request,packet.get("historical_editorial_recovery"))
     review=payload.get("r33_review")
     if not isinstance(review,dict) or review.get("preparation_sha256")!=recorded:raise ValueError("Preparation not bound to submission")
+    from .r36_adaptive import verify_policy_brief
+    feedback_sha=verify_policy_brief(request,POLICY_PATH.read_text(encoding="utf-8") if "r36_editorial_feedback" in request else "",
+                                   packet["authority"].get("policy_sha256"),packet.get("editorial_feedback"),review)
     r32=payload["r32_review"]
     for key in ("requirements","reviewed","domain_review"):
         if r32.get(key)!=packet[key]:raise ValueError("Preparation changed: "+key)
@@ -135,6 +143,7 @@ def verify_submission(root,head,payload):
     design=verify_binding(root,request,packet)
     r=release_review(root,head,payload)
     extra={}
+    if feedback_sha is not None:extra["editorial_feedback_sha256"]=feedback_sha
     from .live_codex import validate_submission as validate_codex_submission
     codex=validate_codex_submission(root,request,packet,payload)
     if codex is not None:extra.update(codex)
@@ -176,6 +185,7 @@ def verify_history(root):
             if inbox.get("metadata",{}).get("worldroot_revision")!=35 or receipt.get("r35_input_sha256")!=digest(inbox.get("r35_review")) or prep.get("r35_plan")!=request.get("r35_plan") or not verify_longform_segments(root,ident,inbox)["verified"]:
                 raise ValueError("Historic R35 plan/review/segments mismatch")
         if "character_design" in prep and receipt.get("character_design_sha256")!=prep["character_design"]["sha256"]:raise ValueError("Historic character design binding mismatch")
+        if "editorial_feedback" in prep and receipt.get("editorial_feedback_sha256")!=prep["editorial_feedback"]["brief_sha256"]:raise ValueError("Historic editorial brief binding mismatch")
         count+=1
     return {"verified_r33_receipts":count,"canon_changed":False}
 
