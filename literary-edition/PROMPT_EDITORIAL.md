@@ -19,3 +19,7 @@ Prólogo V0.5 e capítulo 1 V0.5 aprovados, congelados. A aprovação autoral ex
 
 ## Diretriz permanente — mundo vivido
 A maravilha não depende de combate. Desenvolver fauna, flora, ecologia, clima, tempo, geografia, cultura, arquitetura e cotidiano por observação, experiência sensorial, ação, consequência e emoção. Não antecipar nomes, propriedades mágicas ou conhecimentos não adquiridos. Elementos novos são expansões literárias com rastreabilidade, nunca fatos RPG. Capítulo 2 V0.1 entregue; aguardar aprovação. Prólogo e capítulo 1 congelados. Consultar book-i/evidence/02-capitulo-2-review-v0.1.json.
+
+
+## Diretriz prioritária — densidade narrativa e orçamento
+Capítulo 2 V0.2 inclui conselho do capitão e sinal de trégua, sem reunião concluída, patrulhas liberadas ou nome VARO antecipado. Aguardar aprovação antes de produzir capítulo seguinte. Consultar book-i/VOLUME_BUDGET_PROPOSAL.json: 138 mil palavras e 26 capítulos são proposta, não imposição. Cada cena deve desenvolver conflito, descoberta, relação, escolha ou consequência. Não inflar texto por número de linhas. Conectar pistas e consequências aos fatos posteriores, respeitar o desconhecimento dos personagens. Meta 9,9 permanece. Prólogo e capítulo 1 congelados; não modificar RPG.
