@@ -18,3 +18,5 @@ Os personagens fictícios, ambiente urbano não nomeado e detalhes da guerra sã
 - Capítulo 1 V0.5: autor declarou "Capítulo 1 aprovado." Texto congelado; avaliação manual anterior 9,4 preservada. Aprovação autoral não constitui certificação da meta 9,9; manter a meta nas próximas unidades.
 
 - Capítulo 2: autor pediu fauna, flora, tempo, região, ambiente, fantasia épica, aura, emoção e vivência minuciosa; descoberta de animal deve ser tão memorável quanto batalha. V0.1 entregue para revisão.
+
+- Capítulo 2 V0.1: autor considerou pequeno e solicitou enredo, conexões, expansão, atmosfera, ritmo e planejamento da extensão do livro (120–150 mil palavras). V0.2 incorpora conselho e resposta de trégua, 7.045 palavras, aguardando leitura. Proposta de 26 capítulos e 138 mil palavras não aprovada ainda.
