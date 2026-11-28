@@ -10,11 +10,54 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 'e1b27dac71275f6b4b76456b8ca8af87eeecb0cd'
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          path: archive
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/
+            /ops/ENGINE_PUBLISHING_POLICY.json
+      - name: Verify selective release pins and unchanged story tree without reading corpus
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          def git(root,*args):
+              return subprocess.check_output(["git","-C",root,*args],text=True).strip()
+          r=Path("archive")
+          p=json.loads((r/"ops/ENGINE_PUBLISHING_POLICY.json").read_text())
+          c=p["r36_convergence"];m=p["r36_maturity"]
+          assert p["engine_code_commit"]==c["engine_commit"]==m["engine_commit"]==git("engine","rev-parse","HEAD")
+          assert git("archive","rev-parse","HEAD^")==m["rollback"]["configuration_commit"]
+          assert git("engine","hash-object","worldroot/editorial_policy.json")=="615151fc89228ddb222ea01613c23e977f8c418b"
+          ep=json.loads(Path("engine/worldroot/editorial_policy.json").read_text())
+          assert ep["version"]==22 and len(ep["rules"])==130
+          names=("worldroot-r33-prepare.yml","git-canon-cycle.yml","worldroot-draft-inbox.yml")
+          for name in names:
+              assert (r/".github/workflows"/name).read_text().count(m["engine_commit"])==2
+          allowed={"ops/ENGINE_PUBLISHING_POLICY.json",*(f".github/workflows/{n}" for n in names),".github/workflows/worldroot-r36-convergence-config.yml"}
+          assert set(git("archive","diff-tree","--no-commit-id","--name-only","-r","HEAD^","HEAD").splitlines())==allowed
+          assert m["validation"]["tests"]==856 and m["formal_level7_certified"] is False and m["canon_promotion"] is False
+          print("R36_MATURITY_CONFIG_READBACK_PASS: exact pins; policy v22/130; configuration-only diff; no story data read; no choice executed; no real replay certification")
+          PY
+  verify-private-historical:
+    if: github.event.repository.private == true
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 'd2513a9de30790d20aaf5eb830f56f80ac026632'
+          ref: 'e1b27dac71275f6b4b76456b8ca8af87eeecb0cd'
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683

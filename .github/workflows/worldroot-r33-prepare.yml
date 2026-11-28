@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: d2513a9de30790d20aaf5eb830f56f80ac026632
+          ref: e1b27dac71275f6b4b76456b8ca8af87eeecb0cd
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -118,7 +118,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: d2513a9de30790d20aaf5eb830f56f80ac026632
+          ref: e1b27dac71275f6b4b76456b8ca8af87eeecb0cd
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -162,7 +162,8 @@ jobs:
               request=read(pending[0])
               if "r34_intent" not in request or "r35_plan" not in request or "refinement" not in request["r35_plan"]:
                   raise RuntimeError("R35 requires independent intent, longform plan and literary refinement before preparation")
-              print(prepare_from_request(root,request))
+              result=prepare_from_request(root,request)
+              print({k:v for k,v in result.items() if k not in ("editorial_feedback","component_review","scene_review_context")})
           PY
       - name: Publish preparations only and verify remote commit
         env:
