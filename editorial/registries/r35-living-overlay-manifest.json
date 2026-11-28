@@ -11,11 +11,11 @@
   "base_registry_blob": "3f004e6209a46b42a35291bb40fee8386bc7d6ca",
   "character_overlay": {
     "path": "editorial/registries/r35-natural-completion-d579-v15.json",
-    "git_blob": "9b3e8fa7478620623daf61ad5c2bc55451839112"
+    "git_blob": "af5460c70f5effeba851ad04b25d73ac4945fd76"
   },
   "world_overlay": {
     "path": "editorial/registries/r35-world-completion-d579-v13.json",
-    "git_blob": "ebefd6eace5432cb294c043d2085bf0c97f83db6"
+    "git_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8"
   },
   "vetoes": [],
   "rules": {
@@ -41,11 +41,12 @@
     "Livro II, lote 003: D115–137. Revisão editorial de 69 registros em 52 grupos completos, com 35 campos de 23 fichas existentes atualizados.",
     "Livro II, lote 004: 15 registros, seis grupos, 18 campos; validacao nativa em copia isolada, sem promocao canonica.",
     "Livro II, lote 005: 11 registros, oito grupos, 29 campos; Sete Auroras e transicao autoral, sem promocao canonica.",
-    "Revisão editorial D579 em branch para aprovação; D580 congelado; nenhum evento promovido, motor e política preservados."
+    "Revisão editorial D579 em branch para aprovação; D580 congelado; nenhum evento promovido, motor e política preservados.",
+    "Readback adicional: Cântico do Equinócio, harpa de vento, espada de Caedren e presença histórica de Varo; preservadas as observações anteriores em campos cumulativos."
   ],
   "naming_review": {
     "path": "editorial/registries/r35-legacy-name-reconciliation-v11.json",
-    "git_blob": "eb7f074b3adf44aa425c1272af6e8341595eae2f",
+    "git_blob": "bc60302585390c7349e5386a0f1d4d5466da4719",
     "scope": "EDITORIAL_PROPOSALS_ONLY"
   },
   "author_recovery": {
@@ -134,13 +135,13 @@
   "editorial_closure_review": {
     "status": "CANDIDATE_FOR_AUTHOR_APPROVAL",
     "base": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
-    "character_updates": 40,
-    "character_distinct_fields": 39,
-    "world_updates": 29,
+    "character_updates": 47,
+    "character_distinct_fields": 45,
+    "world_updates": 30,
     "character_counts": {
-      "RECUPERADO": 405,
+      "RECUPERADO": 408,
       "COMPLETADO": 1459,
-      "PENDENTE_FONTE": 1923,
+      "PENDENTE_FONTE": 1920,
       "CANONICO": 22,
       "SEGREDO": 29,
       "NAO_APLICAVEL": 18,
@@ -161,6 +162,7 @@
     "protected_fields_unchanged": true,
     "pending_d580_isolated": true,
     "source_readback": "Literal anchors extracted from pinned sources; structural JavaScript checks only; no private corpus CI or independent semantic certification",
-    "production_hold": true
+    "production_hold": true,
+    "world_distinct_fields": 29
   }
 }

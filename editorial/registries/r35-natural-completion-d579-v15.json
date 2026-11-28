@@ -3535,19 +3535,46 @@
           ]
         },
         "location": {
-          "value": "Três Arcos, em atividades posteriores à guerra",
+          "value": "D573 — junto à mesa de mapas com Kael e Lysa, Três Arcos. Última presença fechada recuperada nesta revisão; posição exata D579 não afirmada.",
           "status": "RECUPERADO",
           "origin": {
-            "legacy_id": "R26-CHAR-08",
-            "blob": "24967910a0cf46be663c2ce091327caf99208b7d"
+            "path": "episodes/LVI-C07-PV-D573-AUTHOR-SOURCE/draft/narrativa_integral.md",
+            "git_blob": "93afd644479e7b6b5780aafa97789ba2f0d010b7",
+            "day": 573,
+            "authority": "CLOSED_NARRATIVE_PROSE",
+            "evidence": [
+              {
+                "line": 58,
+                "anchor": "Varo estava junto à grande mesa de mapas quando o casal entrou. Kael e Lysa aguardavam diante de um envelope aberto. O homem que o trouxera descansava na sala adjacente, com as botas enlameadas e os olhos vermelhos."
+              },
+              {
+                "line": 74,
+                "anchor": "Varo apontou para o mapa incompleto."
+              },
+              {
+                "line": 76,
+                "anchor": "**VARO —** É a primeira informação nominal que recebemos sobre quem governa o Dominato. Ainda não temos um mapa confiável de suas forças, nem a extensão da campanha."
+              }
+            ]
           },
-          "justification": "Resumo legado preservado; leitura literal necessária para afirmação atual.",
-          "scope": "HISTORICAL_SUMMARY",
+          "justification": "Evidência literal datada. Sem novo poder, posse, nível ou localização posterior presumidos.",
+          "scope": "HISTORICAL_OBSERVATION",
           "valid_at": {
             "day": 579,
             "chapter": 9,
             "part": "I"
-          }
+          },
+          "previous_editorial_values": [
+            {
+              "value": "Três Arcos, em atividades posteriores à guerra",
+              "status": "RECUPERADO",
+              "origin": {
+                "legacy_id": "R26-CHAR-08",
+                "blob": "24967910a0cf46be663c2ce091327caf99208b7d"
+              },
+              "scope": "HISTORICAL_SUMMARY"
+            }
+          ]
         },
         "goals": {
           "value": "proteger a Legião e preservar vidas livres",
@@ -7741,19 +7768,44 @@
           }
         },
         "location": {
-          "value": "Na região élfica, D562",
+          "value": "Na região élfica, D562 (resumo legado D562, localização exata posterior pendente).\nD561 — com equipe do ARGOS, escolheu verificar leituras da aeronave antes de descansar. Última presença específica recuperada nesta revisão; não estabelece posição D579.",
           "status": "RECUPERADO",
-          "origin": {
-            "legacy_id": "R26-CHAR-17",
-            "blob": "24967910a0cf46be663c2ce091327caf99208b7d"
-          },
-          "justification": "Resumo legado preservado; leitura literal necessária para afirmação atual.",
-          "scope": "HISTORICAL_SUMMARY",
+          "origin": [
+            {
+              "legacy_id": "R26-CHAR-17",
+              "blob": "24967910a0cf46be663c2ce091327caf99208b7d"
+            },
+            {
+              "path": "episodes/LVI-C05-PIII-D561-AUTHOR-SOURCE/draft/narrativa_integral.md",
+              "git_blob": "30e800e3c2dceddaad27fac2591216fd0ab242a5",
+              "day": 561,
+              "authority": "CLOSED_NARRATIVE_PROSE",
+              "evidence": [
+                {
+                  "line": 1829,
+                  "anchor": "Miren e Iriel haviam seguido para a biblioteca, levando cópias dos registros. Thaeron conversava com Arvand sobre o estado do Anel dos Ventos. Naira permanecia responsável pelo ARGOS, e Rumo escolhera verificar as leituras próprias da aeronave antes de descansar."
+                }
+              ]
+            }
+          ],
+          "justification": "Evidência literal datada. Sem novo poder, posse, nível ou localização posterior presumidos.",
+          "scope": "HISTORICAL_OBSERVATION",
           "valid_at": {
             "day": 579,
             "chapter": 9,
             "part": "I"
-          }
+          },
+          "previous_editorial_values": [
+            {
+              "value": "Na região élfica, D562",
+              "status": "RECUPERADO",
+              "origin": {
+                "legacy_id": "R26-CHAR-17",
+                "blob": "24967910a0cf46be663c2ce091327caf99208b7d"
+              },
+              "scope": "HISTORICAL_SUMMARY"
+            }
+          ]
         },
         "roles": {
           "value": "autômato livre",
@@ -9414,48 +9466,190 @@
           }
         },
         "equipment": {
-          "value": "D152: projeto de armadura de placas escuras e reguladores independentes; Juramento do Horizonte (lança, lâmina longa e configuração defensiva). Projeto não comprova custódia atual.",
+          "value": "Livro II, D152 — Armadura de placas escuras com linhas azul-prateadas, reguladores independentes e escudo; Juramento do Horizonte, lança de três configurações (alcance, lâmina longa e configuração defensiva integrada). Fabricados por Lucas conforme Brannik/Sael; ajustes e testes básicos concluídos sem potência máxima. D154 transportados na caravana; custódia D579 não inferida.\n\nD152: projeto de armadura de placas escuras e reguladores independentes; Juramento do Horizonte (lança, lâmina longa e configuração defensiva). Projeto não comprova custódia atual.",
           "status": "RECUPERADO",
-          "origin": {
-            "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
-            "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
-            "evidence": [
-              {
-                "line": 39993,
-                "anchor": "Uma armadura de placas escuras, com linhas azul-prateadas, construída para suportar o corpo extraordinário de KÁIRON."
-              },
-              {
-                "line": 40007,
-                "anchor": "Reguladores energéticos independentes."
-              },
-              {
-                "line": 40043,
-                "anchor": "SAEL abriu o segundo projeto."
-              },
-              {
-                "line": 40051,
-                "anchor": "Por meio de mecanismos especialmente projetados, a arma poderia operar em três formas."
-              },
-              {
-                "line": 40053,
-                "anchor": "Uma lança de alcance."
-              },
-              {
-                "line": 40055,
-                "anchor": "Uma lâmina longa para combate próximo."
-              },
-              {
-                "line": 40057,
-                "anchor": "E uma configuração defensiva integrada ao escudo."
-              },
-              {
-                "line": 40065,
-                "anchor": "JURAMENTO DO HORIZONTE."
-              }
-            ],
-            "authority": "HISTORICAL_LITERAL_REVIEW"
-          },
-          "justification": "Revisão literal datada; não presume estado posterior, não altera cânone.",
+          "origin": [
+            {
+              "policy": "C4 autorizado pelo autor em 2026-11-26",
+              "basis": "guerreiro livre",
+              "observations": 3,
+              "legacy_id": "R26-CHAR-12"
+            },
+            {
+              "book": 2,
+              "batch": 6,
+              "day": 152,
+              "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+              "evidence": [
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 39993,
+                  "global_line": 80860,
+                  "anchor": "Uma armadura de placas escuras, com linhas azul-prateadas, construída para suportar o corpo extraordinário de KÁIRON."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40007,
+                  "global_line": 80874,
+                  "anchor": "Reguladores energéticos independentes."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40053,
+                  "global_line": 80920,
+                  "anchor": "Uma lança de alcance."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40055,
+                  "global_line": 80922,
+                  "anchor": "Uma lâmina longa para combate próximo."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40057,
+                  "global_line": 80924,
+                  "anchor": "E uma configuração defensiva integrada ao escudo."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40059,
+                  "global_line": 80926,
+                  "anchor": "O sistema exigiria energia própria e não poderia transformar-se indefinidamente sem custo."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40065,
+                  "global_line": 80932,
+                  "anchor": "JURAMENTO DO HORIZONTE."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40105,
+                  "global_line": 80972,
+                  "anchor": "As placas da armadura surgiram primeiro."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40127,
+                  "global_line": 80994,
+                  "anchor": "Quando a manifestação terminou, a arma repousava sobre a bancada."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40157,
+                  "global_line": 81024,
+                  "anchor": "Durante a tarde, KÁIRON aprendeu suas configurações básicas, sem utilizar potência máxima."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40163,
+                  "global_line": 81030,
+                  "anchor": "A terceira foi concluída depois que SAEL revisou um encaixe."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40167,
+                  "global_line": 81034,
+                  "anchor": "Quando finalmente vestiu a armadura completa, a oficina silenciou."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40785,
+                  "global_line": 81652,
+                  "anchor": "Com a armadura completa."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40787,
+                  "global_line": 81654,
+                  "anchor": "O Juramento do Horizonte apoiado no ombro."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 39977,
+                  "global_line": 80844,
+                  "anchor": "BRANNIK abriu um projeto tão grande que precisou utilizar duas mesas."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 39979,
+                  "global_line": 80846,
+                  "anchor": "SAEL estava ao seu lado."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40099,
+                  "global_line": 80966,
+                  "anchor": "BRANNIK e SAEL haviam concluído os projetos."
+                },
+                {
+                  "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                  "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                  "line": 40101,
+                  "global_line": 80968,
+                  "anchor": "LUCAS posicionou-se diante da bancada."
+                }
+              ]
+            },
+            {
+              "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+              "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+              "evidence": [
+                {
+                  "line": 39993,
+                  "anchor": "Uma armadura de placas escuras, com linhas azul-prateadas, construída para suportar o corpo extraordinário de KÁIRON."
+                },
+                {
+                  "line": 40007,
+                  "anchor": "Reguladores energéticos independentes."
+                },
+                {
+                  "line": 40043,
+                  "anchor": "SAEL abriu o segundo projeto."
+                },
+                {
+                  "line": 40051,
+                  "anchor": "Por meio de mecanismos especialmente projetados, a arma poderia operar em três formas."
+                },
+                {
+                  "line": 40053,
+                  "anchor": "Uma lança de alcance."
+                },
+                {
+                  "line": 40055,
+                  "anchor": "Uma lâmina longa para combate próximo."
+                },
+                {
+                  "line": 40057,
+                  "anchor": "E uma configuração defensiva integrada ao escudo."
+                },
+                {
+                  "line": 40065,
+                  "anchor": "JURAMENTO DO HORIZONTE."
+                }
+              ],
+              "authority": "HISTORICAL_LITERAL_REVIEW"
+            }
+          ],
+          "justification": "Evidência literal datada. Sem novo poder, posse, nível ou localização posterior presumidos.",
           "scope": "HISTORICAL_OBSERVATION",
           "valid_at": {
             "day": 579,
@@ -9618,6 +9812,50 @@
                 }
               ],
               "scope": "EDITORIAL"
+            },
+            {
+              "value": "D152: projeto de armadura de placas escuras e reguladores independentes; Juramento do Horizonte (lança, lâmina longa e configuração defensiva). Projeto não comprova custódia atual.",
+              "status": "RECUPERADO",
+              "origin": {
+                "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+                "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+                "evidence": [
+                  {
+                    "line": 39993,
+                    "anchor": "Uma armadura de placas escuras, com linhas azul-prateadas, construída para suportar o corpo extraordinário de KÁIRON."
+                  },
+                  {
+                    "line": 40007,
+                    "anchor": "Reguladores energéticos independentes."
+                  },
+                  {
+                    "line": 40043,
+                    "anchor": "SAEL abriu o segundo projeto."
+                  },
+                  {
+                    "line": 40051,
+                    "anchor": "Por meio de mecanismos especialmente projetados, a arma poderia operar em três formas."
+                  },
+                  {
+                    "line": 40053,
+                    "anchor": "Uma lança de alcance."
+                  },
+                  {
+                    "line": 40055,
+                    "anchor": "Uma lâmina longa para combate próximo."
+                  },
+                  {
+                    "line": 40057,
+                    "anchor": "E uma configuração defensiva integrada ao escudo."
+                  },
+                  {
+                    "line": 40065,
+                    "anchor": "JURAMENTO DO HORIZONTE."
+                  }
+                ],
+                "authority": "HISTORICAL_LITERAL_REVIEW"
+              },
+              "scope": "HISTORICAL_OBSERVATION"
             }
           ]
         },
@@ -10731,38 +10969,76 @@
           }
         },
         "equipment": {
-          "value": "Equipamento pessoal atual não confirmado; verificar última custódia.",
-          "status": "PENDENTE_FONTE",
+          "value": "D561 — espada gasta junto ao leito em hospedaria da estrada; custódia observada naquele momento, sem inventar nome ou propriedades mágicas.",
+          "status": "RECUPERADO",
           "origin": {
-            "policy": "C4 autorizado pelo autor em 2026-11-26",
-            "basis": "herói viajante",
-            "observations": 0,
-            "legacy_id": "R26-CHAR-13"
+            "path": "episodes/LVI-C05-PIII-D561-AUTHOR-SOURCE/draft/narrativa_integral.md",
+            "git_blob": "30e800e3c2dceddaad27fac2591216fd0ab242a5",
+            "day": 561,
+            "authority": "CLOSED_NARRATIVE_PROSE",
+            "evidence": [
+              {
+                "line": 2131,
+                "anchor": "Na estrada, Caedren dormia numa hospedaria pequena, com a espada gasta junto ao leito e duas cartas seguindo por caminhos diferentes. Não sabia que Lucas perguntara por ele naquele dia."
+              }
+            ]
           },
-          "justification": "Campo tratado e explícito, mas não certificado como fato nem completamento substantivo.",
-          "scope": "EDITORIAL",
+          "justification": "Evidência literal datada. Sem novo poder, posse, nível ou localização posterior presumidos.",
+          "scope": "HISTORICAL_OBSERVATION",
           "valid_at": {
             "day": 579,
             "chapter": 9,
             "part": "I"
-          }
+          },
+          "previous_editorial_values": [
+            {
+              "value": "Equipamento pessoal atual não confirmado; verificar última custódia.",
+              "status": "PENDENTE_FONTE",
+              "origin": {
+                "policy": "C4 autorizado pelo autor em 2026-11-26",
+                "basis": "herói viajante",
+                "observations": 0,
+                "legacy_id": "R26-CHAR-13"
+              },
+              "scope": "EDITORIAL"
+            }
+          ]
         },
         "inventory": {
-          "value": "Inventário atual não confirmado; não materializar por menção.",
-          "status": "PENDENTE_FONTE",
+          "value": "D561 — espada gasta observada junto ao leito; não é inventário atual completo.",
+          "status": "RECUPERADO",
           "origin": {
-            "policy": "C4 autorizado pelo autor em 2026-11-26",
-            "basis": "herói viajante",
-            "observations": 0,
-            "legacy_id": "R26-CHAR-13"
+            "path": "episodes/LVI-C05-PIII-D561-AUTHOR-SOURCE/draft/narrativa_integral.md",
+            "git_blob": "30e800e3c2dceddaad27fac2591216fd0ab242a5",
+            "day": 561,
+            "authority": "CLOSED_NARRATIVE_PROSE",
+            "evidence": [
+              {
+                "line": 2131,
+                "anchor": "Na estrada, Caedren dormia numa hospedaria pequena, com a espada gasta junto ao leito e duas cartas seguindo por caminhos diferentes. Não sabia que Lucas perguntara por ele naquele dia."
+              }
+            ]
           },
-          "justification": "Campo tratado e explícito, mas não certificado como fato nem completamento substantivo.",
-          "scope": "EDITORIAL",
+          "justification": "Evidência literal datada. Sem novo poder, posse, nível ou localização posterior presumidos.",
+          "scope": "HISTORICAL_OBSERVATION",
           "valid_at": {
             "day": 579,
             "chapter": 9,
             "part": "I"
-          }
+          },
+          "previous_editorial_values": [
+            {
+              "value": "Inventário atual não confirmado; não materializar por menção.",
+              "status": "PENDENTE_FONTE",
+              "origin": {
+                "policy": "C4 autorizado pelo autor em 2026-11-26",
+                "basis": "herói viajante",
+                "observations": 0,
+                "legacy_id": "R26-CHAR-13"
+              },
+              "scope": "EDITORIAL"
+            }
+          ]
         },
         "condition": {
           "value": "Condição atual não confirmada; não curar ou ferir retroativamente.",
@@ -10853,11 +11129,11 @@
       "trace": {
         "field_count": 40,
         "structural_completeness": 100,
-        "substantive_completeness": 62.5,
+        "substantive_completeness": 67.5,
         "composition": {
-          "RECUPERADO": 5,
+          "RECUPERADO": 7,
           "COMPLETADO": 20,
-          "PENDENTE_FONTE": 15
+          "PENDENTE_FONTE": 13
         },
         "observations": [],
         "external_refs": [],
@@ -27365,21 +27641,48 @@
           }
         },
         "magic_repertoire": {
-          "value": "Nenhuma nova magia concedida; catálogo não equivale a aprendizado.",
-          "status": "PENDENTE_FONTE",
+          "value": "D560 — sustentou a harpa de vento enquanto Iriel registrava a sequência; a terceira nota apareceu como intervalo luminoso. Demonstração específica, sem atribuir nome novo, domínio absoluto ou nível.",
+          "status": "RECUPERADO",
           "origin": {
-            "policy": "C4 autorizado pelo autor em 2026-11-26",
-            "basis": "mestre mago de Vélath",
-            "observations": 0,
-            "legacy_id": "R26-CHAR-03"
+            "path": "episodes/LVI-C05-PII-D560-AUTHOR-SOURCE/draft/narrativa_integral.md",
+            "git_blob": "ad0e33803ac63870f7988f7ddc67eb84d056ec22",
+            "day": 560,
+            "authority": "CLOSED_NARRATIVE_PROSE",
+            "evidence": [
+              {
+                "line": 828,
+                "anchor": "— Mestre Thaeron — disse ele. — Fizemos as medições solicitadas. A corrente não responde à posição dos anéis. E a terceira nota volta mesmo quando as peças estão imóveis."
+              },
+              {
+                "line": 1010,
+                "anchor": "Iriel anotou a sequência, Thaeron sustentou a harpa de vento, e a terceira nota finalmente apareceu como um intervalo luminoso entre dois sinais."
+              },
+              {
+                "line": 1128,
+                "anchor": "Thaeron observou o Anel dos Ventos, agora imóvel."
+              }
+            ]
           },
-          "justification": "Campo tratado e explícito, mas não certificado como fato nem completamento substantivo.",
-          "scope": "EDITORIAL",
+          "justification": "Evidência literal datada. Sem novo poder, posse, nível ou localização posterior presumidos.",
+          "scope": "HISTORICAL_OBSERVATION",
           "valid_at": {
             "day": 579,
             "chapter": 9,
             "part": "I"
-          }
+          },
+          "previous_editorial_values": [
+            {
+              "value": "Nenhuma nova magia concedida; catálogo não equivale a aprendizado.",
+              "status": "PENDENTE_FONTE",
+              "origin": {
+                "policy": "C4 autorizado pelo autor em 2026-11-26",
+                "basis": "mestre mago de Vélath",
+                "observations": 0,
+                "legacy_id": "R26-CHAR-03"
+              },
+              "scope": "EDITORIAL"
+            }
+          ]
         },
         "equipment": {
           "value": "Equipamento pessoal atual não confirmado; verificar última custódia.",
@@ -27534,11 +27837,11 @@
       "trace": {
         "field_count": 41,
         "structural_completeness": 100,
-        "substantive_completeness": 63.41,
+        "substantive_completeness": 65.85,
         "composition": {
-          "RECUPERADO": 5,
+          "RECUPERADO": 6,
           "COMPLETADO": 21,
-          "PENDENTE_FONTE": 15
+          "PENDENTE_FONTE": 14
         },
         "observations": [],
         "external_refs": [],
@@ -30866,27 +31169,74 @@
           }
         },
         "magic_repertoire": {
-          "value": [
-            {
-              "spell_id": "R26-SILVAMANCIA-08",
-              "episode": "LVI-C06-PI-D564-AUTHOR-SOURCE",
-              "day": 564,
-              "source_sha256": "4348b6b4687febfdee27621ead2ca4b081df708e8dbe9d021ad37aa21716667a"
-            }
-          ],
+          "value": "D564: Cântico do Equinócio, arte ensinada pela avó (nome desconhecido). Abóbada de Naeryn: seiva e raízes responderam em camadas, nem todas as árvores acompanharam; não forçou as demais. Uso demonstrado, sem novo domínio ou nível.",
           "status": "RECUPERADO",
           "origin": {
-            "registry_blob": "3f004e6209a46b42a35291bb40fee8386bc7d6ca",
-            "field": "magic_repertoire",
-            "original_status": "CANON_DEMONSTRATED_WITH_LITERAL_EVIDENCE"
+            "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+            "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+            "day": 564,
+            "authority": "CLOSED_NARRATIVE_PROSE",
+            "evidence": [
+              {
+                "line": 653,
+                "anchor": "**ELYRIEN —** Minha avó me ensinou um canto para quando os bosques precisavam encontrar um novo equilíbrio entre seiva e vento. Nunca o usei nesta abóbada. Não sabia se os vínculos das árvores se estendiam tão fundo."
+              },
+              {
+                "line": 675,
+                "anchor": "**ELYRIEN —** Vou entoar o Cântico do Equinócio. É uma arte que aprendi com minha avó, mas só a usei antes junto de árvores que conheço. Quero oferecer o ritmo a estas raízes; não sei quais irão acompanhá-lo."
+              },
+              {
+                "line": 689,
+                "anchor": "E começou."
+              },
+              {
+                "line": 697,
+                "anchor": "Onde havia vínculos vivos, a seiva começou a responder em pequenas faixas de luz âmbar. As folhas mais próximas abriram-se. Uma raiz enrolada em torno de uma coluna estendeu seus filamentos lentamente, encontrando outra que crescera a partir do teto. Entre elas, o vento ganhou uma passagem nova."
+              },
+              {
+                "line": 705,
+                "anchor": "Algumas árvores acompanharam o canto."
+              },
+              {
+                "line": 707,
+                "anchor": "Outras não."
+              },
+              {
+                "line": 711,
+                "anchor": "Elyrien não a forçou."
+              },
+              {
+                "line": 737,
+                "anchor": "A última nota do Cântico do Equinócio desapareceu."
+              }
+            ]
           },
-          "justification": "Preservado do registro anterior; não transforma proposta em evento.",
-          "scope": "EDITORIAL",
+          "justification": "Evidência literal datada. Sem novo poder, posse, nível ou localização posterior presumidos.",
+          "scope": "HISTORICAL_OBSERVATION",
           "valid_at": {
             "day": 579,
             "chapter": 9,
             "part": "I"
-          }
+          },
+          "previous_editorial_values": [
+            {
+              "value": [
+                {
+                  "spell_id": "R26-SILVAMANCIA-08",
+                  "episode": "LVI-C06-PI-D564-AUTHOR-SOURCE",
+                  "day": 564,
+                  "source_sha256": "4348b6b4687febfdee27621ead2ca4b081df708e8dbe9d021ad37aa21716667a"
+                }
+              ],
+              "status": "RECUPERADO",
+              "origin": {
+                "registry_blob": "3f004e6209a46b42a35291bb40fee8386bc7d6ca",
+                "field": "magic_repertoire",
+                "original_status": "CANON_DEMONSTRATED_WITH_LITERAL_EVIDENCE"
+              },
+              "scope": "EDITORIAL"
+            }
+          ]
         },
         "relationships": {
           "value": "Neris emissária; relação com Lucas/Miren inicia encontro no D562",
@@ -84260,9 +84610,9 @@
   "metrics": {
     "characters": 96,
     "fields": {
-      "RECUPERADO": 405,
+      "RECUPERADO": 408,
       "COMPLETADO": 1459,
-      "PENDENTE_FONTE": 1923,
+      "PENDENTE_FONTE": 1920,
       "CANONICO": 22,
       "SEGREDO": 29,
       "NAO_APLICAVEL": 18,
@@ -86036,6 +86386,48 @@
       {
         "id": "kairon",
         "k": "equipment",
+        "before": "PENDENTE_FONTE",
+        "after": "RECUPERADO"
+      },
+      {
+        "id": "kairon",
+        "k": "equipment",
+        "before": "RECUPERADO",
+        "after": "RECUPERADO"
+      },
+      {
+        "id": "elyrien",
+        "k": "magic_repertoire",
+        "before": "RECUPERADO",
+        "after": "RECUPERADO"
+      },
+      {
+        "id": "thaeron",
+        "k": "magic_repertoire",
+        "before": "PENDENTE_FONTE",
+        "after": "RECUPERADO"
+      },
+      {
+        "id": "varo",
+        "k": "location",
+        "before": "RECUPERADO",
+        "after": "RECUPERADO"
+      },
+      {
+        "id": "rumo",
+        "k": "location",
+        "before": "RECUPERADO",
+        "after": "RECUPERADO"
+      },
+      {
+        "id": "caedren",
+        "k": "equipment",
+        "before": "PENDENTE_FONTE",
+        "after": "RECUPERADO"
+      },
+      {
+        "id": "caedren",
+        "k": "inventory",
         "before": "PENDENTE_FONTE",
         "after": "RECUPERADO"
       }
