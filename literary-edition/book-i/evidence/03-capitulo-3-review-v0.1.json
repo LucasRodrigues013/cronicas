@@ -1,0 +1,69 @@
+{
+  "schema": "literary-edition-chapter-review-v1",
+  "status": "DRAFT_AWAITING_AUTHOR_REVIEW",
+  "date": "2026-11-28",
+  "chapter": 3,
+  "title": "Uma vitória não constrói um reino",
+  "draft": {
+    "path": "book-i/drafts/03-capitulo-3-v0.1.md",
+    "blob": "473f2153de00c72e77ecf43bcbbf729ea887aaaf",
+    "sha256": "a3ca534eef79116f08ed902c8a35b37039bc238295ccf5ce2597a1ac0ff96bbd",
+    "words": 5332
+  },
+  "prior": {
+    "prologue": "835d451cb764f227d3732ef2a9a1376a3bbd59b0",
+    "chapter1": "1758acc47470ce5a233ccfc60b7c73884071e2a2",
+    "chapter2": "ea99f90dc72f30af7d6bdda2fc32e3e1d2f92c94",
+    "pages": 84,
+    "words": 18347,
+    "chapter2_status": "Author explicitly requested continuation; version V0.2 preserved as working prefix, no separate explicit textual approval or 9.9 certification inferred."
+  },
+  "sources": {
+    "historical_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+    "scope": "Original chapter 3 and opening of chapter 4 consulted. Initial 25 screenshots still not independently verified."
+  },
+  "review": [
+    {
+      "axis": "historical events",
+      "evidence": "southwest camp, Varo chooses his name, 300 alive / 275 fit / 18 lightly wounded / 7 temporarily incapacitated, 2 require attention, reconnaissance 3x4, northern ruins about 8km, southern ford and orc tracks, eastern smoke, four scouts 20 minutes late, blue banner golden tower messenger",
+      "result": "all principal outcomes preserved; no advance to creation of Kael or subsequent negotiation"
+    },
+    {
+      "axis": "mysteries",
+      "evidence": "road, marks and pottery fragment connected to distant ruins as hypotheses; scouts' fate and messenger allegiance unresolved; prologue city remembered without asserting geographic connection",
+      "result": "new hints do not define cosmology or political identity"
+    },
+    {
+      "axis": "emotion and worldbuilding",
+      "evidence": "Varo chooses identity; relief at all 300 surviving; shared discovery of river animal; scout perspective and unusual lizard; wounded soldiers receive care",
+      "result": "new dialogue and sensory details exclusively literary; no new RPG facts"
+    },
+    {
+      "axis": "cadence",
+      "evidence": "camp work, name, ecology, casualty report, backpack, scouts, ruins, late return, messenger; corrected overly meta phrase, added active scout scene and dialogue before messenger",
+      "result": "more concrete discoveries and parallel tensions, some reflective/strategic passages remain deliberately slower"
+    }
+  ],
+  "quality": {
+    "target": 9.9,
+    "manual_estimate": 9.4,
+    "certified": false,
+    "independent": false,
+    "remaining": "No independent reviewer or exhaustive future-semantic audit; reader feedback on cadence and secondary voices needed. No score inflation."
+  },
+  "pdf": {
+    "cumulative": {
+      "filename": "Cronicas_O_Despertar_do_Criador_Prologo_e_Capitulos_01_02_03.pdf",
+      "pages": 108,
+      "sha256": "9ed7ee5506c6849ea30de8ae02844744971244dc057173655c4d38118d45885a"
+    },
+    "chapter": {
+      "filename": "Cronicas_O_Despertar_do_Criador_Capitulo_03_v01.pdf",
+      "pages": 25,
+      "sha256": "26f9f24134125a8cf8c09de9ec252b6a593ced69a4d68e4ab27f950038a9d152"
+    },
+    "checks": "26572 non-whitespace narrative characters match markdown exactly, all 84 prior pages text and raster pixels at 0.5 scale identical, 24 new pages rendered and contact sheet inspected, opening inspected, final page reflowed from 125 to 941 extracted characters, A5 EB Garamond and approved cover",
+    "archive": "PDFs delivered in chat; binary not uploaded to GitHub."
+  },
+  "next": "Await author review or instruction to continue; next historical arc: diplomatic decision and creation of Kael; reconcile before writing. Preserve prior pages. Do not alter RPG."
+}
