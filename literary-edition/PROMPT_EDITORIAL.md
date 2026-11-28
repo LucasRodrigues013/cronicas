@@ -23,3 +23,7 @@ A maravilha não depende de combate. Desenvolver fauna, flora, ecologia, clima, 
 
 ## Diretriz prioritária — densidade narrativa e orçamento
 Capítulo 2 V0.2 inclui conselho do capitão e sinal de trégua, sem reunião concluída, patrulhas liberadas ou nome VARO antecipado. Aguardar aprovação antes de produzir capítulo seguinte. Consultar book-i/VOLUME_BUDGET_PROPOSAL.json: 138 mil palavras e 26 capítulos são proposta, não imposição. Cada cena deve desenvolver conflito, descoberta, relação, escolha ou consequência. Não inflar texto por número de linhas. Conectar pistas e consequências aos fatos posteriores, respeitar o desconhecimento dos personagens. Meta 9,9 permanece. Prólogo e capítulo 1 congelados; não modificar RPG.
+
+
+## Estado após capítulo 3 V0.1
+Preservar prólogo V0.5, capítulo 1 V0.5 e capítulo 2 V0.2 integralmente. Capítulo 3 inclui escolha de nome de Varo, acampamento, contagem, reconhecimento e chegada de mensageiro; não resolve quatro batedores nem identidade dos cavaleiros. Conectar mistérios sem antecipar respostas, conservar pistas e distinguir fatos e hipóteses. Próxima unidade somente conforme nova instrução autoral; consultar capítulo 4 original e arco de Kael. Meta 9,9 permanece, não certificada. Ver book-i/evidence/03-capitulo-3-review-v0.1.json.
