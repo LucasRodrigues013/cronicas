@@ -1,0 +1,93 @@
+{
+  "schema": "literary-edition-chapter-review-v2",
+  "date": "2026-11-28",
+  "chapter": 3,
+  "title": "Uma vitória não constrói um reino",
+  "status": "REVISED_DRAFT_AWAITING_AUTHOR_REVIEW",
+  "author_feedback": "Capítulo 3 pequeno, precisamos não só melhorar, mas trazer mais qualidade geral pra obra",
+  "draft": {
+    "path": "book-i/drafts/03-capitulo-3-v0.2.md",
+    "blob": "e11c196910cb875489dccdc96c791f6984761b02",
+    "sha256": "0e66adde5821b2040ff997e399786c8a15b464bd4b709af7b36bf6c8aadfd8f4",
+    "words": 7489
+  },
+  "prior": {
+    "blob": "473f2153de00c72e77ecf43bcbbf729ea887aaaf",
+    "words": 5332,
+    "approval": "revision requested"
+  },
+  "prefix": {
+    "prologue": "835d451cb764f227d3732ef2a9a1376a3bbd59b0",
+    "chapter1": "1758acc47470ce5a233ccfc60b7c73884071e2a2",
+    "chapter2": "ea99f90dc72f30af7d6bdda2fc32e3e1d2f92c94",
+    "pages": 84,
+    "words": 18347,
+    "preserved": true,
+    "chapter2_status": "preserved for continuation; no explicit approval inferred"
+  },
+  "sources": {
+    "historical_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+    "previous_review": "book-i/evidence/03-capitulo-3-review-v0.1.json",
+    "limitation": "This revision uses historical evidence consolidated in prior review and rereads local prior manuscript; no new exhaustive reconstruction of original screenshots."
+  },
+  "changes": [
+    {
+      "scene": "withdrawal",
+      "purpose": "give shield a personal meaning and show use of existing backpack; respect fallen enemy's banner; no new ability or political outcome"
+    },
+    {
+      "scene": "river and shelter",
+      "purpose": "natural wonder becomes shared field observation; changing wind produces immediate problem and cooperation; no species or magical property fixed"
+    },
+    {
+      "scene": "wounded",
+      "purpose": "officer notices bond and obtains consent to adjust assignments; Varo's autonomy and Lucas's Earth memories gain concrete consequences"
+    },
+    {
+      "scene": "southern scouts",
+      "purpose": "show observation of ford, traces and unfamiliar animals instead of simply reporting; no encounter or crossing confirmed"
+    },
+    {
+      "scene": "envoy",
+      "purpose": "independent viewpoint underscores unusual camp and lack of a known banner; no identity, allegiance or diplomatic outcome revealed"
+    },
+    {
+      "scene": "ending",
+      "purpose": "map, pottery, messenger and delayed scouts converge; Lucas prioritizes people and asks Varo for counsel rather than relying on System"
+    }
+  ],
+  "historical_invariants": [
+    "VARO chooses own name",
+    "300 alive: 275 fit, 18 lightly wounded, 7 temporarily incapacitated, 2 require attention",
+    "southwest temporary camp",
+    "12 scouts in three groups of four",
+    "northern ruins estimated 8 km away, southern ford and orc traces, eastern smoke",
+    "four eastern scouts 20 minutes overdue",
+    "envoy carries golden tower on blue; no allegiance fixed",
+    "Kael not yet created"
+  ],
+  "literary_expansions": "All added interactions, animal observations, shield storage and envoy internal thoughts are literary only. No change to RPG. Unresolved Eastern patrol remains unresolved.",
+  "quality": {
+    "target": 9.9,
+    "manual_estimate": 9.5,
+    "certified": false,
+    "independent": false,
+    "method": "editorial judgment rather than calibrated independent test",
+    "remaining": "Some reflective passages and repeated cautious unknowns still warrant external reading; additions do not replace full-volume structural reconciliation. No claim of 9.9."
+  },
+  "pdf": {
+    "cumulative": {
+      "file": "Cronicas_O_Despertar_do_Criador_Prologo_e_Capitulos_01_02_03_v02.pdf",
+      "pages": 117,
+      "sha256": "3e7afc7ab525d957074899511319d3fc2be26eda98e5d921d923342b4047f729"
+    },
+    "chapter": {
+      "file": "Cronicas_O_Despertar_do_Criador_Capitulo_03_v02.pdf",
+      "pages": 34,
+      "sha256": "0ca9a05ae2dfe26bce7f1ef76714f9aadd2bee07718d7da6ebd24f3a22d8ecf7"
+    },
+    "validation": "37222 non-whitespace narrative characters exact match; 84 prefix pages exact text and identical raster at 0.5 scale; 33 new pages rendered, contact sheet inspected and Poppler opening rendered; approved cover and A5 EB Garamond retained.",
+    "archive": "PDF binaries delivered in conversation; not uploaded to GitHub."
+  },
+  "next": "Await approval or author instruction. Next historical arc Kael and the dream of a nation; preserve current boundaries."
+}
