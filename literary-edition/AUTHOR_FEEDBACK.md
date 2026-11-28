@@ -20,3 +20,5 @@ Os personagens fictícios, ambiente urbano não nomeado e detalhes da guerra sã
 - Capítulo 2: autor pediu fauna, flora, tempo, região, ambiente, fantasia épica, aura, emoção e vivência minuciosa; descoberta de animal deve ser tão memorável quanto batalha. V0.1 entregue para revisão.
 
 - Capítulo 2 V0.1: autor considerou pequeno e solicitou enredo, conexões, expansão, atmosfera, ritmo e planejamento da extensão do livro (120–150 mil palavras). V0.2 incorpora conselho e resposta de trégua, 7.045 palavras, aguardando leitura. Proposta de 26 capítulos e 138 mil palavras não aprovada ainda.
+
+- Após capítulo 2 V0.2: autor solicitou próximo capítulo, preservação dos anteriores e conexão de mistérios que despertem vontade de descobrir. Capítulo 3 V0.1 entregue. V0.2 do capítulo 2 preservada como base de continuidade, sem inventar declaração explícita de aprovação.
