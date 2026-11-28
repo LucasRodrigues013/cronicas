@@ -22,3 +22,5 @@ Os personagens fictícios, ambiente urbano não nomeado e detalhes da guerra sã
 - Capítulo 2 V0.1: autor considerou pequeno e solicitou enredo, conexões, expansão, atmosfera, ritmo e planejamento da extensão do livro (120–150 mil palavras). V0.2 incorpora conselho e resposta de trégua, 7.045 palavras, aguardando leitura. Proposta de 26 capítulos e 138 mil palavras não aprovada ainda.
 
 - Após capítulo 2 V0.2: autor solicitou próximo capítulo, preservação dos anteriores e conexão de mistérios que despertem vontade de descobrir. Capítulo 3 V0.1 entregue. V0.2 do capítulo 2 preservada como base de continuidade, sem inventar declaração explícita de aprovação.
+
+- Capítulo 3 V0.1: autor considerou pequeno e pediu melhoria da qualidade geral da obra. V0.2 ampliada para 7.489 palavras, com cenas de convivência, natureza, reconhecimento, diplomacia e fechamento conectado. Registrar padrão de qualidade e mistérios para próximas unidades; sem aprovação ainda.
