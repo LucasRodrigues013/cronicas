@@ -10,12 +10,12 @@
   },
   "base_registry_blob": "3f004e6209a46b42a35291bb40fee8386bc7d6ca",
   "character_overlay": {
-    "path": "editorial/registries/r35-natural-completion-d579-v14.json",
-    "git_blob": "db6190d652c35e87ad8c6f670de077e3b13b816e"
+    "path": "editorial/registries/r35-natural-completion-d579-v15.json",
+    "git_blob": "9b3e8fa7478620623daf61ad5c2bc55451839112"
   },
   "world_overlay": {
-    "path": "editorial/registries/r35-world-completion-d579-v12.json",
-    "git_blob": "7eabe936795808d65a6a2f8c12a742475a9a3605"
+    "path": "editorial/registries/r35-world-completion-d579-v13.json",
+    "git_blob": "ebefd6eace5432cb294c043d2085bf0c97f83db6"
   },
   "vetoes": [],
   "rules": {
@@ -40,11 +40,12 @@
     "Livro II lote 002: 27 campos de 9 fichas existentes atualizados; três observações dos Arquitetos preservadas no lote de revisão; sem promoção canônica.",
     "Livro II, lote 003: D115–137. Revisão editorial de 69 registros em 52 grupos completos, com 35 campos de 23 fichas existentes atualizados.",
     "Livro II, lote 004: 15 registros, seis grupos, 18 campos; validacao nativa em copia isolada, sem promocao canonica.",
-    "Livro II, lote 005: 11 registros, oito grupos, 29 campos; Sete Auroras e transicao autoral, sem promocao canonica."
+    "Livro II, lote 005: 11 registros, oito grupos, 29 campos; Sete Auroras e transicao autoral, sem promocao canonica.",
+    "Revisão editorial D579 em branch para aprovação; D580 congelado; nenhum evento promovido, motor e política preservados."
   ],
   "naming_review": {
-    "path": "editorial/registries/r35-legacy-name-reconciliation-v10.json",
-    "git_blob": "baffe1ae35556394a8cbdc788197e741b88e269f",
+    "path": "editorial/registries/r35-legacy-name-reconciliation-v11.json",
+    "git_blob": "eb7f074b3adf44aa425c1272af6e8341595eae2f",
     "scope": "EDITORIAL_PROPOSALS_ONLY"
   },
   "author_recovery": {
@@ -128,6 +129,38 @@
     "status": "CANDIDATE_ONLY_AUTHOR_APPROVAL_REQUIRED",
     "base_checkpoint": "a84c799f43088e82e0af033aa1b387d82c9934fc",
     "delta_sha256": "01e251abb4c1f4cebfd0904bac7dc2eea87f2fae5592bda0e35f2117b4442c03",
+    "production_hold": true
+  },
+  "editorial_closure_review": {
+    "status": "CANDIDATE_FOR_AUTHOR_APPROVAL",
+    "base": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+    "character_updates": 40,
+    "character_distinct_fields": 39,
+    "world_updates": 29,
+    "character_counts": {
+      "RECUPERADO": 405,
+      "COMPLETADO": 1459,
+      "PENDENTE_FONTE": 1923,
+      "CANONICO": 22,
+      "SEGREDO": 29,
+      "NAO_APLICAVEL": 18,
+      "DEDUZIDO": 2
+    },
+    "world_counts": {
+      "RECUPERADO": 580,
+      "PENDENTE_FONTE": 1417,
+      "COMPLETADO": 57,
+      "CANONICO": 7,
+      "SEGREDO": 4
+    },
+    "character_ids": 96,
+    "world_ids": 96,
+    "base_records": 174,
+    "field_count": 5923,
+    "links": 25,
+    "protected_fields_unchanged": true,
+    "pending_d580_isolated": true,
+    "source_readback": "Literal anchors extracted from pinned sources; structural JavaScript checks only; no private corpus CI or independent semantic certification",
     "production_hold": true
   }
 }
