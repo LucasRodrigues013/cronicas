@@ -1,0 +1,126 @@
+{
+  "schema": "worldroot-apex9-narrative-adaptive-checkpoint-v5",
+  "status": "PAIRED_INTERNAL_DEVELOPMENT_COMPLETE_NATIVE_CONTRACT_PASS_PRODUCTION_UNCHANGED",
+  "parent_checkpoint": "f5e5ba8ae50ae12a9104a7168e7042d4017e0c32",
+  "parent_blob": "7a7b6b59dc2bd89c983b9388c51684b506962a35",
+  "implementation": "a7f0e619252beb17fc9b390a693eb2bf3e5c37a9",
+  "main": "96515d29a82d45125ddf6d8c16acef7a7a2d7b5a",
+  "archive": "ad1277933f341dad1d1a6b3edd25505755515241",
+  "active_engine": "d2513a9de30790d20aaf5eb830f56f80ac026632",
+  "native": {
+    "workflow": 46168175763,
+    "job": 141050322398,
+    "tests": 870,
+    "new_tests": 5,
+    "conclusion": "success",
+    "scope": "Code and synthetic only; no archive or real prose in CI"
+  },
+  "reference": {
+    "eidoryn_commit": "4172da4d351c11ececc55b9a9fbeca6e3f553aea",
+    "eidoryn_narrative_blob": "b7cfbf89eb1e9f0d1d9faf4098ecd8f83589a8ea",
+    "eidoryn_adaptive_blob": "fee01c20094040fe489d7e47158ef4c3067f787a",
+    "principle": "Shared workload, literal evidence, preserve prior diagnostics, no automatic literary grade or promotion."
+  },
+  "source": {
+    "draft_blob": "f0c2cb92e17a5b066392077187f009036fd29069",
+    "closure_blob": "687e0515763105921f04f3b4d9df8e16799e6fb9",
+    "macro_receipt_blob": "00090575df92e731b561838d4c62e6047f70402b",
+    "prose_sha256": "a7cd099fb0afa28e8f1150570f6dbee2b6cbe0ab7cde9193f69abc9c578ba1be",
+    "full_text_sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926",
+    "policy_blob": "615151fc89228ddb222ea01613c23e977f8c418b",
+    "policy_sha256": "1db3fde0f18fade1fc1414dbc99867c8a2e9649b75fc0da721816797140adb7f",
+    "policy_rules": [
+      "P05",
+      "P110",
+      "P111",
+      "P112",
+      "P113",
+      "P114",
+      "P115",
+      "P119"
+    ],
+    "feedback_blobs": [
+      "c85fce532302ad2852a383263c91bd30d407804b",
+      "70a558a9df54fbe129b4f8d17dee61a1a8db22a9"
+    ],
+    "feedback_messages_reopened": 4
+  },
+  "paired_experiment": {
+    "method": "Same assistant manually authored two baseline/candidate alternative micro-scenes under comparable constraints, with explicit candidate feedback lens; then same assistant reviewed against predefined dimensions. JS reference checked exact evidence substrings and lexical counts; native paired_review tested on synthetic fixtures only. Not blind, held-out, independent or actual engine invocation. No publication of prose, private review evidence or gold. Approximate word counts include scene header.",
+    "pairs": 2,
+    "variants": 4,
+    "dimensions_per_pair": 10,
+    "applicable_reviews_per_variant": 20,
+    "held_per_pair": 1,
+    "baseline_pass": 19,
+    "candidate_pass": 20,
+    "baseline_unknown": 1,
+    "candidate_unknown": 0,
+    "confirmed_baseline_failures": 0,
+    "confirmed_candidate_failures": 0,
+    "preserve": {
+      "checks": 6,
+      "baseline_pass": 6,
+      "candidate_pass": 6,
+      "lost": 0
+    },
+    "avoid": {
+      "checks": 14,
+      "baseline_pass": 13,
+      "candidate_pass": 14
+    },
+    "baseline_total_words": 358,
+    "candidate_total_words": 400,
+    "baseline_named_turns": 9,
+    "candidate_named_turns": 13,
+    "unattributed_turns": 0,
+    "paired_outcomes": [
+      {
+        "brief_sha256": "cf9a0d0dc430b4da1df5724f798c4d15d0343880202c1ad02465d09fa54f4470",
+        "baseline_sha256": "7347b505f4027b448dbd1d884ac99b23a5d5a7e6939b3221ba3a0801127a888e",
+        "candidate_sha256": "5aa317100e3813edc7b6a0a04e5c81c471b4e3c59c35371de24d8d3d436aaa42",
+        "baseline_words": 172,
+        "candidate_words": 193,
+        "baseline_named_turns": 5,
+        "candidate_named_turns": 7
+      },
+      {
+        "brief_sha256": "628c6afcf3d6d3777d1791f40b9de494e648183a0903d650e22d8c8428cc57f0",
+        "baseline_sha256": "5f1a549c780c89f00c4ae18751b82b8548d53dbe389d7391616785a7f3437637",
+        "candidate_sha256": "aef3e44b04b37ee5a4c8e77a34caf47c8d6b5fefe9cd1654c05e2d07ef75d6c7",
+        "baseline_words": 186,
+        "candidate_words": 207,
+        "baseline_named_turns": 4,
+        "candidate_named_turns": 6
+      }
+    ],
+    "interpretation": "One formerly undemonstrated dimension demonstrated, not an observed failure corrected. No recurrence reduction estimate from this experiment. No full episode design, pacing, author preference or latency measurement. Shared source and evaluator prevent statistical independence."
+  },
+  "codex": {
+    "overlay_blob": "db6190d652c35e87ad8c6f670de077e3b13b816e",
+    "extra_slots": 18,
+    "extra_eligible": 13,
+    "extra_pending": 1,
+    "extra_restricted": 5,
+    "extra_editorial": 12,
+    "revised_inventory_total": 5923,
+    "revised_pending": 3281,
+    "revised_restricted": 153,
+    "revised_editorial": 2489,
+    "scope": "Extends character profile field union; same restricted filters; native synthetic test confirms known extra field and exclusion of private example. Counts extend prior 5905-slot standard-field inventory; no factual precision assertion. Real graph remains unavailable in this connector; prefiltered raw graph/veto handling needs bounded verification before any production integration."
+  },
+  "semantic_reservation_update": "Complementary D579 prose reports a participant received his share for the local segment, not confirmation of full settlement. No historical request changed; do not extrapolate.",
+  "decision": "Keep production controlled R36 unchanged. Shadow code qualified only for internal review. Stop repeated ranking tests; no claim that global quality 9+ or formal level 7 is reached. Next choose a compact production-like noncanonical preparation/narration experiment with source-bound real Codex snapshot only if accessible without publishing private corpus; otherwise report unavailable and return to author-controlled narrative using existing official R36. Do not continue engineering loops just to raise test count.",
+  "limitations": [
+    "Native evaluator not executed on real samples, JS reference only; native synthetic code tests passed.",
+    "Micro-scenes use one closed episode, not complete episode pipeline or representative literature. No independent evaluator or author approval.",
+    "No proven longitudinal recurrence decrease or latency gain. One UNKNOWN became PASS under current same-session review.",
+    "No actual runtime graph, raw field/veto leak proof or typed fact promotion.",
+    "Initial comparison attempt rejected because prose and full episode hashes differ; rerun verified both against proper pinned authority.",
+    "No further private corpus or prose published; hashes and aggregates only."
+  ],
+  "formal_level7_certified": false,
+  "canon_changed": false,
+  "production_changed": false,
+  "private_corpus_published": false
+}
