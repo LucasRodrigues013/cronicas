@@ -521,7 +521,7 @@ def field_review_inventory(record,db=None):
     ident=record["id"]
     profile=record.get("natural_profile",{}).get("fields",{})
     if not isinstance(profile,dict):raise ValueError("Invalid editorial profile")
-    fields=set(CHAR_FIELDS) if "Personagens" in record.get("domains",[]) else set(profile)
+    fields=(set(CHAR_FIELDS)|set(profile)) if "Personagens" in record.get("domains",[]) else set(profile)
     fields-=set(PRIVATE_FIELDS)
     entries={}
     for k in sorted(fields):
