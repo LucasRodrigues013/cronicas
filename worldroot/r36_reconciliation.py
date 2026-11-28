@@ -109,3 +109,61 @@ def run(root,ledger,out,expected=9229):
     with (out/"jobs.jsonl").open("x",encoding="utf-8") as f:
         for j in tasks:f.write(json.dumps(j,ensure_ascii=False,separators=(",",":"))+"\n")
     return metrics
+
+
+def review_requirement_components(root,request):
+    """Optional director-only decomposition of compound historical requirements.
+
+    Reuse R31's source/role/anchor checks for each explicitly reviewed component.
+    Labels are supplied by the editorial reviewer, not inferred from token matches.
+    Unresolved components remain visible and never become facts or actor knowledge.
+    """
+    if "r36_component_review" not in request:return None
+    from .memory_continuity import review_creation
+    from .r36_trust import require
+    spec=request["r36_component_review"]
+    require(request.get("project")=="CRONICAS_DE_UM_NOVO_MUNDO" and isinstance(spec,dict)
+            and set(spec)=={"mode","requirements"} and spec["mode"]=="DIRECTOR_ONLY_REVIEW",
+            "Invalid component review scope")
+    parents={r["id"]:r for r in request["requirements"] if r.get("role","Response")=="Response"}
+    entries=spec["requirements"]
+    require(isinstance(entries,dict) and 1<=len(entries)<=len(parents) and set(entries)<=set(parents),
+            "Invalid compound requirement IDs")
+    atomic=[];refs={};groups=[];seen=set()
+    for parent,items in sorted(entries.items()):
+        require(isinstance(items,list) and 2<=len(items)<=12,"Require bounded decomposition")
+        components=[]
+        for item in items:
+            require(isinstance(item,dict) and set(item)=={"id","claim","status","reference"}
+                    and isinstance(item["id"],str) and 0<len(item["id"])<=100
+                    and item["id"] not in seen and isinstance(item["claim"],str)
+                    and 0<len(item["claim"].strip())<=1000
+                    and item["status"] in ("REVIEWED_SUPPORTED","UNRESOLVED"),"Invalid reviewed component")
+            ident=item["id"];seen.add(ident)
+            atomic.append({"id":ident,"domain":parents[parent]["domain"],"role":"Response",
+                           "critical":parents[parent]["critical"],"query":item["claim"]})
+            ref=item["reference"]
+            if item["status"]=="REVIEWED_SUPPORTED":
+                require(isinstance(ref,dict) and ref.get("status")=="REVIEWED_SUPPORTED"
+                        and ref.get("claim")==item["claim"],"Component claim/reference mismatch")
+                refs[ident]=ref
+            else:require(ref is None,"Unresolved component cannot claim verified evidence")
+            components.append({"id":ident,"claim":item["claim"],"status":item["status"]})
+        groups.append({"requirement_id":parent,"components":components})
+    require(len(atomic)<=80,"Component review exceeds existing memory review bounds")
+    report=review_creation(root,request["head"],atomic,refs)
+    missing=set(report["missing"])
+    require(not missing.intersection(refs),"Component source or role verification failed")
+    require(missing==seen-set(refs),"Inconsistent component coverage")
+    for group in groups:
+        group["status"]="PARTIAL_COMPONENT_REVIEW" if any(c["id"] in missing for c in group["components"]) else "ALL_DECLARED_COMPONENTS_ANCHORED"
+        for c in group["components"]:
+            if c["id"] in refs:
+                ref=refs[c["id"]]
+                c["locator"]={k:ref[k] for k in ("source","line_start","line_end","anchor_sha")}
+    body={"schema":"worldroot-r36-component-review-v1","delivery_id":request["delivery_id"],
+          "head_sha256":g.sha(g.canonical(request["head"])),"request_sha256":g.sha(g.canonical(request)),
+          "scope":"DIRECTOR_ONLY_REVIEWED_CLAIMS_NOT_TYPED_FACTS","requirements":groups,
+          "components":len(atomic),"anchored":len(refs),"unresolved":len(missing),
+          "knowledge_injection":False,"semantic_certification":False,"canon_changed":False}
+    return {**body,"component_review_sha256":seal(body)}

@@ -178,3 +178,62 @@ class ApprovedEditorialFeedback(unittest.TestCase):
                 self.assertEqual(packet["editorial_feedback"],candidate["editorial_feedback"])
                 self.assertEqual(len(candidate["editorial_feedback"]["rules"]),4)
                 self.assertEqual(r.prepare_from_request(root,req)["result"],"IDEMPOTENT")
+
+
+class CompoundHistoricalReview(unittest.TestCase):
+    def fixture(self):
+        from worldroot.memory_continuity import digest
+        body="The merchant reported payment for the local segment.\nCargo arrived at the terminal.\n"
+        def ref(claim,line):
+            return {"source":"SYNTHETIC-EP","line_start":line,"line_end":line,"claim":claim,
+                    "status":"REVIEWED_SUPPORTED","anchor_sha":digest(body.splitlines(keepends=True)[line-1])}
+        req={"project":"CRONICAS_DE_UM_NOVO_MUNDO","head":{"sequence":50},"delivery_id":"SYNTHETIC-NEW",
+             "requirements":[{"id":"transport","domain":"event","critical":True,"query":"cargo and payment"}],
+             "r36_component_review":{"mode":"DIRECTOR_ONLY_REVIEW","requirements":{"transport":[
+                 {"id":"local","claim":"Merchant reported local payment","status":"REVIEWED_SUPPORTED","reference":ref("Merchant reported local payment",1)},
+                 {"id":"delivery","claim":"Cargo arrived","status":"REVIEWED_SUPPORTED","reference":ref("Cargo arrived",2)},
+                 {"id":"full","claim":"Full settlement","status":"UNRESOLVED","reference":None}]}}}
+        return req,body
+
+    def test_partial_not_promoted_and_multiple_anchors(self):
+        from worldroot.r36_reconciliation import review_requirement_components
+        from worldroot.memory_continuity import coverage
+        req,body=self.fixture()
+        def review(root,head,atomic,refs):return coverage(atomic,refs,{"SYNTHETIC-EP":body})
+        with patch("worldroot.memory_continuity.review_creation",side_effect=review):
+            out=review_requirement_components(".",req)
+            self.assertEqual((out["components"],out["anchored"],out["unresolved"]),(3,2,1))
+            self.assertEqual(out["requirements"][0]["status"],"PARTIAL_COMPONENT_REVIEW")
+            self.assertNotIn("locator",out["requirements"][0]["components"][2])
+            self.assertFalse(out["knowledge_injection"]);self.assertFalse(out["semantic_certification"])
+            self.assertFalse(out["canon_changed"])
+            self.assertEqual(out,review_requirement_components(".",req))
+            req["r36_component_review"]["requirements"]["transport"][0]["reference"]["anchor_sha"]="0"*64
+            with self.assertRaises(ValueError):review_requirement_components(".",req)
+        print("R36 compound review synthetic: 2 distinct anchored components; 1 unresolved; no semantic promotion")
+
+    def test_r31_role_validation_and_complete_declared_components(self):
+        from worldroot.r36_reconciliation import review_requirement_components
+        from worldroot import memory_continuity as m
+        req,body=self.fixture()
+        req["r36_component_review"]["requirements"]["transport"].pop()
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);p=root/"canon/HEAD.json";p.parent.mkdir();p.write_text(json.dumps(req["head"]))
+            with (patch.object(m,"read_verified_sources",return_value=(None,[])),
+                  patch.object(m,"load_canonical",return_value=([{"id":"SYNTHETIC-EP","text":body}],[])),
+                  patch("worldroot.character_design.load_design",return_value=None),
+                  patch("worldroot.character_design.source_bodies",return_value={})):
+                out=review_requirement_components(root,req)
+                self.assertEqual(out["requirements"][0]["status"],"ALL_DECLARED_COMPONENTS_ANCHORED")
+                self.assertFalse(out["semantic_certification"])
+                req["r36_component_review"]["requirements"]["transport"][0]["reference"]["source"]="AUTHOR_POLICY"
+                with self.assertRaises(ValueError):review_requirement_components(root,req)
+
+    def test_opt_in_and_claim_binding(self):
+        from worldroot.r36_reconciliation import review_requirement_components
+        req,body=self.fixture()
+        spec=req.pop("r36_component_review")
+        self.assertIsNone(review_requirement_components(".",req))
+        req["r36_component_review"]=spec
+        spec["requirements"]["transport"][0]["claim"]="different claim"
+        with self.assertRaises(ValueError):review_requirement_components(".",req)

@@ -105,11 +105,15 @@ def prepare_from_request(root,request):
     from .r36_adaptive import approved_policy_brief
     if "r36_editorial_feedback" in request:
         packet["editorial_feedback"]=approved_policy_brief(request,POLICY_PATH.read_text(encoding="utf-8"),packet["authority"]["policy_sha256"])
+    if "r36_component_review" in request:
+        from .r36_reconciliation import review_requirement_components
+        packet["component_review"]=review_requirement_components(root,request)
     packet.pop("preparation_sha256")
     packet["request_sha256"]=digest(request)
     packet["preparation_sha256"]=digest(packet)
     result={"result":persist(Path(root)/"preparations"/(ident+".json"),packet),"preparation_sha256":packet["preparation_sha256"],"delivery_id":ident,"canon_changed":False}
     if "editorial_feedback" in packet:result["editorial_feedback"]=packet["editorial_feedback"]
+    if "component_review" in packet:result["component_review"]=packet["component_review"]
     return result
 def verify_submission(root,head,payload):
     ident=payload["delivery_id"];check_id(ident)
@@ -126,6 +130,13 @@ def verify_submission(root,head,payload):
     from .r36_adaptive import verify_policy_brief
     feedback_sha=verify_policy_brief(request,POLICY_PATH.read_text(encoding="utf-8") if "r36_editorial_feedback" in request else "",
                                    packet["authority"].get("policy_sha256"),packet.get("editorial_feedback"),review)
+    component_sha=None
+    if "r36_component_review" in request:
+        from .r36_reconciliation import review_requirement_components
+        component=review_requirement_components(root,request)
+        if packet.get("component_review")!=component or review.get("component_review_sha256")!=component["component_review_sha256"]:raise ValueError("Component review binding mismatch")
+        component_sha=component["component_review_sha256"]
+    elif "component_review" in packet or "component_review_sha256" in review:raise ValueError("Unrequested component review")
     r32=payload["r32_review"]
     for key in ("requirements","reviewed","domain_review"):
         if r32.get(key)!=packet[key]:raise ValueError("Preparation changed: "+key)
@@ -144,6 +155,7 @@ def verify_submission(root,head,payload):
     r=release_review(root,head,payload)
     extra={}
     if feedback_sha is not None:extra["editorial_feedback_sha256"]=feedback_sha
+    if component_sha is not None:extra["component_review_sha256"]=component_sha
     from .live_codex import validate_submission as validate_codex_submission
     codex=validate_codex_submission(root,request,packet,payload)
     if codex is not None:extra.update(codex)
@@ -186,6 +198,7 @@ def verify_history(root):
                 raise ValueError("Historic R35 plan/review/segments mismatch")
         if "character_design" in prep and receipt.get("character_design_sha256")!=prep["character_design"]["sha256"]:raise ValueError("Historic character design binding mismatch")
         if "editorial_feedback" in prep and receipt.get("editorial_feedback_sha256")!=prep["editorial_feedback"]["brief_sha256"]:raise ValueError("Historic editorial brief binding mismatch")
+        if "component_review" in prep and receipt.get("component_review_sha256")!=prep["component_review"]["component_review_sha256"]:raise ValueError("Historic component review binding mismatch")
         count+=1
     return {"verified_r33_receipts":count,"canon_changed":False}
 
