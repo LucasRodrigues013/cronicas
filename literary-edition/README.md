@@ -1,5 +1,5 @@
 # Crônicas Literary Edition — Central editorial
-**Estado atual: prólogo e capítulo 1 aprovados; capítulo 2 V0.1 entregue para revisão. 15.462 palavras produzidas, 11.302 aprovadas.**
+**Estado atual: prólogo e capítulo 1 aprovados; capítulo 2 V0.2 ampliado para leitura autoral. 18.347 palavras produzidas, 11.302 aprovadas.**
 
 Esta seção existe exclusivamente na branch `literary-edition/book-i`. É uma adaptação literária separada, não uma fonte canônica do RPG. Não abrir PR para main ou story-archive. Fontes de RPG somente leitura. A rotina do RPG e Eidoryn são independentes.
 
@@ -55,3 +55,8 @@ Leia esta central, o contrato (a diretriz V0.4 prevalece), o feedback, a versão
 - [Manuscrito V0.1](book-i/drafts/02-capitulo-2-v0.1.md), 4.160 palavras.
 - [Auditoria, hashes e avaliação](book-i/evidence/02-capitulo-2-review-v0.1.json). PDF acumulado 70 páginas, individual 19 páginas, entregue em conversa; binários não arquivados nesta execução.
 - Aguardando aprovação; meta 9,9 não certificada. Próxima unidade proposta: O conselho dos trezentos, somente após aprovação.
+
+## Capítulo 2 V0.2 — enredo ampliado
+- [Manuscrito revisado](book-i/drafts/02-capitulo-2-v0.2.md) — 7.045 palavras.
+- [Auditoria](book-i/evidence/02-capitulo-2-review-v0.2.json) e [proposta de orçamento do volume](book-i/VOLUME_BUDGET_PROPOSAL.json).
+- O capítulo agora inclui conselho dos trezentos e sinal de trégua, sem reunião diplomática concluída. Próxima unidade proposta após aprovação: Uma vitória não constrói um reino, com nome VARO, acampamento e contagem de efetivo no ponto histórico correto. PDFs individual (33 páginas) e acumulado (84) entregues em conversa; binários não arquivados.
