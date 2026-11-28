@@ -67,6 +67,19 @@ def source_data(root,rows):
         for e in c["events"]:
             if e["visibility"]!="PUBLICO":private[name].add(e["source"]["line"])
     return sources,private
+def _group_postings(index_rows):
+    """Request-local inverted index over already verified, eligible groups."""
+    postings=defaultdict(list)
+    for i,(_,_,terms) in enumerate(index_rows):
+        for term in terms:
+            postings[term].append(i)
+    return postings
+def _matching_groups(index_rows,postings,q):
+    # Original scan order is preserved, including stable ranking ties.
+    positions=set()
+    for term in q:
+        positions.update(postings.get(term,()))
+    return (index_rows[i] for i in sorted(positions))
 def retrieve(root,request,pack,*,shadow_mode=None):
     need(shadow_mode in (None,"fusion","coverage","public_anchor"),"Invalid shadow mode")
     root=Path(root);head=request["head"]
@@ -86,6 +99,7 @@ def retrieve(root,request,pack,*,shadow_mode=None):
         if not loc:blocked["no_eligible_line"]+=1;continue
         terms=set().union(*(v for _,v,_ in loc))
         index_rows.append((r,loc,terms))
+    postings=_group_postings(index_rows)
     public_rows=[];reviewed_routes=None
     if shadow_mode=="public_anchor":
         from .r36_temporal import public_anchor_rows
@@ -107,7 +121,7 @@ def retrieve(root,request,pack,*,shadow_mode=None):
         q=words(req["query"]);ids={req["entity"]} if req.get("entity") in by_id else set()
         for _,found in candidates(req["query"],aliases):ids.update(found)
         ranked=[]
-        for r,loc,terms in index_rows:
+        for r,loc,terms in _matching_groups(index_rows,postings,q):
             hits=q&terms
             if not hits:continue
             matches=ids&set(r["candidate_ids"]) if binding==BINDING else set()
