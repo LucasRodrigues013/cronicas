@@ -78,6 +78,54 @@ def persist(path,packet):
             return "IDEMPOTENT"
         return "CREATED"
     finally:os.unlink(tmp)
+def scene_review_context(request,packet):
+    """One scene index into existing preparation lanes; no duplicated source text.
+
+    Opt-in via existing R36 editorial/component options. This is a director
+    routing view, not a replacement for reviewed evidence, Codex or policy.
+    """
+    if not any(k in request for k in ("r36_editorial_feedback","r36_component_review")):return None
+    from .r36_history_advisory import check_binding
+    advisory=packet.get("historical_editorial_recovery")
+    check_binding(request,advisory)
+    reqs={r["id"]:r for r in request["requirements"]}
+    history={r["requirement_id"]:r for r in (advisory or {}).get("requirements",[])}
+    expected={k for k,r in reqs.items() if r.get("role","Response")=="Response"}
+    if advisory is not None and (set(history)!=expected or len(history)!=len(advisory["requirements"])):
+        raise ValueError("Incomplete historical scene routing")
+    feedback={r["requirement_id"]:r for r in packet.get("editorial_feedback",{}).get("rules",[])}
+    components={r["requirement_id"]:r for r in packet.get("component_review",{}).get("requirements",[])}
+    missing=set(packet["memory"]["missing"])
+    codex=packet.get("universal_codex",{}).get("scene_context",{})
+    codex_scenes={s["scene"]:s for s in codex.get("scenes",[])}
+    scenes=[]
+    for plan in request["scene_plan"]:
+        n=plan["scene"];items=[]
+        for rid in dict.fromkeys(plan["ids"]):
+            req=reqs[rid];role=req.get("role","Response")
+            item={"requirement_id":rid,"role":role,"critical":req["critical"],
+                  "reviewed_reference":"MISSING" if rid in missing else "REVIEWED_ANCHOR_NOT_SEMANTIC_PROOF"}
+            if role=="Response":
+                lane=history.get(rid)
+                item["historical_candidates"]={"status":lane["status"] if lane is not None else "NOT_CONFIGURED",
+                                               "count":len(lane["locators"]) if lane is not None else 0}
+            if rid in feedback:
+                rule=feedback[rid]
+                item["editorial_rule"]={"id":rule["rule_id"],"stance":rule["stance"],
+                    "status":"PLANNED" if n in rule["scenes"] else "HELD" if rule["status"]=="held" else "OTHER_SCENE"}
+            if rid in components:
+                group=components[rid]
+                item["component_review"]={"status":group["status"],
+                    "anchored_ids":[c["id"] for c in group["components"] if c["status"]=="REVIEWED_SUPPORTED"],
+                    "unresolved_ids":[c["id"] for c in group["components"] if c["status"]=="UNRESOLVED"],
+                    "use":"REVIEW_COMPONENT_SCOPE_BEFORE_PARENT_CLAIM"}
+            items.append(item)
+        scenes.append({"scene":n,"requirements":items,
+                       "codex_scene":n if n in codex_scenes else None,
+                       "codex_source_status":codex_scenes.get(n,{}).get("source_status","NOT_BOUND")})
+    return {"scope":"DIRECTOR_ONLY_SCENE_ROUTING_NOT_CHARACTER_KNOWLEDGE",
+            "scenes":scenes,"knowledge_injection":False,"semantic_certification":False,"canon_changed":False}
+
 def prepare_from_request(root,request):
     if request.get("schema")!="worldroot-r33-request-v1" or request.get("project")!="CRONICAS_DE_UM_NOVO_MUNDO":raise ValueError("Invalid request/project")
     ident=request["delivery_id"];check_id(ident)
@@ -102,10 +150,22 @@ def prepare_from_request(root,request):
     from .r36_history_advisory import configured
     advisory=configured(root,request)
     if advisory is not None:packet["historical_editorial_recovery"]=advisory
+    from .r36_adaptive import approved_policy_brief
+    if "r36_editorial_feedback" in request:
+        packet["editorial_feedback"]=approved_policy_brief(request,POLICY_PATH.read_text(encoding="utf-8"),packet["authority"]["policy_sha256"])
+    if "r36_component_review" in request:
+        from .r36_reconciliation import review_requirement_components
+        packet["component_review"]=review_requirement_components(root,request)
+    context=scene_review_context(request,packet)
+    if context is not None:packet["scene_review_context"]=context
     packet.pop("preparation_sha256")
     packet["request_sha256"]=digest(request)
     packet["preparation_sha256"]=digest(packet)
-    return {"result":persist(Path(root)/"preparations"/(ident+".json"),packet),"preparation_sha256":packet["preparation_sha256"],"delivery_id":ident,"canon_changed":False}
+    result={"result":persist(Path(root)/"preparations"/(ident+".json"),packet),"preparation_sha256":packet["preparation_sha256"],"delivery_id":ident,"canon_changed":False}
+    if "editorial_feedback" in packet:result["editorial_feedback"]=packet["editorial_feedback"]
+    if "component_review" in packet:result["component_review"]=packet["component_review"]
+    if context is not None:result["scene_review_context"]=context
+    return result
 def verify_submission(root,head,payload):
     ident=payload["delivery_id"];check_id(ident)
     packet=read(Path(root)/"preparations"/(ident+".json"))
@@ -118,6 +178,17 @@ def verify_submission(root,head,payload):
     check_binding(request,packet.get("historical_editorial_recovery"))
     review=payload.get("r33_review")
     if not isinstance(review,dict) or review.get("preparation_sha256")!=recorded:raise ValueError("Preparation not bound to submission")
+    from .r36_adaptive import verify_policy_brief
+    feedback_sha=verify_policy_brief(request,POLICY_PATH.read_text(encoding="utf-8") if "r36_editorial_feedback" in request else "",
+                                   packet["authority"].get("policy_sha256"),packet.get("editorial_feedback"),review)
+    component_sha=None
+    if "r36_component_review" in request:
+        from .r36_reconciliation import review_requirement_components
+        component=review_requirement_components(root,request)
+        if packet.get("component_review")!=component or review.get("component_review_sha256")!=component["component_review_sha256"]:raise ValueError("Component review binding mismatch")
+        component_sha=component["component_review_sha256"]
+    elif "component_review" in packet or "component_review_sha256" in review:raise ValueError("Unrequested component review")
+    if packet.get("scene_review_context")!=scene_review_context(request,packet):raise ValueError("Scene review context mismatch")
     r32=payload["r32_review"]
     for key in ("requirements","reviewed","domain_review"):
         if r32.get(key)!=packet[key]:raise ValueError("Preparation changed: "+key)
@@ -135,6 +206,8 @@ def verify_submission(root,head,payload):
     design=verify_binding(root,request,packet)
     r=release_review(root,head,payload)
     extra={}
+    if feedback_sha is not None:extra["editorial_feedback_sha256"]=feedback_sha
+    if component_sha is not None:extra["component_review_sha256"]=component_sha
     from .live_codex import validate_submission as validate_codex_submission
     codex=validate_codex_submission(root,request,packet,payload)
     if codex is not None:extra.update(codex)
@@ -176,6 +249,8 @@ def verify_history(root):
             if inbox.get("metadata",{}).get("worldroot_revision")!=35 or receipt.get("r35_input_sha256")!=digest(inbox.get("r35_review")) or prep.get("r35_plan")!=request.get("r35_plan") or not verify_longform_segments(root,ident,inbox)["verified"]:
                 raise ValueError("Historic R35 plan/review/segments mismatch")
         if "character_design" in prep and receipt.get("character_design_sha256")!=prep["character_design"]["sha256"]:raise ValueError("Historic character design binding mismatch")
+        if "editorial_feedback" in prep and receipt.get("editorial_feedback_sha256")!=prep["editorial_feedback"]["brief_sha256"]:raise ValueError("Historic editorial brief binding mismatch")
+        if "component_review" in prep and receipt.get("component_review_sha256")!=prep["component_review"]["component_review_sha256"]:raise ValueError("Historic component review binding mismatch")
         count+=1
     return {"verified_r33_receipts":count,"canon_changed":False}
 
@@ -184,5 +259,6 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--archive-root",type=Path,required=True);p.add_argument("--request",type=Path);p.add_argument("--verify-history",action="store_true");a=p.parse_args()
     if bool(a.request)==a.verify_history:p.error("Choose --request or --verify-history")
     result=verify_history(a.archive_root) if a.verify_history else prepare_from_request(a.archive_root,read(a.request))
-    print(json.dumps(result,ensure_ascii=False))
+    # Detailed writer context lives in the immutable preparation, not CI logs.
+    print(json.dumps({k:v for k,v in result.items() if k not in ("editorial_feedback","component_review","scene_review_context")},ensure_ascii=False))
 if __name__=="__main__":main()

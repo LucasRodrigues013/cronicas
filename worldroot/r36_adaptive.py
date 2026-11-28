@@ -118,3 +118,64 @@ def event(prop,history,state,evidence_sha,reason,key,approval=None,approval_key=
 def staging_status(prop,history,key,approval_key=None):
     return {"state":replay(prop,history,key,approval_key),"policy_changed":False,"canon_changed":False,
             "incorporation_executed":False,"production_hold":True,"semantic_certification":False}
+
+
+def approved_policy_brief(request,policy_text,authority_sha):
+    """Project existing author-approved directives into the writer's scene plan.
+
+    Opt-in for new requests only; no proposal approval, new policy, or narrative
+    fact. Never copy raw feedback quotes, private proposals or source prose.
+    """
+    option=request.get("r36_editorial_feedback")
+    if "r36_editorial_feedback" not in request:return None
+    import json,re
+    from .editorial_guard import validate_policy
+    require(request.get("project")=="CRONICAS_DE_UM_NOVO_MUNDO","Wrong editorial project")
+    actual=sha256(policy_text.encode("utf-8")).hexdigest()
+    require(option=={"mode":"APPROVED_POLICY_ONLY","policy_sha256":actual} and actual==authority_sha,
+            "Editorial policy authority mismatch")
+    policy=json.loads(policy_text);validate_policy(policy)
+    active={r["id"]:r for r in policy["rules"] if r["active"]}
+    lines=policy_text.splitlines(keepends=True)
+    dimensions={d["requirement_id"]:d for d in request.get("r34_intent",{}).get("dimensions",{}).values()}
+    rows=[]
+    for req in request["requirements"]:
+        if req.get("role")!="AuthorPolicy":continue
+        rid=req["id"];ref=request["reviewed"].get(rid,{})
+        lo,hi=ref.get("line_start"),ref.get("line_end")
+        require(req.get("domain")=="author_rule" and ref.get("source")=="AUTHOR_POLICY"
+                and ref.get("status")=="REVIEWED_SUPPORTED" and type(lo) is int and type(hi) is int
+                and 1<=lo<=hi<=len(lines) and hi-lo<250,"Unverified editorial anchor")
+        span="".join(lines[lo-1:hi])
+        require(ref.get("anchor_sha")==sha256(span.encode("utf-8")).hexdigest(),"Editorial anchor digest mismatch")
+        ids=re.findall(r'^\s*"id"\s*:\s*"([^"]+)"\s*,?\s*$',span,re.M)
+        require(len(ids)==1 and ids[0] in active,"Require exactly one active editorial rule")
+        rule=active[ids[0]]
+        literal=re.findall(r'^\s*"directive"\s*:\s*("(?:[^"\\]|\\.)*")\s*,?\s*$',span,re.M)
+        require(len(literal)==1 and json.loads(literal[0])==rule["directive"],"Editorial directive not anchored")
+        scenes=[s["scene"] for s in request["scene_plan"] if rid in s["ids"]]
+        require(bool(scenes),"Unmapped editorial requirement")
+        dimension=dimensions.get(rid)
+        if dimension is not None:
+            require(dimension["rule"]==rule["id"] and dimension["status"] in ("planned","held"),"Editorial intent mismatch")
+            require(set(dimension["scenes"])<=set(scenes),"Editorial scene mismatch")
+            scenes=dimension["scenes"]
+            require(bool(scenes)==(dimension["status"]=="planned"),"Editorial hold mismatch")
+        rows.append({"requirement_id":rid,"rule_id":rule["id"],"stance":rule["stance"],
+                     "directive":rule["directive"],"source_ids":rule["evidence"],
+                     "scenes":scenes,"status":"planned" if scenes else "held"})
+    require(bool(rows),"No verified author policy requirements")
+    body={"schema":"worldroot-r36-approved-editorial-brief-v1","policy_sha256":actual,
+          "delivery_id":request["delivery_id"],"scope":"WRITER_ONLY_EXISTING_POLICY",
+          "rules":rows,"policy_changed":False,"canon_changed":False,
+          "proposal_incorporation_executed":False,"semantic_certification":False}
+    return {**body,"brief_sha256":seal(body)}
+
+def verify_policy_brief(request,policy_text,authority_sha,packet,review):
+    expected=approved_policy_brief(request,policy_text,authority_sha)
+    if expected is None:
+        require(packet is None and "editorial_feedback_sha256" not in review,"Unrequested editorial brief")
+        return None
+    require(packet==expected and review.get("editorial_feedback_sha256")==expected["brief_sha256"],
+            "Editorial brief not bound to writer review")
+    return expected["brief_sha256"]
