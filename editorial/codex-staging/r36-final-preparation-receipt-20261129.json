@@ -1,0 +1,103 @@
+{
+  "schema": "worldroot-r36-final-preparation-receipt-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "date": "2026-11-29",
+  "status": "CONTROLLED_OPERATIONAL_BASELINE_VERIFIED_EDITORIAL_TRANSFER_NATIVE_GATE_PENDING",
+  "author_visibility_decision": {
+    "source": "USER_MESSAGE_2026-11-29",
+    "literal": "Repositório público aprovado para todos os níveis. Finalizar a preparação e entregar a homologação",
+    "scope": "repository visibility approved; credentials and in-world knowledge separation unchanged"
+  },
+  "engine": {
+    "branch": "main",
+    "commit": "3fd09258c449275e667c38b909bad24a1021f022",
+    "pin_verified": true,
+    "ci_runs": [
+      {
+        "id": 46267151539,
+        "conclusion": "success",
+        "scope": "synthetic offline tests and compilation"
+      },
+      {
+        "id": 46267151523,
+        "conclusion": "success",
+        "scope": "control plane; verify-story-archive skipped"
+      }
+    ],
+    "policy_version": 22,
+    "policy_rules": 130,
+    "formal_level7_certified": false,
+    "engine_changed": false
+  },
+  "archive_parent": "956fe7884c4310c080757e6b5777673a900c5147",
+  "head": {
+    "day": 579,
+    "sequence": 50,
+    "blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5"
+  },
+  "d580": {
+    "status": "ARCHIVED_UNCLOSED",
+    "frozen_blobs_verified": 9,
+    "expected_blob_source": "ops/WORLD_SIMULATION_ACTIVATION.json",
+    "simulation_activation": "ONLY_ON_GENUINE_D580_CLOSURE"
+  },
+  "editorial": {
+    "approved_commit": "1ee0ae1605740814f5c4c59d05e81a1cf87d5aaa",
+    "transferred_blobs": [
+      {
+        "path": "editorial/registries/r35-natural-completion-d579-v15.json",
+        "git_blob": "af5460c70f5effeba851ad04b25d73ac4945fd76"
+      },
+      {
+        "path": "editorial/registries/r35-world-completion-d579-v13.json",
+        "git_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8"
+      },
+      {
+        "path": "editorial/registries/r35-legacy-name-reconciliation-v11.json",
+        "git_blob": "bc60302585390c7349e5386a0f1d4d5466da4719"
+      },
+      {
+        "path": "editorial/codex-staging/r36-d579-author-approved-recovery-v1.json",
+        "git_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5"
+      }
+    ],
+    "active_manifest_unchanged": true,
+    "active_character_overlay": "v14",
+    "active_world_overlay": "v12",
+    "new_versions_scope": "PRESERVED_ON_OFFICIAL_ARCHIVE_PENDING_NATIVE_COMPATIBILITY; proposals remain inactive",
+    "reported_previous_validation": {
+      "exact_anchors": 187,
+      "prefix_anchors": 7,
+      "failed": 0,
+      "source_blobs": 12,
+      "prior_links_preserved": 25,
+      "new_links": 7,
+      "historical_observations": 37,
+      "not_rerun_this_session": true
+    }
+  },
+  "source_correction": {
+    "status": "LITERAL_READBACK_VERIFIED_ADDITIVE_EDITORIAL_CORRECTION_NOT_APPLIED_TO_ACTIVE_GRAPH",
+    "from": "item:argos-gravetos-d579",
+    "to": "torre-criador",
+    "relation": "ARMAZENADO_D579",
+    "replaces_incorrect_source_reference_only": "D541",
+    "source": {
+      "path": "episodes/LVI-C09-PI-D579-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "git_blob": "f4d525cba99dd7d275dc0cb2c45612df96a956b4",
+      "day": 579,
+      "line": 2263,
+      "anchor": "Lucas colocou a pequena aeronave de gravetos sobre a prateleira, perto da maquete da ponte."
+    }
+  },
+  "remaining_native_gates": [
+    "Normalize Elyrien magic repertoire preserving spell IDs",
+    "Materialize champion IDs and links in native schema; no orphans; preserve existing links",
+    "Rebuild SQLite and verify source-bound replay and alias roster hash before switching active manifest"
+  ],
+  "execution_limit": "Local Git DNS unavailable; no new native regression executed; independent semantic certification not claimed",
+  "rollback": "Forward commit removing only newly transferred files/receipt if needed; never rewind narrative or engine",
+  "canon_changed": false,
+  "narrative_started": false,
+  "author_choice_generated": false
+}
