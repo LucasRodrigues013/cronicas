@@ -210,7 +210,7 @@ def advance(c,prior,target,interventions=()):
     guards.accrue(c,s,end)
     s["clock"]=end; s["head"]=copy.deepcopy(target)
     return s,events
-def replay(root,head):
+def replay(root,head,*,verify_snapshot=True):
     d=root/BASE; c=validate(read(d/"config.json"),root); s=initial(c)
     files=sorted((d/"journal").glob("*.json"))
     for p in files:
@@ -227,8 +227,9 @@ def replay(root,head):
         need(validate_claims(c,prior,s,h,review,lines,events,revision)==j["claim_review_sha256"],"Claim review changed")
     need(s["head"]==head_ref(head),"Stale projection; no invented catch-up")
     snap=d/"snapshot.json"
-    if snap.exists(): need(read(snap)==s,"Snapshot differs from replay")
-    elif files: raise SimulationError("Missing snapshot")
+    if verify_snapshot:
+        if snap.exists(): need(read(snap)==s,"Snapshot differs from replay")
+        elif files: raise SimulationError("Missing snapshot")
     return c,s
 def load_review(root,target,closure):
     config=read(root/BASE/"config.json")
@@ -375,16 +376,33 @@ def census(root,entity):
         baseline_evidence=baseline_record["evidence"],
         note="Model flows since baseline, not independently measured vital statistics.")
 
+def verify_state(root,head):
+    if not (root/BASE/"config.json").exists():
+        return {"status":query(root)["status"]}
+    c,s=replay(root,head)
+    return {"status":"VERIFIED_REPLAY","sequence":s["head"]["sequence"],
+            "snapshot_sha256":digest(s),"config_sha256":digest(c),"entities":len(c["entities"])}
+
+def restore_snapshot(root,head):
+    if not (root/BASE/"config.json").exists():return verify_state(root,head)
+    c,s=replay(root,head,verify_snapshot=False)
+    path=root/BASE/"snapshot.json"
+    need(not path.is_symlink(),"Unsafe snapshot")
+    path.write_bytes(canonical(s))
+    return verify_state(root,head)
+
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__); p.add_argument("--archive-root",type=Path,required=True)
     sub=p.add_subparsers(dest="action",required=True)
     q=sub.add_parser("query"); q.add_argument("--entity")
+    sub.add_parser("verify")
     q=sub.add_parser("census"); q.add_argument("--entity",required=True)
     q=sub.add_parser("population-review"); q.add_argument("--literal",type=Path,required=True)
     q=sub.add_parser("preview"); q.add_argument("--day",type=int,required=True); q.add_argument("--hour",required=True)
     a=p.parse_args(argv); root=a.archive_root
     if a.action=="query": result=query(root,a.entity)
     elif a.action=="census": result=census(root,a.entity)
+    elif a.action=="verify":result=verify_state(root,read(root/"canon/HEAD.json"))
     elif a.action=="population-review": result={"status":"CANDIDATES_NOT_FACTS","candidates":guards.population_candidates(a.literal.read_text(encoding="utf-8").splitlines())}
     else:
         h=read(root/"canon/HEAD.json"); c,s=replay(root,h)
