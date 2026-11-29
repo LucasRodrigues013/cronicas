@@ -1,0 +1,152 @@
+{
+  "schema": "worldroot-aurora-integration-requirements-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "status": "TECHNICAL_SPECIFICATION_READY_NOT_IMPLEMENTED",
+  "plan": "planning/book-vi/projeto-aurora-segunda-genese-legiao-v2.json",
+  "approval": "author-approvals/LVI-PROJETO-AURORA-V2-2026-11-29.json",
+  "baseline": {
+    "operational_engine": "3fd09258c449275e667c38b909bad24a1021f022",
+    "activation_blob": "41bc08976ea709b2df9e874b90acf2551077ef0e",
+    "policy_blob": "f4e4f19007243444c45a5a2bb40b85ec0e3d34cd",
+    "world_simulation_blob": "462b64451553be53743e0098f8807004e4830288",
+    "world_simulation_revisions_blob": "e171c2af1dfcdc63bdd6a9afe80eed5dd561bde0",
+    "population": null,
+    "existing_demography": "birth, death, migration only; source interventions vital events and nonpopulation changes; first observation requires measured capacities, sector subtotals and historical reconciliation; no manifestation support"
+  },
+  "requirements": [
+    {
+      "id": "AUR-01",
+      "title": "Editorial provenance and eligibility",
+      "acceptance": "Approval/plan exact version and hash, separate from canon; future episode and genuine choice only, no retroactivity, no D580 edit; before draft gate recover D539 and existing GÊNESE/character sources."
+    },
+    {
+      "id": "AUR-02",
+      "title": "New causal event: genesis_manifestation",
+      "acceptance": "Distinct one-time source-bound event (never periodic birth, migration, activity or population assignment); require approved plan, exact narrative SHA and cause/result anchors, event ID, minute, manifest hash, power evidence, creator ID, counts and scope. Only after demonstrated collective capability; reject duplicate event/cohort/ID, unsupported count or unapproved scale. No artificial cost or unlocked power before evidence."
+    },
+    {
+      "id": "AUR-03",
+      "title": "Individual and cohort registry",
+      "acceptance": "Stable project-scoped immutable IDs, manifest with one record per actual manifested person, unique index, cohort ID, creation source/time, consciousness status and minimal identity; named candidates get full profiles, unresolved attributes null; preserve original 300 identities, do not autoassign gender or memory. Proposed IDs not canonical identities. Chunked deterministic manifest, exact counts, source hash, idempotent replay; no duplicate person across cohorts."
+    },
+    {
+      "id": "AUR-04",
+      "title": "Population and residence ledger",
+      "acceptance": "Separate life created from permanent resident, visitor, in-transit and service membership. Record +1 resident only for documented residence; no double-count between creation and subsequent residence, migration or first census. Known baseline: apply signed manifestation contribution atomically within housing/service limits. Unknown baseline: record evidenced manifestation and residence subledger without assigning total; keep null until measured first census, include prior cohorts only once. Extend census report with manifestation/residence flows and provenance; preserve historical journals and configuration."
+    },
+    {
+      "id": "AUR-05",
+      "title": "Operational capacity and independent city",
+      "acceptance": "Verify actual housing and service capacity, available resources, food/water/sanitation/health/education, staffing and fiscal plan before planned resident integration; design capacity of 100000 not measurement; 11007 estimate not baseline. Kael/Lysa and institutional agents act independently, no invented jobs or resource totals; no new fleet or completed infrastructure without evidence."
+    },
+    {
+      "id": "AUR-06",
+      "title": "Voluntary membership and gender targets",
+      "acceptance": "Person != legionary; membership record only after voluntary choice, no compulsory loyalty or magical command; one current primary division and one service regime, effective timestamp and source; track exits/transfers/reserve separately. 10000 target, 9700 conditional on 300 continuing; if target not reached report shortfall, not fabricate people. Gender target 5000/5000, Valquírias 2000 women, respect self-identified values and unknown; never force quota or backfill founders. Counts include commander and champions."
+    },
+    {
+      "id": "AUR-07",
+      "title": "Leadership and institutions",
+      "acceptance": "Varo sole supreme military command after legitimate reconciliation of D539, no simultaneous judicial presidency; preserve historical commitments and previous command links. Lucas outside military ranks, Aurelith commander of Valquírias only until separate legitimate vice-command decision. Council advisory, no implicit chain-of-command bypass; roles unique with dates/evidence. Preserve clinical, scientific, civil, Forja and Sombras autonomy."
+    },
+    {
+      "id": "AUR-08",
+      "title": "Character/power progression",
+      "acceptance": "Create no canonical ficha until actual manifestation; stable IDs, alias/collision audit with historic cast, provenance, powers tier/unlocked vs potential, equipment design vs manifested, knowledge vs reader-only, relationships and title earned; Varo upgrades append history instead of replacement. No forced romance, invented victories or weakening of veterans."
+    },
+    {
+      "id": "AUR-09",
+      "title": "R36 preparation, review, journal and atomic publication",
+      "acceptance": "Extend preparation brief only for future unfrozen episode; approved design marked noncanonical, proposal hash and dependencies. Draft review sealed in immutable manifest, validates evidence/manifest counts/residence/membership and source claims; actual closure commits roster, events, journal, snapshot, receipt, HEAD in same transaction; replay validates all; verify/restore reconstruct derived state. No wall-clock or query mutation."
+    },
+    {
+      "id": "AUR-10",
+      "title": "Versioned rollout and compatibility",
+      "acceptance": "New schema extension or migration with explicit version and backward-compatible readers for prior journals; no alteration of frozen D580, activation config or deployed engine during specification phase. Feature inactive until approved release and legitimate future episode; test on disposable archive with current R36 pins, no fake author choice; separate PR with CI and readback before any operational pin change."
+    }
+  ],
+  "test_matrix": [
+    {
+      "id": "T01",
+      "scenario": "Arithmetic: 8 divisions=10000, targets 5000/5000, 10 champions 5/5, Aurelith included, regimes=10000",
+      "status": "DESIGN_CHECK_PASS"
+    },
+    {
+      "id": "T02",
+      "scenario": "Reject direct population set 20707 from editorial estimate",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T03",
+      "scenario": "Reject manifestation before collective GÊNESE demonstrated or without exact source/approval",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T04",
+      "scenario": "Reject duplicate event/individual, repeated closure or changed manifest; deterministic replay",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T05",
+      "scenario": "9700 manifested but subset resident; only subset counted; no double count on later census",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T06",
+      "scenario": "Unknown population stays null while creation subledger persists; first census no double count",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T07",
+      "scenario": "Capacity unknown or insufficient blocks resident integration; preserve previous state atomically",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T08",
+      "scenario": "Voluntary refusal, departure, transfer, unknown gender and founders not all in same division; no forced quotas",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T09",
+      "scenario": "Reject Varo judicial+military overlap, creator as ranked commander, Aurelith auto-vice",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T10",
+      "scenario": "No pre-awarded championship, artifacts, power upgrades or fabricated character memories",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T11",
+      "scenario": "Legacy replay, current migration/birth/death guards and unchanged D580 9/9; failure injection, atomic rollback",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T12",
+      "scenario": "Scale 9700 distinct individuals, chunked manifest, exact totals, replay/recovery and performance in free GitHub CI",
+      "status": "REQUIRED_NOT_RUN"
+    },
+    {
+      "id": "T13",
+      "scenario": "No narrative until choice, no pre-draft insertion into D580, no canonical promotion from approval alone",
+      "status": "REQUIRED_NOT_RUN"
+    }
+  ],
+  "implementation_order": [
+    "Source recovery and collision audit; confirm actual founders and current powers",
+    "New schema and pure validation with synthetic fixtures",
+    "Integrate census, roster, membership, role and source event ledger",
+    "Immutable preparation/draft/close/replay/restore integration",
+    "Regression, stress and disposable real-archive tests; independent editorial review",
+    "Separate controlled release decision; preserve D580 and author choice"
+  ],
+  "blockers": [
+    "Current population, operational capacities, current founder roster/gender and military participation not fully reconciled",
+    "Collective conscious life capacity not demonstrated; prior phase no-conscious-creation restriction not retroactively waived",
+    "Engine does not support manifestation event or linked person/residence membership ledger yet",
+    "Varo D539 judicial transition unresolved; no automatic appointment",
+    "Exact source-based collision check for new names and item names pending implementation phase"
+  ],
+  "scope_note": "Technical requirements only: no runtime files, schemas, workflow or test code changed; no tests claimed beyond design checks and readback.",
+  "canon_promotion": false
+}

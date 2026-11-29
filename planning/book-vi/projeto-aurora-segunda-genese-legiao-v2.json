@@ -1,0 +1,406 @@
+{
+  "schema": "worldroot-aurora-editorial-plan-v2",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "status": "AUTHOR_APPROVED_PREPRODUCTION_NOT_CANON",
+  "approval_ref": "author-approvals/LVI-PROJETO-AURORA-V2-2026-11-29.json",
+  "technical_contract": "editorial/contracts/aurora-genese-worldroot-integration-v1.json",
+  "scope": "Future chapter, no fixed day, no narrative generation or promotion",
+  "name": "Legião dos Horizontes",
+  "motto": "Nenhum fica para trás",
+  "target": {
+    "total_members": 10000,
+    "historical_founders": 300,
+    "new_lives_planned": 9700,
+    "condition": "9700 assumes all 300 founders voluntarily continue and all newly manifested people voluntarily join. Target, never compulsory or automatic; leadership and champions included, not additive.",
+    "women_target": 5000,
+    "men_target": 5000,
+    "active_target": 4000,
+    "voluntary_reserve_target": 3500,
+    "training_target": 2500
+  },
+  "hierarchy": {
+    "creator": {
+      "name": "Lucas",
+      "role": "Criador, fundador e companheiro; fora das patentes; não proprietário nem governante automático"
+    },
+    "civil_authority": "Três Poderes independentes; legitimidade, fiscalização, direitos e autonomia",
+    "supreme_commander": {
+      "name": "Varo",
+      "title": "Marechal Supremo da Legião",
+      "epithet": "O Primeiro Guardião",
+      "status": "APPROVED_FUTURE_DIRECTION",
+      "power": "Autoridade do Primeiro Juramento",
+      "equipment": "Bastião Primordial",
+      "limits": "Proteção coletiva e vínculos voluntários, sem controle mental nem GÊNESE; evolução demonstrada; preservar identidade e equipamentos históricos",
+      "personal": "Amizades, Maelis, aventuras e formação de sucessores; não reduzir a cargo burocrático",
+      "judicial_transition": {
+        "source": "episodes/LVI-C01-PIII-D539-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "lines": [
+          1481,
+          1487,
+          1509
+        ],
+        "rule": "Reconciliação legítima da promessa D539: não acumular presidência judicial e operações militares; decisão explícita de Varo e instituições em cena futura; via judicial independente, sem designar sucessor sem evidência."
+      }
+    },
+    "veterans": "Preservar Caedren e demais lideranças, os 300 originais, campeões históricos e atribuições comprovadas. Não presumir composição de gênero nem substituir cargos.",
+    "aurelith": {
+      "proposal_id": "aurelith-vaelora",
+      "name": "Aurelith Vaelora",
+      "title": "Grande Marechal das Valquírias",
+      "epithet": "A Asa Inabalável",
+      "height_m": 1.89,
+      "appearance": "Cabelos castanho-escuros, tranças militares, olhos âmbar",
+      "personality": "Imponente, disciplinada, perspicaz, protetora, independente",
+      "affinity": "Luz arcana, movimento e proteção",
+      "power": "Asas da Aurora",
+      "weapon": "Alvorada Eterna",
+      "armor": "Égide Celestial",
+      "division": "valquirias",
+      "target_command": 2000,
+      "potential_deputy": "Candidata a vice-comando geral somente por experiência, escolha e decisão legítima",
+      "arc": "Aprender a não carregar sozinha todas as responsabilidades; parceria de confiança com Varo; pode discordar de Lucas",
+      "limits": "Asas luminosas como manifestação mágica, voo/alcance/resistência demonstrados; sem carreira falsa",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "canonical_id": null
+    }
+  },
+  "divisions": [
+    {
+      "id": "valquirias",
+      "name": "Ordem das Valquírias",
+      "target": 2000,
+      "women_target": 2000,
+      "men_target": 0,
+      "role": "formação feminina de elite, proteção, resgate, magia, expedições",
+      "champion_candidates": [
+        "seraphyne-asteris"
+      ]
+    },
+    {
+      "id": "guardioes",
+      "name": "Guardiões de Aurora",
+      "target": 2200,
+      "women_target": 700,
+      "men_target": 1500,
+      "role": "defesa territorial e proteção da Cidade Livre",
+      "champion_candidates": [
+        "dravenn-tharion",
+        "theryon-valcrest"
+      ]
+    },
+    {
+      "id": "arcanos",
+      "name": "Ordem dos Arcanos",
+      "target": 1500,
+      "women_target": 750,
+      "men_target": 750,
+      "role": "magia, ciência, proteção arcana",
+      "champion_candidates": [
+        "lyrielle-noctaris",
+        "vaelkor-draxen"
+      ]
+    },
+    {
+      "id": "horizonte",
+      "name": "Ordem do Horizonte",
+      "target": 1200,
+      "women_target": 400,
+      "men_target": 800,
+      "role": "mobilidade aérea, transporte e exploração",
+      "champion_candidates": [
+        "elyssara-aerith",
+        "kaelthar-orivenn"
+      ]
+    },
+    {
+      "id": "forjados",
+      "name": "Ordem dos Forjados",
+      "target": 1200,
+      "women_target": 400,
+      "men_target": 800,
+      "role": "engenharia e manutenção em cooperação com Forja independente",
+      "champion_candidates": [
+        "kharvon-emberthal"
+      ]
+    },
+    {
+      "id": "escudos-vida",
+      "name": "Escudos da Vida",
+      "target": 900,
+      "women_target": 450,
+      "men_target": 450,
+      "role": "medicina de campo, resgate e calamidades; independência clínica",
+      "champion_candidates": [
+        "isolde-lumevera"
+      ]
+    },
+    {
+      "id": "vigias",
+      "name": "Vigias do Horizonte",
+      "target": 700,
+      "women_target": 200,
+      "men_target": 500,
+      "role": "exploração, reconhecimento e investigação; Seis Sombras independentes",
+      "champion_candidates": [
+        "nyssara-vesperis"
+      ]
+    },
+    {
+      "id": "academia-comando",
+      "name": "Alto-Comando e Academia da Legião",
+      "target": 300,
+      "women_target": 100,
+      "men_target": 200,
+      "role": "formação, doutrina, administração e memória; não equivale aos 300 originais",
+      "champion_candidates": []
+    }
+  ],
+  "champions": [
+    {
+      "proposal_id": "seraphyne-asteris",
+      "name": "Seraphyne Asteris",
+      "gender": "F",
+      "division": "valquirias",
+      "epithet": "A Lança do Amanhecer",
+      "affinity": "luz estelar e velocidade arcana",
+      "equipment": "Astralys",
+      "technique": "Dança das Estrelas",
+      "personality": "competitiva, ousada, alegre, provocadora",
+      "trajectory": "amizade competitiva com Aurelith; esportes, dança e exploração",
+      "limits": "trajetórias luminosas e movimentos extraordinários a desenvolver; não demonstrados",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "dravenn-tharion",
+      "name": "Dravenn Tharion",
+      "gender": "M",
+      "division": "guardioes",
+      "epithet": "A Muralha Viva",
+      "affinity": "terra, gravidade e resistência",
+      "equipment": "Bastião do Mundo",
+      "technique": "Fundamento Inabalável",
+      "personality": "paciente, gentil, silencioso, determinado",
+      "trajectory": "admiração pelos guardiões históricos; arquitetura e construção",
+      "limits": "estabilização de estruturas e defesa; altura proposta 2,14 m",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "lyrielle-noctaris",
+      "name": "Lyrielle Noctaris",
+      "gender": "F",
+      "division": "arcanos",
+      "epithet": "A Regente das Constelações",
+      "affinity": "geometria mágica e energia astral",
+      "equipment": "Códice de Asterion",
+      "technique": "Arquitetura Celeste",
+      "personality": "curiosa, excêntrica, brilhante, irônica",
+      "trajectory": "cooperação possível com Miren, Astra e AERÚN",
+      "limits": "geometrias arcanas; descobertas e erros reais; não substitui pesquisadoras",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "vaelkor-draxen",
+      "name": "Vaelkor Draxen",
+      "gender": "M",
+      "division": "arcanos",
+      "epithet": "O Espadachim do Eclipse",
+      "affinity": "ressonância e dissipação arcana",
+      "equipment": "Umbra Solaris",
+      "technique": "Eclipse Arcano",
+      "personality": "introspectivo, elegante, humor seco",
+      "trajectory": "ruínas, dungeons e tradições mágicas",
+      "limits": "interferência específica; sem anulação universal ou autoridade sobre GÊNESE",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "elyssara-aerith",
+      "name": "Elyssara Aerith",
+      "gender": "F",
+      "division": "horizonte",
+      "epithet": "A Soberana dos Ventos",
+      "affinity": "vento e percepção espacial",
+      "equipment": "Tempestade Branca",
+      "technique": "Caminho dos Ventos",
+      "personality": "aventureira, independente, espirituosa",
+      "trajectory": "exploração, possível cooperação com Naira, Rumo e Forja",
+      "limits": "mobilidade a demonstrar; preserva ARGOS",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "kharvon-emberthal",
+      "name": "Kharvon Emberthal",
+      "gender": "M",
+      "division": "forjados",
+      "epithet": "O Coração da Forja",
+      "affinity": "fogo, matéria e ressonância metálica",
+      "equipment": "Titã Ígneo",
+      "technique": "Sinfonia da Matéria",
+      "personality": "expansivo, teimoso, inventor",
+      "trajectory": "amizade e rivalidade profissional com Brannik",
+      "limits": "processos materiais especializados, não GÊNESE",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "isolde-lumevera",
+      "name": "Isolde Lumevera",
+      "gender": "F",
+      "division": "escudos-vida",
+      "epithet": "A Guardiã da Vida",
+      "affinity": "vitalidade e estabilização mágica",
+      "equipment": "Coração de Solarys",
+      "technique": "Santuário da Aurora",
+      "personality": "empática, firme, inteligente, corajosa",
+      "trajectory": "formação com Maelis, Reva e Ysol; fauna, botânica medicinal",
+      "limits": "assistência e cura a demonstrar, sem ressurreição ou substituição da medicina",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "nyssara-vesperis",
+      "name": "Nyssara Vesperis",
+      "gender": "F",
+      "division": "vigias",
+      "epithet": "A Estrela da Meia-Noite",
+      "affinity": "percepção, sombras e orientação",
+      "equipment": "Véspera e Lúmen",
+      "technique": "Horizonte Silencioso",
+      "personality": "observadora, sarcástica, reservada, aventureira",
+      "trajectory": "florestas, dungeons, civilizações desconhecidas",
+      "limits": "percepção e movimento; Seis Sombras independentes",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "theryon-valcrest",
+      "name": "Theryon Valcrest",
+      "gender": "M",
+      "division": "guardioes",
+      "epithet": "O Leão da Aurora",
+      "affinity": "energia cinética e fortalecimento arcano",
+      "equipment": "Coroa Solar",
+      "technique": "Ascensão do Leão",
+      "personality": "carismático, impulsivo, honrado, competitivo",
+      "trajectory": "aventuras, torneios, glória versus confiança",
+      "limits": "força e movimento a desenvolver",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    },
+    {
+      "proposal_id": "kaelthar-orivenn",
+      "name": "Kaelthar Orivenn",
+      "gender": "M",
+      "division": "horizonte",
+      "epithet": "O Peregrino dos Mundos",
+      "affinity": "orientação, espaço e estabilidade arcana",
+      "equipment": "Astrolábio do Infinito",
+      "technique": "Cartografia Viva",
+      "personality": "contemplativo, filosófico, curioso, bem-humorado",
+      "trajectory": "exploração independente de Lucas",
+      "limits": "sem conhecimento automático do planeta ou teletransporte ilimitado",
+      "status": "APPROVED_CONCEPT_NOT_CANON",
+      "champion_title": "EARNED_NOT_PREGRANTED",
+      "canonical_id": null
+    }
+  ],
+  "champion_council": "Dez novos candidatos, cinco mulheres e cinco homens; Aurelith é a décima primeira figura emblemática, não uma campeã adicional automática. Conselho preserva campeões históricos; distinção entre título conquistado e função de comando.",
+  "visual": {
+    "status": "APPROVED_ARTISTIC_DIRECTION_NOT_RETROACTIVE_CANON",
+    "palette": [
+      [
+        "Negro",
+        "#11151C"
+      ],
+      [
+        "Azul profundo",
+        "#142C52"
+      ],
+      [
+        "Prata",
+        "#B8C2CC"
+      ],
+      [
+        "Ouro",
+        "#C8A357"
+      ],
+      [
+        "Carmesim",
+        "#781D30"
+      ]
+    ],
+    "armor": "Negro, azul profundo, prata e ouro; carmesim de comando; armaduras práticas",
+    "heraldry": "Heráldica alada das Valquírias no padrão da Legião; símbolos pessoais dos campeões, Aurelith e Varo; preservar identidade própria de Lucas",
+    "individual_design": "Silhueta, rosto, equipamento e presença reconhecíveis; cores mágicas distintas; imagens anteriores conceituais, não retratos comprovados"
+  },
+  "genese": {
+    "name": "GÊNESE — Autoridade do Criador: Matriz Germinal II — Constelação da Vida",
+    "status": "APPROVED_FUTURE_CONCEPT_NOT_UNLOCKED",
+    "precedent": "Matriz Germinal I; criação consciente individual não comprova escala coletiva",
+    "requirements": [
+      "Preservar poderes conquistados, sem redução artificial",
+      "Individualidade, livre-arbítrio, direitos e cidadania",
+      "Afinidades e potencial próprios, conhecimento somente demonstrado, nenhuma memória de feito não vivido",
+      "Relações, vocações, aprendizado e evolução espontâneos",
+      "Sem lealdade compulsória, posto automático, títulos ou resultados predeterminados",
+      "Mana, reserva, multiplicadores e custo não definidos; recuperar capacidades reais e demonstrar evolução"
+    ]
+  },
+  "demography": {
+    "d579_estimate": 11007,
+    "d579_status": "APPROVED_EDITORIAL_ESTIMATE_NOT_CENSUS",
+    "estimate_ref": "editorial/author-intent-pending/tres-arcos-demographic-reconstruction-d367-d579-v1.json",
+    "new_lives_planned": 9700,
+    "conditional_arithmetic": 20707,
+    "condition": "Todos os 9700 manifestados e residentes permanentes, nenhum outro fluxo; não censo, não previsão datada.",
+    "integration": "Horizonte Aberto; capacidade operacional medida, economia, habitação, educação, saúde, ciência, indústria, transporte, direitos, cultura e segurança. Kael, Lysa, Brannik, Maelis, Miren, Astra, Naira e outros agentes autônomos."
+  },
+  "chapter": {
+    "title": "Quando Dez Mil Estrelas Despertaram",
+    "parts": [
+      [
+        "I",
+        "O Legado dos Trezentos",
+        "Dia 1, fundadores, decisão de Varo e futuro da Legião"
+      ],
+      [
+        "II",
+        "A Constelação da Vida",
+        "Evolução demonstrada de GÊNESE; Sistema, NÓX e Lucas com agência própria"
+      ],
+      [
+        "III",
+        "A Primeira Valquíria",
+        "Aurelith e nova geração: primeiras existências, conversas, escolhas, humor"
+      ],
+      [
+        "IV",
+        "As Dez Novas Lendas",
+        "Candidatos a campeões, veteranos, primeiras demonstrações"
+      ],
+      [
+        "V",
+        "A Legião dos Horizontes",
+        "Clímax condicionado às conquistas e às escolhas; apresentação pública quando legítima"
+      ]
+    ],
+    "constraints": "Sem data automática, sem reescrever D580, sem predeterminar vitórias, mortes ou batalhas; ritmo orgânico, tramas externas, maravilhamento, magia, emoção e humor; cumprir política narrativa vigente, opções reais e fechamento legítimo."
+  },
+  "character_building": "Fichas persistentes e evolução de identidade, aparência, poderes, equipamentos, personalidade, conhecimentos, vínculos, local, ferimentos e feitos; hobbies, objetivos, falhas, amizades, relações voluntárias e protagonismo próprio. Candidatos não nascem com história fictícia. Não enfraquecer fundadores.",
+  "canon_promotion": false,
+  "narrative_started": false
+}
