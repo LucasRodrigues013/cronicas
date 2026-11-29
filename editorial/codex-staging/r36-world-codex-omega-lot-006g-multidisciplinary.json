@@ -1,0 +1,1069 @@
+{
+  "schema": "worldroot-r36-omega-multidisciplinary-recovery-v1",
+  "lot": "006G",
+  "base_checkpoint": "1d9137aabf64a81db5b54ac9d2ffe94ad8f417f5",
+  "status": "EDITORIAL_RECOVERY_STAGED_NO_PROMOTION",
+  "index": {
+    "blob": "617bdaa8ae14608385cf5d1b1508846cd8b3dc98",
+    "entities": 195,
+    "links": 32
+  },
+  "sources": [
+    {
+      "git_blob": "2523c8d0afcc29b1ace7c2439570ae9a7f44eb9f",
+      "path": "episodes/LVI-C03-PII-D550-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "d7381d02abae8609970feedeb560e72c4105c72b",
+      "path": "episodes/LVI-C03-PIV-D552-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "91d896bae18e1b92bb80547ba7aed20780461fb6",
+      "path": "episodes/LVI-C04-PIII-D556-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+      "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "3ae489500b546537e0e4e141fc9659f793937aae",
+      "path": "episodes/LVI-C05-PV-D563-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-001",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+      "path": "history/raw/04_DIA_457_A_469_FONTE_LITERAL.txt",
+      "method": "SHA-bound blob read; selected literal line checks"
+    }
+  ],
+  "observations": [
+    {
+      "id": "omega-006g-001",
+      "entities": [
+        "maelis",
+        "varo",
+        "toran"
+      ],
+      "day": 180,
+      "domain": "medicina/personagens",
+      "value": "Toran encaminha Varo para avaliação; Maelis examina o capitão consciente. Não extrapolar condição atual.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 29217,
+            "global_line": 117769,
+            "anchor": "TORAN havia encaminhado VARO para a sala de avaliação."
+          },
+          {
+            "local_line": 29219,
+            "global_line": 117771,
+            "anchor": "MAELIS estava examinando o capitão."
+          },
+          {
+            "local_line": 29223,
+            "global_line": 117775,
+            "anchor": "— Antes que pergunte: está vivo, está consciente e está reclamando."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-002",
+      "entities": [
+        "maelis",
+        "varo",
+        "cirn"
+      ],
+      "day": 181,
+      "domain": "medicina/personagens",
+      "value": "Varo com ombro imobilizado e Círan discutindo recuperação das costelas, sob atenção médica.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 31332,
+            "global_line": 119884,
+            "anchor": "Lá dentro, MAELIS permanecia de pé diante de dois dos guerreiros mais respeitados de Três Arcos."
+          },
+          {
+            "local_line": 31334,
+            "global_line": 119886,
+            "anchor": "VARO estava sentado, com o ombro imobilizado."
+          },
+          {
+            "local_line": 31336,
+            "global_line": 119888,
+            "anchor": "CÍRAN tentava convencer a médica de que suas costelas já estavam praticamente recuperadas."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-003",
+      "entities": [
+        "tavren"
+      ],
+      "day": 181,
+      "domain": "tecnologia/governança",
+      "value": "Tavren nega emissão de ordem de evacuação exibida no setor Coliseu; não atribuir autoria desconhecida.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 32708,
+            "global_line": 121260,
+            "anchor": "ORDEM DE EVACUAÇÃO TÉCNICA — DEPÓSITO OCIDENTAL."
+          },
+          {
+            "local_line": 32710,
+            "global_line": 121262,
+            "anchor": "TAVREN franziu a testa."
+          },
+          {
+            "local_line": 32712,
+            "global_line": 121264,
+            "anchor": "— Não emiti essa ordem."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-004",
+      "entities": [
+        "maelis"
+      ],
+      "day": 181,
+      "domain": "medicina",
+      "value": "Maelis conclui avaliação e providencia tratamento de legionário Helion, consciente e com perna imobilizada; não fundir com Elion.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Helion (ocorrência histórica)",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 34272,
+            "global_line": 122824,
+            "anchor": "17h28 | Casa de Atendimento"
+          },
+          {
+            "local_line": 34274,
+            "global_line": 122826,
+            "anchor": "HELION estava deitado, com a perna imobilizada."
+          },
+          {
+            "local_line": 34276,
+            "global_line": 122828,
+            "anchor": "MAELIS havia concluído a avaliação inicial e providenciado o tratamento necessário."
+          },
+          {
+            "local_line": 34278,
+            "global_line": 122830,
+            "anchor": "O legionário permanecia consciente."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-005",
+      "entities": [
+        "rhem"
+      ],
+      "day": 181,
+      "domain": "cronologia/geografia",
+      "value": "Rhem comandou resposta à projeção mágica; Posto do Pinhal perdido e ocupantes sobreviveram.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Posto do Pinhal",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 34803,
+            "global_line": 123355,
+            "anchor": "RHEM comandou a resposta à projeção mágica. O Posto do Pinhal foi perdido, mas seus ocupantes sobreviveram."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-006",
+      "entities": [
+        "rhem"
+      ],
+      "day": 199,
+      "domain": "tecnologia/governança",
+      "value": "Autoridade operacional de Rhem para determinar parada local em perigo; execução pelo operador autorizado segundo procedimento.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 38817,
+            "global_line": 127369,
+            "anchor": "A torre precisava ser interrompida localmente."
+          },
+          {
+            "local_line": 38819,
+            "global_line": 127371,
+            "anchor": "RHEM já possuía autoridade operacional para determinar a parada em situação de perigo."
+          },
+          {
+            "local_line": 38821,
+            "global_line": 127373,
+            "anchor": "O comando foi confirmado pelo procedimento previsto."
+          },
+          {
+            "local_line": 38823,
+            "global_line": 127375,
+            "anchor": "No próprio equipamento, o operador autorizado utilizou o mecanismo independente."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-007",
+      "entities": [
+        "naira",
+        "lucas"
+      ],
+      "day": 200,
+      "domain": "artefatos",
+      "value": "Naira recebe peça de madeira esculpida de três canais convergindo num jardim, inscrição sobre água e vida; recordação do primeiro projeto de drenagem. Não inferir custódia atual.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "peça esculpida de Naira D200",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 44162,
+            "global_line": 132714,
+            "anchor": "NAIRA recebeu uma pequena peça esculpida representando três canais de água encontrando-se num jardim."
+          },
+          {
+            "local_line": 44164,
+            "global_line": 132716,
+            "anchor": "NAIRA — ONDE A ÁGUA CHEGA, A VIDA ENCONTRA CAMINHO."
+          },
+          {
+            "local_line": 44166,
+            "global_line": 132718,
+            "anchor": "Ela passou os dedos sobre a madeira."
+          },
+          {
+            "local_line": 44168,
+            "global_line": 132720,
+            "anchor": "— Você se lembrou do primeiro projeto de drenagem?"
+          },
+          {
+            "local_line": 44172,
+            "global_line": 132724,
+            "anchor": "— Lembro de você explicando que não adianta construir uma cidade bonita se ela alaga na primeira chuva."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-008",
+      "entities": [
+        "seral",
+        "naira"
+      ],
+      "day": 201,
+      "domain": "geografia/economia",
+      "value": "Relatos comerciais de navegação em trechos do Rio Seral; conexão navegável contínua com o vale e acesso ao mar ainda não verificados naquele dia.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 47319,
+            "global_line": 135871,
+            "anchor": "Apontou para uma carta trazida por viajantes de Halvern."
+          },
+          {
+            "local_line": 47321,
+            "global_line": 135873,
+            "anchor": "— Alguns comerciantes chamam esse curso de Rio Seral. Dizem que, em certos trechos, embarcações de carga conseguem navegar."
+          },
+          {
+            "local_line": 47325,
+            "global_line": 135877,
+            "anchor": "— Mas não sabemos se os cursos d'água do vale se conectam a ele por uma rota contínua e navegável."
+          },
+          {
+            "local_line": 47329,
+            "global_line": 135881,
+            "anchor": "— E sabemos se o Seral chega ao mar?"
+          },
+          {
+            "local_line": 47333,
+            "global_line": 135885,
+            "anchor": "— Há mapas comerciais que o representam seguindo para uma região costeira. Mas as distâncias, as bifurcações e até algumas posições precisam de verificação."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-009",
+      "entities": [
+        "naira",
+        "tres-arcos"
+      ],
+      "day": 201,
+      "domain": "geografia/engenharia",
+      "value": "Carta de trabalho conceitual não é levantamento concluído; Naira exige verificar curso, profundidade, quedas, sazonalidade, direitos e acesso costeiro.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 47435,
+            "global_line": 135987,
+            "anchor": "Carta de trabalho — informações conhecidas e trechos ainda não verificados"
+          },
+          {
+            "local_line": 47437,
+            "global_line": 135989,
+            "anchor": "Esquema conceitual montado na sala cartográfica, não um levantamento geográfico concluído. O litoral está representado apenas como hipótese de conexão, sem posição, distância ou orientação confirmadas."
+          },
+          {
+            "local_line": 47439,
+            "global_line": 135991,
+            "anchor": "Conclusão de NAIRA: Três Arcos ainda não sabe a distância navegável até o mar aberto. Pode existir conexão por um rio maior, mas é preciso levantar seu curso, profundidade, quedas, sazonalidade, direitos de passagem e acesso costeiro antes de escolher o local de um grande porto."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-010",
+      "entities": [
+        "seral"
+      ],
+      "day": 201,
+      "domain": "geografia",
+      "value": "Existência narrada de entreposto fluvial de Seral, localização ainda desconhecida de Três Arcos naquela data; manter limite de conhecimento.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 49433,
+            "global_line": 137985,
+            "anchor": "22h06 | Entreposto fluvial de Seral — localização ainda desconhecida de Três Arcos"
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-011",
+      "entities": [
+        "circulacao-retorno",
+        "canal-soberano",
+        "matriz-germinal"
+      ],
+      "day": 202,
+      "domain": "magia",
+      "value": "Consulta funcional histórica de CREATION: recuperação parcial, reservas finitas e não instantâneas, vida independente comprovada. Não sobrescrever evolução posterior.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 50596,
+            "global_line": 139148,
+            "anchor": "SISTEMA · CONSULTA DE CREATION"
+          },
+          {
+            "local_line": 50598,
+            "global_line": 139150,
+            "anchor": "REGISTRO FUNCIONAL — CAPACIDADES DEMONSTRADAS"
+          },
+          {
+            "local_line": 50600,
+            "global_line": 139152,
+            "anchor": "Canal Soberano I: ampliação já demonstrada de capacidade de condução, com reservas finitas e recuperação não instantânea."
+          },
+          {
+            "local_line": 50604,
+            "global_line": 139156,
+            "anchor": "Circulação de Retorno I: recuperação parcial de energia já observada. Não constitui alimentação infinita."
+          },
+          {
+            "local_line": 50606,
+            "global_line": 139158,
+            "anchor": "Matriz Germinal I: manifestação de vida individual independente comprovada; novas manifestações exigem avaliação própria e não têm limite máximo conhecido."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-012",
+      "entities": [
+        "seral",
+        "veyra"
+      ],
+      "day": 202,
+      "domain": "geografia",
+      "value": "Navegabilidade direta Seral–Veyra não confirmada no D202; não estabelecer ligação geográfica como fato contemporâneo.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 50772,
+            "global_line": 139324,
+            "anchor": "— Existem relatos de navegação no Seral. Mas ainda precisamos verificar onde começam os trechos realmente navegáveis."
+          },
+          {
+            "local_line": 50774,
+            "global_line": 139326,
+            "anchor": "Por último, Veyra."
+          },
+          {
+            "local_line": 50776,
+            "global_line": 139328,
+            "anchor": "— E sabemos que há atividade marítima associada a essa referência. Não sabemos se uma embarcação poderia sair diretamente do Seral e chegar até lá."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-013",
+      "entities": [
+        "veyra"
+      ],
+      "day": 202,
+      "domain": "civilização/fauna/economia",
+      "value": "Região portuária com gaivotas, marinheiros descarregando barris, lanternas protegidas, tradições e famílias navegadoras; atividade anterior ao Leviatã.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 52123,
+            "global_line": 140675,
+            "anchor": "20h11 | Veyra — Região portuária"
+          },
+          {
+            "local_line": 52129,
+            "global_line": 140681,
+            "anchor": "Gaivotas gritavam sobre os telhados."
+          },
+          {
+            "local_line": 52131,
+            "global_line": 140683,
+            "anchor": "Marinheiros descarregavam barris sob a luz de lanternas protegidas do vento."
+          },
+          {
+            "local_line": 52133,
+            "global_line": 140685,
+            "anchor": "E, além das estruturas portuárias, o mar desaparecia na escuridão."
+          },
+          {
+            "local_line": 52135,
+            "global_line": 140687,
+            "anchor": "Veyra era um lugar vivo muito antes de alguém em Três Arcos pensar em construir o Leviatã."
+          },
+          {
+            "local_line": 52137,
+            "global_line": 140689,
+            "anchor": "Ali existiam tradições."
+          },
+          {
+            "local_line": 52139,
+            "global_line": 140691,
+            "anchor": "Disputas comerciais."
+          },
+          {
+            "local_line": 52141,
+            "global_line": 140693,
+            "anchor": "Famílias de navegadores."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-014",
+      "entities": [
+        "brannik",
+        "tres-arcos"
+      ],
+      "day": 2,
+      "domain": "ruínas/geografia",
+      "value": "Brannik relata fortificação antiga destinada a passagem comercial, aqueduto de nascente e cisternas; estado de segunda passagem e titularidade incertos na época. Testemunho, não confirmação de toda história.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-001",
+        "git_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+        "evidence": [
+          {
+            "local_line": 7049,
+            "anchor": "II — As ruínas dos Três Arcos"
+          },
+          {
+            "local_line": 7055,
+            "anchor": "— Os carregadores chamavam aquele lugar de Três Arcos. Muito antes de eu nascer, havia uma fortificação ali, construída para proteger uma passagem comercial."
+          },
+          {
+            "local_line": 7059,
+            "anchor": "— Existe um antigo aqueduto, ou o que resta dele. A água vinha de uma nascente nas montanhas e alimentava cisternas dentro das muralhas."
+          },
+          {
+            "local_line": 7065,
+            "anchor": "— Não sei. Quando passei pela região, anos atrás, parte das canalizações estava destruída. Mas algumas câmaras de pedra permaneciam intactas."
+          },
+          {
+            "local_line": 7073,
+            "anchor": "— Com uma desvantagem importante. A estrada principal é estreita. Se estiver bloqueada, será difícil transportar mantimentos em grandes quantidades. E desconheço o estado da segunda passagem."
+          },
+          {
+            "local_line": 7081,
+            "anchor": "— Ouvi que pertencia a uma antiga família que cobrava passagem. Também ouvi que perdeu seus direitos. Não sei qual história é verdadeira."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-015",
+      "entities": [
+        "tres-arcos"
+      ],
+      "day": 3,
+      "domain": "ruínas/fauna/civilização",
+      "value": "Chegada revela três arcos de pedra, muralha rachada, aqueduto partido, pequena horta, cestos, dois cabritos e cozinha improvisada; ruínas habitadas, não dungeon formal.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-001",
+        "git_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+        "evidence": [
+          {
+            "local_line": 9066,
+            "anchor": "Os três grandes arcos de pedra dominam a encosta como costelas de um gigante enterrado. Uma muralha lateral permanece de pé, embora rachada em vários pontos. O aqueduto partido atravessa a rocha e some mais adiante, como o esqueleto de uma obra grandiosa esquecida pelo tempo."
+          },
+          {
+            "local_line": 9072,
+            "anchor": "Entre as pedras antigas, há sinais claros de vida:"
+          },
+          {
+            "local_line": 9074,
+            "anchor": "tecido secando ao vento;"
+          },
+          {
+            "local_line": 9076,
+            "anchor": "uma pequena horta protegida por pedras;"
+          },
+          {
+            "local_line": 9078,
+            "anchor": "cestos;"
+          },
+          {
+            "local_line": 9080,
+            "anchor": "dois cabritos magros;"
+          },
+          {
+            "local_line": 9082,
+            "anchor": "fumaça subindo de uma cozinha improvisada;"
+          },
+          {
+            "local_line": 9084,
+            "anchor": "crianças, que desaparecem no instante em que percebem a aproximação."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-016",
+      "entities": [
+        "miren",
+        "tres-arcos"
+      ],
+      "day": 3,
+      "domain": "arqueologia/magia",
+      "value": "Miren acredita que mesa reagente integra estrutura maior subterrânea; possibilidade de câmara e passagem selada, tentativas provocaram fenômenos não controlados. Hipótese histórica, não planta confirmada.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-001",
+        "git_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+        "evidence": [
+          {
+            "local_line": 10462,
+            "anchor": "— E há outro detalhe. A mesa que reagiu à sua presença não é apenas um monumento."
+          },
+          {
+            "local_line": 10466,
+            "anchor": "— Acredito que seja parte de uma estrutura maior, construída abaixo das ruínas."
+          },
+          {
+            "local_line": 10470,
+            "anchor": "— Uma câmara?"
+          },
+          {
+            "local_line": 10472,
+            "anchor": "— Possivelmente."
+          },
+          {
+            "local_line": 10476,
+            "anchor": "— Porque a passagem está selada. E as poucas tentativas de abrir o mecanismo produziram fenômenos que não conseguimos controlar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-017",
+      "entities": [
+        "tres-arcos",
+        "reva"
+      ],
+      "day": 550,
+      "domain": "magia/medicina",
+      "value": "Curandeiro especializado auxilia paciente com queimaduras arcanas; magia localizada não substitui avaliação médica nem recuperação.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C03-PII-D550-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "2523c8d0afcc29b1ace7c2439570ae9a7f44eb9f",
+        "evidence": [
+          {
+            "local_line": 630,
+            "anchor": "No fundo do hospital, um curandeiro especializado auxiliava uma paciente com queimaduras arcanas. A magia dele era real, experiente e localizada. Não substituía a avaliação da médica nem convertia instantaneamente todos os feridos em pessoas prontas para voltar ao trabalho."
+          },
+          {
+            "local_line": 632,
+            "anchor": "Reva recebeu a notícia de mais um grupo vindo da passagem sul."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-018",
+      "entities": [],
+      "day": 550,
+      "domain": "bestiário/classificação",
+      "value": "Manifestação de cerco de ferro negro e energia explicitamente não consciente; não catalogar como espécie biológica.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "manifestação de cerco D550",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C03-PII-D550-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "2523c8d0afcc29b1ace7c2439570ae9a7f44eb9f",
+        "evidence": [
+          {
+            "local_line": 1382,
+            "anchor": "Do outro lado do terreno, uma criatura de cerco não consciente, formada por ferro negro e energia de guerra, ergueu-se acima dos escudos inimigos. Seus membros pareciam muralhas articuladas. O impacto de um único passo abriu fendas no chão."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-019",
+      "entities": [
+        "astra",
+        "miren",
+        "aerun-instituto"
+      ],
+      "day": 552,
+      "domain": "magia/ciência",
+      "value": "Três testes com fragmento, leitura de oscilação sem reproduzi-la e barreira isolante interrompem emissão específica; não generalizar a toda magia mental.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C03-PIV-D552-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "d7381d02abae8609970feedeb560e72c4105c72b",
+        "evidence": [
+          {
+            "local_line": 379,
+            "anchor": "Quando Miren saiu, mostrou-lhe três registros de teste."
+          },
+          {
+            "local_line": 381,
+            "anchor": "No primeiro, um fragmento capturado emitira uma oscilação perceptiva breve."
+          },
+          {
+            "local_line": 383,
+            "anchor": "No segundo, o instrumento de leitura de AERÚN identificara a oscilação sem reproduzi-la."
+          },
+          {
+            "local_line": 385,
+            "anchor": "No terceiro, uma pequena barreira isolante evitara que o eco alcançasse o ambiente do ensaio."
+          },
+          {
+            "local_line": 387,
+            "anchor": "**ASTRA —** Repetimos a observação. Podemos dizer que a configuração de isolamento usada aqui interrompeu aquela emissão. Não podemos dizer que desliga todas as magias mentais existentes."
+          },
+          {
+            "local_line": 389,
+            "anchor": "**MIREN —** Nem que explica a rede antiga."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-020",
+      "entities": [],
+      "day": 552,
+      "domain": "bestiário/classificação",
+      "value": "Manifestação de guerra de rocha e luz negra comandada por operadores; mente e vontade próprias não demonstradas. Não equiparar a criatura viva.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "manifestação de guerra D552",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C03-PIV-D552-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "d7381d02abae8609970feedeb560e72c4105c72b",
+        "evidence": [
+          {
+            "local_line": 615,
+            "anchor": "O terceiro lançou uma criatura de guerra feita de placas de rocha e luz negra, enorme como um campanário, avançando pelo terreno irregular."
+          },
+          {
+            "local_line": 617,
+            "anchor": "Não possuía mente conhecida nem vontade própria demonstrada: era uma manifestação comandada por operadores hostis."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-021",
+      "entities": [
+        "bressa",
+        "neris",
+        "miren",
+        "astra"
+      ],
+      "day": 556,
+      "domain": "artefatos/ciência",
+      "value": "Amostras de origem e geometria distintas apresentam semelhança de ritmo medida; não prova origem ou agressor comum.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C04-PIII-D556-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "91d896bae18e1b92bb80547ba7aed20780461fb6",
+        "evidence": [
+          {
+            "local_line": 550,
+            "anchor": "O estojo anão continha uma peça deformada, gravada com marcas que Bressa não reconhecera em nenhuma oficina de seu vale."
+          },
+          {
+            "local_line": 552,
+            "anchor": "Miren manteve os recintos independentes."
+          },
+          {
+            "local_line": 554,
+            "anchor": "**MIREN —** Não misturaremos material sem necessidade. Primeiro precisamos entender cada amostra por si."
+          },
+          {
+            "local_line": 562,
+            "anchor": "**ASTRA —** As fontes são diferentes. A geometria dos materiais também."
+          },
+          {
+            "local_line": 568,
+            "anchor": "Uma linha apareceu em cada tela, como se duas ondas distintas tivessem passado pelo mesmo intervalo."
+          },
+          {
+            "local_line": 576,
+            "anchor": "**NERIS —** Na floresta, sentimos algo parecido antes de a árvore cair."
+          },
+          {
+            "local_line": 580,
+            "anchor": "**MIREN —** Temos uma semelhança de ritmo medida agora. Isso não prova a mesma origem nem o mesmo inimigo."
+          },
+          {
+            "local_line": 584,
+            "anchor": "**ASTRA —** Mas também não devemos ignorar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006g-022",
+      "entities": [
+        "lucas",
+        "miren",
+        "astra"
+      ],
+      "day": 556,
+      "domain": "magia/tecnologia",
+      "value": "Interação entre recintos interrompida por contenção GÊNESE; fragmentos estabilizados, sem feridos. Coração permanece selado.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C04-PIII-D556-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "91d896bae18e1b92bb80547ba7aed20780461fb6",
+        "evidence": [
+          {
+            "local_line": 626,
+            "anchor": "**MIREN —** Recintos isolados. Agora."
+          },
+          {
+            "local_line": 628,
+            "anchor": "Os sistemas obedeceram. A área de laboratório permaneceu protegida, os corredores civis abertos para saída e o Coração de AERÚN continuou selado, sem alimentar nada."
+          },
+          {
+            "local_line": 630,
+            "anchor": "Mesmo assim, um fino arco de luz saltou entre os dois recintos."
+          },
+          {
+            "local_line": 648,
+            "anchor": "Uma estrutura de contenção surgiu ao redor das caixas, separou os pulsos, estabilizou ambos os fragmentos e impediu que a emissão alcançasse pessoas ou equipamentos externos."
+          },
+          {
+            "local_line": 650,
+            "anchor": "O fenômeno parou."
+          },
+          {
+            "local_line": 652,
+            "anchor": "Sem feridos."
+          },
+          {
+            "local_line": 658,
+            "anchor": "**ASTRA —** Eu tenho a leitura inteira até a interrupção."
+          },
+          {
+            "local_line": 660,
+            "anchor": "**MIREN —** E o Coração continua selado."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    }
+  ],
+  "identity_holds": [
+    {
+      "id": "omega-006g-hold-001",
+      "entity": "candidate:velarios",
+      "status": "HOLD_TAXONOMIC_IDENTITY",
+      "prior_hold": "omega-006e-hold-001",
+      "comparison": {
+        "common": [
+          "corpo alongado",
+          "membranas translúcidas",
+          "uso de correntes de ar",
+          "luminosidade descrita"
+        ],
+        "different": [
+          "D448: tamanho de grandes aves; dezenas; várias camadas membranosas",
+          "D562: criaturas imensas; quatro formas; placas, quatro grandes membranas, canto grave",
+          "D563: ressonância das árvores, ajuste de trajetória de criatura menor e canto cultural de observação"
+        ],
+        "limits": "D448 não informa contagem de grandes membranas; D562 não demonstra ausência de camadas; luminosidade não prova mesmo mecanismo. Diferença de escala e descrição é real, identidade taxonômica não resolvida. Não inferir espécie, idade, dimorfismo, transformação ou retcon."
+      },
+      "sources": [
+        {
+          "path": "history/raw/04_DIA_457_A_469_FONTE_LITERAL.txt",
+          "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+          "evidence": [
+            {
+              "local_line": 22021,
+              "anchor": "Pouco depois, viram os primeiros velários."
+            },
+            {
+              "local_line": 22023,
+              "anchor": "As criaturas surgiram acima das gramíneas."
+            },
+            {
+              "local_line": 22025,
+              "anchor": "Tinham corpos alongados, aproximadamente do tamanho de grandes aves, mas suas asas eram muito diferentes."
+            },
+            {
+              "local_line": 22027,
+              "anchor": "Eram estruturas membranosas, translúcidas, formadas por várias camadas finas que se abriam como folhas."
+            },
+            {
+              "local_line": 22029,
+              "anchor": "Quando o vento passava por elas, pequenas manchas luminosas percorriam sua superfície."
+            },
+            {
+              "local_line": 22035,
+              "anchor": "Então dezenas."
+            },
+            {
+              "local_line": 22037,
+              "anchor": "Voaram sobre a caravana, acompanhando uma corrente de ar que subia pela encosta."
+            },
+            {
+              "local_line": 22047,
+              "anchor": "Os velários não bateram as asas com frequência."
+            },
+            {
+              "local_line": 22049,
+              "anchor": "Planavam."
+            },
+            {
+              "local_line": 22051,
+              "anchor": "Moviam pequenas membranas laterais."
+            },
+            {
+              "local_line": 22053,
+              "anchor": "Ajustavam o corpo às correntes de vento."
+            }
+          ]
+        },
+        {
+          "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+          "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+          "evidence": [
+            {
+              "local_line": 336,
+              "anchor": "**DIA 562 · 08h29 — CÉU DAS ESCARPAS CLARAS**"
+            },
+            {
+              "local_line": 338,
+              "anchor": "A sombra não pertencia a um dragão."
+            },
+            {
+              "local_line": 342,
+              "anchor": "Era uma criatura viva, imensa, que atravessava as correntes de ar sobre as escarpas. Possuía um corpo alongado coberto por placas de cor azul-escura e quatro grandes membranas translúcidas que se abriam como velas ao redor de suas costas. Pequenas luzes percorriam seu ventre, pulsando no ritmo de um canto grave que NÓX detectou antes que Lucas conseguisse ouvi-lo."
+            },
+            {
+              "local_line": 346,
+              "anchor": "Parecia nadar."
+            },
+            {
+              "local_line": 348,
+              "anchor": "Acima dela, outras três formas surgiram da névoa."
+            },
+            {
+              "local_line": 350,
+              "anchor": "Uma era menor, com placas quase prateadas."
+            },
+            {
+              "local_line": 362,
+              "anchor": "— Pelas histórias de viajantes das alturas. Chamam-nas de **velários**. Nem todos acreditam que existam."
+            },
+            {
+              "local_line": 366,
+              "anchor": "— Não conhecemos sua reação a esta aeronave — explicou. — Vamos observá-las sem entrar no grupo."
+            },
+            {
+              "local_line": 372,
+              "anchor": "Por um instante, um olho grande, dourado e profundamente atento pareceu acompanhar o ARGOS."
+            }
+          ]
+        },
+        {
+          "path": "episodes/LVI-C05-PV-D563-AUTHOR-SOURCE/draft/narrativa_integral.md",
+          "git_blob": "3ae489500b546537e0e4e141fc9659f793937aae",
+          "evidence": [
+            {
+              "local_line": 877,
+              "anchor": "Quando a maior das criaturas atravessou o centro do vale, sua voz encontrou a ressonância das árvores. Um som profundo subiu das raízes mais antigas, atravessou os troncos e percorreu as folhas. A vibração era tão delicada que Lucas só a percebeu quando encostou a palma num apoio de madeira."
+            },
+            {
+              "local_line": 889,
+              "anchor": "— Minha avó me trouxe aqui quando eu era pequena. Disse que esta era a razão pela qual nossa gente chamava o vale de lugar da escuta."
+            },
+            {
+              "local_line": 891,
+              "anchor": "O canto dos velários mudou."
+            },
+            {
+              "local_line": 893,
+              "anchor": "A criatura menor, aquela que parecera perder a estabilidade no ar, reapareceu entre as nuvens. A maior se aproximou dela e ajustou a trajetória. As duas seguiram juntas, tomando uma corrente de ar diferente."
+            },
+            {
+              "local_line": 913,
+              "anchor": "Não se parecia com a luz artificial dos arcos feitos por Lucas. Era verde, azul e dourada ao mesmo tempo, um brilho que percorria as membranas dos velários enquanto milhares de pequenas sementes aladas subiam da floresta."
+            },
+            {
+              "local_line": 921,
+              "anchor": "E então os velários abriram as membranas ao mesmo tempo."
+            },
+            {
+              "local_line": 923,
+              "anchor": "O som que produziram fez o chão parecer vibrar dentro do peito de cada pessoa."
+            },
+            {
+              "local_line": 931,
+              "anchor": "Era um canto élfico antigo, que não dominava a natureza e não dava ordens às criaturas. Eles conheciam o ritmo e o repetiam como forma de acompanhar uma história que seus ancestrais haviam escutado antes deles."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prospective": [],
+  "limitations": [
+    "Selected extraction, not exhaustive. No formal dungeon or new named magic school confirmed. No new native identity or relation promoted. Historical hypotheses and knowledge boundaries retained. No secret context copied for reserved ledger rows."
+  ],
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}

@@ -1,0 +1,1554 @@
+{
+  "schema": "worldroot-r36-omega-book-ii-stage-b-review-v1",
+  "lot": "006H",
+  "book": 2,
+  "stage": "B",
+  "batch": 11,
+  "status": "EDITORIAL_REVIEW_STAGED_NO_NATIVE_PUBLICATION",
+  "base_checkpoint": "1d9137aabf64a81db5b54ac9d2ffe94ad8f417f5",
+  "prior_review": {
+    "blob": "042d0990a653c1657a832be4d3344036a17f475c",
+    "staged_through": 554,
+    "official_through": 437
+  },
+  "inventory": {
+    "branch": "audit/universal-codex-d580",
+    "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-006.json",
+    "blob": "96ebb393cb2e95975cb81948e78519c46da7b9f0",
+    "from": 555,
+    "to": 580,
+    "next_staged": 581,
+    "group_boundary": "581 distinct next anchor; next source part offset requires independent verification",
+    "shard_range": [
+      501,
+      600
+    ]
+  },
+  "source": {
+    "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+    "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+    "global_to_local_line_offset": 88552
+  },
+  "ledger": [
+    {
+      "original_id": 555,
+      "entity_id": "maelis",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 117771,
+      "anchor_sha256": "0d8d16cb11c933504a072cb1cdc7e70dd3c693a2236e1d4db5c8dc11a77c42e7",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Maelis examina Varo, atuação clínica contextual.",
+      "semantic_certified": false,
+      "anchor": "MAELIS estava examinando o capitão.",
+      "context": [
+        {
+          "line": 117767,
+          "text": "MIREN veio atrás."
+        },
+        {
+          "line": 117768,
+          "text": ""
+        },
+        {
+          "line": 117769,
+          "text": "TORAN havia encaminhado VARO para a sala de avaliação."
+        },
+        {
+          "line": 117770,
+          "text": ""
+        },
+        {
+          "line": 117771,
+          "text": "MAELIS estava examinando o capitão."
+        },
+        {
+          "line": 117772,
+          "text": ""
+        },
+        {
+          "line": 117773,
+          "text": "Quando viu LUCAS, ergueu imediatamente a mão."
+        },
+        {
+          "line": 117774,
+          "text": ""
+        },
+        {
+          "line": 117775,
+          "text": "— Antes que pergunte: está vivo, está consciente e está reclamando."
+        }
+      ],
+      "classification": "FATO_NARRADO",
+      "historical_day": 180,
+      "local_line": 29219,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 556,
+      "entity_id": "maelis",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 119884,
+      "anchor_sha256": "227ed38fd9718d54ae7b7b4a2ae1eca190d4225492874c4e0a9ecd25909b17bb",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Atendimento médico não descreve arquitetura de Maelis.",
+      "semantic_certified": false,
+      "anchor": "Lá dentro, MAELIS permanecia de pé diante de dois dos guerreiros mais respeitados de Três Arcos.",
+      "context": [
+        {
+          "line": 119880,
+          "text": "MIREN colocou a mão sobre a boca para não rir."
+        },
+        {
+          "line": 119881,
+          "text": ""
+        },
+        {
+          "line": 119882,
+          "text": "A voz de CÍRAN atravessava a porta."
+        },
+        {
+          "line": 119883,
+          "text": ""
+        },
+        {
+          "line": 119884,
+          "text": "Lá dentro, MAELIS permanecia de pé diante de dois dos guerreiros mais respeitados de Três Arcos."
+        },
+        {
+          "line": 119885,
+          "text": ""
+        },
+        {
+          "line": 119886,
+          "text": "VARO estava sentado, com o ombro imobilizado."
+        },
+        {
+          "line": 119887,
+          "text": ""
+        },
+        {
+          "line": 119888,
+          "text": "CÍRAN tentava convencer a médica de que suas costelas já estavam praticamente recuperadas."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 181,
+      "local_line": 31332,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 557,
+      "entity_id": "tavren",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 121262,
+      "anchor_sha256": "010061958a0a9056b2dabda79c594f1d90be676bca70c66557c5e63f840d9f74",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Reação e negativa de emissão de ordem não descrevem ciclo de vida.",
+      "semantic_certified": false,
+      "anchor": "TAVREN franziu a testa.",
+      "context": [
+        {
+          "line": 121258,
+          "text": "Uma marca azul surgiu no setor do Coliseu."
+        },
+        {
+          "line": 121259,
+          "text": ""
+        },
+        {
+          "line": 121260,
+          "text": "ORDEM DE EVACUAÇÃO TÉCNICA — DEPÓSITO OCIDENTAL."
+        },
+        {
+          "line": 121261,
+          "text": ""
+        },
+        {
+          "line": 121262,
+          "text": "TAVREN franziu a testa."
+        },
+        {
+          "line": 121263,
+          "text": ""
+        },
+        {
+          "line": 121264,
+          "text": "— Não emiti essa ordem."
+        },
+        {
+          "line": 121265,
+          "text": ""
+        },
+        {
+          "line": 121266,
+          "text": "AUREL aproximou-se."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 181,
+      "local_line": 32710,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 558,
+      "entity_id": "maelis",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 122828,
+      "anchor_sha256": "537bb198da2fd899a2a14b51b90028de8af275ecf74368c113155518f1835eb5",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Tratamento de Helion, atuação médica; não ciclo de vida de Maelis.",
+      "semantic_certified": false,
+      "anchor": "MAELIS havia concluído a avaliação inicial e providenciado o tratamento necessário.",
+      "context": [
+        {
+          "line": 122824,
+          "text": "17h28 | Casa de Atendimento"
+        },
+        {
+          "line": 122825,
+          "text": ""
+        },
+        {
+          "line": 122826,
+          "text": "HELION estava deitado, com a perna imobilizada."
+        },
+        {
+          "line": 122827,
+          "text": ""
+        },
+        {
+          "line": 122828,
+          "text": "MAELIS havia concluído a avaliação inicial e providenciado o tratamento necessário."
+        },
+        {
+          "line": 122829,
+          "text": ""
+        },
+        {
+          "line": 122830,
+          "text": "O legionário permanecia consciente."
+        },
+        {
+          "line": 122831,
+          "text": ""
+        },
+        {
+          "line": 122832,
+          "text": "Quando LUCAS entrou, tentou se sentar."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 181,
+      "local_line": 34276,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 559,
+      "entity_id": "rhem",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 123355,
+      "anchor_sha256": "33f5b81626a35b3e01031eaccdc8cf7bdeb96039f9e5a4f8e58075964e1a2840",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Comando de resposta por Rhem, perda do posto e sobrevivência; não novo vínculo.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        123351,
+        123352,
+        123353,
+        123354,
+        123355,
+        123356,
+        123357,
+        123358,
+        123359
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 181,
+      "local_line": 34803,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 560,
+      "entity_id": "rhem",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 124047,
+      "anchor_sha256": "35513e1791c5a9082968971facd8b4496e357e1b111551c964621903a20e1c9b",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Possibilidade de organização conjunta, não vínculo novo ou execução comprovada.",
+      "semantic_certified": false,
+      "anchor": "— RHEM e TORAN poderão organizar a resposta. Mas não iremos transformar moradores em vítimas de um ataque precipitado.",
+      "context": [
+        {
+          "line": 124043,
+          "text": "O capitão permaneceu em silêncio por alguns segundos."
+        },
+        {
+          "line": 124044,
+          "text": ""
+        },
+        {
+          "line": 124045,
+          "text": "Depois respondeu:"
+        },
+        {
+          "line": 124046,
+          "text": ""
+        },
+        {
+          "line": 124047,
+          "text": "— RHEM e TORAN poderão organizar a resposta. Mas não iremos transformar moradores em vítimas de um ataque precipitado."
+        },
+        {
+          "line": 124048,
+          "text": ""
+        },
+        {
+          "line": 124049,
+          "text": "LUCAS assentiu."
+        },
+        {
+          "line": 124050,
+          "text": ""
+        },
+        {
+          "line": 124051,
+          "text": "— Exatamente."
+        }
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 182,
+      "local_line": 35495,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 561,
+      "entity_id": "rhem",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 124047,
+      "anchor_sha256": "35513e1791c5a9082968971facd8b4496e357e1b111551c964621903a20e1c9b",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Possibilidade operacional, não poder adquirido.",
+      "semantic_certified": false,
+      "anchor": "— RHEM e TORAN poderão organizar a resposta. Mas não iremos transformar moradores em vítimas de um ataque precipitado.",
+      "context": [
+        {
+          "line": 124043,
+          "text": "O capitão permaneceu em silêncio por alguns segundos."
+        },
+        {
+          "line": 124044,
+          "text": ""
+        },
+        {
+          "line": 124045,
+          "text": "Depois respondeu:"
+        },
+        {
+          "line": 124046,
+          "text": ""
+        },
+        {
+          "line": 124047,
+          "text": "— RHEM e TORAN poderão organizar a resposta. Mas não iremos transformar moradores em vítimas de um ataque precipitado."
+        },
+        {
+          "line": 124048,
+          "text": ""
+        },
+        {
+          "line": 124049,
+          "text": "LUCAS assentiu."
+        },
+        {
+          "line": 124050,
+          "text": ""
+        },
+        {
+          "line": 124051,
+          "text": "— Exatamente."
+        }
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 182,
+      "local_line": 35495,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 562,
+      "entity_id": "rhem",
+      "field": "population",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 124047,
+      "anchor_sha256": "35513e1791c5a9082968971facd8b4496e357e1b111551c964621903a20e1c9b",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Possibilidade operacional, não população.",
+      "semantic_certified": false,
+      "anchor": "— RHEM e TORAN poderão organizar a resposta. Mas não iremos transformar moradores em vítimas de um ataque precipitado.",
+      "context": [
+        {
+          "line": 124043,
+          "text": "O capitão permaneceu em silêncio por alguns segundos."
+        },
+        {
+          "line": 124044,
+          "text": ""
+        },
+        {
+          "line": 124045,
+          "text": "Depois respondeu:"
+        },
+        {
+          "line": 124046,
+          "text": ""
+        },
+        {
+          "line": 124047,
+          "text": "— RHEM e TORAN poderão organizar a resposta. Mas não iremos transformar moradores em vítimas de um ataque precipitado."
+        },
+        {
+          "line": 124048,
+          "text": ""
+        },
+        {
+          "line": 124049,
+          "text": "LUCAS assentiu."
+        },
+        {
+          "line": 124050,
+          "text": ""
+        },
+        {
+          "line": 124051,
+          "text": "— Exatamente."
+        }
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 182,
+      "local_line": 35495,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 563,
+      "entity_id": "rhem",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 124608,
+      "anchor_sha256": "eab3b03fe4118b3ce9d53f9bffe95e4fa499d543f24253222b5bb1ecd6e90d72",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Elevar voz não demonstra timbre permanente.",
+      "semantic_certified": false,
+      "anchor": "RHEM ergueu a voz.",
+      "context": [
+        {
+          "line": 124604,
+          "text": "Os guardas recuaram."
+        },
+        {
+          "line": 124605,
+          "text": ""
+        },
+        {
+          "line": 124606,
+          "text": "A torre de armazenamento começou a vibrar."
+        },
+        {
+          "line": 124607,
+          "text": ""
+        },
+        {
+          "line": 124608,
+          "text": "RHEM ergueu a voz."
+        },
+        {
+          "line": 124609,
+          "text": ""
+        },
+        {
+          "line": 124610,
+          "text": "— AFASTEM-SE DOS DEPÓSITOS!"
+        },
+        {
+          "line": 124611,
+          "text": ""
+        },
+        {
+          "line": 124612,
+          "text": "O homem que operava o equipamento tentou desligá-lo."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 184,
+      "local_line": 36056,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 564,
+      "entity_id": "nixa",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 125396,
+      "anchor_sha256": "59f03d829363c6e4ce2083b9d66a6e07f72762ec59b60a6743ce0e9db7f2def4",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Erguer os olhos não descreve aparência.",
+      "semantic_certified": false,
+      "anchor": "NIXA ergueu os olhos.",
+      "context": [
+        {
+          "line": 125392,
+          "text": "LYSA entrou carregando uma pasta."
+        },
+        {
+          "line": 125393,
+          "text": ""
+        },
+        {
+          "line": 125394,
+          "text": "— Recebemos documentos de Riacho das Pedras."
+        },
+        {
+          "line": 125395,
+          "text": ""
+        },
+        {
+          "line": 125396,
+          "text": "NIXA ergueu os olhos."
+        },
+        {
+          "line": 125397,
+          "text": ""
+        },
+        {
+          "line": 125398,
+          "text": "— Dos ocupantes?"
+        },
+        {
+          "line": 125399,
+          "text": ""
+        },
+        {
+          "line": 125400,
+          "text": "— Registros de transporte e pagamentos preservados depois da libertação."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 190,
+      "local_line": 36844,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 565,
+      "entity_id": "rhem",
+      "field": "governance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 127371,
+      "anchor_sha256": "c0c384e8d83117fa2990ee4f98b01203b802165949b95afd704cac7ca1649c11",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Autoridade operacional contextual de Rhem para parada em situação de perigo.",
+      "semantic_certified": false,
+      "anchor": "RHEM já possuía autoridade operacional para determinar a parada em situação de perigo.",
+      "context": [
+        {
+          "line": 127367,
+          "text": "Não adiantaria esperar que a própria central se corrigisse milagrosamente."
+        },
+        {
+          "line": 127368,
+          "text": ""
+        },
+        {
+          "line": 127369,
+          "text": "A torre precisava ser interrompida localmente."
+        },
+        {
+          "line": 127370,
+          "text": ""
+        },
+        {
+          "line": 127371,
+          "text": "RHEM já possuía autoridade operacional para determinar a parada em situação de perigo."
+        },
+        {
+          "line": 127372,
+          "text": ""
+        },
+        {
+          "line": 127373,
+          "text": "O comando foi confirmado pelo procedimento previsto."
+        },
+        {
+          "line": 127374,
+          "text": ""
+        },
+        {
+          "line": 127375,
+          "text": "No próprio equipamento, o operador autorizado utilizou o mecanismo independente."
+        }
+      ],
+      "classification": "FATO_NARRADO",
+      "historical_day": 199,
+      "local_line": 38819,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 566,
+      "entity_id": "rhem",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 127371,
+      "anchor_sha256": "c0c384e8d83117fa2990ee4f98b01203b802165949b95afd704cac7ca1649c11",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Mesma autoridade operacional do ID565, não ciclo de vida.",
+      "semantic_certified": false,
+      "anchor": "RHEM já possuía autoridade operacional para determinar a parada em situação de perigo.",
+      "context": [
+        {
+          "line": 127367,
+          "text": "Não adiantaria esperar que a própria central se corrigisse milagrosamente."
+        },
+        {
+          "line": 127368,
+          "text": ""
+        },
+        {
+          "line": 127369,
+          "text": "A torre precisava ser interrompida localmente."
+        },
+        {
+          "line": 127370,
+          "text": ""
+        },
+        {
+          "line": 127371,
+          "text": "RHEM já possuía autoridade operacional para determinar a parada em situação de perigo."
+        },
+        {
+          "line": 127372,
+          "text": ""
+        },
+        {
+          "line": 127373,
+          "text": "O comando foi confirmado pelo procedimento previsto."
+        },
+        {
+          "line": 127374,
+          "text": ""
+        },
+        {
+          "line": 127375,
+          "text": "No próprio equipamento, o operador autorizado utilizou o mecanismo independente."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 199,
+      "local_line": 38819,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 567,
+      "entity_id": "naira",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 132714,
+      "anchor_sha256": "2d239484429f7a7df3bb543f8d95abaaf00f988852fa8b1ea6c4bd62687dc2e6",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Recebimento de peça esculpida; não arquitetura de Naira.",
+      "semantic_certified": false,
+      "anchor": "NAIRA recebeu uma pequena peça esculpida representando três canais de água encontrando-se num jardim.",
+      "context": [
+        {
+          "line": 132710,
+          "text": "AUREL apertou a miniatura contra o peito."
+        },
+        {
+          "line": 132711,
+          "text": ""
+        },
+        {
+          "line": 132712,
+          "text": "— Mas é maravilhoso."
+        },
+        {
+          "line": 132713,
+          "text": ""
+        },
+        {
+          "line": 132714,
+          "text": "NAIRA recebeu uma pequena peça esculpida representando três canais de água encontrando-se num jardim."
+        },
+        {
+          "line": 132715,
+          "text": ""
+        },
+        {
+          "line": 132716,
+          "text": "NAIRA — ONDE A ÁGUA CHEGA, A VIDA ENCONTRA CAMINHO."
+        },
+        {
+          "line": 132717,
+          "text": ""
+        },
+        {
+          "line": 132718,
+          "text": "Ela passou os dedos sobre a madeira."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 200,
+      "local_line": 44162,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 568,
+      "entity_id": "naira",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 132716,
+      "anchor_sha256": "be0cc3f8b5ec98490900843cab36a2be48e1d799873a4fa9bcc3c43217b8cea2",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Inscrição de presente não estabelece localização.",
+      "semantic_certified": false,
+      "anchor": "NAIRA — ONDE A ÁGUA CHEGA, A VIDA ENCONTRA CAMINHO.",
+      "context": [
+        {
+          "line": 132712,
+          "text": "— Mas é maravilhoso."
+        },
+        {
+          "line": 132713,
+          "text": ""
+        },
+        {
+          "line": 132714,
+          "text": "NAIRA recebeu uma pequena peça esculpida representando três canais de água encontrando-se num jardim."
+        },
+        {
+          "line": 132715,
+          "text": ""
+        },
+        {
+          "line": 132716,
+          "text": "NAIRA — ONDE A ÁGUA CHEGA, A VIDA ENCONTRA CAMINHO."
+        },
+        {
+          "line": 132717,
+          "text": ""
+        },
+        {
+          "line": 132718,
+          "text": "Ela passou os dedos sobre a madeira."
+        },
+        {
+          "line": 132719,
+          "text": ""
+        },
+        {
+          "line": 132720,
+          "text": "— Você se lembrou do primeiro projeto de drenagem?"
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 200,
+      "local_line": 44164,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 569,
+      "entity_id": "seral",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 135881,
+      "anchor_sha256": "6588750467f30b781cd919c7e17d2d422e0e3ad29ca172a0fdab10a7a2ff5939",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Pergunta de Lucas sobre curso do Seral, não confirmação de chegada ao mar.",
+      "semantic_certified": false,
+      "anchor": "— E sabemos se o Seral chega ao mar?",
+      "context": [
+        {
+          "line": 135877,
+          "text": "— Mas não sabemos se os cursos d'água do vale se conectam a ele por uma rota contínua e navegável."
+        },
+        {
+          "line": 135878,
+          "text": ""
+        },
+        {
+          "line": 135879,
+          "text": "LUCAS ficou pensativo."
+        },
+        {
+          "line": 135880,
+          "text": ""
+        },
+        {
+          "line": 135881,
+          "text": "— E sabemos se o Seral chega ao mar?"
+        },
+        {
+          "line": 135882,
+          "text": ""
+        },
+        {
+          "line": 135883,
+          "text": "ELION aproximou outra carta."
+        },
+        {
+          "line": 135884,
+          "text": ""
+        },
+        {
+          "line": 135885,
+          "text": "— Há mapas comerciais que o representam seguindo para uma região costeira. Mas as distâncias, as bifurcações e até algumas posições precisam de verificação."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 201,
+      "local_line": 47329,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 570,
+      "entity_id": "naira",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 135991,
+      "anchor_sha256": "017b19b630f70a692a78c39becbc802d8412495dfb9b35be4a59bdcee7625d76",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Conclusão cartográfica de Naira, não arquitetura pessoal.",
+      "semantic_certified": false,
+      "anchor": "Conclusão de NAIRA: Três Arcos ainda não sabe a distância navegável até o mar aberto. Pode existir conexão por um rio maior, mas é preciso levantar seu curso, profundidade, quedas, sazonalidade, direitos de passagem e acesso costeiro antes de escolher o local de um grande porto.",
+      "context": [
+        {
+          "line": 135987,
+          "text": "Carta de trabalho — informações conhecidas e trechos ainda não verificados"
+        },
+        {
+          "line": 135988,
+          "text": ""
+        },
+        {
+          "line": 135989,
+          "text": "Esquema conceitual montado na sala cartográfica, não um levantamento geográfico concluído. O litoral está representado apenas como hipótese de conexão, sem posição, distância ou orientação confirmadas."
+        },
+        {
+          "line": 135990,
+          "text": ""
+        },
+        {
+          "line": 135991,
+          "text": "Conclusão de NAIRA: Três Arcos ainda não sabe a distância navegável até o mar aberto. Pode existir conexão por um rio maior, mas é preciso levantar seu curso, profundidade, quedas, sazonalidade, direitos de passagem e acesso costeiro antes de escolher o local de um grande porto."
+        },
+        {
+          "line": 135992,
+          "text": ""
+        },
+        {
+          "line": 135993,
+          "text": "LUCAS observou o desenho."
+        },
+        {
+          "line": 135994,
+          "text": ""
+        },
+        {
+          "line": 135995,
+          "text": "Depois perguntou:"
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 201,
+      "local_line": 47439,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 571,
+      "entity_id": "naira",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 136071,
+      "anchor_sha256": "42dd39484c75e06d6d0ac94a2352cdfebc5ff3ce5253c9d7699a0692e9d57d9e",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Gesto não caracteriza aparência.",
+      "semantic_certified": false,
+      "anchor": "NAIRA ergueu lentamente os olhos.",
+      "context": [
+        {
+          "line": 136067,
+          "text": "LUCAS se aproximou."
+        },
+        {
+          "line": 136068,
+          "text": ""
+        },
+        {
+          "line": 136069,
+          "text": "— E não posso simplesmente construir um único navio para tudo?"
+        },
+        {
+          "line": 136070,
+          "text": ""
+        },
+        {
+          "line": 136071,
+          "text": "NAIRA ergueu lentamente os olhos."
+        },
+        {
+          "line": 136072,
+          "text": ""
+        },
+        {
+          "line": 136073,
+          "text": "— Pode tentar projetar uma embarcação para vários ambientes. Mas terá de aceitar compromissos."
+        },
+        {
+          "line": 136074,
+          "text": ""
+        },
+        {
+          "line": 136075,
+          "text": "— Como quais?"
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 201,
+      "local_line": 47519,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 572,
+      "entity_id": "seral",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 137985,
+      "anchor_sha256": "94cea8b51bf88f9e3fd5b2d11ebff6793b9e63799f135f382367b07981068c89",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Entreposto fluvial narrado, localização desconhecida de Três Arcos naquele momento; não descrição arquitetônica.",
+      "semantic_certified": false,
+      "anchor": "22h06 | Entreposto fluvial de Seral — localização ainda desconhecida de Três Arcos",
+      "context": [
+        {
+          "line": 137981,
+          "text": "— Então acho que nossa cidade está pronta para começar a olhar além das montanhas."
+        },
+        {
+          "line": 137982,
+          "text": ""
+        },
+        {
+          "line": 137983,
+          "text": "X — O mundo que observava a nascente de uma nova potência"
+        },
+        {
+          "line": 137984,
+          "text": ""
+        },
+        {
+          "line": 137985,
+          "text": "22h06 | Entreposto fluvial de Seral — localização ainda desconhecida de Três Arcos"
+        },
+        {
+          "line": 137986,
+          "text": ""
+        },
+        {
+          "line": 137987,
+          "text": "Uma mulher de cabelos escuros estava sentada diante de uma mesa."
+        },
+        {
+          "line": 137988,
+          "text": ""
+        },
+        {
+          "line": 137989,
+          "text": "Seu casaco trazia marcas de sal e chuva."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 201,
+      "local_line": 49433,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 573,
+      "entity_id": "seral",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 138368,
+      "anchor_sha256": "302cceb4d112b7739e1855c24c6f1bf377ec669c8de31c08bce6c26698306750",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Informações de terceira pessoa e possibilidade de verificação, não poder do rio; contexto reservado.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        138364,
+        138365,
+        138366,
+        138367,
+        138368,
+        138369,
+        138370,
+        138371,
+        138372
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 201,
+      "local_line": 49816,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 574,
+      "entity_id": "seral",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 138368,
+      "anchor_sha256": "302cceb4d112b7739e1855c24c6f1bf377ec669c8de31c08bce6c26698306750",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Informações de terceira pessoa, não arquitetura; contexto reservado.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        138364,
+        138365,
+        138366,
+        138367,
+        138368,
+        138369,
+        138370,
+        138371,
+        138372
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 201,
+      "local_line": 49816,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 575,
+      "entity_id": "circulacao-retorno",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 139156,
+      "anchor_sha256": "23b083c2885759957523cbea9e7416159d796acc23acc47e9e0d7d1b87f448c9",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Registro funcional de recuperação parcial de energia, sem alimentação infinita; validade histórica D202.",
+      "semantic_certified": false,
+      "anchor": "Circulação de Retorno I: recuperação parcial de energia já observada. Não constitui alimentação infinita.",
+      "context": [
+        {
+          "line": 139152,
+          "text": "Canal Soberano I: ampliação já demonstrada de capacidade de condução, com reservas finitas e recuperação não instantânea."
+        },
+        {
+          "line": 139153,
+          "text": ""
+        },
+        {
+          "line": 139154,
+          "text": "Manifestação Declarativa I: criação e transformação de estruturas e objetos compreendidos, sujeitas a disponibilidade de matéria, energia, controle e verificação do resultado."
+        },
+        {
+          "line": 139155,
+          "text": ""
+        },
+        {
+          "line": 139156,
+          "text": "Circulação de Retorno I: recuperação parcial de energia já observada. Não constitui alimentação infinita."
+        },
+        {
+          "line": 139157,
+          "text": ""
+        },
+        {
+          "line": 139158,
+          "text": "Matriz Germinal I: manifestação de vida individual independente comprovada; novas manifestações exigem avaliação própria e não têm limite máximo conhecido."
+        },
+        {
+          "line": 139159,
+          "text": ""
+        },
+        {
+          "line": 139160,
+          "text": "Biblioteca Aurora: referências de fabricação em desenvolvimento, com componentes aprovados e outros ainda experimentais."
+        }
+      ],
+      "classification": "FATO_NARRADO",
+      "historical_day": 202,
+      "local_line": 50604,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 576,
+      "entity_id": "circulacao-retorno",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 139156,
+      "anchor_sha256": "23b083c2885759957523cbea9e7416159d796acc23acc47e9e0d7d1b87f448c9",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Mesmo registro de capacidade demonstrada; deduplicar ID575.",
+      "semantic_certified": false,
+      "anchor": "Circulação de Retorno I: recuperação parcial de energia já observada. Não constitui alimentação infinita.",
+      "context": [
+        {
+          "line": 139152,
+          "text": "Canal Soberano I: ampliação já demonstrada de capacidade de condução, com reservas finitas e recuperação não instantânea."
+        },
+        {
+          "line": 139153,
+          "text": ""
+        },
+        {
+          "line": 139154,
+          "text": "Manifestação Declarativa I: criação e transformação de estruturas e objetos compreendidos, sujeitas a disponibilidade de matéria, energia, controle e verificação do resultado."
+        },
+        {
+          "line": 139155,
+          "text": ""
+        },
+        {
+          "line": 139156,
+          "text": "Circulação de Retorno I: recuperação parcial de energia já observada. Não constitui alimentação infinita."
+        },
+        {
+          "line": 139157,
+          "text": ""
+        },
+        {
+          "line": 139158,
+          "text": "Matriz Germinal I: manifestação de vida individual independente comprovada; novas manifestações exigem avaliação própria e não têm limite máximo conhecido."
+        },
+        {
+          "line": 139159,
+          "text": ""
+        },
+        {
+          "line": 139160,
+          "text": "Biblioteca Aurora: referências de fabricação em desenvolvimento, com componentes aprovados e outros ainda experimentais."
+        }
+      ],
+      "classification": "FATO_NARRADO",
+      "historical_day": 202,
+      "local_line": 50604,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 577,
+      "entity_id": "circulacao-retorno",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 139156,
+      "anchor_sha256": "23b083c2885759957523cbea9e7416159d796acc23acc47e9e0d7d1b87f448c9",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Capacidade funcional, não comportamento; deduplicar ID575.",
+      "semantic_certified": false,
+      "anchor": "Circulação de Retorno I: recuperação parcial de energia já observada. Não constitui alimentação infinita.",
+      "context": [
+        {
+          "line": 139152,
+          "text": "Canal Soberano I: ampliação já demonstrada de capacidade de condução, com reservas finitas e recuperação não instantânea."
+        },
+        {
+          "line": 139153,
+          "text": ""
+        },
+        {
+          "line": 139154,
+          "text": "Manifestação Declarativa I: criação e transformação de estruturas e objetos compreendidos, sujeitas a disponibilidade de matéria, energia, controle e verificação do resultado."
+        },
+        {
+          "line": 139155,
+          "text": ""
+        },
+        {
+          "line": 139156,
+          "text": "Circulação de Retorno I: recuperação parcial de energia já observada. Não constitui alimentação infinita."
+        },
+        {
+          "line": 139157,
+          "text": ""
+        },
+        {
+          "line": 139158,
+          "text": "Matriz Germinal I: manifestação de vida individual independente comprovada; novas manifestações exigem avaliação própria e não têm limite máximo conhecido."
+        },
+        {
+          "line": 139159,
+          "text": ""
+        },
+        {
+          "line": 139160,
+          "text": "Biblioteca Aurora: referências de fabricação em desenvolvimento, com componentes aprovados e outros ainda experimentais."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 202,
+      "local_line": 50604,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 578,
+      "entity_id": "seral",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 139328,
+      "anchor_sha256": "f81aea5cac90ee094929a781387bc10f414d85ef617d85c8d7ccb2a83e05f69d",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Incerteza de conexão navegável com Veyra, não poder.",
+      "semantic_certified": false,
+      "anchor": "— E sabemos que há atividade marítima associada a essa referência. Não sabemos se uma embarcação poderia sair diretamente do Seral e chegar até lá.",
+      "context": [
+        {
+          "line": 139324,
+          "text": "— Existem relatos de navegação no Seral. Mas ainda precisamos verificar onde começam os trechos realmente navegáveis."
+        },
+        {
+          "line": 139325,
+          "text": ""
+        },
+        {
+          "line": 139326,
+          "text": "Por último, Veyra."
+        },
+        {
+          "line": 139327,
+          "text": ""
+        },
+        {
+          "line": 139328,
+          "text": "— E sabemos que há atividade marítima associada a essa referência. Não sabemos se uma embarcação poderia sair diretamente do Seral e chegar até lá."
+        },
+        {
+          "line": 139329,
+          "text": ""
+        },
+        {
+          "line": 139330,
+          "text": "RAEL ergueu a mão."
+        },
+        {
+          "line": 139331,
+          "text": ""
+        },
+        {
+          "line": 139332,
+          "text": "— Então poderíamos precisar de uma estrada entre o rio e o mar?"
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 202,
+      "local_line": 50776,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 579,
+      "entity_id": "seral",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 139328,
+      "anchor_sha256": "f81aea5cac90ee094929a781387bc10f414d85ef617d85c8d7ccb2a83e05f69d",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Limite de conhecimento geográfico, não conexão confirmada.",
+      "semantic_certified": false,
+      "anchor": "— E sabemos que há atividade marítima associada a essa referência. Não sabemos se uma embarcação poderia sair diretamente do Seral e chegar até lá.",
+      "context": [
+        {
+          "line": 139324,
+          "text": "— Existem relatos de navegação no Seral. Mas ainda precisamos verificar onde começam os trechos realmente navegáveis."
+        },
+        {
+          "line": 139325,
+          "text": ""
+        },
+        {
+          "line": 139326,
+          "text": "Por último, Veyra."
+        },
+        {
+          "line": 139327,
+          "text": ""
+        },
+        {
+          "line": 139328,
+          "text": "— E sabemos que há atividade marítima associada a essa referência. Não sabemos se uma embarcação poderia sair diretamente do Seral e chegar até lá."
+        },
+        {
+          "line": 139329,
+          "text": ""
+        },
+        {
+          "line": 139330,
+          "text": "RAEL ergueu a mão."
+        },
+        {
+          "line": 139331,
+          "text": ""
+        },
+        {
+          "line": 139332,
+          "text": "— Então poderíamos precisar de uma estrada entre o rio e o mar?"
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 202,
+      "local_line": 50776,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 580,
+      "entity_id": "veyra",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 140687,
+      "anchor_sha256": "17362754019312c3dd453250208fc297f671821c7cdfc12e58aede344e3a68c3",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Antiguidade relativa e vida portuária de Veyra, não arquitetura específica.",
+      "semantic_certified": false,
+      "anchor": "Veyra era um lugar vivo muito antes de alguém em Três Arcos pensar em construir o Leviatã.",
+      "context": [
+        {
+          "line": 140683,
+          "text": "Marinheiros descarregavam barris sob a luz de lanternas protegidas do vento."
+        },
+        {
+          "line": 140684,
+          "text": ""
+        },
+        {
+          "line": 140685,
+          "text": "E, além das estruturas portuárias, o mar desaparecia na escuridão."
+        },
+        {
+          "line": 140686,
+          "text": ""
+        },
+        {
+          "line": 140687,
+          "text": "Veyra era um lugar vivo muito antes de alguém em Três Arcos pensar em construir o Leviatã."
+        },
+        {
+          "line": 140688,
+          "text": ""
+        },
+        {
+          "line": 140689,
+          "text": "Ali existiam tradições."
+        },
+        {
+          "line": 140690,
+          "text": ""
+        },
+        {
+          "line": 140691,
+          "text": "Disputas comerciais."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 202,
+      "local_line": 52135,
+      "exact_anchor": true,
+      "exact_context": true
+    }
+  ],
+  "observations": [
+    "omega-006g-001",
+    "omega-006g-002",
+    "omega-006g-003",
+    "omega-006g-004",
+    "omega-006g-005",
+    "omega-006g-006",
+    "omega-006g-007",
+    "omega-006g-008",
+    "omega-006g-009",
+    "omega-006g-010",
+    "omega-006g-011",
+    "omega-006g-012",
+    "omega-006g-013"
+  ],
+  "verification": {
+    "records": 26,
+    "exact": 26,
+    "context_comparisons": 234,
+    "classification_counts": {
+      "FATO_NARRADO": 4,
+      "ERRO_DE_CLASSIFICACAO": 9,
+      "FATO_NARRADO_CAMPO_INADEQUADO": 10,
+      "PLANEJAMENTO_NAO_EXECUTADO": 3
+    },
+    "reference_only_records": 3,
+    "native_validation": false,
+    "independent_certification": false
+  },
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}
