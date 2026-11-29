@@ -1,0 +1,52 @@
+{
+  "schema": "worldroot-aurora-v3-intake-receipt-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "status": "EDITORIAL_INTAKE_VERIFIED_NATIVE_FORMAT_NOT_ACTIVATED",
+  "data_commit": "edd60657ffaa16132124ef0e9fa0ca5489ae12dd",
+  "candidate_code_commit": "eb77dbc33f5e623b8727f54d2687184112d382e5",
+  "handoff_issue": 82,
+  "candidate_pr": 83,
+  "verified_run": {
+    "id": 46279256382,
+    "job": 141397457164,
+    "conclusion": "success",
+    "status": "AURORA_INTAKE_PASS_NOT_NATIVE_PROMOTION",
+    "profiles": 10000,
+    "unique_ids": 10000,
+    "unique_names": 10000,
+    "named": 11,
+    "full_native_field_shape": 40,
+    "legacy_names_checked": 408,
+    "native_collisions": 0,
+    "chunks": 10,
+    "canon_writes": 0,
+    "chunk_sha256": [
+      "8a183afc2f78c68637e134c91720860cfde267efc3cff48a259cb861b6a9faa2",
+      "2cddf7cfeb5f1a3639d69349b84cf02b5d832915e88e5678f2c5962b85630b02",
+      "c136bb09b55bfc54da330de39f23e0c898816d186750b4c3ad7f55f40dccb2ec",
+      "c4ceeac1e03e9eddd8d4b5350a7aed3e8778b22a24011d43559409e36b19e89e",
+      "4da9f0844a71ff4b564c50983a6e179e6a870183881a6db97a94066afbe28fc2",
+      "11ebef773aef34297a14aaecef935ea87608be4fb7fca8db203aa55baf47c164",
+      "9ac07322889004e8aa4f71b216116f6bf0f963abf308a247d8939561309915fe",
+      "28d50c73a6fb37948d7ce51dd04547454882b2807c12164ce2876ac311234742",
+      "8cc003dbd7bde71dadaebf291538917537e667d27e25fcca36774b405225f3d3",
+      "8e676c96627a7c3cce500b10b59c3e3aede5237396bb27754e9d39af4d42afdd"
+    ]
+  },
+  "protected": {
+    "head": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "frozen_D580": 9,
+    "active_registry_unchanged": true,
+    "simulation_activation_unchanged": true,
+    "operational_engine_unchanged": true
+  },
+  "limitations": [
+    "10k prospective profiles, not native promoted entities or actual biographies",
+    "408 names/aliases compared against accessible universal registry, active overlays, v11 and R30; does not certify exhaustive historical aliases",
+    "Historical cohort 312 minimum, no exhaustive nominal founder census; Níraven separate",
+    "No Codex execution confirmation: GitHub issue is durable handoff, not agent dispatch",
+    "Read-only validation only; source-bound manifestation event, residence/membership ledgers, draft/closure/replay and full native tests remain required"
+  ],
+  "canon_promotion": false,
+  "narrative_started": false
+}
