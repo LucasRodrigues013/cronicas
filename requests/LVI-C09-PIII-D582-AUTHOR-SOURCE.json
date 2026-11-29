@@ -1,0 +1,1321 @@
+{
+  "schema": "worldroot-r33-request-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "delivery_id": "LVI-C09-PIII-D582-AUTHOR-SOURCE",
+  "head": {
+    "book": "Livro VI",
+    "book_closed": false,
+    "chapter": 9,
+    "closure_sha256": "0a6cd2ecb979864fd8bf81246f28aa55d5852b9bde01f1dd8dff5e4a430b6992",
+    "day": 581,
+    "drive_head_status": "NAO_SINCRONIZADO",
+    "engine_mode": "GITHUB_PRIVADO_SEM_OIDC",
+    "episode_id": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+    "hour": "22h18",
+    "location": "Torre do Criador (Lucas/Miren); Três Arcos, Forja Aurora, Instituto AERÚN, Campo Aurora, Halvern, Pedras Claras, Renshar, Vale dos Ofícios Baixos, Serevan; ARGOS em missão",
+    "part": "III",
+    "previous_head_sha256": "0afd705148ecf284b964c20d5989b74f8b6c4a7cdff85b1c6a9442f2858ce628",
+    "schema": "worldroot-git-canon-v1",
+    "sequence": 52,
+    "source_sha256": "d75dff1bf33278dbc4fab325fc7307f2001a5f9832886b4ba88fec092f98d554"
+  },
+  "choice_sha256": "0c644aec2c9e41fb8c27635225699d771a38f2e7c4c3173ff4e9b15ec0c8d608",
+  "requirements": [
+    {
+      "id": "cadence",
+      "domain": "identity",
+      "critical": true,
+      "query": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente."
+    },
+    {
+      "id": "mirenlook",
+      "domain": "identity",
+      "critical": true,
+      "query": "Miren cabelos escuros e humor doméstico com Lucas."
+    },
+    {
+      "id": "couple",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre."
+    },
+    {
+      "id": "friend",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia."
+    },
+    {
+      "id": "citizen",
+      "domain": "event",
+      "critical": true,
+      "query": "Referência de escuta real a moradores, Kael e Lucas, pomar e viagem."
+    },
+    {
+      "id": "forjaprecision",
+      "domain": "identity",
+      "critical": true,
+      "query": "Dorek busca repetibilidade, Brannik entusiasmo, ensaio de precisão com sensores."
+    },
+    {
+      "id": "rail",
+      "domain": "world",
+      "critical": true,
+      "query": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado."
+    },
+    {
+      "id": "argos",
+      "domain": "inventory",
+      "critical": true,
+      "query": "ARGOS ASCENDENTE existente, nave e convívio de tripulação; respeitar configuração."
+    },
+    {
+      "id": "kael",
+      "domain": "identity",
+      "critical": true,
+      "query": "Kael assina pela Cidade Livre, Lysa preserva mandatos."
+    },
+    {
+      "id": "lysaaction",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração."
+    },
+    {
+      "id": "astra",
+      "domain": "identity",
+      "critical": true,
+      "query": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido."
+    },
+    {
+      "id": "lived",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vida vivida e lazer sem quotas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "appearance",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Aparência concreta contextual sem traços não comprovados.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "relationships",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vínculos autônomos, afeto e não presumir pares.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "cast",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Recuperar elenco e localização por fontes.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "wonder",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Maravilhamento, culturas e GÊNESE plena.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "rhythm",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Ritmo, consequências e cinco escolhas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "design",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Design narrativo e escolhas versionadas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "genese",
+      "domain": "power",
+      "critical": true,
+      "query": "GÊNESE plena e criação material de ponte e corredor, energia independente."
+    },
+    {
+      "id": "letterpromise",
+      "domain": "promise",
+      "critical": true,
+      "query": "Ordan autorizou envio civil condicionado à segurança da irmã."
+    },
+    {
+      "id": "ordan",
+      "domain": "identity",
+      "critical": true,
+      "query": "Ordan marceneiro, irmã em Renshar, carta e escolha de segurança."
+    },
+    {
+      "id": "eyes",
+      "domain": "inventory",
+      "critical": true,
+      "query": "Seis pares equivalentes dos Olhos do Criador foram manifestados e destinados aos seis portadores nomeados."
+    },
+    {
+      "id": "privacy",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Terminais das Sombras mantêm compartimentos; teste de resumo não concedeu acesso ao original."
+    },
+    {
+      "id": "table",
+      "domain": "world",
+      "critical": true,
+      "query": "Mesa dos Horizontes reúne camadas autorizadas, origem e versões, com colaboração dos visitantes."
+    },
+    {
+      "id": "term",
+      "domain": "promise",
+      "critical": true,
+      "query": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada."
+    },
+    {
+      "id": "letter",
+      "domain": "event",
+      "critical": true,
+      "query": "Consulta de rota saiu de Pedras Claras sem destinatária identificada; carta permaneceu no posto."
+    },
+    {
+      "id": "renshar",
+      "domain": "event",
+      "critical": true,
+      "query": "Segunda comunidade realizou circulação comercial sob condições acordadas sem incorporação."
+    },
+    {
+      "id": "replica",
+      "domain": "inventory",
+      "critical": true,
+      "query": "Réplica externa feita com consentimento, original com Yrda; mecanismo e origem das marcas não comprovados."
+    },
+    {
+      "id": "sea",
+      "domain": "event",
+      "critical": true,
+      "query": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados."
+    },
+    {
+      "id": "newnight",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Lucas e Miren encerraram a noite juntos na Torre; NÓX participa da convivência."
+    },
+    {
+      "id": "localmesh",
+      "domain": "world",
+      "critical": true,
+      "query": "Enlace físico Forja–AERÚN efetivo, teste de troca de registro; não cobertura municipal total."
+    },
+    {
+      "id": "publicdesk",
+      "domain": "world",
+      "critical": true,
+      "query": "Gabinete e consulta civil assistida, atendimento humano preservado."
+    },
+    {
+      "id": "disconnect",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Desconexão indica cópia sem atualização confirmada; versões preservadas."
+    },
+    {
+      "id": "campo",
+      "domain": "world",
+      "critical": true,
+      "query": "Eixo Aurora possui enlace civil autorizado e usado para estado de remessa."
+    },
+    {
+      "id": "cargo582",
+      "domain": "event",
+      "critical": true,
+      "query": "Partida confirmada, não recebimento; Naira em missão."
+    },
+    {
+      "id": "thaldemo",
+      "domain": "event",
+      "critical": true,
+      "query": "Material autorizado para envio físico, sem ligação estrangeira ou instalação prometida."
+    },
+    {
+      "id": "unknowns",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução."
+    },
+    {
+      "id": "localvoices",
+      "domain": "identity",
+      "critical": true,
+      "query": "Pessoa atendida prefere interlocutor humano; atendente confirma, Lucas sente ternura."
+    },
+    {
+      "id": "d581genese",
+      "domain": "power",
+      "critical": true,
+      "query": "GÊNESE manifesta condutor material e módulos não conscientes."
+    },
+    {
+      "id": "d581nox",
+      "domain": "identity",
+      "critical": true,
+      "query": "NÓX conversa com Lucas como companheiro, sem submissão."
+    }
+  ],
+  "reviewed": {
+    "cadence": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 44,
+      "line_end": 204,
+      "claim": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5829a036738211ca7ff56231e714d1a8554dd35a3ba67eb4b8e98130ce87c1e8"
+    },
+    "mirenlook": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 31,
+      "line_end": 65,
+      "claim": "Miren cabelos escuros e humor doméstico com Lucas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "af1f67663685ef97e641eb3ac9bff33c8c9c8cfd188a6a492df9cc3c67439b29"
+    },
+    "couple": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 679,
+      "line_end": 710,
+      "claim": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "575285fa22f34dfd1b889370e1fd5a8130f38e92215a87f93a898893f0a86af9"
+    },
+    "friend": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 1060,
+      "line_end": 1110,
+      "claim": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c3530c8f1ef286e42473488ad5ad3f1fcc389c8cd29e40c1a466fdd07dc836d5"
+    },
+    "citizen": {
+      "source": "LVI-C07-PIII-D571-AUTHOR-SOURCE",
+      "line_start": 215,
+      "line_end": 277,
+      "claim": "Referência de escuta real a moradores, Kael e Lucas, pomar e viagem.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c8663ae6a4c89303adba94d859d3d121cf335cb86871559fa79feb140234d473"
+    },
+    "forjaprecision": {
+      "source": "LVI-C07-PII-D570-AUTHOR-SOURCE",
+      "line_start": 872,
+      "line_end": 920,
+      "claim": "Dorek busca repetibilidade, Brannik entusiasmo, ensaio de precisão com sensores.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "8d212859cb8c17792f8c9670f65078556de5e3425b445ad75bb2bbc81a3bd549"
+    },
+    "rail": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 171,
+      "line_end": 255,
+      "claim": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "e48b406a5974583effc92b526a8e17e667ab1b8cce4a830f2ae842f3fcd16080"
+    },
+    "argos": {
+      "source": "LVI-C04-PIV-D557-AUTHOR-SOURCE",
+      "line_start": 333,
+      "line_end": 429,
+      "claim": "ARGOS ASCENDENTE existente, nave e convívio de tripulação; respeitar configuração.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "55ff491337720e132f2cde02b654d08ddd93772d17f7da42c7dd5314d08b46c7"
+    },
+    "kael": {
+      "source": "LVI-C08-PI-D574-AUTHOR-SOURCE",
+      "line_start": 132,
+      "line_end": 164,
+      "claim": "Kael assina pela Cidade Livre, Lysa preserva mandatos.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "1f28de07246efa03a45c840e34aede5e41264f8ceb4fb478171f38ca814ff982"
+    },
+    "lysaaction": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 2005,
+      "line_end": 2041,
+      "claim": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "cbfeaf17b27bee25bc66f3e29242952b6f4d3ccdead8b13ac2297193e08518e4"
+    },
+    "astra": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 343,
+      "line_end": 385,
+      "claim": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5c6b457c378fbb80721106a3af73b74318ee8dbd4c1aaef80a484777cb55812e"
+    },
+    "lived": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2171,
+      "line_end": 2173,
+      "claim": "Vida vivida e lazer sem quotas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "83e26d8188c306aef1c43332729303fce8e11cedc6fecd251e63701a5bc0a3c3"
+    },
+    "appearance": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2189,
+      "line_end": 2191,
+      "claim": "Aparência concreta contextual sem traços não comprovados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6d93fef05f2c43c3b78f6f4db38d09f30af31ed8e8910639055fca19f6b8ff9b"
+    },
+    "relationships": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2209,
+      "line_end": 2211,
+      "claim": "Vínculos autônomos, afeto e não presumir pares.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "fea75d43f2e62d114cd69d4f308cba8ad21b24454c88d4eecd17727bf121a71a"
+    },
+    "cast": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2229,
+      "line_end": 2231,
+      "claim": "Recuperar elenco e localização por fontes.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "55df5f7e06584baf518a039d8f02c186975a18afd73f4e3d51a58898095b991d"
+    },
+    "wonder": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2247,
+      "line_end": 2249,
+      "claim": "Maravilhamento, culturas e GÊNESE plena.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0c9cc23c8d8d988108073e78516f727755d10245b652533b29991d80220728ba"
+    },
+    "rhythm": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2265,
+      "line_end": 2267,
+      "claim": "Ritmo, consequências e cinco escolhas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "455798275a816e8f9b605df38ce5f0dfa0d8813cc0d467c990c8c5385893873f"
+    },
+    "design": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2337,
+      "line_end": 2339,
+      "claim": "Design narrativo e escolhas versionadas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "695484c8c65b85c2a9856cb73a48056efb23a164b48236b970c797fd82601bde"
+    },
+    "genese": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 201,
+      "line_end": 249,
+      "claim": "GÊNESE plena e criação material de ponte e corredor, energia independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "378db5104dade1d40538bd265f68db60c6a705d255f58dc8287f44bfd9f378f0"
+    },
+    "letterpromise": {
+      "source": "LVI-C08-PIII-D576-AUTHOR-SOURCE",
+      "line_start": 70,
+      "line_end": 96,
+      "claim": "Ordan autorizou envio civil condicionado à segurança da irmã.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "105855b937635b0d9855c0f435624d141068732cff67e88fa89ad7060ef9b03c"
+    },
+    "ordan": {
+      "source": "LVI-C08-PIII-D576-AUTHOR-SOURCE",
+      "line_start": 54,
+      "line_end": 96,
+      "claim": "Ordan marceneiro, irmã em Renshar, carta e escolha de segurança.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "43d4f271a79d97fe609550b71681cbfafbd2a3362a3d0153176a6a7717a0f289"
+    },
+    "eyes": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 295,
+      "line_end": 325,
+      "claim": "Seis pares equivalentes dos Olhos do Criador foram manifestados e destinados aos seis portadores nomeados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "be1aa3f6852bf002ce3647841184e4acac174bbc23b9b3bd7ccef58c4214ad79"
+    },
+    "privacy": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1121,
+      "line_end": 1147,
+      "claim": "Terminais das Sombras mantêm compartimentos; teste de resumo não concedeu acesso ao original.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "4457f7761c1fbcd1fc3f2339e3b71e28fd57b3d3aa98489261c3801418711bed"
+    },
+    "table": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1287,
+      "line_end": 1349,
+      "claim": "Mesa dos Horizontes reúne camadas autorizadas, origem e versões, com colaboração dos visitantes.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "a443047f717aeda88245c6edb7fa866e5a593afdc64ceb26d3150fd0034c4d79"
+    },
+    "term": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1403,
+      "line_end": 1449,
+      "claim": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "901a5bd23bae745d2479e418ca663f198b5dc56e225190a536417fe20816024e"
+    },
+    "letter": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1503,
+      "line_end": 1529,
+      "claim": "Consulta de rota saiu de Pedras Claras sem destinatária identificada; carta permaneceu no posto.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "62c3296ba6b820107d9bbea27b71e2646d5037c13b804bd47aa2ec2e9b68f3eb"
+    },
+    "renshar": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1533,
+      "line_end": 1572,
+      "claim": "Segunda comunidade realizou circulação comercial sob condições acordadas sem incorporação.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "26ae2b33a1cd6f92b4616c56a3f545b89fb93ee785ffa2aa2357778085e41808"
+    },
+    "replica": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1575,
+      "line_end": 1626,
+      "claim": "Réplica externa feita com consentimento, original com Yrda; mecanismo e origem das marcas não comprovados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "716b3799204909b74382da2c6778b51ed0ab29deb08699684b611b506a8c1907"
+    },
+    "sea": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1633,
+      "line_end": 1666,
+      "claim": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "13bfc583aa6d13127a0aa1eb7c6423a85596e4eee55c5db5a1eeeb3dcce5d387"
+    },
+    "newnight": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1483,
+      "line_end": 1509,
+      "claim": "Lucas e Miren encerraram a noite juntos na Torre; NÓX participa da convivência.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "7bca376e05fb07257c8e65cf52aa7ccbbe1fd50521b7a00eaeac444d257a0ae4"
+    },
+    "localmesh": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 577,
+      "line_end": 599,
+      "claim": "Enlace físico Forja–AERÚN efetivo, teste de troca de registro; não cobertura municipal total.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "bc1732bb80eb3881a5839e0717c9eed6c144a581cbe304b99ee89aa2aae9b400"
+    },
+    "publicdesk": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 631,
+      "line_end": 655,
+      "claim": "Gabinete e consulta civil assistida, atendimento humano preservado.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "9eb7ce9ccf08eec770222a591ac4b78043c8fadc3a5a9976cc3cfc0d7e8d0ffd"
+    },
+    "disconnect": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 483,
+      "line_end": 491,
+      "claim": "Desconexão indica cópia sem atualização confirmada; versões preservadas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "7429919d86e8b97531a899ae6d6ca56d794d10fadaf179bd505279f94116bc1f"
+    },
+    "campo": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 719,
+      "line_end": 747,
+      "claim": "Eixo Aurora possui enlace civil autorizado e usado para estado de remessa.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "f972d89bb8a9af3302351813719a1450c04005b2512d8dee4b821cff8ea35c1e"
+    },
+    "cargo582": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 783,
+      "line_end": 809,
+      "claim": "Partida confirmada, não recebimento; Naira em missão.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "03ca011f0f4d5272d66c89560606ed59faff0c0a10332e17d0e8135de95b70e4"
+    },
+    "thaldemo": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1063,
+      "line_end": 1085,
+      "claim": "Material autorizado para envio físico, sem ligação estrangeira ou instalação prometida.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c4fd2e7a016101e50f3c3578b15ce1b6761735d3cfb15252a89e6002dbb1b6db"
+    },
+    "unknowns": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1475,
+      "line_end": 1479,
+      "claim": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0b829952e5fee5ecc8b98ec9b87bbe51ac4c350b348ea14280d26e48cedf8204"
+    },
+    "localvoices": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 655,
+      "line_end": 673,
+      "claim": "Pessoa atendida prefere interlocutor humano; atendente confirma, Lucas sente ternura.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "560cf9c21f2d1e2ec2e97525fcf3be40c5d03eb434b8189f0f2588845468cc57"
+    },
+    "d581genese": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 447,
+      "line_end": 467,
+      "claim": "GÊNESE manifesta condutor material e módulos não conscientes.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0db5d9bc3603d82091a25bb60a9d0e2af11a524944ba8048b5e029e45034e030"
+    },
+    "d581nox": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1447,
+      "line_end": 1461,
+      "claim": "NÓX conversa com Lucas como companheiro, sem submissão.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "407a19d1b5d774ea8dd104eb7f6ecef3b14c0bac22dff15d63eefccb26b6dff2"
+    }
+  },
+  "domain_review": {
+    "identity": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: cadence, mirenlook, forjaprecision, kael, lysaaction, astra, ordan, localvoices, d581nox"
+    },
+    "relationship": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: couple, friend, newnight"
+    },
+    "location": {
+      "applicable": false,
+      "reason": "Sem afirmação material adicional necessária neste domínio."
+    },
+    "knowledge": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: privacy, disconnect, unknowns"
+    },
+    "inventory": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: argos, eyes, replica"
+    },
+    "power": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: genese, d581genese"
+    },
+    "world": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: rail, table, localmesh, publicdesk, campo"
+    },
+    "event": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: citizen, letter, renshar, sea, cargo582, thaldemo"
+    },
+    "promise": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: letterpromise, term"
+    },
+    "author_rule": {
+      "applicable": true,
+      "reason": "Requisitos materiais recuperados e mapeados: lived, appearance, relationships, cast, wonder, rhythm, design"
+    }
+  },
+  "scene_plan": [
+    {
+      "scene": 1,
+      "purpose": "Manhã na Torre. Lucas e Miren conversam de verdade sobre saudade, a experiência de ontem e o que desejam viver hoje; NÓX participa por vontade própria. A conversa gera uma saída sem agenda.",
+      "ids": [
+        "cadence",
+        "mirenlook",
+        "couple",
+        "newnight",
+        "d581nox",
+        "lived",
+        "appearance",
+        "relationships"
+      ]
+    },
+    {
+      "scene": 2,
+      "purpose": "Na rua e no atendimento civil, Lucas se envolve com uma necessidade concreta: alguém quer ouvir ou ver uma pessoa querida trabalhando no Campo Aurora, sem poder fazer a viagem naquele momento. Um diálogo com o morador, com Lysa e com Miren revela o peso da distância.",
+      "ids": [
+        "citizen",
+        "friend",
+        "publicdesk",
+        "localvoices",
+        "campo",
+        "cast",
+        "lysaaction"
+      ]
+    },
+    {
+      "scene": 3,
+      "purpose": "Na Forja, amigos desenvolvem com Lucas uma janela de voz e imagem à distância usando a malha física já instalada. A própria conversa conduz a GÊNESE e o teste; maravilhamento, erro concreto e reação emocional, sem restrição arbitrária de poder.",
+      "ids": [
+        "forjaprecision",
+        "eyes",
+        "genese",
+        "d581genese",
+        "localmesh",
+        "disconnect",
+        "privacy",
+        "wonder",
+        "astra"
+      ]
+    },
+    {
+      "scene": 4,
+      "purpose": "Campo Aurora e Três Arcos: acompanhamento pelo ponto de vista próximo de Lucas, tentativa de estabelecer diálogo voluntário de ponta a ponta. Lysa, Adela e trabalhadores locais atuam por iniciativa própria; a situação Halvern só entra se uma confirmação legítima realmente chegar.",
+      "ids": [
+        "campo",
+        "cargo582",
+        "rail",
+        "argos",
+        "kael",
+        "lysaaction",
+        "publicdesk",
+        "privacy",
+        "rhythm"
+      ]
+    },
+    {
+      "scene": 5,
+      "purpose": "O clímax emocional ocorre quando a pessoa reencontra uma voz querida pela janela. Lucas e Miren vivem a reação e seu próprio significado, sem discursos explicando a lição. Thalor pode conhecer a aplicação apenas se chegar organicamente; demais frentes permanecem vivas e abertas sem cortes burocráticos.",
+      "ids": [
+        "thaldemo",
+        "table",
+        "term",
+        "unknowns",
+        "letterpromise",
+        "ordan",
+        "letter",
+        "renshar",
+        "replica",
+        "sea",
+        "friend"
+      ]
+    },
+    {
+      "scene": 6,
+      "purpose": "Fim de tarde/noite: a conversa iniciada pela manhã retorna transformada. Lucas e Miren escolhem o que querem fazer juntos e conversam sobre o que a experiência despertou. Encerrar organicamente com cinco portas distintas para a parte V, sem registrar escolha.",
+      "ids": [
+        "newnight",
+        "couple",
+        "relationships",
+        "lived",
+        "design",
+        "unknowns",
+        "cadence"
+      ]
+    }
+  ],
+  "r34_intent": {
+    "schema": "worldroot-r34-intent-v1",
+    "dimensions": {
+      "daily_life": {
+        "rule": "P110",
+        "requirement_id": "lived",
+        "status": "planned",
+        "reason": "Manhã na Torre. Lucas e Miren conversam de verdade sobre saudade, a experiência de ontem e o que desejam viver hoje; NÓX participa por vontade própria. A conversa gera uma saída sem agenda.",
+        "scenes": [
+          1,
+          6
+        ]
+      },
+      "appearance": {
+        "rule": "P111",
+        "requirement_id": "appearance",
+        "status": "planned",
+        "reason": "Manhã na Torre. Lucas e Miren conversam de verdade sobre saudade, a experiência de ontem e o que desejam viver hoje; NÓX participa por vontade própria. A conversa gera uma saída sem agenda.",
+        "scenes": [
+          1
+        ]
+      },
+      "relationships": {
+        "rule": "P112",
+        "requirement_id": "relationships",
+        "status": "planned",
+        "reason": "Manhã na Torre. Lucas e Miren conversam de verdade sobre saudade, a experiência de ontem e o que desejam viver hoje; NÓX participa por vontade própria. A conversa gera uma saída sem agenda.",
+        "scenes": [
+          1,
+          6
+        ]
+      },
+      "cast": {
+        "rule": "P113",
+        "requirement_id": "cast",
+        "status": "planned",
+        "reason": "Na rua e no atendimento civil, Lucas se envolve com uma necessidade concreta: alguém quer ouvir ou ver uma pessoa querida trabalhando no Campo Aurora, sem poder fazer a viagem naquele momento. Um diálogo com o morador, com Lysa e com Miren revela o peso da distância.",
+        "scenes": [
+          2
+        ]
+      },
+      "wonder": {
+        "rule": "P114",
+        "requirement_id": "wonder",
+        "status": "planned",
+        "reason": "Na Forja, amigos desenvolvem com Lucas uma janela de voz e imagem à distância usando a malha física já instalada. A própria conversa conduz a GÊNESE e o teste; maravilhamento, erro concreto e reação emocional, sem restrição arbitrária de poder.",
+        "scenes": [
+          3
+        ]
+      },
+      "rhythm": {
+        "rule": "P115",
+        "requirement_id": "rhythm",
+        "status": "planned",
+        "reason": "Campo Aurora e Três Arcos: acompanhamento pelo ponto de vista próximo de Lucas, tentativa de estabelecer diálogo voluntário de ponta a ponta. Lysa, Adela e trabalhadores locais atuam por iniciativa própria; a situação Halvern só entra se uma confirmação legítima realmente chegar.",
+        "scenes": [
+          4
+        ]
+      },
+      "design": {
+        "rule": "P119",
+        "requirement_id": "design",
+        "status": "planned",
+        "reason": "Fim de tarde/noite: a conversa iniciada pela manhã retorna transformada. Lucas e Miren escolhem o que querem fazer juntos e conversam sobre o que a experiência despertou. Encerrar organicamente com cinco portas distintas para a parte V, sem registrar escolha.",
+        "scenes": [
+          6
+        ]
+      }
+    },
+    "characters": [
+      {
+        "name": "Lucas",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "cadence"
+            ]
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Consultar Codex e fonte literal; não presumir lacunas."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Miren",
+        "scenes": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "fields": {
+          "appearance": {
+            "status": "sourced",
+            "reason": "Cabelos escuros confirmados na fonte narrativa recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "relationship": {
+            "status": "sourced",
+            "reason": "Afeto e vínculos demonstrados na narrativa histórica.",
+            "requirement_ids": [
+              "couple"
+            ]
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Astra",
+        "scenes": [
+          3,
+          4
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "astra"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Brannik",
+        "scenes": [
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "forjaprecision"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Dorek",
+        "scenes": [
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "forjaprecision"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Adela",
+        "scenes": [
+          3,
+          4
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Kael",
+        "scenes": [
+          4
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Lysa",
+        "scenes": [
+          2,
+          4
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Rumo",
+        "scenes": [
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "NÓX",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Mereth Vallen",
+        "scenes": [
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "requirement_id": "cadence",
+      "reason": "Contrastar D568 e D581: emoção e ação por diálogo, não relatório, conforme feedback autoral de 29/11."
+    }
+  },
+  "r35_plan": {
+    "schema": "worldroot-r35-plan-v1",
+    "part": "IV",
+    "profile": "special",
+    "scene_cards": [
+      {
+        "scene": 1,
+        "word_budget": 1500,
+        "experience": "Manhã na Torre. Lucas e Miren conversam de verdade sobre saudade, a experiência de ontem e o que desejam viver hoje; NÓX participa por vontade própria. A conversa gera uma saída sem agenda.",
+        "reaction": "Humor íntimo evolui para vulnerabilidade e desejo compartilhado.",
+        "payoff": "Lucas sai para ouvir pessoas, não para fazer inspeção administrativa.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships"
+        ]
+      },
+      {
+        "scene": 2,
+        "word_budget": 1800,
+        "experience": "Na rua e no atendimento civil, Lucas se envolve com uma necessidade concreta: alguém quer ouvir ou ver uma pessoa querida trabalhando no Campo Aurora, sem poder fazer a viagem naquele momento. Um diálogo com o morador, com Lysa e com Miren revela o peso da distância.",
+        "reaction": "A necessidade afeta Lucas pessoalmente e os amigos questionam sua primeira solução.",
+        "payoff": "Uma promessa de tentar permitir uma conversa ao vivo, não de garantir reencontro ou substituir viagens.",
+        "focus": [
+          "cast"
+        ]
+      },
+      {
+        "scene": 3,
+        "word_budget": 2400,
+        "experience": "Na Forja, amigos desenvolvem com Lucas uma janela de voz e imagem à distância usando a malha física já instalada. A própria conversa conduz a GÊNESE e o teste; maravilhamento, erro concreto e reação emocional, sem restrição arbitrária de poder.",
+        "reaction": "Brannik e Dorek divergem com afeto e competência; Astra encontra uma questão que muda o projeto.",
+        "payoff": "Uma aplicação material não consciente é criada e testada entre locais autorizados, com consentimento.",
+        "focus": [
+          "wonder"
+        ]
+      },
+      {
+        "scene": 4,
+        "word_budget": 2100,
+        "experience": "Campo Aurora e Três Arcos: acompanhamento pelo ponto de vista próximo de Lucas, tentativa de estabelecer diálogo voluntário de ponta a ponta. Lysa, Adela e trabalhadores locais atuam por iniciativa própria; a situação Halvern só entra se uma confirmação legítima realmente chegar.",
+        "reaction": "Lucas experimenta a ansiedade real da espera e o primeiro som ou imagem de alguém distante.",
+        "payoff": "Comunicação útil entre pessoas, se a cena conquistar o resultado; nenhuma rede estrangeira nem chegada presumida.",
+        "focus": [
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 5,
+        "word_budget": 1900,
+        "experience": "O clímax emocional ocorre quando a pessoa reencontra uma voz querida pela janela. Lucas e Miren vivem a reação e seu próprio significado, sem discursos explicando a lição. Thalor pode conhecer a aplicação apenas se chegar organicamente; demais frentes permanecem vivas e abertas sem cortes burocráticos.",
+        "reaction": "A voz, a imagem, a hesitação, o reconhecimento e a alegria ou complexidade do encontro fazem a criação valer.",
+        "payoff": "Efeito humano concreto, mantendo autoria, consentimento, limites geográficos e mistérios.",
+        "focus": []
+      },
+      {
+        "scene": 6,
+        "word_budget": 1200,
+        "experience": "Fim de tarde/noite: a conversa iniciada pela manhã retorna transformada. Lucas e Miren escolhem o que querem fazer juntos e conversam sobre o que a experiência despertou. Encerrar organicamente com cinco portas distintas para a parte V, sem registrar escolha.",
+        "reaction": "Afeto e reflexão nas falas, não em explicação do narrador; amizade e humor permanecem.",
+        "payoff": "Encerramento emocional e impulso real para a próxima decisão autoral.",
+        "focus": [
+          "daily_life",
+          "relationships"
+        ]
+      }
+    ],
+    "references": [
+      "cadence",
+      "citizen",
+      "friend",
+      "forjaprecision",
+      "newnight",
+      "localvoices",
+      "localmesh"
+    ],
+    "cadence_intent": "Aplicar literalmente editorial/feedback/2026-11-29-d581-third-person-emotional-dialogue.json (blob aab790851d7ca946e2d1efa6ceda63d7f8a56309): estamos narrando a história sem conversas que transmitam emoção, precisa colocar as ações como conversas e conectar, parece que tô lendo um relatório do dia…. Não vivendo em 3 pessoa com Lucas…. Terceira pessoa próxima de Lucas como perspectiva predominante: percepção, desejo, dúvidas, surpresa, impulso, memória, afeto e reação física no momento. Ações e criações importantes surgem de conversas com objetivo, divergência, iniciativa e consequência; personagens escutam, interrompem, respondem, mudam de ideia e carregam a conversa à cena seguinte. Mostrar o que a pessoa sente, quer e teme pelo comportamento, escolha de palavras, subtexto, gestos e pausas, evitando explicar a emoção depois de já dramatizá-la. Conectar cenas por causa, desejo, promessa, consequência ou relação; não por troca de horário ou lista de setores. Manter interlúdios independentes apenas quando tiverem valor dramático próprio, sem conhecimento remoto presumido. Preservar Lucas forte, carismático, amoroso, brincalhão e decisivo; Miren e demais personagens autônomos com vozes distintas. Na opção 4 D582, escolher uma necessidade humana concreta e vivê-la com os moradores e amigos; criação arcano-tecnológica como resposta narrativa, com maravilhamento sensorial e efeitos percebidos, não inventário ou reunião. Sem cotas de falas, romance, conflito ou cenas; preservar GÊNESE plena, cronologia, autoria e todos os gates oficiais.",
+    "adult_opportunity": "Afeto e vulnerabilidade de Lucas e Miren em conversas naturais, sem forçar cenas íntimas nem atribuir idades sem prova.",
+    "epic_payoff": "Uma janela de comunicação viva entre pontos existentes permite uma experiência humana emotiva, não mera instalação. GÊNESE plena, sem vitória garantida sobre decisões alheias.",
+    "adult_focus": {
+      "body_identity": {
+        "status": "held",
+        "reason": "Não planejar exposição adulta específica sem evidência individual de idade recuperada; afeto cotidiano permanece.",
+        "characters": [],
+        "scenes": []
+      },
+      "adult_conversation": {
+        "status": "held",
+        "reason": "Não planejar exposição adulta específica sem evidência individual de idade recuperada; afeto cotidiano permanece.",
+        "characters": [],
+        "scenes": []
+      },
+      "reciprocal_attraction": {
+        "status": "held",
+        "reason": "Não planejar exposição adulta específica sem evidência individual de idade recuperada; afeto cotidiano permanece.",
+        "characters": [],
+        "scenes": []
+      }
+    },
+    "refinement": {
+      "schema": "worldroot-r35-refinement-v1",
+      "axes": {
+        "cadence": {
+          "aim": "Terceira pessoa próxima de Lucas; conversas com emoção e continuidade causal.",
+          "reference_id": "cadence",
+          "scenes": [
+            1,
+            2,
+            6
+          ]
+        },
+        "voice_identity": {
+          "aim": "Vozes individuais, divergência, escuta e afeto em conversas que movem ações.",
+          "reference_id": "forjaprecision",
+          "scenes": [
+            2,
+            3,
+            4
+          ]
+        },
+        "emotion_adult": {
+          "aim": "Vulnerabilidade e carinho expressos por reação, gesto, subtexto e diálogo.",
+          "reference_id": "newnight",
+          "scenes": [
+            1,
+            5,
+            6
+          ]
+        },
+        "wonder_payoff": {
+          "aim": "Criação extraordinária mostrada pela experiência, pelo som e pela emoção humana.",
+          "reference_id": "friend",
+          "scenes": [
+            3,
+            4,
+            5
+          ]
+        },
+        "exposition": {
+          "aim": "Não narrar relatório; informação necessária emerge das conversas e consequências.",
+          "reference_id": "localvoices",
+          "scenes": [
+            2,
+            4,
+            5
+          ]
+        }
+      },
+      "identity_recovery": [
+        {
+          "character": "Lucas",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Miren",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Astra",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Brannik",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Dorek",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Adela",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Kael",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Lysa",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Rumo",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "NÓX",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        },
+        {
+          "character": "Mereth Vallen",
+          "source_review": "Fontes literais mapeadas por cena e fichário vinculado antes da escrita.",
+          "voice_direction": "Voz distinta demonstrada nas fontes; conversar com desejo, emoção e reação, não como porta-voz de procedimento.",
+          "trait_gaps": "Traços não comprovados permanecem desconhecidos, sem preenchimento retrospectivo."
+        }
+      ]
+    }
+  },
+  "r36_editorial_feedback": {
+    "mode": "APPROVED_POLICY_ONLY",
+    "policy_sha256": "1db3fde0f18fade1fc1414dbc99867c8a2e9649b75fc0da721816797140adb7f"
+  }
+}
