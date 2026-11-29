@@ -51,7 +51,9 @@ def validate(c,root=None):
     need(c.get("transport_mode") in (None,"DEPARTURE_ARRIVAL"),"Invalid transport mode")
     entities=c["entities"]; rules=c["rules"]
     need(isinstance(entities,dict) and entities and isinstance(rules,list),"Invalid model")
-    if root is not None: closure_check(root,h)
+    if root is not None:
+        need(not c.get("revision_generation"),"Initial config cannot be a later revision")
+        closure_check(root,h)
     for e,row in entities.items():
         ms=row["metrics"]; cover=row["coverage"]
         need(ident(e) and isinstance(ms,dict) and ms and set(cover)==DOMAINS and
@@ -77,7 +79,7 @@ def validate(c,root=None):
                 need(m["domain"]=="demography" and limits,"Population needs capacity limits")
             for x in limits:
                 cap=ms[x]["value"]
-                need(v is None or cap is None or v<=cap,"Baseline exceeds capacity")
+                need(c.get("revision_generation",0)>0 or v is None or cap is None or v<=cap,"Baseline exceeds capacity")
     graph={}
     for r in rules:
         rid=r.get("id"); kind=r.get("kind")
@@ -118,10 +120,12 @@ def validate(c,root=None):
     return c
 def initial(c):
     validate(c)
+    from .world_simulation_revisions import population_baselines
     return dict(schema=VERSION,config_sha256=digest(c),head=copy.deepcopy(c["baseline"]),
         clock=clock(c["baseline"]),metrics={e:{m:v["value"] for m,v in x["metrics"].items()}
         for e,x in c["entities"].items()},rules={r["id"]:dict(next_due=r["first_due"],runs=0,blocked=0) for r in c["rules"]},
-        **guards.initial_rates(c,clock(c["baseline"])),**transport.initialize(c))
+        **guards.initial_rates(c,clock(c["baseline"])),**transport.initialize(c),
+        population_baselines=population_baselines(c),retired_rules=[])
 def apply(c,s,r):
     if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])): return "DEPENDENCY_PENDING"
     limited=guards.budget(c,s,r)
@@ -205,8 +209,10 @@ def replay(root,head):
         prior=s; review,lines=load_review(root,h,closed)
         ext=source_interventions(c,prior,h,review,lines)
         s,events=advance(c,prior,h,ext)
-        need(j["events"]==events and j["state_sha256"]==digest(s),"Replay divergence")
-        need(validate_claims(c,prior,s,h,review,lines,events)==j["claim_review_sha256"],"Claim review changed")
+        from .world_simulation_revisions import revise
+        c,s,revision=revise(root,c,s,h,review,lines)
+        need(j.get("revision")==revision and j["events"]==events and j["state_sha256"]==digest(s),"Replay divergence")
+        need(validate_claims(c,prior,s,h,review,lines,events,revision)==j["claim_review_sha256"],"Claim review changed")
     need(s["head"]==head_ref(head),"Stale projection; no invented catch-up")
     snap=d/"snapshot.json"
     if snap.exists(): need(read(snap)==s,"Snapshot differs from replay")
@@ -252,7 +258,7 @@ def source_interventions(c,prior,target,review,lines):
                  type(d) is int and d!=0 and (e,m) not in keys,"Unsupported intervention; population must use balanced flows")
             keys.add((e,m))
     return ext
-def validate_claims(c,prior,state,target,review,lines,events):
+def validate_claims(c,prior,state,target,review,lines,events,revision=None):
     for x in review["claims"]:
         i=x["line"]; a=x["anchor"]; e=x["entity"]; m=x["metric"]
         need(anchor_ok(lines,i,a),"Claim anchor mismatch")
@@ -262,7 +268,12 @@ def validate_claims(c,prior,state,target,review,lines,events):
         if x.get("claim_type")=="CAPACITY":
             pop=c["entities"][e]["metrics"].get("population",{})
             need(m!="population" and m in pop.get("limits",[]),"Capacity is not resident population")
-        value=prior["metrics"][e][m]
+        value=prior["metrics"].get(e,{}).get(m)
+        if value is None and revision is not None and at==clock(target):
+            values=[x["value"] for x in revision["observations"] if (x["entity"],x["metric"])==(e,m)]
+            if values:
+                need(values[0]==x["value"],"First observation conflicts with claim")
+                continue
         if value is not None:
             value+=sum(d["delta"] for event in events if event["minute"]<=at and event["status"]=="APPLIED"
                        for d in event["changes"] if d["entity"]==e and d["metric"]==m)
@@ -279,8 +290,10 @@ def prepare_close(root,head,new_head,closure):
     packet,lines=load_review(root,h,closure)
     ext=source_interventions(c,s,h,packet,lines)
     nxt,events=advance(c,s,h,ext)
-    review=validate_claims(c,s,nxt,h,packet,lines,events)
-    entry=dict(schema=VERSION,target=h,previous_sha256=digest(s),events=events,state_sha256=digest(nxt),claim_review_sha256=review)
+    from .world_simulation_revisions import revise
+    c,nxt,revision=revise(root,c,nxt,h,packet,lines)
+    review=validate_claims(c,s,nxt,h,packet,lines,events,revision)
+    entry=dict(schema=VERSION,target=h,previous_sha256=digest(s),events=events,state_sha256=digest(nxt),claim_review_sha256=review,revision=revision)
     p=d/"journal"/f'{h["sequence"]:09d}.json'; need(not p.exists(),"Duplicate closure")
     return p,entry,d/"snapshot.json",nxt
 def persist(prepared):
@@ -309,10 +322,13 @@ def census(root,entity):
     if q["status"]!="MODEL_PROJECTION": return q
     c,s=replay(root,read(root/"canon/HEAD.json"))
     need("population" in s["metrics"][entity],"Entity has no population metric")
-    baseline=c["entities"][entity]["metrics"]["population"]["value"]
+    baseline_record=s["population_baselines"][entity]
+    baseline=baseline_record["value"]
     flows={"births":0,"deaths":0,"immigration":0,"emigration":0}
     for p in sorted((root/BASE/"journal").glob("*.json")):
-        for ev in read(p)["events"]:
+        entry=read(p)
+        if entry["target"]["sequence"]<=baseline_record["head"]["sequence"]:continue
+        for ev in entry["events"]:
             if ev["status"]!="APPLIED": continue
             for x in ev["changes"]:
                 if x["entity"]!=entity or x["metric"]!="population": continue
@@ -324,12 +340,12 @@ def census(root,entity):
         need(current==baseline+flows["births"]-flows["deaths"]+flows["immigration"]-flows["emigration"],"Population balance mismatch")
     limits=c["entities"][entity]["metrics"]["population"]["limits"]
     return dict(status="UNKNOWN_BASELINE" if baseline is None else "MODEL_PROJECTION",
-        entity=entity,head=s["head"],baseline_head=c["baseline"],baseline_population=baseline,
+        entity=entity,head=s["head"],baseline_head=baseline_record["head"],baseline_population=baseline,
         population=current,recorded_model_flows=flows if baseline is not None else None,
         incoming_in_transit=sum(r["people"] for r in s.get("transit",{}).values() if r["destination"]==entity),
         outgoing_in_transit=sum(r["people"] for r in s.get("transit",{}).values() if r["origin"]==entity),
         capacity={k:s["metrics"][entity][k] for k in limits},model_sha256=s["config_sha256"],
-        baseline_evidence=c["entities"][entity]["metrics"]["population"].get("evidence"),
+        baseline_evidence=baseline_record["evidence"],
         note="Model flows since baseline, not independently measured vital statistics.")
 
 def main(argv=None):
