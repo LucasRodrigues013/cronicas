@@ -86,7 +86,7 @@ def spelled_number(value):
     words=value.strip().lower().split()
     # Restrict spelled-number recognition to actual population scales. Small
     # conversational counts remain the ordinary editorial review's responsibility.
-    if not any(x in SCALE_WORDS for x in words):return None
+    if not any(x in SCALE_WORDS for x in words) or (not any(x in SPELLED for x in words) and words!=["mil"]):return None
     total=0; group=0; last_scale=10**12
     for x in words:
         if x=="e":continue
@@ -108,7 +108,9 @@ def population_candidates(lines):
             val=parse_number(number)
             if val is not None: out.append({"line":i,"value":val,"match":m.group(0)})
         for m in WORD_NEAR.finditer(line):
-            val=spelled_number(m.group("after") or m.group("before"))
+            group="after" if m.group("after") is not None else "before"
+            if re.search(r"\d[ \t]*$",line[:m.start(group)]):continue
+            val=spelled_number(m.group(group))
             item={"line":i,"value":val,"match":m.group(0)}
             if val is not None and not any(x["line"]==i and x["value"]==val for x in out):out.append(item)
     return out
