@@ -1,0 +1,1719 @@
+{
+  "schema": "worldroot-r36-omega-book-ii-stage-b-review-v1",
+  "lot": "006D",
+  "book": 2,
+  "stage": "B",
+  "batch": 9,
+  "status": "EDITORIAL_REVIEW_STAGED_NO_NATIVE_PUBLICATION",
+  "base_checkpoint": "426ca20698ec1cb1a4608e05490a780292ecfa6f",
+  "prior_review": {
+    "blob": "4c469643b30621dcfa3b8f3dc09ee8a7f4544b9a",
+    "staged_through": 500,
+    "official_through": 437
+  },
+  "inventory": {
+    "branch": "audit/universal-codex-d580",
+    "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-006.json",
+    "blob": "96ebb393cb2e95975cb81948e78519c46da7b9f0",
+    "from": 501,
+    "to": 528,
+    "next_staged": 529,
+    "group_boundary": "529 distinct next anchor",
+    "shard_range": [
+      501,
+      600
+    ]
+  },
+  "source": {
+    "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+    "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+    "global_to_local_line_offset": 88552
+  },
+  "ledger": [
+    {
+      "original_id": 501,
+      "entity_id": "naira",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 94715,
+      "anchor": "NAIRA sorriu.",
+      "anchor_sha256": "e8f4f22b60f788d241a08073ff7e8806a2cae0298425f756b9ecca3a8f2fd88f",
+      "context": [
+        {
+          "line": 94711,
+          "text": "A arquiteta respirou fundo."
+        },
+        {
+          "line": 94712,
+          "text": ""
+        },
+        {
+          "line": 94713,
+          "text": "— Então gostaria que participassem dos estudos de projeto. Não como responsáveis únicos, mas ao lado de profissionais que conhecem os materiais e o terreno."
+        },
+        {
+          "line": 94714,
+          "text": ""
+        },
+        {
+          "line": 94715,
+          "text": "NAIRA sorriu."
+        },
+        {
+          "line": 94716,
+          "text": ""
+        },
+        {
+          "line": 94717,
+          "text": "— Gostaria muito."
+        },
+        {
+          "line": 94718,
+          "text": ""
+        },
+        {
+          "line": 94719,
+          "text": "ELION também."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso e aceitação de participação em estudos; não timbre de voz.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 169,
+      "local_line": 6163,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 502,
+      "entity_id": "tavren",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 94924,
+      "anchor": "Quando os demais conselheiros começaram a discutir a arquitetura, LUCAS chamou VARO, SERON, TAVREN, ASTRA e ELARA para perto.",
+      "anchor_sha256": "a937f994df30ced62b9866c1a01906ca61fc434a08748de9c8a2c62b528e1212",
+      "context": [
+        {
+          "line": 94920,
+          "text": "XII — A força que ninguém veria até precisar dela"
+        },
+        {
+          "line": 94921,
+          "text": ""
+        },
+        {
+          "line": 94922,
+          "text": "19h04 | Sala de Projetos"
+        },
+        {
+          "line": 94923,
+          "text": ""
+        },
+        {
+          "line": 94924,
+          "text": "Quando os demais conselheiros começaram a discutir a arquitetura, LUCAS chamou VARO, SERON, TAVREN, ASTRA e ELARA para perto."
+        },
+        {
+          "line": 94925,
+          "text": ""
+        },
+        {
+          "line": 94926,
+          "text": "Sobre a mesa havia outra planta."
+        },
+        {
+          "line": 94927,
+          "text": ""
+        },
+        {
+          "line": 94928,
+          "text": "Não mostrava estátuas."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Convocado para discussão naquele momento; não título permanente.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 169,
+      "local_line": 6372,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 503,
+      "entity_id": "observatorio-criador",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 95581,
+      "anchor": "Vou seguir a escolha especial, deixando as três frentes avançarem sob responsabilidade das equipes enquanto LUCAS passa os Dias 170 e 171 com MIREN. Vou revisitar os primeiros momentos da chegada dele, separar lembranças de dúvidas e encerrar com a criação discreta do Observatório do Criador — um lugar para contemplar a cidade e registrar sua história, não apenas mais uma obra monumental.",
+      "anchor_sha256": "8eff358d23c589d601fb0128960a793fadfd00d1825771d4926d3e365a36b0ef",
+      "context": [
+        {
+          "line": 95578,
+          "text": "## Response:"
+        },
+        {
+          "line": 95579,
+          "text": "02/11/2026, 20:01:06 · gpt-6-thinking"
+        },
+        {
+          "line": 95580,
+          "text": ""
+        },
+        {
+          "line": 95581,
+          "text": "Vou seguir a escolha especial, deixando as três frentes avançarem sob responsabilidade das equipes enquanto LUCAS passa os Dias 170 e 171 com MIREN. Vou revisitar os primeiros momentos da chegada dele, separar lembranças de dúvidas e encerrar com a criação discreta do Observatório do Criador — um lugar para contemplar a cidade e registrar sua história, não apenas mais uma obra monumental."
+        },
+        {
+          "line": 95582,
+          "text": ""
+        },
+        {
+          "line": 95583,
+          "text": "Relembrando"
+        },
+        {
+          "line": 95584,
+          "text": ""
+        },
+        {
+          "line": 95585,
+          "text": "Planejando observatório solitário"
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Preâmbulo de planejamento, não prova de construção; confirmação em prosa separada D171.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 7029,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 504,
+      "entity_id": "observatorio-criador",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 95581,
+      "anchor": "Vou seguir a escolha especial, deixando as três frentes avançarem sob responsabilidade das equipes enquanto LUCAS passa os Dias 170 e 171 com MIREN. Vou revisitar os primeiros momentos da chegada dele, separar lembranças de dúvidas e encerrar com a criação discreta do Observatório do Criador — um lugar para contemplar a cidade e registrar sua história, não apenas mais uma obra monumental.",
+      "anchor_sha256": "8eff358d23c589d601fb0128960a793fadfd00d1825771d4926d3e365a36b0ef",
+      "context": [
+        {
+          "line": 95578,
+          "text": "## Response:"
+        },
+        {
+          "line": 95579,
+          "text": "02/11/2026, 20:01:06 · gpt-6-thinking"
+        },
+        {
+          "line": 95580,
+          "text": ""
+        },
+        {
+          "line": 95581,
+          "text": "Vou seguir a escolha especial, deixando as três frentes avançarem sob responsabilidade das equipes enquanto LUCAS passa os Dias 170 e 171 com MIREN. Vou revisitar os primeiros momentos da chegada dele, separar lembranças de dúvidas e encerrar com a criação discreta do Observatório do Criador — um lugar para contemplar a cidade e registrar sua história, não apenas mais uma obra monumental."
+        },
+        {
+          "line": 95582,
+          "text": ""
+        },
+        {
+          "line": 95583,
+          "text": "Relembrando"
+        },
+        {
+          "line": 95584,
+          "text": ""
+        },
+        {
+          "line": 95585,
+          "text": "Planejando observatório solitário"
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Preâmbulo de planejamento; não comportamento do local.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 7029,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 505,
+      "entity_id": "observatorio-criador",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 95581,
+      "anchor": "Vou seguir a escolha especial, deixando as três frentes avançarem sob responsabilidade das equipes enquanto LUCAS passa os Dias 170 e 171 com MIREN. Vou revisitar os primeiros momentos da chegada dele, separar lembranças de dúvidas e encerrar com a criação discreta do Observatório do Criador — um lugar para contemplar a cidade e registrar sua história, não apenas mais uma obra monumental.",
+      "anchor_sha256": "8eff358d23c589d601fb0128960a793fadfd00d1825771d4926d3e365a36b0ef",
+      "context": [
+        {
+          "line": 95578,
+          "text": "## Response:"
+        },
+        {
+          "line": 95579,
+          "text": "02/11/2026, 20:01:06 · gpt-6-thinking"
+        },
+        {
+          "line": 95580,
+          "text": ""
+        },
+        {
+          "line": 95581,
+          "text": "Vou seguir a escolha especial, deixando as três frentes avançarem sob responsabilidade das equipes enquanto LUCAS passa os Dias 170 e 171 com MIREN. Vou revisitar os primeiros momentos da chegada dele, separar lembranças de dúvidas e encerrar com a criação discreta do Observatório do Criador — um lugar para contemplar a cidade e registrar sua história, não apenas mais uma obra monumental."
+        },
+        {
+          "line": 95582,
+          "text": ""
+        },
+        {
+          "line": 95583,
+          "text": "Relembrando"
+        },
+        {
+          "line": 95584,
+          "text": ""
+        },
+        {
+          "line": 95585,
+          "text": "Planejando observatório solitário"
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Preâmbulo sem localização física precisa; fonte narrativa separada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 7029,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 506,
+      "entity_id": "observatorio-criador",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 96799,
+      "anchor": "XII — O Observatório do Criador",
+      "anchor_sha256": "223603bd81881359704c94f523f581a872d656128c05a2cef7f66cdabf90fa76",
+      "context": [
+        {
+          "line": 96795,
+          "text": "LUCAS sorriu."
+        },
+        {
+          "line": 96796,
+          "text": ""
+        },
+        {
+          "line": 96797,
+          "text": "— Acho que encontrei o lugar."
+        },
+        {
+          "line": 96798,
+          "text": ""
+        },
+        {
+          "line": 96799,
+          "text": "XII — O Observatório do Criador"
+        },
+        {
+          "line": 96800,
+          "text": ""
+        },
+        {
+          "line": 96801,
+          "text": "06h58 | Crista do Vento Claro"
+        },
+        {
+          "line": 96802,
+          "text": ""
+        },
+        {
+          "line": 96803,
+          "text": "O primeiro desenho surgiu no caderno."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Título de seção não descreve comportamento; contexto localiza Crista do Vento Claro.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 171,
+      "local_line": 8247,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 507,
+      "entity_id": "sistema",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 98300,
+      "anchor": "III — A voz que o Sistema nunca explicou",
+      "anchor_sha256": "7efbb9d4660faad7a80485072f7c8a7346f9eb29226c003e1a67e88580248e49",
+      "context": [
+        {
+          "line": 98296,
+          "text": "VARO, porém, olhou para o norte."
+        },
+        {
+          "line": 98297,
+          "text": ""
+        },
+        {
+          "line": 98298,
+          "text": "E sua expressão deixou de ser tranquila."
+        },
+        {
+          "line": 98299,
+          "text": ""
+        },
+        {
+          "line": 98300,
+          "text": "III — A voz que o Sistema nunca explicou"
+        },
+        {
+          "line": 98301,
+          "text": ""
+        },
+        {
+          "line": 98302,
+          "text": "09h41 | Academia dos Fundadores"
+        },
+        {
+          "line": 98303,
+          "text": ""
+        },
+        {
+          "line": 98304,
+          "text": "ASTRA examinou o registro que LUCAS fizera da breve resposta da Agulha."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Título retórico não descreve voz ou timbre do Sistema.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 172,
+      "local_line": 9748,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 508,
+      "entity_id": "tavren",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 98734,
+      "anchor": "MIREN, ASTRA e TAVREN permaneceram junto ao posto protegido de comando, preparando os instrumentos de observação e comunicação.",
+      "anchor_sha256": "9549ddcf0ea03bbb9697665697ca64c9f1105534fb0bf27b7f10d6b0d2b0e2a5",
+      "context": [
+        {
+          "line": 98730,
+          "text": "11h29 | Portão norte de Três Arcos"
+        },
+        {
+          "line": 98731,
+          "text": ""
+        },
+        {
+          "line": 98732,
+          "text": "LUCAS chegou acompanhando VARO."
+        },
+        {
+          "line": 98733,
+          "text": ""
+        },
+        {
+          "line": 98734,
+          "text": "MIREN, ASTRA e TAVREN permaneceram junto ao posto protegido de comando, preparando os instrumentos de observação e comunicação."
+        },
+        {
+          "line": 98735,
+          "text": ""
+        },
+        {
+          "line": 98736,
+          "text": "As equipes civis começaram a afastar trabalhadores dos acessos expostos."
+        },
+        {
+          "line": 98737,
+          "text": ""
+        },
+        {
+          "line": 98738,
+          "text": "EDRIC organizou as rotas de retirada."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Tavren prepara instrumentos de comunicação e observação no posto de comando; tarefa contextual.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 172,
+      "local_line": 10182,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 509,
+      "entity_id": "tavren",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 98734,
+      "anchor": "MIREN, ASTRA e TAVREN permaneceram junto ao posto protegido de comando, preparando os instrumentos de observação e comunicação.",
+      "anchor_sha256": "9549ddcf0ea03bbb9697665697ca64c9f1105534fb0bf27b7f10d6b0d2b0e2a5",
+      "context": [
+        {
+          "line": 98730,
+          "text": "11h29 | Portão norte de Três Arcos"
+        },
+        {
+          "line": 98731,
+          "text": ""
+        },
+        {
+          "line": 98732,
+          "text": "LUCAS chegou acompanhando VARO."
+        },
+        {
+          "line": 98733,
+          "text": ""
+        },
+        {
+          "line": 98734,
+          "text": "MIREN, ASTRA e TAVREN permaneceram junto ao posto protegido de comando, preparando os instrumentos de observação e comunicação."
+        },
+        {
+          "line": 98735,
+          "text": ""
+        },
+        {
+          "line": 98736,
+          "text": "As equipes civis começaram a afastar trabalhadores dos acessos expostos."
+        },
+        {
+          "line": 98737,
+          "text": ""
+        },
+        {
+          "line": 98738,
+          "text": "EDRIC organizou as rotas de retirada."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Mesma ação histórica que ID508, deduplicar.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 172,
+      "local_line": 10182,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 510,
+      "entity_id": "rhem",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 99248,
+      "anchor": "— RHEM, mantenha a linha! CÍRAN, proteja o flanco! KÁIRON, não deixe que ela atinja os pesquisadores!",
+      "anchor_sha256": "cc3b120fa90c41fdaf258a908dc86d7bb421d4c100425a7b0354b79aff43ffd1",
+      "context": [
+        {
+          "line": 99244,
+          "text": "A velocidade impressionou até VARO."
+        },
+        {
+          "line": 99245,
+          "text": ""
+        },
+        {
+          "line": 99246,
+          "text": "Mas o capitão não perdeu tempo admirando."
+        },
+        {
+          "line": 99247,
+          "text": ""
+        },
+        {
+          "line": 99248,
+          "text": "— RHEM, mantenha a linha! CÍRAN, proteja o flanco! KÁIRON, não deixe que ela atinja os pesquisadores!"
+        },
+        {
+          "line": 99249,
+          "text": ""
+        },
+        {
+          "line": 99250,
+          "text": "A resposta veio imediatamente."
+        },
+        {
+          "line": 99251,
+          "text": ""
+        },
+        {
+          "line": 99252,
+          "text": "— SIM, CAPITÃO!"
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Ordem de Varo a Rhem para manter linha; não novo cargo nem confirmação isolada de execução.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 172,
+      "local_line": 10696,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 511,
+      "entity_id": "tavren",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 99272,
+      "anchor": "Numa bancada improvisada, TAVREN mantinha as comunicações operacionais.",
+      "anchor_sha256": "cbcebfb5672e2aec68a6b815d353d4a470edd26ed267ca63932391ee1e41a734",
+      "context": [
+        {
+          "line": 99268,
+          "text": "Mas conseguiu desviar o movimento para longe da passagem dos pesquisadores."
+        },
+        {
+          "line": 99269,
+          "text": ""
+        },
+        {
+          "line": 99270,
+          "text": "AUREL observava pelos registros transmitidos ao comando."
+        },
+        {
+          "line": 99271,
+          "text": ""
+        },
+        {
+          "line": 99272,
+          "text": "Numa bancada improvisada, TAVREN mantinha as comunicações operacionais."
+        },
+        {
+          "line": 99273,
+          "text": ""
+        },
+        {
+          "line": 99274,
+          "text": "MIREN examinou o anel com um instrumento de percepção."
+        },
+        {
+          "line": 99275,
+          "text": ""
+        },
+        {
+          "line": 99276,
+          "text": "— ASTRA, existem três pontos de condução!"
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Tavren mantém comunicações em operação; não ciclo de vida.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 172,
+      "local_line": 10720,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 512,
+      "entity_id": "sistema",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 99934,
+      "anchor": "A voz veio de OREN, que acompanhava a cena pelo sistema local de manutenção.",
+      "anchor_sha256": "30c8611adb195f2d64c27b520927e2fd26b433af59e582835cfdfa4873c05d7a",
+      "context": [
+        {
+          "line": 99930,
+          "text": "Um autômato de construção estava parado na entrada do corredor."
+        },
+        {
+          "line": 99931,
+          "text": ""
+        },
+        {
+          "line": 99932,
+          "text": "Ao lado dele, dois guardas civis mantinham posição."
+        },
+        {
+          "line": 99933,
+          "text": ""
+        },
+        {
+          "line": 99934,
+          "text": "A voz veio de OREN, que acompanhava a cena pelo sistema local de manutenção."
+        },
+        {
+          "line": 99935,
+          "text": ""
+        },
+        {
+          "line": 99936,
+          "text": "— Aquela porta foi reforçada ontem."
+        },
+        {
+          "line": 99937,
+          "text": ""
+        },
+        {
+          "line": 99938,
+          "text": "O intruso ergueu o dispositivo de ruptura."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Voz de Oren em sistema local de manutenção, distinto do SISTEMA de Lucas.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 172,
+      "local_line": 11382,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 513,
+      "entity_id": "rumo",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 100964,
+      "anchor": "Vou continuar na noite do Dia 172: o medo leva LUCAS de volta à Forja, onde ele cria armamentos mágicos e concebe grandes torres defensivas. A decisão terá um custo real — e, enquanto ele se concentra na guerra que pode chegar, outra ameaça atingirá justamente o futuro Coliseu, longe dos olhos da Legião. Sem mortes, mas com consequências que mudarão o rumo da cidade.",
+      "anchor_sha256": "1f97e74563c640d831555206caaf73f6f32867feb323eae2123b91b42a9d2ff9",
+      "context": [
+        {
+          "line": 100961,
+          "text": "## Response:"
+        },
+        {
+          "line": 100962,
+          "text": "02/11/2026, 21:22:07 · gpt-6-thinking"
+        },
+        {
+          "line": 100963,
+          "text": ""
+        },
+        {
+          "line": 100964,
+          "text": "Vou continuar na noite do Dia 172: o medo leva LUCAS de volta à Forja, onde ele cria armamentos mágicos e concebe grandes torres defensivas. A decisão terá um custo real — e, enquanto ele se concentra na guerra que pode chegar, outra ameaça atingirá justamente o futuro Coliseu, longe dos olhos da Legião. Sem mortes, mas com consequências que mudarão o rumo da cidade."
+        },
+        {
+          "line": 100965,
+          "text": ""
+        },
+        {
+          "line": 100966,
+          "text": "Planejando a cena"
+        },
+        {
+          "line": 100967,
+          "text": ""
+        },
+        {
+          "line": 100968,
+          "text": "Estou estruturando uma noite de invenções mágicas defensivas, com protótipos variados e uma torre sensorial controlada. Em paralelo, o incêndio no coliseu deve parecer sabotagem, afetar o festival e revelar um perigo maior, ainda distante e inesperado."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Planejamento narrativo, sem referência ao autômato Rumo.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 12412,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 514,
+      "entity_id": "rumo",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 100964,
+      "anchor": "Vou continuar na noite do Dia 172: o medo leva LUCAS de volta à Forja, onde ele cria armamentos mágicos e concebe grandes torres defensivas. A decisão terá um custo real — e, enquanto ele se concentra na guerra que pode chegar, outra ameaça atingirá justamente o futuro Coliseu, longe dos olhos da Legião. Sem mortes, mas com consequências que mudarão o rumo da cidade.",
+      "anchor_sha256": "1f97e74563c640d831555206caaf73f6f32867feb323eae2123b91b42a9d2ff9",
+      "context": [
+        {
+          "line": 100961,
+          "text": "## Response:"
+        },
+        {
+          "line": 100962,
+          "text": "02/11/2026, 21:22:07 · gpt-6-thinking"
+        },
+        {
+          "line": 100963,
+          "text": ""
+        },
+        {
+          "line": 100964,
+          "text": "Vou continuar na noite do Dia 172: o medo leva LUCAS de volta à Forja, onde ele cria armamentos mágicos e concebe grandes torres defensivas. A decisão terá um custo real — e, enquanto ele se concentra na guerra que pode chegar, outra ameaça atingirá justamente o futuro Coliseu, longe dos olhos da Legião. Sem mortes, mas com consequências que mudarão o rumo da cidade."
+        },
+        {
+          "line": 100965,
+          "text": ""
+        },
+        {
+          "line": 100966,
+          "text": "Planejando a cena"
+        },
+        {
+          "line": 100967,
+          "text": ""
+        },
+        {
+          "line": 100968,
+          "text": "Estou estruturando uma noite de invenções mágicas defensivas, com protótipos variados e uma torre sensorial controlada. Em paralelo, o incêndio no coliseu deve parecer sabotagem, afetar o festival e revelar um perigo maior, ainda distante e inesperado."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Planejamento narrativo, sem arquitetura de Rumo.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 12412,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 515,
+      "entity_id": "rumo",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 100964,
+      "anchor": "Vou continuar na noite do Dia 172: o medo leva LUCAS de volta à Forja, onde ele cria armamentos mágicos e concebe grandes torres defensivas. A decisão terá um custo real — e, enquanto ele se concentra na guerra que pode chegar, outra ameaça atingirá justamente o futuro Coliseu, longe dos olhos da Legião. Sem mortes, mas com consequências que mudarão o rumo da cidade.",
+      "anchor_sha256": "1f97e74563c640d831555206caaf73f6f32867feb323eae2123b91b42a9d2ff9",
+      "context": [
+        {
+          "line": 100961,
+          "text": "## Response:"
+        },
+        {
+          "line": 100962,
+          "text": "02/11/2026, 21:22:07 · gpt-6-thinking"
+        },
+        {
+          "line": 100963,
+          "text": ""
+        },
+        {
+          "line": 100964,
+          "text": "Vou continuar na noite do Dia 172: o medo leva LUCAS de volta à Forja, onde ele cria armamentos mágicos e concebe grandes torres defensivas. A decisão terá um custo real — e, enquanto ele se concentra na guerra que pode chegar, outra ameaça atingirá justamente o futuro Coliseu, longe dos olhos da Legião. Sem mortes, mas com consequências que mudarão o rumo da cidade."
+        },
+        {
+          "line": 100965,
+          "text": ""
+        },
+        {
+          "line": 100966,
+          "text": "Planejando a cena"
+        },
+        {
+          "line": 100967,
+          "text": ""
+        },
+        {
+          "line": 100968,
+          "text": "Estou estruturando uma noite de invenções mágicas defensivas, com protótipos variados e uma torre sensorial controlada. Em paralelo, o incêndio no coliseu deve parecer sabotagem, afetar o festival e revelar um perigo maior, ainda distante e inesperado."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Planejamento narrativo, sem localização de Rumo.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 12412,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 516,
+      "entity_id": "edric",
+      "field": "population",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 101554,
+      "anchor": "EDRIC avaliaria os efeitos sobre os moradores.",
+      "anchor_sha256": "4198702567350467c89f4a3e0280a75a6feeee190097b213512c72be1d360617",
+      "context": [
+        {
+          "line": 101550,
+          "text": "SAEL e BRANNIK cuidariam da construção e manutenção."
+        },
+        {
+          "line": 101551,
+          "text": ""
+        },
+        {
+          "line": 101552,
+          "text": "VARO definiria a utilização militar."
+        },
+        {
+          "line": 101553,
+          "text": ""
+        },
+        {
+          "line": 101554,
+          "text": "EDRIC avaliaria os efeitos sobre os moradores."
+        },
+        {
+          "line": 101555,
+          "text": ""
+        },
+        {
+          "line": 101556,
+          "text": "E KAEL precisaria garantir que a cidade pudesse sustentar tudo aquilo."
+        },
+        {
+          "line": 101557,
+          "text": ""
+        },
+        {
+          "line": 101558,
+          "text": "De repente, LUCAS começou a rir."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Responsabilidade projetada de Edric por efeitos sobre moradores; não população.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 173,
+      "local_line": 13002,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 517,
+      "entity_id": "edric",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 103889,
+      "anchor": "EDRIC franziu a testa.",
+      "anchor_sha256": "180b90d29bda92d35bebddfd340d0094bef0f8c233be0e832f7fd5f70a2b75da",
+      "context": [
+        {
+          "line": 103885,
+          "text": "Na margem inferior havia uma sequência abreviada:"
+        },
+        {
+          "line": 103886,
+          "text": ""
+        },
+        {
+          "line": 103887,
+          "text": "VSP — 03."
+        },
+        {
+          "line": 103888,
+          "text": ""
+        },
+        {
+          "line": 103889,
+          "text": "EDRIC franziu a testa."
+        },
+        {
+          "line": 103890,
+          "text": ""
+        },
+        {
+          "line": 103891,
+          "text": "— Um código de carga?"
+        },
+        {
+          "line": 103892,
+          "text": ""
+        },
+        {
+          "line": 103893,
+          "text": "— Pode ser."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Expressão facial não descreve ciclo de vida.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 173,
+      "local_line": 15337,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 518,
+      "entity_id": "ira",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 104137,
+      "anchor": "— Então irá conosco. Mas a operação terá um comando definido.",
+      "anchor_sha256": "6d30b839c61b19496647821a082cee87a857006b52f7239a7e91e7d101bb048a",
+      "context": [
+        {
+          "line": 104133,
+          "text": "— Também."
+        },
+        {
+          "line": 104134,
+          "text": ""
+        },
+        {
+          "line": 104135,
+          "text": "VARO sorriu discretamente."
+        },
+        {
+          "line": 104136,
+          "text": ""
+        },
+        {
+          "line": 104137,
+          "text": "— Então irá conosco. Mas a operação terá um comando definido."
+        },
+        {
+          "line": 104138,
+          "text": ""
+        },
+        {
+          "line": 104139,
+          "text": "— O seu."
+        },
+        {
+          "line": 104140,
+          "text": ""
+        },
+        {
+          "line": 104141,
+          "text": "— O meu."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Varo fala com Lucas sobre comando da operação; não Íria.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 173,
+      "local_line": 15585,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 519,
+      "entity_id": "academia-tres-arcos",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 104353,
+      "anchor": "Estavam se aproximando de instalações cujo funcionamento a própria Academia de Três Arcos ainda não compreendia.",
+      "anchor_sha256": "99b458de269d61d9e9f3f1c8d2c5a79dbb330249b01b64e2daf695a6e8997db4",
+      "context": [
+        {
+          "line": 104349,
+          "text": "Mas uma sensação incômoda começava a crescer."
+        },
+        {
+          "line": 104350,
+          "text": ""
+        },
+        {
+          "line": 104351,
+          "text": "Os inimigos não estavam simplesmente utilizando tecnologia de ruptura."
+        },
+        {
+          "line": 104352,
+          "text": ""
+        },
+        {
+          "line": 104353,
+          "text": "Estavam se aproximando de instalações cujo funcionamento a própria Academia de Três Arcos ainda não compreendia."
+        },
+        {
+          "line": 104354,
+          "text": ""
+        },
+        {
+          "line": 104355,
+          "text": "E agora mantinham pessoas presas no meio delas."
+        },
+        {
+          "line": 104356,
+          "text": ""
+        },
+        {
+          "line": 104357,
+          "text": "A alguns quilômetros dali, dentro de Véspera, MAREN ergueu a cabeça."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Limite de conhecimento da Academia sobre instalação antiga; não arquitetura da Academia.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 173,
+      "local_line": 15801,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 520,
+      "entity_id": "academia-tres-arcos",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 104353,
+      "anchor": "Estavam se aproximando de instalações cujo funcionamento a própria Academia de Três Arcos ainda não compreendia.",
+      "anchor_sha256": "99b458de269d61d9e9f3f1c8d2c5a79dbb330249b01b64e2daf695a6e8997db4",
+      "context": [
+        {
+          "line": 104349,
+          "text": "Mas uma sensação incômoda começava a crescer."
+        },
+        {
+          "line": 104350,
+          "text": ""
+        },
+        {
+          "line": 104351,
+          "text": "Os inimigos não estavam simplesmente utilizando tecnologia de ruptura."
+        },
+        {
+          "line": 104352,
+          "text": ""
+        },
+        {
+          "line": 104353,
+          "text": "Estavam se aproximando de instalações cujo funcionamento a própria Academia de Três Arcos ainda não compreendia."
+        },
+        {
+          "line": 104354,
+          "text": ""
+        },
+        {
+          "line": 104355,
+          "text": "E agora mantinham pessoas presas no meio delas."
+        },
+        {
+          "line": 104356,
+          "text": ""
+        },
+        {
+          "line": 104357,
+          "text": "A alguns quilômetros dali, dentro de Véspera, MAREN ergueu a cabeça."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Limite de conhecimento, não localização da Academia; deduplicar ID519.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 173,
+      "local_line": 15801,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 521,
+      "entity_id": "kairon",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 105779,
+      "anchor": "— Mas hoje VARO comandou a operação. SERON encontrou Véspera. DARIUS confirmou as entradas. CÍRAN impediu a fuga. KÁIRON protegeu nossos companheiros.",
+      "anchor_sha256": "fad18a3808ca8fc6ccbfda71b6350440bf8360cf280f35371249453ed1d6afc4",
+      "context": [
+        {
+          "line": 105775,
+          "text": "— Ainda quero que sejamos fortes. Muito fortes."
+        },
+        {
+          "line": 105776,
+          "text": ""
+        },
+        {
+          "line": 105777,
+          "text": "Uma pausa."
+        },
+        {
+          "line": 105778,
+          "text": ""
+        },
+        {
+          "line": 105779,
+          "text": "— Mas hoje VARO comandou a operação. SERON encontrou Véspera. DARIUS confirmou as entradas. CÍRAN impediu a fuga. KÁIRON protegeu nossos companheiros."
+        },
+        {
+          "line": 105780,
+          "text": ""
+        },
+        {
+          "line": 105781,
+          "text": "Olhou para MIREN."
+        },
+        {
+          "line": 105782,
+          "text": ""
+        },
+        {
+          "line": 105783,
+          "text": "— E você impediu que eu tentasse resolver uma máquina antiga destruindo tudo ao redor."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Lucas relata contribuição de Káiron e demais na operação; não novo vínculo permanente.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 173,
+      "local_line": 17227,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 522,
+      "entity_id": "ira",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 108207,
+      "anchor": "ÍRIA abriu um sorriso.",
+      "anchor_sha256": "61a8aee389b708669e23ed7150f8a1b9a62545ba8d0a3996f26ec202ce77bfc7",
+      "context": [
+        {
+          "line": 108203,
+          "text": "KAEL assentiu."
+        },
+        {
+          "line": 108204,
+          "text": ""
+        },
+        {
+          "line": 108205,
+          "text": "— Existem programas na Academia, e estamos ampliando nossas parcerias."
+        },
+        {
+          "line": 108206,
+          "text": ""
+        },
+        {
+          "line": 108207,
+          "text": "ÍRIA abriu um sorriso."
+        },
+        {
+          "line": 108208,
+          "text": ""
+        },
+        {
+          "line": 108209,
+          "text": "— Excelente. Quero estudar."
+        },
+        {
+          "line": 108210,
+          "text": ""
+        },
+        {
+          "line": 108211,
+          "text": "O quinto já estava próximo da janela."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso de Íria não caracteriza voz; diálogo registra interesse por estudo.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 19655,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 523,
+      "entity_id": "ira",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 108345,
+      "anchor": "ÍRIA observava a iluminação da sala.",
+      "anchor_sha256": "a6c96d9db3d4190250c770f459f6b214da21eaa320283177acfed2eebcc52d17",
+      "context": [
+        {
+          "line": 108341,
+          "text": "DÁRIEN permaneceu atento."
+        },
+        {
+          "line": 108342,
+          "text": ""
+        },
+        {
+          "line": 108343,
+          "text": "SÉVERO abriu um caderno."
+        },
+        {
+          "line": 108344,
+          "text": ""
+        },
+        {
+          "line": 108345,
+          "text": "ÍRIA observava a iluminação da sala."
+        },
+        {
+          "line": 108346,
+          "text": ""
+        },
+        {
+          "line": 108347,
+          "text": "RAEL estava tentando não olhar novamente pela janela."
+        },
+        {
+          "line": 108348,
+          "text": ""
+        },
+        {
+          "line": 108349,
+          "text": "E TÉRIA mantinha os olhos sobre LUCAS."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Íria observa iluminação, gesto localizado, não traço permanente.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 178,
+      "local_line": 19793,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 524,
+      "entity_id": "nixa",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 108475,
+      "anchor": "Então NIXA sorriu.",
+      "anchor_sha256": "c149e8d2b70e339e2c193d3db66709870f115ffc57c7f58dc675825b6b534895",
+      "context": [
+        {
+          "line": 108471,
+          "text": "E os seis teriam o direito de recusar ordens abusivas e deixar o serviço."
+        },
+        {
+          "line": 108472,
+          "text": ""
+        },
+        {
+          "line": 108473,
+          "text": "Quando KAEL terminou, ninguém falou por alguns segundos."
+        },
+        {
+          "line": 108474,
+          "text": ""
+        },
+        {
+          "line": 108475,
+          "text": "Então NIXA sorriu."
+        },
+        {
+          "line": 108476,
+          "text": ""
+        },
+        {
+          "line": 108477,
+          "text": "— Vocês estão tentando criar uma unidade de inteligência que tenha medo de se tornar uma unidade de inteligência ruim."
+        },
+        {
+          "line": 108478,
+          "text": ""
+        },
+        {
+          "line": 108479,
+          "text": "KAEL ficou imóvel."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso não descreve timbre de Nixa.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 19923,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 525,
+      "entity_id": "ira",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 108497,
+      "anchor": "ÍRIA sorriu.",
+      "anchor_sha256": "9c69029551d2890b765b50828bc82223fc7486e81c07023a8197c15db0ce2b8d",
+      "context": [
+        {
+          "line": 108493,
+          "text": "SÉVERO fechou o caderno."
+        },
+        {
+          "line": 108494,
+          "text": ""
+        },
+        {
+          "line": 108495,
+          "text": "— Aceito começar a formação. Quero compreender os registros da cidade antes de assumir qualquer responsabilidade."
+        },
+        {
+          "line": 108496,
+          "text": ""
+        },
+        {
+          "line": 108497,
+          "text": "ÍRIA sorriu."
+        },
+        {
+          "line": 108498,
+          "text": ""
+        },
+        {
+          "line": 108499,
+          "text": "— Quero estudar os mecanismos de ruptura. Mas não vou experimentar magia desconhecida em pessoas."
+        },
+        {
+          "line": 108500,
+          "text": ""
+        },
+        {
+          "line": 108501,
+          "text": "RAEL se aproximou da janela."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso não descreve timbre; declaração de ética de pesquisa é evidência contextual.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 19945,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 526,
+      "entity_id": "nixa",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 108631,
+      "anchor": "NIXA permaneceu em silêncio.",
+      "anchor_sha256": "3ca06bed9e5f4141cfaa06018c9bfea6464f49c266fd7b7c09bb8fc321f9e380",
+      "context": [
+        {
+          "line": 108627,
+          "text": "Sua voz ficou mais baixa."
+        },
+        {
+          "line": 108628,
+          "text": ""
+        },
+        {
+          "line": 108629,
+          "text": "— Estou tentando impedir que o medo me transforme naquilo que não quero ser."
+        },
+        {
+          "line": 108630,
+          "text": ""
+        },
+        {
+          "line": 108631,
+          "text": "NIXA permaneceu em silêncio."
+        },
+        {
+          "line": 108632,
+          "text": ""
+        },
+        {
+          "line": 108633,
+          "text": "SÉVERO fechou lentamente o caderno."
+        },
+        {
+          "line": 108634,
+          "text": ""
+        },
+        {
+          "line": 108635,
+          "text": "ÍRIA observou a luz sobre o símbolo."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Silêncio não prova localização de Nixa.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 20079,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 527,
+      "entity_id": "ira",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 108635,
+      "anchor": "ÍRIA observou a luz sobre o símbolo.",
+      "anchor_sha256": "7e5297ddb146c8ce85f8c5c5df4e2d1f7ec4bb4183d6a06d40312c2f231c492b",
+      "context": [
+        {
+          "line": 108631,
+          "text": "NIXA permaneceu em silêncio."
+        },
+        {
+          "line": 108632,
+          "text": ""
+        },
+        {
+          "line": 108633,
+          "text": "SÉVERO fechou lentamente o caderno."
+        },
+        {
+          "line": 108634,
+          "text": ""
+        },
+        {
+          "line": 108635,
+          "text": "ÍRIA observou a luz sobre o símbolo."
+        },
+        {
+          "line": 108636,
+          "text": ""
+        },
+        {
+          "line": 108637,
+          "text": "DÁRIEN assentiu."
+        },
+        {
+          "line": 108638,
+          "text": ""
+        },
+        {
+          "line": 108639,
+          "text": "RAEL parou de olhar pela janela."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Íria observa luz sobre símbolo, gesto localizado.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 178,
+      "local_line": 20083,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 528,
+      "entity_id": "ira",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 108667,
+      "anchor": "ÍRIA queria conhecer a Academia e suas pesquisadoras.",
+      "anchor_sha256": "a6833c5f1f81e11dea97ce9738f39d0f99dad49c69ac6958ebe9e8ca49dc0d83",
+      "context": [
+        {
+          "line": 108663,
+          "text": "NIXA interessou-se pelo mercado, pelos comerciantes e pela maneira como as pessoas contavam histórias diferentes sobre um mesmo acontecimento."
+        },
+        {
+          "line": 108664,
+          "text": ""
+        },
+        {
+          "line": 108665,
+          "text": "SÉVERO pediu acesso à biblioteca pública e demonstrou curiosidade por música."
+        },
+        {
+          "line": 108666,
+          "text": ""
+        },
+        {
+          "line": 108667,
+          "text": "ÍRIA queria conhecer a Academia e suas pesquisadoras."
+        },
+        {
+          "line": 108668,
+          "text": ""
+        },
+        {
+          "line": 108669,
+          "text": "RAEL desejava explorar a cidade, estudar mapas e, algum dia, viajar."
+        },
+        {
+          "line": 108670,
+          "text": ""
+        },
+        {
+          "line": 108671,
+          "text": "TÉRIA interessou-se pelo funcionamento do Conselho, pelas escolas e pela organização dos serviços civis."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Desejo de conhecer Academia e pesquisadoras, não nomeação ou função exercida.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 178,
+      "local_line": 20115,
+      "exact_anchor": true,
+      "exact_context": true
+    }
+  ],
+  "observations": [
+    "omega-006c-001",
+    "omega-006c-002",
+    "omega-006c-003",
+    "omega-006c-004",
+    "omega-006c-005",
+    "omega-006c-006",
+    "omega-006c-007",
+    "omega-006c-008"
+  ],
+  "verification": {
+    "records": 28,
+    "exact": 28,
+    "context_comparisons": 246,
+    "classification_counts": {
+      "ERRO_DE_CLASSIFICACAO": 10,
+      "FATO_NARRADO_CAMPO_INADEQUADO": 7,
+      "PLANEJAMENTO_NAO_EXECUTADO": 6,
+      "FATO_NARRADO": 5
+    },
+    "native_validation": false,
+    "independent_certification": false
+  },
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}

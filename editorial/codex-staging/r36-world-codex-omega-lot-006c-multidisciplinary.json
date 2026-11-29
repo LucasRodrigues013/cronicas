@@ -1,0 +1,911 @@
+{
+  "schema": "worldroot-r36-omega-multidisciplinary-recovery-v1",
+  "lot": "006C",
+  "base_checkpoint": "426ca20698ec1cb1a4608e05490a780292ecfa6f",
+  "status": "EDITORIAL_RECOVERY_STAGED_NO_PROMOTION",
+  "index": {
+    "blob": "617bdaa8ae14608385cf5d1b1508846cd8b3dc98",
+    "entities": 195,
+    "links": 32
+  },
+  "prior_lot": {
+    "blob": "402540d673e73bdeb767e577c2583e55689f442b",
+    "observations": 23,
+    "policy": "append_or_deduplicate; Observatório original corroborates prior observation, not unique entity."
+  },
+  "sources": [
+    {
+      "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-001",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "ad0e33803ac63870f7988f7ddc67eb84d056ec22",
+      "path": "episodes/LVI-C05-PII-D560-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "30e800e3c2dceddaad27fac2591216fd0ab242a5",
+      "path": "episodes/LVI-C05-PIII-D561-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "f79d0f14e7e8c0d8a1f034481348c9e00afdae0c",
+      "path": "episodes/LVI-C06-PII-D565-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "a6eb653245d8d9b53557afe4a60c8b11262d57dc",
+      "path": "episodes/LVI-C06-PIII-D566-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "47d41bef54ad62c35aeea776127513ab5b65c347",
+      "path": "episodes/LVI-C03-PIII-D551-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    }
+  ],
+  "observations": [
+    {
+      "id": "omega-006c-001",
+      "entities": [
+        "observatorio-criador",
+        "candidate:passos-criador",
+        "lucas"
+      ],
+      "day": 171,
+      "domain": "cidade/arquitetura",
+      "value": "Fonte original D171 comprova construção de galeria de pedra clara, três arcos, terraço semicircular, bancos, parapeitos e plataforma; inspeção ainda necessária para público naquele dia. Complementa, não duplica a entidade do 006A.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 8247,
+            "global_line": 96799,
+            "anchor": "XII — O Observatório do Criador"
+          },
+          {
+            "local_line": 8249,
+            "global_line": 96801,
+            "anchor": "06h58 | Crista do Vento Claro"
+          },
+          {
+            "local_line": 8277,
+            "global_line": 96829,
+            "anchor": "No topo, imaginou um grande terraço semicircular, com aproximadamente quarenta metros de extensão, protegido por parapeitos de pedra e guarda-corpos integrados ao desenho."
+          },
+          {
+            "local_line": 8343,
+            "global_line": 96895,
+            "anchor": "Naquela manhã, LUCAS construiu sozinho porque queria experimentar o silêncio de criar algo apenas por desejar que existisse."
+          },
+          {
+            "local_line": 8349,
+            "global_line": 96901,
+            "anchor": "Quando a luz da manifestação desapareceu, ele permaneceu diante do resultado."
+          },
+          {
+            "local_line": 8351,
+            "global_line": 96903,
+            "anchor": "Uma galeria elegante de pedra clara."
+          },
+          {
+            "local_line": 8353,
+            "global_line": 96905,
+            "anchor": "Três arcos voltados para a cidade."
+          },
+          {
+            "local_line": 8355,
+            "global_line": 96907,
+            "anchor": "Um grande terraço semicircular."
+          },
+          {
+            "local_line": 8357,
+            "global_line": 96909,
+            "anchor": "Bancos de pedra."
+          },
+          {
+            "local_line": 8359,
+            "global_line": 96911,
+            "anchor": "Parapeitos."
+          },
+          {
+            "local_line": 8361,
+            "global_line": 96913,
+            "anchor": "E uma plataforma central aberta para o céu."
+          },
+          {
+            "local_line": 8363,
+            "global_line": 96915,
+            "anchor": "A construção ainda precisaria de inspeção profissional antes de receber público regularmente."
+          },
+          {
+            "local_line": 8399,
+            "global_line": 96951,
+            "anchor": "Os Passos do Criador"
+          },
+          {
+            "local_line": 8441,
+            "global_line": 96993,
+            "anchor": "Dia 171 — O primeiro olhar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-002",
+      "entities": [
+        "tavren",
+        "miren",
+        "astra"
+      ],
+      "day": 172,
+      "domain": "tecnologia/personagens",
+      "value": "No portão norte, Tavren, Miren e Astra preparam instrumentos de observação e comunicação; Tavren mantém comunicações operacionais durante a ação.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 10178,
+            "global_line": 98730,
+            "anchor": "11h29 | Portão norte de Três Arcos"
+          },
+          {
+            "local_line": 10182,
+            "global_line": 98734,
+            "anchor": "MIREN, ASTRA e TAVREN permaneceram junto ao posto protegido de comando, preparando os instrumentos de observação e comunicação."
+          },
+          {
+            "local_line": 10720,
+            "global_line": 99272,
+            "anchor": "Numa bancada improvisada, TAVREN mantinha as comunicações operacionais."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-003",
+      "entities": [
+        "sistema"
+      ],
+      "day": 172,
+      "domain": "tecnologia/identidade",
+      "value": "A fala de Oren chega por sistema local de manutenção; não é evidência da voz da entidade SISTEMA.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 11382,
+            "global_line": 99934,
+            "anchor": "A voz veio de OREN, que acompanhava a cena pelo sistema local de manutenção."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only",
+      "unindexed_label_or_subject": "Oren (ocorrência D172; identidade não reconciliada neste lote)",
+      "identity_route": "NO_AUTOMATIC_IDENTITY_LINK"
+    },
+    {
+      "id": "omega-006c-004",
+      "entities": [
+        "academia-tres-arcos"
+      ],
+      "day": 173,
+      "domain": "ruínas/conhecimento",
+      "value": "A Academia ainda não compreendia o funcionamento das instalações antigas às quais a equipe se aproximava. Não inferir desconhecimento atual.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 15801,
+            "global_line": 104353,
+            "anchor": "Estavam se aproximando de instalações cujo funcionamento a própria Academia de Três Arcos ainda não compreendia."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-005",
+      "entities": [
+        "varo",
+        "seron",
+        "darius",
+        "cirn",
+        "kairon"
+      ],
+      "day": 173,
+      "domain": "exploração/personagens",
+      "value": "Lucas atribui comando a Varo, localização de Véspera a Seron, confirmação de entradas a Darius, impedimento de fuga a Círan e proteção de companheiros a Káiron.",
+      "unindexed_label_or_subject": "Véspera",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 17227,
+            "global_line": 105779,
+            "anchor": "— Mas hoje VARO comandou a operação. SERON encontrou Véspera. DARIUS confirmou as entradas. CÍRAN impediu a fuga. KÁIRON protegeu nossos companheiros."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-006",
+      "entities": [],
+      "day": 173,
+      "domain": "ruínas/exploração",
+      "value": "Véspera possuía galeria inferior, câmara central e câmara de retenção; construída sobre vestígios de estrutura mais antiga; três pessoas resgatadas vivas. Guardião de vidro em repouso segundo resumo do dia; possíveis registros de Vínculo, sem ativação do Coração. Não classificar como dungeon formal.",
+      "unindexed_label_or_subject": "Véspera",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 15469,
+            "global_line": 104021,
+            "anchor": "— O lugar se chama Véspera."
+          },
+          {
+            "local_line": 15919,
+            "global_line": 104471,
+            "anchor": "18h43 | Véspera, galeria inferior"
+          },
+          {
+            "local_line": 16033,
+            "global_line": 104585,
+            "anchor": "18h57 | Câmara central de Véspera"
+          },
+          {
+            "local_line": 16511,
+            "global_line": 105063,
+            "anchor": "19h18 | Véspera, câmara de retenção"
+          },
+          {
+            "local_line": 16811,
+            "global_line": 105363,
+            "anchor": "Véspera não havia sido apenas um esconderijo."
+          },
+          {
+            "local_line": 16813,
+            "global_line": 105365,
+            "anchor": "Era uma instalação construída sobre vestígios de uma estrutura muito mais antiga."
+          },
+          {
+            "local_line": 17460,
+            "global_line": 106012,
+            "anchor": "MAREN, TOVIK e SELI resgatados vivos de Véspera, sob acolhimento em Três Arcos."
+          },
+          {
+            "local_line": 17466,
+            "global_line": 106018,
+            "anchor": "Nova instalação antiga descoberta sob Véspera; guardião de vidro em repouso. Possíveis registros de Vínculo, sem ativação do Coração."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-007",
+      "entities": [
+        "ira",
+        "kael",
+        "academia-tres-arcos"
+      ],
+      "day": 178,
+      "domain": "escolas mágicas",
+      "value": "Íria Nemar possui aptidão para percepção arcana, análise de encantamentos, contenção e interferências; exige estudo e prática. Kael confirma programas da Academia e ampliação de parcerias, sem nomear escolas adicionais.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 19637,
+            "global_line": 108189,
+            "anchor": "Escolheu o nome ÍRIA NEMAR."
+          },
+          {
+            "local_line": 19639,
+            "global_line": 108191,
+            "anchor": "Sua matriz possuía grande aptidão para percepção arcana, análise de encantamentos, contenção e compreensão de interferências mágicas."
+          },
+          {
+            "local_line": 19641,
+            "global_line": 108193,
+            "anchor": "Mas suas capacidades precisariam de prática e estudo."
+          },
+          {
+            "local_line": 19643,
+            "global_line": 108195,
+            "anchor": "Ela ainda não sabia neutralizar qualquer magia."
+          },
+          {
+            "local_line": 19645,
+            "global_line": 108197,
+            "anchor": "Nem podia ler pensamentos."
+          },
+          {
+            "local_line": 19649,
+            "global_line": 108201,
+            "anchor": "— Existem escolas onde ensinam magia sem exigir que você se torne um soldado?"
+          },
+          {
+            "local_line": 19653,
+            "global_line": 108205,
+            "anchor": "— Existem programas na Academia, e estamos ampliando nossas parcerias."
+          },
+          {
+            "local_line": 19657,
+            "global_line": 108209,
+            "anchor": "— Excelente. Quero estudar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-008",
+      "entities": [
+        "ira"
+      ],
+      "day": 178,
+      "domain": "cultura/ética",
+      "value": "Íria deseja estudar mecanismos de ruptura e declara que não experimentará magia desconhecida em pessoas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 19945,
+            "global_line": 108497,
+            "anchor": "ÍRIA sorriu."
+          },
+          {
+            "local_line": 19947,
+            "global_line": 108499,
+            "anchor": "— Quero estudar os mecanismos de ruptura. Mas não vou experimentar magia desconhecida em pessoas."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-009",
+      "entities": [
+        "thaeron",
+        "iriel"
+      ],
+      "day": 560,
+      "domain": "civilização/tecnologia",
+      "value": "Grande Torre de Vélath: plataformas em trilhos arcanos transportam materiais; jardins suspensos, fontes coletam água da névoa para reservatórios e aprendizes medem umidade; Anel dos Ventos acima.",
+      "unindexed_label_or_subject": "Grande Torre de Vélath",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C05-PII-D560-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "ad0e33803ac63870f7988f7ddc67eb84d056ec22",
+        "evidence": [
+          {
+            "local_line": 710,
+            "anchor": "**DIA 560 · 12h17 — GRANDE TORRE, ESCADARIA DO CÉU INCLINADO**"
+          },
+          {
+            "local_line": 714,
+            "anchor": "As escadas não desafiavam a gravidade para impressionar visitantes; seguiam curvas calculadas ao redor de poços de ar, e pequenas plataformas de pedra percorriam trilhos arcanos para transportar livros, instrumentos e cestos de alimento entre níveis diferentes."
+          },
+          {
+            "local_line": 716,
+            "anchor": "Atrás de vitrais verdes, jardins suspensos cresciam em terraços presos à rocha. Árvores antigas estendiam galhos sobre passarelas. Fontes recolhiam água da névoa e a conduziam até reservatórios onde aprendizes registravam mudanças de umidade."
+          },
+          {
+            "local_line": 718,
+            "anchor": "O Anel dos Ventos girava muito acima, como um enorme astrolábio aberto para o céu."
+          },
+          {
+            "local_line": 736,
+            "anchor": "Iriel levou-os a uma sala de estudo aberta para as montanhas. Havia instrumentos feitos de madeira negra, cristais suspensos entre fios de prata e uma bacia de bronze na qual uma pequena tempestade girava sem produzir um único som."
+          },
+          {
+            "local_line": 740,
+            "anchor": "— Esses instrumentos não precisam da nave para funcionar."
+          },
+          {
+            "local_line": 742,
+            "anchor": "— Naturalmente — respondeu Thaeron. — Já existíamos antes de sua aeronave."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-010",
+      "entities": [
+        "miren",
+        "thaeron",
+        "iriel"
+      ],
+      "day": 560,
+      "domain": "arqueologia/conhecimento",
+      "value": "Catálogo de instrumentos antigos registra desenho em documentos de transporte entre observatórios; Miren compara o sétimo traço a folha de Thalor, com diferença de preservação. Correspondência a investigar, não prova de vínculo com Talis.",
+      "unindexed_label_or_subject": "catálogo de instrumentos antigos de Vélath",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C05-PII-D560-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "ad0e33803ac63870f7988f7ddc67eb84d056ec22",
+        "evidence": [
+          {
+            "local_line": 754,
+            "anchor": "Uma série de marcas em uma placa de pergaminho grosso: seis traços curvos e um sétimo que parecia interrompido antes de completar o círculo."
+          },
+          {
+            "local_line": 762,
+            "anchor": "— Essa é uma cópia de um catálogo de instrumentos antigos. O desenho aparece em registros de transporte de peças entre observatórios. Por quê?"
+          },
+          {
+            "local_line": 768,
+            "anchor": "Não era idêntica: no pergaminho da Torre, o traço interrompido terminava numa pequena estrela; na cópia de Thalor, a borda fora perdida."
+          },
+          {
+            "local_line": 772,
+            "anchor": "— O sétimo traço."
+          },
+          {
+            "local_line": 778,
+            "anchor": "— Tem a ver com Talis?"
+          },
+          {
+            "local_line": 782,
+            "anchor": "— Ainda não sei. A marca que Isolde encontrou estava num inventário secundário de coleções transferidas. Pode ser apenas a identificação do conjunto. Mas há uma correspondência que precisamos investigar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-011",
+      "entities": [
+        "elyrien"
+      ],
+      "day": 560,
+      "domain": "flora/cultura",
+      "value": "Broto na Clareira da Raiz Partida observado entre duas pedras; identidade botânica não confirmada. Guardiões conhecem canto de memória, distinto de ordem à floresta; espíritos luminosos já habitavam o local.",
+      "unindexed_label_or_subject": "Clareira da Raiz Partida",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C05-PII-D560-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "ad0e33803ac63870f7988f7ddc67eb84d056ec22",
+        "evidence": [
+          {
+            "local_line": 1390,
+            "anchor": "**DIA 560 · 17h44 — FLORESTA DE ELYRIEN, CLAREIRA DA RAIZ PARTIDA**"
+          },
+          {
+            "local_line": 1396,
+            "anchor": "Na clareira, a ausência da árvore ancestral ainda era visível."
+          },
+          {
+            "local_line": 1408,
+            "anchor": "A menina apontou um pequeno broto que surgira num lugar improvável, entre duas pedras escuras."
+          },
+          {
+            "local_line": 1420,
+            "anchor": "**GUARDIÃ —** Talvez seja uma descendente."
+          },
+          {
+            "local_line": 1422,
+            "anchor": "**ELYRIEN —** Talvez. Ou uma planta que se parece com o que perdemos."
+          },
+          {
+            "local_line": 1434,
+            "anchor": "Depois a soberana ergueu a voz e começou uma canção antiga. Não era uma ordem à floresta. Era um canto de memória, daqueles que os guardiões aprendiam quando precisavam lembrar os nomes das coisas que haviam desaparecido."
+          },
+          {
+            "local_line": 1438,
+            "anchor": "Um brilho verde percorreu a clareira, nascido dos pequenos espíritos de luz que habitavam aquele lugar desde muito antes de Lucas surgir no mundo. Eles não pertenciam à Cidade Livre, nem esperavam ser encontrados por seu Criador."
+          },
+          {
+            "local_line": 1444,
+            "anchor": "Quando a melodia terminou, o broto continuava pequeno."
+          },
+          {
+            "local_line": 1448,
+            "anchor": "**ELYRIEN —** Vamos acompanhá-lo. E, se não for a árvore que esperamos, ainda assim merece viver."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-012",
+      "entities": [
+        "thaeron",
+        "miren",
+        "lucas"
+      ],
+      "day": 561,
+      "domain": "escolas mágicas",
+      "value": "Thaeron apresenta documento sobre antiga escola de arquitetura arcana: recepção de energia, registro de mudanças e impedimento de usos incompatíveis; outro documento descreve comunicação entre estruturas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C05-PIII-D561-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "30e800e3c2dceddaad27fac2591216fd0ab242a5",
+        "evidence": [
+          {
+            "local_line": 323,
+            "anchor": "— Antes de falar sobre CREATION, quero recordar algo que discutimos em Três Arcos. Miren desenhou três palavras: **Observação, Forma e Vínculo**."
+          },
+          {
+            "local_line": 327,
+            "anchor": "— E você disse que algumas tradições separavam quem observava, quem autorizava e quem executava. Não podíamos afirmar que era a mesma tecnologia dos Guardiões."
+          },
+          {
+            "local_line": 333,
+            "anchor": "— Isto descreve uma escola de arquitetura arcana muito antiga. Trata da forma como um instrumento recebe energia, registra mudanças e impede usos incompatíveis com as condições em que foi construído."
+          },
+          {
+            "local_line": 335,
+            "anchor": "O segundo documento continha um desenho de cinco círculos interligados."
+          },
+          {
+            "local_line": 337,
+            "anchor": "— Este trata de vínculos: a maneira como duas estruturas reconhecem que podem se comunicar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-013",
+      "entities": [
+        "thaeron",
+        "lucas",
+        "genese"
+      ],
+      "day": 561,
+      "domain": "magia/epistemologia",
+      "value": "Thaeron conhece escolas que transformam matéria, deslocam energia e inscrevem matrizes. Não prova origem de CREATION nos Arquitetos, Coração ou Torre; não criar nomes de escolas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C05-PIII-D561-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "30e800e3c2dceddaad27fac2591216fd0ab242a5",
+        "evidence": [
+          {
+            "local_line": 367,
+            "anchor": "— Mas isso não me diz de onde veio CREATION."
+          },
+          {
+            "local_line": 369,
+            "anchor": "— Não — respondeu o mago. — E eu não vou inventar uma origem para satisfazer nossa curiosidade."
+          },
+          {
+            "local_line": 373,
+            "anchor": "— Conheço escolas de magia capazes de transformar matéria, deslocar energia e inscrever matrizes. Conheço registros de obras que seriam consideradas impossíveis por muitos feiticeiros vivos. Mas nada disso demonstra que o poder que você chama de CREATION tenha nascido dos Arquitetos, do Coração de Convergência ou desta Torre."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-014",
+      "entities": [
+        "niraven",
+        "elyrien"
+      ],
+      "day": 565,
+      "domain": "flora/bioma",
+      "value": "Nova árvore com folhas azuladas, verdes e douradas translúcidas nas bordas; permite luz filtrada chegar às plantações, ninhos e clareiras. Nome Níraven escolhido por Elyrien; não é retorno automático da árvore antiga.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PII-D565-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f79d0f14e7e8c0d8a1f034481348c9e00afdae0c",
+        "evidence": [
+          {
+            "local_line": 1129,
+            "anchor": "Uma copa imensa se abriu e se expandiu em círculos de folhas azuladas, verdes e douradas, cada qual translúcida junto às bordas. A luz do sol atravessava as camadas produzindo colunas móveis, tão belas que a floresta parecia submersa num amanhecer sem fim."
+          },
+          {
+            "local_line": 1145,
+            "anchor": "Por um instante, a sombra lançada sobre o vale foi tão grande que dezenas de moradores ergueram os olhos, assustados. Mas as folhas se abriram em padrões que permitiam à luz alcançar plantações, canteiros, ninhos e pequenas clareiras. Não se formou uma noite sobre o povo. Formou-se um teto vivo de luz filtrada."
+          },
+          {
+            "local_line": 1844,
+            "anchor": "Ninguém anunciou que a árvore havia respondido com palavras."
+          },
+          {
+            "local_line": 1848,
+            "anchor": "**ELYRIEN —** Então seja Níraven, filha do novo amanhecer."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-015",
+      "entities": [
+        "niraven",
+        "elyrien"
+      ],
+      "day": 565,
+      "domain": "ecologia",
+      "value": "Novas raízes estabilizam encosta e ligações entre solo, água e vegetação; brotos, fungos benéficos e riachos respondem. Proteção arcana viva permite passagem de aves, rios e pessoas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PII-D565-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f79d0f14e7e8c0d8a1f034481348c9e00afdae0c",
+        "evidence": [
+          {
+            "local_line": 1271,
+            "anchor": "**SERAEL —** A nascente está limpa."
+          },
+          {
+            "local_line": 1273,
+            "anchor": "Ilven aproximou-se de uma encosta onde raízes antigas haviam começado a se soltar. Nas últimas chuvas, parte da terra deslizara, deixando pedras expostas e ameaça para uma trilha utilizada por coletores."
+          },
+          {
+            "local_line": 1279,
+            "anchor": "Espalharam-se em fios finos, sustentaram as camadas soltas e reconstruíram as ligações entre solo, água e vegetação. Pequenos brotos surgiram nas regiões desnudas, não como uma floresta adulta produzida à força, mas como um início novo sobre terreno novamente capaz de recebê-los."
+          },
+          {
+            "local_line": 1281,
+            "anchor": "A encosta parou de ceder."
+          },
+          {
+            "local_line": 1283,
+            "anchor": "Mais adiante, num bosque que parecia encolher desde a morte da antiga guardiã, as folhas pálidas recuperaram o brilho. Fungos nocivos que haviam proliferado em condições desequilibradas perderam o substrato que os alimentava; os fungos benéficos, ligados às raízes das árvores, ganharam caminhos de troca de nutrientes e umidade. Riachos que haviam se desviado para áreas frágeis reencontraram leitos estáveis."
+          },
+          {
+            "local_line": 1325,
+            "anchor": "Sobre a floresta se formou uma proteção arcana viva."
+          },
+          {
+            "local_line": 1327,
+            "anchor": "Não era uma barreira opaca fechando o território."
+          },
+          {
+            "local_line": 1329,
+            "anchor": "Aves migratórias continuavam atravessando o céu. Rios continuavam entrando e saindo da região. Pessoas caminhavam pelas trilhas sem encontrar paredes invisíveis. O manto se ajustava às árvores, às aldeias, às lavouras e às águas sem lhes impor uma prisão."
+          },
+          {
+            "local_line": 1331,
+            "anchor": "Mas marcas de agressão arcana remanescentes no solo começaram a se desfazer ao tocar as novas fibras de luz. Onde a contaminação tentava se espalhar, a proteção a isolava e desarmava. Zonas vulneráveis receberam reforço junto de suas raízes, e os antigos circuitos de proteção vegetal dos elfos encontraram um novo centro vivo."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-016",
+      "entities": [
+        "virandor",
+        "elyrien"
+      ],
+      "day": 566,
+      "domain": "fauna/cultura",
+      "value": "Guardiões montados em cervos de carga; aves, animais entre raízes e pequenos seres luminosos reagem à chegada de Virandor. Sem taxonomia adicional.",
+      "unindexed_label_or_subject": "cervos de carga e pequenos seres luminosos",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PIII-D566-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a6eb653245d8d9b53557afe4a60c8b11262d57dc",
+        "evidence": [
+          {
+            "local_line": 650,
+            "anchor": "Dois guardiões montados em cervos de carga interromperam a patrulha, incapazes de dizer se deviam seguir adiante ou se ajoelhar."
+          },
+          {
+            "local_line": 652,
+            "anchor": "Os animais reagiram de modos diferentes. Algumas aves permaneceram imóveis, como se reconhecessem um cheiro antigo. Outros bichos se esconderam entre raízes. Pequenos seres luminosos da floresta subiram para observar o dragão de longe, movendo-se em grupos dispersos."
+          },
+          {
+            "local_line": 656,
+            "anchor": "**ELYRIEN —** Eu ouvi o nome dele desde criança."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-017",
+      "entities": [
+        "virandor"
+      ],
+      "day": 566,
+      "domain": "bioma/conhecimento",
+      "value": "Virandor declara não habitar cada raiz nem ter compreendido a tempo os sinais da perda antiga; não onisciência ou presença universal.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PIII-D566-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a6eb653245d8d9b53557afe4a60c8b11262d57dc",
+        "evidence": [
+          {
+            "local_line": 1377,
+            "anchor": "**VIRANDOR —** Longe."
+          },
+          {
+            "local_line": 1381,
+            "anchor": "**VIRANDOR —** Ouvi muitos sinais naquela estação, mas não ouvi aquele fim a tempo de compreendê-lo e chegar. Não sou a floresta inteira. Não habito cada raiz. E não tenho o direito de prometer presença em todos os lugares que sofrem."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-018",
+      "entities": [
+        "tres-arcos",
+        "lysa"
+      ],
+      "day": 551,
+      "domain": "economia/civilização",
+      "value": "Mercado provisório preparado ao lado de passagem protegida; Lysa fala de critérios públicos para registro de perdas, atendimento e reparação; comércio provisório funciona naquela noite.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C03-PIII-D551-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "47d41bef54ad62c35aeea776127513ab5b65c347",
+        "evidence": [
+          {
+            "local_line": 301,
+            "anchor": "**DIA 551 · 07h39 — CASA DE ACOLHIMENTO DO MERCADO**"
+          },
+          {
+            "local_line": 317,
+            "anchor": "**LYSA —** A senhora tem razão em perguntar. O mercado provisório está sendo preparado ao lado da passagem protegida. Ninguém será obrigado a abrir enquanto a área não estiver liberada. E vamos registrar as perdas para atendimento e reparação com critérios públicos, não só para os amigos de quem estiver no balcão."
+          },
+          {
+            "local_line": 1601,
+            "anchor": "**DIA 551 · 20h06 — HOSPITAL CIVIL E RUA DO MERCADO**"
+          },
+          {
+            "local_line": 1607,
+            "anchor": "Uma faixa de comércio provisório funcionava na passagem lateral, graças ao trabalho de moradores e ao apoio material criado por Lucas."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006c-019",
+      "entities": [
+        "tres-arcos"
+      ],
+      "day": 551,
+      "domain": "geografia/economia",
+      "value": "Caravana civil junto às ruínas de abrigo de estrada, formada por moradores exteriores e comerciantes; não delegação estrangeira.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C03-PIII-D551-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "47d41bef54ad62c35aeea776127513ab5b65c347",
+        "evidence": [
+          {
+            "local_line": 589,
+            "anchor": "À frente, uma pequena caravana civil aguardava junto às ruínas de um abrigo de estrada. Não era uma delegação estrangeira. Eram moradores de propriedades exteriores e comerciantes que tentavam chegar a Três Arcos desde a ofensiva anterior."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    }
+  ],
+  "historical_planning_and_classification_holds": [
+    {
+      "id": "omega-006c-hold-001",
+      "label": "Abismo de Nhar-Kel e regiões iniciais provisórias",
+      "status": "HISTORICAL_PROVISIONAL_NOT_CANON",
+      "value": "A apresentação inicial descreve masmorras mutáveis, impérios soterrados e monstros adaptativos, mas explicita que os territórios são provisórios. Não prova existência efetiva, visita ou qualquer mapa.",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-001",
+        "git_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+        "evidence": [
+          {
+            "local_line": 59,
+            "anchor": "Nossa expansão provisória terá um enorme continente com regiões que evoluem independentemente das suas decisões."
+          },
+          {
+            "local_line": 69,
+            "anchor": "O Abismo de Nhar-Kel"
+          },
+          {
+            "local_line": 71,
+            "anchor": "Masmorras mutáveis, impérios soterrados e monstros capazes de aprender com as estratégias de aventureiros."
+          },
+          {
+            "local_line": 77,
+            "anchor": "Esses territórios são criações nossas, ainda provisórias. Vou encaixá-los no mundo da sua campanha quando receber os próximos dados."
+          }
+        ]
+      }
+    },
+    {
+      "id": "omega-006c-hold-002",
+      "label": "Observação, Forma e Vínculo",
+      "status": "HISTORICAL_CONCEPT_NOT_FORMAL_SCHOOL",
+      "value": "Miren traduz três princípios; rejeita classificá-los diretamente como escolas de magia. Dia não determinado neste recorte.",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-001",
+        "git_blob": "d64d5db0e33a1c0a6a6a6d14a8be44709a3bbac2",
+        "evidence": [
+          {
+            "local_line": 10372,
+            "anchor": "— Os registros chamam este princípio de Observação."
+          },
+          {
+            "local_line": 10376,
+            "anchor": "— Este, de Forma."
+          },
+          {
+            "local_line": 10380,
+            "anchor": "— E este, de Vínculo."
+          },
+          {
+            "local_line": 10384,
+            "anchor": "— São escolas de magia?"
+          },
+          {
+            "local_line": 10386,
+            "anchor": "— Não exatamente. Pelo que consegui traduzir, eram conceitos utilizados por pessoas que estudavam como estruturas mágicas poderiam ser preservadas, reproduzidas e conectadas."
+          }
+        ]
+      }
+    }
+  ],
+  "prospective": [],
+  "limitations": [
+    "No formal dungeon confirmed in selected text; Nhar-Kel is provisional. Véspera is an explored archaeological site, no automatic dungeon label.",
+    "No newly invented magic school names or taxonomic names.",
+    "Selected semantic extraction, not exhaustive coverage of episodes or all fields.",
+    "No native replay or independent certification."
+  ],
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}
