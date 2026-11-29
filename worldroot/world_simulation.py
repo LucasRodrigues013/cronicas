@@ -59,7 +59,14 @@ def validate(c,root=None):
             need(ident(name) and m["domain"] in DOMAINS and (v is None or integer(v)),"Invalid metric")
             if v is not None:
                 need(isinstance(m.get("evidence"),dict),"Known baseline needs evidence")
-                if root is not None: proof(root,m["evidence"],h)
+                if root is not None:
+                    proof(root,m["evidence"],h)
+                    if name=="population":
+                        ev=m["evidence"]
+                        need(ev.get("classification")=="RESIDENT_COUNT" and ev.get("as_of_sequence")==h["sequence"] and
+                             not re.search(r"capacidade|planejad|proje[cç]|capacity",ev["anchor"],re.I) and
+                             any(x["value"]==v for x in guards.population_candidates([ev["anchor"]])),
+                             "Population baseline must be reconciled resident count, not capacity or forecast")
             limits=m.get("limits",[])
             need(isinstance(limits,list) and all(x in ms and x!=name for x in limits),"Unknown capacity")
             if name=="population":
@@ -130,22 +137,37 @@ def apply(c,s,r):
     guards.budget(c,s,r,consume=True)
     s["metrics"]=candidate
     return "APPLIED"
-def advance(c,prior,target):
+def advance(c,prior,target,interventions=()):
     need(prior["config_sha256"]==digest(c),"Config migration required")
     start=prior["clock"]; end=clock(target)
     need(end>=start and target["sequence"]==prior["head"]["sequence"]+1,"Non-monotonic clock/sequence")
     s=copy.deepcopy(prior); events=[]; rules={r["id"]:r for r in c["rules"]}
+    external=sorted(interventions,key=lambda x:(x["minute"],x["id"]))
+    ix=0
     while True:
         due=[(v["next_due"],k) for k,v in s["rules"].items()
              if v["runs"]<rules[k]["max_runs"] and v["next_due"]<=end]
-        if not due: break
+        next_rule=min(due) if due else None
+        intervention=external[ix] if ix<len(external) else None
+        if next_rule is None and intervention is None: break
         need(len(events)<200000,"Event budget exceeded; no partial state")
-        t,k=min(due); need(t>start,"Invalid pending schedule")
-        guards.accrue(c,s,t)
-        r=rules[k]; v=s["rules"][k]; result=apply(c,s,r)
-        v["runs" if result=="APPLIED" else "blocked"]+=1; v["next_due"]+=r["period_minutes"]
-        events.append(dict(id=k+":"+str(t),minute=t,rule=k,actor=r["actor"],kind=r["kind"],
-                           cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]) if result=="APPLIED" else []))
+        if intervention is not None and (next_rule is None or intervention["minute"]<=next_rule[0]):
+            r=intervention; t=r["minute"]; ix+=1
+            need(start<=t<=end and r["kind"] in ("activity","milestone") and
+                 all(x["metric"]!="population" for x in r["changes"]),"Invalid source intervention")
+            guards.accrue(c,s,t); result=apply(c,s,r)
+            need(result=="APPLIED","Unreconciled source intervention: "+result)
+            events.append(dict(id=target["episode_id"]+":"+r["id"],minute=t,rule=None,actor=r["actor"],
+                kind=r["kind"],cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]),
+                source=r["source"],origin="SOURCE_BOUND_INTERVENTION"))
+        else:
+            t,k=next_rule; need(t>start,"Invalid pending schedule")
+            guards.accrue(c,s,t)
+            r=rules[k]; v=s["rules"][k]; result=apply(c,s,r)
+            v["runs" if result=="APPLIED" else "blocked"]+=1; v["next_due"]+=r["period_minutes"]
+            events.append(dict(id=k+":"+str(t),minute=t,rule=k,actor=r["actor"],kind=r["kind"],
+                               cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]) if result=="APPLIED" else [],
+                               origin="MODELED_SCHEDULE"))
     guards.accrue(c,s,end)
     s["clock"]=end; s["head"]=copy.deepcopy(target)
     return s,events
@@ -156,15 +178,17 @@ def replay(root,head):
         j=read(p); h=j["target"]
         need(p.name==f'{h["sequence"]:09d}.json' and j["previous_sha256"]==digest(s),"Journal chain broken")
         closed=closure_check(root,h)
-        s,events=advance(c,s,h)
+        prior=s; review,lines=load_review(root,h,closed)
+        ext=source_interventions(c,prior,h,review,lines)
+        s,events=advance(c,prior,h,ext)
         need(j["events"]==events and j["state_sha256"]==digest(s),"Replay divergence")
-        need(validate_claims(root,s,h,closed)==j["claim_review_sha256"],"Claim review changed")
+        need(validate_claims(c,prior,s,h,review,lines,events)==j["claim_review_sha256"],"Claim review changed")
     need(s["head"]==head_ref(head),"Stale projection; no invented catch-up")
     snap=d/"snapshot.json"
     if snap.exists(): need(read(snap)==s,"Snapshot differs from replay")
     elif files: raise SimulationError("Missing snapshot")
     return c,s
-def validate_claims(root,state,target,closure):
+def load_review(root,target,closure):
     p=root/BASE/"claims"/(target["episode_id"]+".json"); r=read(p)
     need(r.get("source_sha256")==closure["story_sha256"] and
          r.get("review_status")=="REVIEWED_ALL_QUANTITATIVE_WORLD_CLAIMS"
@@ -173,20 +197,59 @@ def validate_claims(root,state,target,closure):
     need(literal.is_file() and not literal.is_symlink(),"Missing draft")
     raw=literal.read_bytes(); lines=raw.decode().splitlines()
     need(hashlib.sha256(raw).hexdigest()==closure["story_sha256"],"Draft source changed")
-    for x in r["claims"]:
+    return r,lines
+def anchor_ok(lines,i,a):
+    return integer(i) and 0<i<=len(lines) and isinstance(a,str) and bool(a.strip()) and a in lines[i-1]
+def source_interventions(c,prior,target,review,lines):
+    ext=review.get("interventions",[]); need(isinstance(ext,list),"Invalid source interventions")
+    seen=set()
+    for r in ext:
+        rid=r.get("id")
+        need(ident(rid) and rid not in seen and ident(r.get("actor")) and
+             r.get("kind") in ("activity","milestone") and r.get("review_status")=="SOURCE_BOUND_CAUSAL_CHANGE",
+             "Invalid or duplicate intervention")
+        seen.add(rid)
+        need(integer(r.get("minute")) and prior["clock"]<=r["minute"]<=clock(target) and
+             isinstance(r.get("cause"),str) and r["cause"].strip(),"Invalid intervention clock or cause")
+        source=r.get("source",{})
+        need(source.get("sha256")==review["source_sha256"] and
+             anchor_ok(lines,source.get("line"),source.get("anchor")) and
+             anchor_ok(lines,source.get("cause_line"),source.get("cause_anchor")),"Intervention source/cause mismatch")
+        changes=r.get("changes"); need(isinstance(changes,list) and changes and not r.get("requires"),"Invalid intervention changes")
+        keys=set()
+        for x in changes:
+            e,m,d=x.get("entity"),x.get("metric"),x.get("delta")
+            need(e in prior["metrics"] and m in prior["metrics"][e] and m!="population" and
+                 type(d) is int and d!=0 and (e,m) not in keys,"Unsupported intervention; population must use balanced flows")
+            keys.add((e,m))
+    return ext
+def validate_claims(c,prior,state,target,review,lines,events):
+    for x in review["claims"]:
         i=x["line"]; a=x["anchor"]; e=x["entity"]; m=x["metric"]
-        need(integer(i) and 0<i<=len(lines) and isinstance(a,str) and a.strip() and a in lines[i-1],"Claim anchor mismatch")
-        need(e in state["metrics"] and m in state["metrics"][e] and integer(x["value"])
-             and state["metrics"][e][m]==x["value"],"Claim conflicts with projected state")
-    guards.check_population_review(lines,r,need)
-    return digest(r)
+        need(anchor_ok(lines,i,a),"Claim anchor mismatch")
+        at=x.get("minute",clock(target))
+        need(integer(at) and prior["clock"]<=at<=clock(target),"Claim time outside episode")
+        need(e in state["metrics"] and m in state["metrics"][e] and integer(x["value"]),"Unknown claim metric/value")
+        if x.get("claim_type")=="CAPACITY":
+            pop=c["entities"][e]["metrics"].get("population",{})
+            need(m!="population" and m in pop.get("limits",[]),"Capacity is not resident population")
+        value=prior["metrics"][e][m]
+        if value is not None:
+            value+=sum(d["delta"] for event in events if event["minute"]<=at and event["status"]=="APPLIED"
+                       for d in event["changes"] if d["entity"]==e and d["metric"]==m)
+        need(value==x["value"],"Claim conflicts with projected state at observation time")
+    guards.check_population_review(lines,review,need)
+    return digest(review)
 def prepare_close(root,head,new_head,closure):
     d=root/BASE
     if not (d/"config.json").exists():
         need(not (d/"snapshot.json").exists() and not (d/"journal").exists(),"Config removed")
         return None
-    c,s=replay(root,head); h=head_ref(new_head); nxt,events=advance(c,s,h)
-    review=validate_claims(root,nxt,h,closure)
+    c,s=replay(root,head); h=head_ref(new_head)
+    packet,lines=load_review(root,h,closure)
+    ext=source_interventions(c,s,h,packet,lines)
+    nxt,events=advance(c,s,h,ext)
+    review=validate_claims(c,s,nxt,h,packet,lines,events)
     entry=dict(schema=VERSION,target=h,previous_sha256=digest(s),events=events,state_sha256=digest(nxt),claim_review_sha256=review)
     p=d/"journal"/f'{h["sequence"]:09d}.json'; need(not p.exists(),"Duplicate closure")
     return p,entry,d/"snapshot.json",nxt
@@ -205,7 +268,7 @@ def query(root,entity=None):
     return dict(status="MODEL_PROJECTION",head=s["head"],clock=s["clock"],
         metrics=s["metrics"] if entity is None else s["metrics"][entity],
         coverage={e:x["coverage"] for e,x in c["entities"].items() if entity is None or e==entity},
-        model_sha256=s["config_sha256"],note="Modeled state, not independently measured census; null is unknown.")
+        model_sha256=s["config_sha256"],baseline_sources={e:{m:v.get("evidence") for m,v in x["metrics"].items()} for e,x in c["entities"].items() if entity is None or e==entity},note="Modeled state, not independently measured census; null is unknown.")
 def census(root,entity):
     q=query(root,entity)
     if q["status"]=="NOT_CONFIGURED": return q
@@ -229,6 +292,7 @@ def census(root,entity):
         entity=entity,head=s["head"],baseline_head=c["baseline"],baseline_population=baseline,
         population=current,recorded_model_flows=flows if baseline is not None else None,
         capacity={k:s["metrics"][entity][k] for k in limits},model_sha256=s["config_sha256"],
+        baseline_evidence=c["entities"][entity]["metrics"]["population"].get("evidence"),
         note="Model flows since baseline, not independently measured vital statistics.")
 
 def main(argv=None):
