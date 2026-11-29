@@ -1,0 +1,1340 @@
+{
+  "schema": "worldroot-r36-omega-simulation-convergence-v1",
+  "base": "8deb8119d1b4ebf0d1e772d572a828f145744b9f",
+  "examined_main": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+  "policy_pin": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+  "mode": "STATIC_CONTRACT_REVIEW_NOT_NATIVE_CONFIG",
+  "sources": [
+    {
+      "path": "editorial/codex-staging/r36-world-codex-omega-007-reference-graph-v1.json",
+      "ref": "8deb8119d1b4ebf0d1e772d572a828f145744b9f",
+      "blob": "e4687fcd387e92f190331a2841015ef5229cfd48"
+    },
+    {
+      "path": "worldroot/world_simulation.py",
+      "ref": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+      "blob": "438ceb88aae0df2835daa9552c19e674a18c14fb"
+    },
+    {
+      "path": "worldroot/world_simulation_guards.py",
+      "ref": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+      "blob": "bc6bef50489a8a6fd5f4731fadfdfcd0107b02ba"
+    },
+    {
+      "path": "worldroot/git_cycle.py",
+      "ref": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+      "blob": "ac0860aa0d773dde64517a53bc7f94529db84859"
+    },
+    {
+      "path": "tests/test_world_simulation.py",
+      "ref": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+      "blob": "df6c8803ac7ffbf7e8b380d5daef512a4492aceb"
+    },
+    {
+      "path": "canon/HEAD.json",
+      "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+      "blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5"
+    },
+    {
+      "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+      "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+      "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275"
+    },
+    {
+      "path": "preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+      "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+      "blob": "19a1c9520c1f133c18621bd13a25de29af043ba9"
+    },
+    {
+      "path": "author-approvals/LVI-C09-PII-D580-RATIFICATION-20261126.json",
+      "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+      "blob": "9a211acf0b47c6d33f5a9c81d0cfca12212ae533"
+    }
+  ],
+  "checks": {
+    "registry_195": true,
+    "unique_ids": true,
+    "source_links_32": true,
+    "head_immutable": true,
+    "d580_preparation": true,
+    "ratification_pending": true,
+    "native_id_pattern": true,
+    "unknown_null": true,
+    "population_requires_capacity": true,
+    "source_closed_sequence": true,
+    "resident_evidence": true,
+    "no_population_activity": true,
+    "balanced_migration": true,
+    "calibrated_rates": true,
+    "inert_no_config": true,
+    "simulation_before_sqlite": true,
+    "native_test_definitions": true,
+    "policy_pin_unchanged": true
+  },
+  "metrics": {
+    "static_checks": 18,
+    "total": 18,
+    "syntactically_valid_ids": 154,
+    "namespace_incompatible_ids": 41,
+    "approved_native_entities": 0,
+    "native_test_definitions": 17,
+    "native_tests_executed": 0
+  },
+  "entity_routes": [
+    {
+      "id": "lucas",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "miren",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "varo",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "kael",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "lysa",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "nox",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "sistema",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "rumo",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "kairon",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "caedren",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "astra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "brannik",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "naira",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "sael",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "dorek",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "maelis",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "reva",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ysol",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "seron",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "luren",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "edric",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "nixa",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "tavren",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "rhem",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "cirn",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "thalor-althea",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "thaeron",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "iriel",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "talis",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "tharvek",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "bressa",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "elyrien",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "virandor",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "elen",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "neris",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "velkar",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "serakh",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "varkhess",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "orelia",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "rhazek",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "lethira",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "serina",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "morvek",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "avelna",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ithran",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "vesra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "nelo",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "maia",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ira",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "adela",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "edran",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "enna",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "veskan",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "lyra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "aeldric",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ilva",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "serenna",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "yra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "seris",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ivena",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ordan",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "edrik",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "sella",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "merovan",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "vessa",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "aurel",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "seyra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "rael",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "eren",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "hedra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "orven",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "nemi",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "candidate:tessa-maren",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:beren-tol",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:sarela",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:nemia",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:aida",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:teria",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:aliria",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:darien",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:severo",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "chr-tessa-arin",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-tessa-morven",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-tessa-municipal",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-marek-solen",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-ferran-dosk",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-loris-marinheiro",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-veskan-rohl",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-durghan-uzgor",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-grazha-uzgor",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-korr-uzgor",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-elyan-legiao",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-oren-legiao",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-elion-genese",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-fen-registro",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "chr-halden-cozinheiro",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "darius",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "malrek",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "toran",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "egide-dupla",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "muralha-viva",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "tridente-runico",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "sol-feerico",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "anel-cronos",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "raizes-pedra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ancoras-limiar",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "coracoes-reserva",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "oraculo-aurora",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "malha-dissipacao",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "veu-ruptura",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "veu-mil-horizontes",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "canto-vigilia",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "sentinelas-ebano",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "vaga-lumes-horizonte",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "portoes-verdade",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "circulos-socorro",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ceu-respirante",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "casa-abraca",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ultimo-horizonte",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "base-aurora",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "torre-criador",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "horizonte-aberto",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "malha-aurora",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "argos",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "asa-livre",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "sete-caminhos-cedro",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ponte-retorno",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "ferro-horizonte",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "coracao-aerun",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "niraven",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "aerun-instituto",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "aerun-guardiao",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "tres-arcos",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "arvendell",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "thalor",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "halvern-region",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "calderva",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "renshar",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "serevan",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "seral",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "veyra",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "vale-oficios",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "pedras-claras",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "golfo-exterior",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "casa-tres-poderes",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "casa-jardim-branco",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "forja-aurora",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "observatorio-criador",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "academia-tres-arcos",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "academia-horizonte",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "hz-1",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "campo-aurora",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "legiao",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "dominato",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "bandeira-cinzenta",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "genese",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "canal-soberano",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "circulacao-retorno",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "convergencia-voluntaria",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "matriz-germinal",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "plot:halvern",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:velkar",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:seis-marcas",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:talis",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:nira",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:ithran",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:ferro",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:conferencia",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:asa",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:mar",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "plot:coracao",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:velarios",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:cafe-egua",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:segunda-feira-egua",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:casa-horizontes",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:observatorio-dimensional",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:varandas-altas",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:varzea-fornos-baixos",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:cabelos-de-luz",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:passos-criador",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:pedras-assobiam",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:academia-projeto-pessoas",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:ceramica-fornos-baixos",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:lema-nenhum-fica-para-tras",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "candidate:caderno-historias-vivendo",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "item:lira-caderno-d305",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "item:vareth-placa-d253",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "item:iana-placa-d240",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "item:desenho-calderva-d366",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "item:caedren-bone-d393",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "item:caedren-espada-observada",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "item:argos-gravetos-d579",
+      "simulation_id_syntax": false,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_NAMESPACE_ADAPTER_OR_EXCLUDE"
+    },
+    {
+      "id": "org-uzgor",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "place-pedreira-oriental-arvendell",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    },
+    {
+      "id": "place-camara-origem",
+      "simulation_id_syntax": true,
+      "eligibility": "NOT_ESTABLISHED",
+      "route": "HOLD_DOMAIN_AND_SOURCE_MAPPING"
+    }
+  ],
+  "demography": {
+    "entity": "tres-arcos",
+    "historical_evidence": {
+      "blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+      "offset": 252886,
+      "refs": [
+        273352,
+        273356,
+        273370,
+        273374,
+        273382,
+        273388,
+        273398,
+        273400,
+        273404,
+        273406,
+        273410,
+        273412,
+        273414
+      ],
+      "observations": [
+        {
+          "day": 140,
+          "value": 1142,
+          "classification": "HISTORICAL_RESIDENT_COUNT_REPORTED_D367"
+        },
+        {
+          "day": 367,
+          "as_of_day": 366,
+          "value": 2918,
+          "classification": "HISTORICAL_REGISTERED_HABITUAL_RESIDENTS"
+        },
+        {
+          "day": 367,
+          "value": 300,
+          "classification": "SUBSET_ALREADY_INCLUDED_NOT_ADDITIVE"
+        },
+        {
+          "day": 367,
+          "value": 10000,
+          "classification": "GROWTH_GOAL_NOT_POPULATION_OR_CAPACITY",
+          "qualifier": "+"
+        }
+      ]
+    },
+    "baseline_d579": {
+      "population": null,
+      "housing_capacity": null,
+      "services_capacity": null,
+      "resources": null,
+      "production": null,
+      "migration_flows": null,
+      "rates": null,
+      "reason": "Historical text supports past counts only; no closed-episode evidence reconciled to sequence 50, no author-approved rate calibration."
+    },
+    "exclude": [
+      "Calderva population",
+      "temporary visitors",
+      "pending registrations",
+      "service automata"
+    ],
+    "historical_source_is_not_native_closed_episode_proof": true
+  },
+  "routes": {
+    "population": "RESIDENT_COUNT_AT_BASELINE_ONLY",
+    "capacity": "SEPARATE_METRIC_SOURCE_BOUND",
+    "projection": "MODEL_NOT_CENSUS",
+    "resources": "NONNEGATIVE_INTEGER_WITH_UNIT_AND_PROOF",
+    "production": "APPROVED_ACTOR_CAUSE_SCHEDULE_AND_DELTA",
+    "circulation": "BALANCED_MIGRATION_AND_CALIBRATED_ROUTE",
+    "unknown": "NULL_NOT_ZERO"
+  },
+  "gates": {
+    "policy_pin_mismatch": true,
+    "production_config_not_created": true,
+    "source_scope_not_escalated": true,
+    "ci_run_observed_for_examined_main": false,
+    "independent_benchmark": false,
+    "native_compatibility": "HOLD"
+  },
+  "limitations": [
+    "Static checks inspect native code and exact editorial input; no Python execution or real archive replay.",
+    "17 test definitions are not test results. Connector returned no PR workflow runs or combined statuses for examined merge commit; not proof no CI ever ran.",
+    "No config exists at pinned archive path (404 on fetch); no activation attempted. Current source code has new simulation but operational policy pin remains earlier R36. No new native mapping, no metric values promoted."
+  ]
+}
