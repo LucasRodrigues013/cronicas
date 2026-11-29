@@ -1,0 +1,197 @@
+{
+  "schema": "worldroot-r36-omega-008-internal-retrieval-pilot-v1",
+  "base": "8deb8119d1b4ebf0d1e772d572a828f145744b9f",
+  "mode": "INTERNAL_NON_BLIND_PILOT_NOT_CERTIFICATION",
+  "question_input_blob": "79408a29db396c39bb1b5f62a33d659e75a8440e",
+  "answers": [
+    {
+      "id": "OMEGA-Q001",
+      "answer": "579, sequência 50.",
+      "evidence": {
+        "path": "canon/HEAD.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+        "fields": [
+          "day",
+          "sequence"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q002",
+      "answer": "Livro VI, capítulo 9, parte I, 23h02.",
+      "evidence": {
+        "path": "canon/HEAD.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+        "fields": [
+          "book",
+          "chapter",
+          "part",
+          "hour"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q003",
+      "answer": "Ratificação autoral registrada, aguardando fechamento canônico atômico; escolha de continuação ainda nula.",
+      "evidence": {
+        "path": "author-approvals/LVI-C09-PII-D580-RATIFICATION-20261126.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "9a211acf0b47c6d33f5a9c81d0cfca12212ae533",
+        "fields": [
+          "status",
+          "continuation_choice",
+          "previous_sequence"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q004",
+      "answer": "22h37",
+      "evidence": {
+        "path": "author-approvals/LVI-C09-PII-D580-RATIFICATION-20261126.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "9a211acf0b47c6d33f5a9c81d0cfca12212ae533",
+        "fields": [
+          "hour"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q005",
+      "answer": "main",
+      "evidence": {
+        "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+        "fields": [
+          "engine_code_branch"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q006",
+      "answer": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+      "evidence": {
+        "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+        "fields": [
+          "engine_code_commit"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q007",
+      "answer": "Não. Metadados de episódio permanecem na revisão 35.",
+      "evidence": {
+        "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+        "fields": [
+          "production_release.episode_metadata_revision"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q008",
+      "answer": "Não. A preparação registra semantic_certification=false.",
+      "evidence": {
+        "path": "preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+        "fields": [
+          "semantic_certification",
+          "canon_changed"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q009",
+      "answer": "Não. drive_sync_active=false; HEAD indica NAO_SINCRONIZADO.",
+      "evidence": {
+        "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+        "fields": [
+          "limits.drive_sync_active"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q010",
+      "answer": "Não. O índice é auxílio editorial; requer revisão vinculada à fonte e não autoriza promoção automática.",
+      "evidence": {
+        "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+        "fields": [
+          "before_new_episode.universal_codex.rule",
+          "r36_convergence.semantic_reconciliation",
+          "r36_convergence.canon_promotion"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q011",
+      "answer": "Não. LEVEL_7_CG_NOT_CERTIFIED; liberação controlada do motor, não certificação formal.",
+      "evidence": {
+        "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+        "fields": [
+          "production_release.homologation",
+          "r36_maturity.formal_level7_certified"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    },
+    {
+      "id": "OMEGA-Q012",
+      "answer": "Não. Experimento descartado; apenas lições editoriais, sem autoridade de narrativa, personagem, escolha ou continuidade.",
+      "evidence": {
+        "path": "ops/ENGINE_PUBLISHING_POLICY.json",
+        "ref": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+        "fields": [
+          "noncanonical_test_exclusion"
+        ]
+      },
+      "status": "INTERNAL_RETRIEVAL_PILOT_NOT_INDEPENDENT_NOT_SCORED"
+    }
+  ],
+  "metrics": {
+    "internal_questions_answered": 12,
+    "independent_questions_answered": 0,
+    "total_questions": 168,
+    "score": null
+  },
+  "ci": {
+    "commit": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+    "pr_workflow_runs_returned": 0,
+    "combined_statuses_returned": 0,
+    "connector_scope": "PR-triggered runs first page only; no native result verifiable from these endpoints",
+    "native_tests_executed": 0
+  },
+  "gates": {
+    "independent_evaluator_required": true,
+    "answer_key_not_read_in_this_pilot": true,
+    "homologation": false,
+    "production_activation": false
+  },
+  "limits": [
+    "Current conversation has prior exposure to benchmark context; pilot is not blind or independent. No comparison with answer key, no score. Remaining 156 questions not attempted here; all 168 require independent evaluation.",
+    "Operational pin and examined main are distinct; no CI run dispatched."
+  ]
+}
