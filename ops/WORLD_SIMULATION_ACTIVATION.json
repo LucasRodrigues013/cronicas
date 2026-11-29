@@ -1,0 +1,1114 @@
+{
+  "schema": "worldroot-simulation-activation-v1",
+  "status": "AUTHOR_APPROVED_STAGED",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "approval_ref": "USER_MESSAGE_2026-11-29_APPROVES_WORLD_SIMULATION_AND_FINALIZATION",
+  "verified_head": {
+    "episode_id": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+    "sequence": 50,
+    "day": 579,
+    "hour": "23h02",
+    "closure_sha256": "9a6519869169a24bded6d06961756d9f44634642f59a0326682d45273ce9bfa8"
+  },
+  "start_after": {
+    "episode_id": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+    "sequence": 51,
+    "source_sha256": "fbbd336838b3f039196eaa13037e109c49dcf4bd596d30ca48cea8995b3c04b5"
+  },
+  "frozen_git_blobs": {
+    "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/checkpoint_candidato.json": "3746ca89477c103b23765f78cb288820f664e990",
+    "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/episode_draft.json": "54b8b5a8bfc58eb71e5afec9abdb915142e55f5d",
+    "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/eventos_e_consequencias.json": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+    "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/manifesto_imutavel.json": "21fbfcbc948cf187bd714641d83491bb196f598c",
+    "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/narrativa_integral.md": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+    "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/opcoes.json": "bf864c0bcedd4c4e205b30aee64591b53e4abe22",
+    "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/source_proof.json": "5737f7b5fe6e817a63f2b68c6251f75fe77b07f1",
+    "preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+    "requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json": "2546330ab482c507ec4d0bafee3d4f42a0a9333c"
+  },
+  "model": {
+    "entities": {
+      "tres-arcos": {
+        "label": "Três Arcos",
+        "location": "Três Arcos",
+        "metrics": {
+          "population": {
+            "domain": "demography",
+            "value": null,
+            "kind": "UNKNOWN",
+            "limits": [
+              "resident_housing_capacity",
+              "resident_service_capacity"
+            ],
+            "unit": "persons",
+            "reason": "No reconciled current count recovered"
+          },
+          "resident_housing_capacity": {
+            "domain": "housing",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "resident_service_capacity": {
+            "domain": "infrastructure",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "horizonte_aberto_design_capacity": {
+            "domain": "housing",
+            "value": 100000,
+            "unit": "persons",
+            "evidence": {
+              "episode": "LVI-C01-PIII-D539-AUTHOR-SOURCE",
+              "line": 3657,
+              "anchor": "capacidade projetada para 100 mil futuros residentes",
+              "sha256": "74bb2ae185f21262a292d1a48e2c75e703d8ee92659f43f97c39d0174c2fd2e7"
+            },
+            "kind": "HISTORICAL_OBSERVATION",
+            "qualification": "D539 design capacity of one district; not occupancy, operational service capacity or total city capacity."
+          },
+          "horizonte_aberto_homes_created": {
+            "domain": "housing",
+            "value": 40000,
+            "unit": "homes",
+            "evidence": {
+              "episode": "LVI-C01-PIII-D539-AUTHOR-SOURCE",
+              "line": 3657,
+              "anchor": "40 mil moradias",
+              "sha256": "74bb2ae185f21262a292d1a48e2c75e703d8ee92659f43f97c39d0174c2fd2e7"
+            },
+            "kind": "HISTORICAL_OBSERVATION",
+            "qualification": "D539 physical construction; current occupancy unknown."
+          },
+          "malha_original_units_created": {
+            "domain": "infrastructure",
+            "value": 3600,
+            "unit": "units",
+            "evidence": {
+              "episode": "LVI-C01-PIV-D540-AUTHOR-SOURCE",
+              "line": 947,
+              "anchor": "distintos dos 3.600 existentes",
+              "sha256": "61877abadada69a64f5be666db128c6c679e215cd6f99a7498e9f8272d47fc83"
+            },
+            "kind": "HISTORICAL_OBSERVATION",
+            "qualification": "D540 original municipal cohort, historical inventory only; not current working strength."
+          },
+          "malha_additional_units_created": {
+            "domain": "infrastructure",
+            "value": 1500,
+            "unit": "units",
+            "evidence": {
+              "episode": "LVI-C01-PIV-D540-AUTHOR-SOURCE",
+              "line": 947,
+              "anchor": "1.500 novos autômatos técnicos funcionais",
+              "sha256": "61877abadada69a64f5be666db128c6c679e215cd6f99a7498e9f8272d47fc83"
+            },
+            "kind": "HISTORICAL_OBSERVATION",
+            "qualification": "D540 additional municipal cohort; excludes private units and Rumo."
+          },
+          "transit_compositions_created": {
+            "domain": "infrastructure",
+            "value": 24,
+            "unit": "units",
+            "evidence": {
+              "episode": "LVI-C01-PIV-D540-AUTHOR-SOURCE",
+              "line": 947,
+              "anchor": "24 composições arcanas",
+              "sha256": "61877abadada69a64f5be666db128c6c679e215cd6f99a7498e9f8272d47fc83"
+            },
+            "kind": "HISTORICAL_OBSERVATION",
+            "qualification": "Historical creation, not present operational count."
+          },
+          "collective_vehicles_created": {
+            "domain": "infrastructure",
+            "value": 96,
+            "unit": "units",
+            "evidence": {
+              "episode": "LVI-C01-PIV-D540-AUTHOR-SOURCE",
+              "line": 947,
+              "anchor": "96 veículos coletivos criados",
+              "sha256": "61877abadada69a64f5be666db128c6c679e215cd6f99a7498e9f8272d47fc83"
+            },
+            "kind": "HISTORICAL_OBSERVATION",
+            "qualification": "Historical creation, not present operational count."
+          },
+          "civil_supply_work": {
+            "domain": "society",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 2007,
+              "anchor": "Lysa encaminhou a confirmação das entregas",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          },
+          "artisan_work": {
+            "domain": "culture",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1081,
+              "anchor": "Quero que a autoria permaneça no registro da encomenda.",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "MODELED",
+          "science": "UNKNOWN",
+          "industry": "UNKNOWN",
+          "society": "MODELED",
+          "diplomacy": "UNKNOWN",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "forja-aurora": {
+        "label": "Forja Aurora",
+        "location": "Três Arcos",
+        "metrics": {
+          "engineering_work": {
+            "domain": "industry",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 399,
+              "anchor": "Dorek entregou a relação das ferramentas à equipe de carga.",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "UNKNOWN",
+          "industry": "MODELED",
+          "society": "UNKNOWN",
+          "diplomacy": "UNKNOWN",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "aerun": {
+        "label": "Instituto AERÚN",
+        "location": "Três Arcos",
+        "metrics": {
+          "research_work": {
+            "domain": "science",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1197,
+              "anchor": "Astra propôs uma forma de identificar os pedidos",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          },
+          "cooperation_work": {
+            "domain": "diplomacy",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1181,
+              "anchor": "a primeira sessão de trabalho posterior à abertura",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "MODELED",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "MODELED",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "campo-aurora": {
+        "label": "Campo Aurora",
+        "location": "Três Arcos",
+        "metrics": {
+          "logistics_work": {
+            "domain": "infrastructure",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 2035,
+              "anchor": "a equipe verificaria o carregamento conforme as solicitações aceitas",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "MODELED",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "UNKNOWN",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "UNKNOWN",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "halvern": {
+        "label": "Halvern",
+        "location": "Halvern",
+        "metrics": {
+          "population": {
+            "domain": "demography",
+            "value": null,
+            "kind": "UNKNOWN",
+            "limits": [
+              "resident_housing_capacity",
+              "resident_service_capacity"
+            ],
+            "unit": "persons",
+            "reason": "No reconciled current count recovered"
+          },
+          "resident_housing_capacity": {
+            "domain": "housing",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "resident_service_capacity": {
+            "domain": "infrastructure",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "civil_health_work": {
+            "domain": "health",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+              "line": 453,
+              "anchor": "Isto pode viajar para Halvern amanhã.",
+              "sha256": "833bc76f88eee2956678dbf58e63e7175a8b773976599f2da7520968524fc516"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "MODELED",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "UNKNOWN",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "UNKNOWN",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "pedras-claras": {
+        "label": "Pedras Claras",
+        "location": "Halvern",
+        "metrics": {
+          "population": {
+            "domain": "demography",
+            "value": null,
+            "kind": "UNKNOWN",
+            "limits": [
+              "resident_housing_capacity",
+              "resident_service_capacity"
+            ],
+            "unit": "persons",
+            "reason": "No reconciled current count recovered"
+          },
+          "resident_housing_capacity": {
+            "domain": "housing",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "resident_service_capacity": {
+            "domain": "infrastructure",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "custody_work": {
+            "domain": "diplomacy",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1265,
+              "anchor": "O original permanece nas Pedras Claras.",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "UNKNOWN",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "MODELED",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "renshar": {
+        "label": "Renshar",
+        "location": "Renshar",
+        "metrics": {
+          "population": {
+            "domain": "demography",
+            "value": null,
+            "kind": "UNKNOWN",
+            "limits": [
+              "resident_housing_capacity",
+              "resident_service_capacity"
+            ],
+            "unit": "persons",
+            "reason": "No reconciled current count recovered"
+          },
+          "resident_housing_capacity": {
+            "domain": "housing",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "resident_service_capacity": {
+            "domain": "infrastructure",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "market_work": {
+            "domain": "trade",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1599,
+              "anchor": "Orelia registrou a autorização.",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          },
+          "political_work": {
+            "domain": "factions",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1611,
+              "anchor": "um motivo para vigiar cuidadosamente aquilo que viria depois.",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "UNKNOWN",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "UNKNOWN",
+          "factions": "MODELED",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "MODELED"
+        }
+      },
+      "vale-dos-oficios-baixos": {
+        "label": "Vale dos Ofícios Baixos",
+        "location": "Vale dos Ofícios Baixos",
+        "metrics": {
+          "population": {
+            "domain": "demography",
+            "value": null,
+            "kind": "UNKNOWN",
+            "limits": [
+              "resident_housing_capacity",
+              "resident_service_capacity"
+            ],
+            "unit": "persons",
+            "reason": "No reconciled current count recovered"
+          },
+          "resident_housing_capacity": {
+            "domain": "housing",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "resident_service_capacity": {
+            "domain": "infrastructure",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "archive_work": {
+            "domain": "science",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1677,
+              "anchor": "um lugar que poderiam investigar com autorização",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "MODELED",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "UNKNOWN",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "serevan": {
+        "label": "Serevan",
+        "location": "Serevan",
+        "metrics": {
+          "population": {
+            "domain": "demography",
+            "value": null,
+            "kind": "UNKNOWN",
+            "limits": [
+              "resident_housing_capacity",
+              "resident_service_capacity"
+            ],
+            "unit": "persons",
+            "reason": "No reconciled current count recovered"
+          },
+          "resident_housing_capacity": {
+            "domain": "housing",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "resident_service_capacity": {
+            "domain": "infrastructure",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "reconnaissance_work": {
+            "domain": "science",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+              "line": 1703,
+              "anchor": "Serina segurava o desenho que havia sido corrigido com os depoimentos dos sobreviventes.",
+              "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "MODELED",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "UNKNOWN",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      },
+      "thalor": {
+        "label": "Thalor",
+        "location": "Thalor",
+        "metrics": {
+          "population": {
+            "domain": "demography",
+            "value": null,
+            "kind": "UNKNOWN",
+            "limits": [
+              "resident_housing_capacity",
+              "resident_service_capacity"
+            ],
+            "unit": "persons",
+            "reason": "No reconciled current count recovered"
+          },
+          "resident_housing_capacity": {
+            "domain": "housing",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "resident_service_capacity": {
+            "domain": "infrastructure",
+            "value": null,
+            "kind": "UNKNOWN",
+            "unit": "persons"
+          },
+          "diplomatic_work": {
+            "domain": "diplomacy",
+            "value": 0,
+            "kind": "MODEL_COUNTER",
+            "unit": "scheduled_work_block",
+            "evidence": {
+              "episode": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+              "line": 127,
+              "anchor": "uma confirmação de Thalor",
+              "sha256": "833bc76f88eee2956678dbf58e63e7175a8b773976599f2da7520968524fc516"
+            },
+            "qualification": "Counter begins at activation; not prior history or completed deliverables."
+          }
+        },
+        "coverage": {
+          "demography": "UNKNOWN",
+          "economy": "UNKNOWN",
+          "housing": "UNKNOWN",
+          "infrastructure": "UNKNOWN",
+          "health": "UNKNOWN",
+          "education": "UNKNOWN",
+          "defense": "UNKNOWN",
+          "technology": "UNKNOWN",
+          "culture": "UNKNOWN",
+          "science": "UNKNOWN",
+          "industry": "UNKNOWN",
+          "society": "UNKNOWN",
+          "diplomacy": "MODELED",
+          "factions": "UNKNOWN",
+          "characters": "UNKNOWN",
+          "guilds": "UNKNOWN",
+          "dungeons": "UNKNOWN",
+          "fauna": "UNKNOWN",
+          "flora": "UNKNOWN",
+          "trade": "UNKNOWN"
+        }
+      }
+    },
+    "rules": [
+      {
+        "id": "tres-arcos_civil_supply_work",
+        "kind": "activity",
+        "actor": "lysa",
+        "cause": "Autonomous civil follow-up, resource reconciliation and documented cooperation; not automatic shipment.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_ACCELERATED_CIVIC",
+        "period_minutes": 360,
+        "first_after_minutes": 360,
+        "max_runs": 120,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 2007,
+          "anchor": "Lysa encaminhou a confirmação das entregas",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "tres-arcos",
+            "metric": "civil_supply_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "tres-arcos_artisan_work",
+        "kind": "activity",
+        "actor": "ilva",
+        "cause": "Artisan work on already accepted commission; no completed items inferred.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_ARCANO_ARTISAN",
+        "period_minutes": 480,
+        "first_after_minutes": 480,
+        "max_runs": 90,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1081,
+          "anchor": "Quero que a autoria permaneça no registro da encomenda.",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "tres-arcos",
+            "metric": "artisan_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "forja-aurora_engineering_work",
+        "kind": "activity",
+        "actor": "dorek",
+        "cause": "Tooling, technical preparation and engineering work; model blocks not invented production volume.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_ARCANO_INDUSTRIAL_FAST",
+        "period_minutes": 240,
+        "first_after_minutes": 240,
+        "max_runs": 180,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 399,
+          "anchor": "Dorek entregou a relação das ferramentas à equipe de carga.",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "forja-aurora",
+            "metric": "engineering_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "aerun_research_work",
+        "kind": "activity",
+        "actor": "astra",
+        "cause": "Independent research and information design work; no automatic discoveries.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_ARCANO_RESEARCH_FAST",
+        "period_minutes": 240,
+        "first_after_minutes": 240,
+        "max_runs": 180,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1197,
+          "anchor": "Astra propôs uma forma de identificar os pedidos",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "aerun",
+            "metric": "research_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "aerun_cooperation_work",
+        "kind": "activity",
+        "actor": "miren",
+        "cause": "Cooperation preparation within actual agreement; no fabricated treaties.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_ARCANO_CIVIC",
+        "period_minutes": 480,
+        "first_after_minutes": 480,
+        "max_runs": 90,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1181,
+          "anchor": "a primeira sessão de trabalho posterior à abertura",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "aerun",
+            "metric": "cooperation_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "campo-aurora_logistics_work",
+        "kind": "activity",
+        "actor": "naira",
+        "cause": "Existing cargo preparation, verification and logistics; no automatic departures.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_ARCANO_LOGISTICS",
+        "period_minutes": 360,
+        "first_after_minutes": 360,
+        "max_runs": 120,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 2035,
+          "anchor": "a equipe verificaria o carregamento conforme as solicitações aceitas",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "campo-aurora",
+            "metric": "logistics_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "halvern_civil_health_work",
+        "kind": "activity",
+        "actor": "ivena",
+        "cause": "Civil medical cooperation and preparation; no invented patient totals.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_REGIONAL_STANDARD",
+        "period_minutes": 720,
+        "first_after_minutes": 720,
+        "max_runs": 60,
+        "evidence": {
+          "episode": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+          "line": 453,
+          "anchor": "Isto pode viajar para Halvern amanhã.",
+          "sha256": "833bc76f88eee2956678dbf58e63e7175a8b773976599f2da7520968524fc516"
+        },
+        "changes": [
+          {
+            "entity": "halvern",
+            "metric": "civil_health_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "pedras-claras_custody_work",
+        "kind": "activity",
+        "actor": "posto-civil",
+        "cause": "Custody and verification only, no fictional delivery or disclosure.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_REGIONAL_STANDARD",
+        "period_minutes": 1440,
+        "first_after_minutes": 1440,
+        "max_runs": 30,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1265,
+          "anchor": "O original permanece nas Pedras Claras.",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "pedras-claras",
+            "metric": "custody_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "renshar_market_work",
+        "kind": "activity",
+        "actor": "orelia",
+        "cause": "Limited authorized commercial coordination; no conquest, guaranteed revenue or incorporation.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_REGIONAL_STANDARD",
+        "period_minutes": 720,
+        "first_after_minutes": 720,
+        "max_runs": 60,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1599,
+          "anchor": "Orelia registrou a autorização.",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "renshar",
+            "metric": "market_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "renshar_political_work",
+        "kind": "activity",
+        "actor": "avelna",
+        "cause": "Review of political implications, no presumed policy or outcome.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_REGIONAL_STANDARD",
+        "period_minutes": 1440,
+        "first_after_minutes": 1440,
+        "max_runs": 30,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1611,
+          "anchor": "um motivo para vigiar cuidadosamente aquilo que viria depois.",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "renshar",
+            "metric": "political_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "vale-dos-oficios-baixos_archive_work",
+        "kind": "activity",
+        "actor": "bressa",
+        "cause": "Document review and permitted investigation; no new artifact discovery asserted.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_REGIONAL_STANDARD",
+        "period_minutes": 720,
+        "first_after_minutes": 720,
+        "max_runs": 60,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1677,
+          "anchor": "um lugar que poderiam investigar com autorização",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "vale-dos-oficios-baixos",
+            "metric": "archive_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "serevan_reconnaissance_work",
+        "kind": "activity",
+        "actor": "serina",
+        "cause": "Review of evidence and preparation dependent on sea conditions; no fictional rescue or island discovery.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_REGIONAL_STANDARD",
+        "period_minutes": 1440,
+        "first_after_minutes": 1440,
+        "max_runs": 30,
+        "evidence": {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 1703,
+          "anchor": "Serina segurava o desenho que havia sido corrigido com os depoimentos dos sobreviventes.",
+          "sha256": "4ab9ee62f9269819181dbda86285cfa5d00577c0e68992702921ad1c931ec926"
+        },
+        "changes": [
+          {
+            "entity": "serevan",
+            "metric": "reconnaissance_work",
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "id": "thalor_diplomatic_work",
+        "kind": "activity",
+        "actor": "representacao-thalor",
+        "cause": "Administrative follow-up on evidenced representation; no commitment beyond evidence.",
+        "model_ref": "AUTHOR_APPROVED_MODEL_V1_REGIONAL_STANDARD",
+        "period_minutes": 1440,
+        "first_after_minutes": 1440,
+        "max_runs": 30,
+        "evidence": {
+          "episode": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+          "line": 127,
+          "anchor": "uma confirmação de Thalor",
+          "sha256": "833bc76f88eee2956678dbf58e63e7175a8b773976599f2da7520968524fc516"
+        },
+        "changes": [
+          {
+            "entity": "thalor",
+            "metric": "diplomatic_work",
+            "delta": 1
+          }
+        ]
+      }
+    ],
+    "demography_policy": {
+      "tres-arcos": {
+        "model_ref": "HOLD_UNTIL_CENSUS_AND_SPECIES_RATE_RECOVERY",
+        "birth": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        },
+        "death": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        }
+      },
+      "halvern": {
+        "model_ref": "HOLD_UNTIL_CENSUS_AND_SPECIES_RATE_RECOVERY",
+        "birth": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        },
+        "death": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        }
+      },
+      "pedras-claras": {
+        "model_ref": "HOLD_UNTIL_CENSUS_AND_SPECIES_RATE_RECOVERY",
+        "birth": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        },
+        "death": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        }
+      },
+      "renshar": {
+        "model_ref": "HOLD_UNTIL_CENSUS_AND_SPECIES_RATE_RECOVERY",
+        "birth": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        },
+        "death": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        }
+      },
+      "vale-dos-oficios-baixos": {
+        "model_ref": "HOLD_UNTIL_CENSUS_AND_SPECIES_RATE_RECOVERY",
+        "birth": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        },
+        "death": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        }
+      },
+      "serevan": {
+        "model_ref": "HOLD_UNTIL_CENSUS_AND_SPECIES_RATE_RECOVERY",
+        "birth": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        },
+        "death": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        }
+      },
+      "thalor": {
+        "model_ref": "HOLD_UNTIL_CENSUS_AND_SPECIES_RATE_RECOVERY",
+        "birth": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        },
+        "death": {
+          "per_million_per_day": 0,
+          "max_burst": 1
+        }
+      }
+    },
+    "migration_routes": {},
+    "transport_mode": "DEPARTURE_ARRIVAL",
+    "calibration": {
+      "status": "INITIAL_CONSERVATIVE_MODEL_ASSUMPTIONS_NOT_HISTORICAL_FACTS",
+      "scope": "Recurring bounded work blocks for active institutions. 240–480 minutes vs regional 720–1440; no multiplier for biological growth.",
+      "demography": "HOLD: census, service capacities, species and routes not reconciled; no population schedule enabled. Zero model rates represent suspension, not historical birth/death rate.",
+      "projects": "Work counters express simulated effort only; completed assets, trade volume, population, research discoveries need causal source or approved quantified model.",
+      "coverage": "Initial active fronts not exhaustive; unknown domains explicit."
+    }
+  },
+  "recovery": {
+    "historic_census": "UNKNOWN",
+    "historical_source_limit": "Only source-bound observations; no count derived from capacity."
+  }
+}
