@@ -172,6 +172,9 @@ def _assemble(episode_id: str, payload: dict, *, enforce_presentation: bool = Tr
         "external_saving": "GITHUB_PRIVADO_SEM_OIDC",
         "github_full_story": True,
     }
+    if "world_simulation_review" in payload:
+        from .world_simulation import digest as simulation_digest
+        manifest["world_simulation_review_sha256"]=simulation_digest(payload["world_simulation_review"])
     files["manifesto_imutavel.json"] = _bytes(manifest)
     review_files = {
         "eventos_revisados.json": _bytes(reviewed_events),
