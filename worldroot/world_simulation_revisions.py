@@ -33,7 +33,7 @@ def observed(root,c,s,target,review,lines):
                 and any(a["value"]==value for a in w.guards.population_candidates([source["anchor"]])),
                 "Census needs actual resident count, not forecast/capacity")
         else:
-            w.need(x.get("classification")=="MEASURED_VALUE" and re.search(r"\d",source["anchor"]),
+            w.need(x.get("classification")=="MEASURED_VALUE" and w.guards.quantity_present(source["anchor"],value),
                 "Non-population observation requires measured quantity")
         evidence={"episode":target["episode_id"],"line":source["line"],"anchor":source["anchor"],
                   "sha256":review["source_sha256"],"classification":x["classification"],"as_of_sequence":target["sequence"]}
@@ -57,7 +57,7 @@ def approved_model_change(root,c,s,target,review,lines):
         isinstance(approval.get("literal_user_approval"),str) and approval["literal_user_approval"].strip(),
         "Separate exact author approval required for rule/model revisions")
     w.need(set(change)<= {"schema","previous_config_sha256","reason","source","retire_rules",
-           "new_rules","demography_policy","migration_routes","new_entities"},"Unsupported model revision operation")
+           "new_rules","demography_policy","migration_routes","new_entities","new_metrics"},"Unsupported model revision operation")
     w.need(isinstance(change.get("reason"),str) and change["reason"].strip(),"Revision reason required")
     check_source(review,lines,change.get("source"))
     for e,row in change.get("new_entities",{}).items():
@@ -70,13 +70,22 @@ def approved_model_change(root,c,s,target,review,lines):
                 check_source(review,lines,v["evidence"])
         c["entities"][e]=copy.deepcopy(row);s["metrics"][e]={m:v["value"] for m,v in row["metrics"].items()}
         if "population" in row["metrics"]:s["population_baselines"][e]={"value":None,"head":copy.deepcopy(target),"evidence":None}
+    for e,metrics in change.get("new_metrics",{}).items():
+        w.need(e in c["entities"] and isinstance(metrics,dict),"Unknown entity for new metric")
+        for m,v in metrics.items():
+            w.need(w.ident(m) and m not in s["metrics"][e] and m!="population" and
+                (v["value"] is None or (v.get("kind")=="MODEL_COUNTER" and v["value"]==0)),
+                "New metric must be unknown or model counter")
+            if v["value"]==0:check_source(review,lines,v["evidence"])
+            c["entities"][e]["metrics"][m]=copy.deepcopy(v);s["metrics"][e][m]=v["value"]
     retired=change.get("retire_rules",[])
     w.need(isinstance(retired,list) and len(retired)==len(set(retired)) and set(retired)<=set(s["rules"]),"Unknown rule retirement")
     c["rules"]=[r for r in c["rules"] if r["id"] not in retired]
     for rid in retired:del s["rules"][rid]
+    s["retired_rules"]=sorted(set(s.get("retired_rules",[]))|set(retired))
     for r0 in change.get("new_rules",[]):
         r=copy.deepcopy(r0)
-        w.need(w.ident(r.get("id")) and r["id"] not in s["rules"] and r["id"] not in retired,
+        w.need(w.ident(r.get("id")) and r["id"] not in s["rules"] and r["id"] not in s["retired_rules"],
             "New rule must have a distinct versioned ID")
         check_source(review,lines,r["evidence"])
         first=r.pop("first_after_minutes")
