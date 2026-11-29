@@ -1,0 +1,76 @@
+{
+  "schema": "worldroot-r36-omega-source-access-v1",
+  "lot": "004B",
+  "source_manifest_ref": "b8170ce8ea39fbbf4152d40b0670c9e8e75f7cbb",
+  "method": "immutable blob read, computed Git SHA1 and source SHA256, abc test vectors passed",
+  "sources": [
+    {
+      "source": "02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "path": "history/sources/02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "expected_bytes": 1720637,
+      "actual_bytes": 1720637,
+      "expected_git_sha1": "75906d2b8a2a780b530d8de07162f3d361e6886c",
+      "computed_git_sha1": "75906d2b8a2a780b530d8de07162f3d361e6886c",
+      "expected_sha256": "468635338ce16b22fb9216589ea6c572597d313da70cae7b9e9c08b5689afb81",
+      "computed_sha256": "468635338ce16b22fb9216589ea6c572597d313da70cae7b9e9c08b5689afb81",
+      "match": true,
+      "sael_candidates": []
+    },
+    {
+      "source": "03_DIA_431_A_457_FONTE_LITERAL.txt",
+      "path": "history/sources/03_DIA_431_A_457_FONTE_LITERAL.txt",
+      "expected_bytes": 724105,
+      "actual_bytes": 724105,
+      "expected_git_sha1": "70a558a9df54fbe129b4f8d17dee61a1a8db22a9",
+      "computed_git_sha1": "70a558a9df54fbe129b4f8d17dee61a1a8db22a9",
+      "expected_sha256": "c03918eac20e57762d4f182f6cf3e8562357e0942476369730773484ab46b242",
+      "computed_sha256": "c03918eac20e57762d4f182f6cf3e8562357e0942476369730773484ab46b242",
+      "match": true,
+      "sael_candidates": []
+    },
+    {
+      "source": "04_DIA_457_A_469_FONTE_LITERAL.txt",
+      "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+      "expected_bytes": 1720345,
+      "actual_bytes": 1720345,
+      "expected_git_sha1": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+      "computed_git_sha1": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+      "expected_sha256": "34de2eb03be4e10b829c125498c52b9f425d92946d62c958ac62e22057a1fa86",
+      "computed_sha256": "34de2eb03be4e10b829c125498c52b9f425d92946d62c958ac62e22057a1fa86",
+      "match": true,
+      "sael_candidates": []
+    },
+    {
+      "source": "05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "path": "history/sources/05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "expected_bytes": 637439,
+      "actual_bytes": 637439,
+      "expected_git_sha1": "9bbabb594f59900820073d1ffd9ea4f90d1e39ae",
+      "computed_git_sha1": "9bbabb594f59900820073d1ffd9ea4f90d1e39ae",
+      "expected_sha256": "4162351007e7ccaaa22964d91cda7e0feba82aea48752a09522b9731a68f4385",
+      "computed_sha256": "4162351007e7ccaaa22964d91cda7e0feba82aea48752a09522b9731a68f4385",
+      "match": true,
+      "sael_candidates": [
+        {
+          "line": 22295,
+          "t": "Sael permanecia envolvido com sua frente técnica."
+        }
+      ]
+    },
+    {
+      "source": "06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "path": "history/sources/06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "expected_bytes": 2303256,
+      "actual_bytes": 2303256,
+      "expected_git_sha1": "c85fce532302ad2852a383263c91bd30d407804b",
+      "computed_git_sha1": "c85fce532302ad2852a383263c91bd30d407804b",
+      "expected_sha256": "9e09d84f6c80de7c81fbf3b4f3aa6edf4fc649801c80d25247668ba1c61b8ecd",
+      "computed_sha256": "9e09d84f6c80de7c81fbf3b4f3aa6edf4fc649801c80d25247668ba1c61b8ecd",
+      "match": true,
+      "sael_candidates": []
+    }
+  ],
+  "all_match": true,
+  "bytes": 7105782,
+  "scope": "Integrity only; no semantic certification. Sael keyword candidates require narrative role review."
+}
