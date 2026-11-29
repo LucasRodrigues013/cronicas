@@ -119,5 +119,7 @@ def preflight(root,head,payload):
     target=dict(w.head_ref(head),episode_id=eid,sequence=head["sequence"]+1,day=meta["day"],hour=meta["hour"])
     ext=w.source_interventions(c,s,target,review,lines)
     nxt,events=w.advance(c,s,target,ext)
-    w.validate_claims(c,s,nxt,target,review,lines,events)
+    from .world_simulation_revisions import revise
+    c,nxt,revision=revise(root,c,nxt,target,review,lines)
+    w.validate_claims(c,s,nxt,target,review,lines,events,revision)
     return review
