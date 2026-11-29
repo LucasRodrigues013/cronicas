@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse, copy, hashlib, json, re
 from pathlib import Path
+from . import world_simulation_guards as guards
 
 VERSION="worldroot-world-simulation-v1"
 BASE=Path("canon/world_simulation")
@@ -99,14 +100,18 @@ def validate(c,root=None):
         ready={k for k,v in graph.items() if not v}
         need(ready,"Dependency cycle")
         graph={k:v-ready for k,v in graph.items() if k not in ready}
+    guards.validate_rates(c,need)
     return c
 def initial(c):
     validate(c)
     return dict(schema=VERSION,config_sha256=digest(c),head=copy.deepcopy(c["baseline"]),
         clock=clock(c["baseline"]),metrics={e:{m:v["value"] for m,v in x["metrics"].items()}
-        for e,x in c["entities"].items()},rules={r["id"]:dict(next_due=r["first_due"],runs=0,blocked=0) for r in c["rules"]})
+        for e,x in c["entities"].items()},rules={r["id"]:dict(next_due=r["first_due"],runs=0,blocked=0) for r in c["rules"]},
+        **guards.initial_rates(c,clock(c["baseline"])))
 def apply(c,s,r):
     if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])): return "DEPENDENCY_PENDING"
+    limited=guards.budget(c,s,r)
+    if limited: return limited
     candidate=copy.deepcopy(s["metrics"])
     touched=set()
     for x in r["changes"]:
@@ -122,6 +127,7 @@ def apply(c,s,r):
                 if cap is None:
                     if v>s["metrics"][e][m]: return "UNKNOWN_CAPACITY"
                 elif v>cap: return "CAPACITY_EXCEEDED"
+    guards.budget(c,s,r,consume=True)
     s["metrics"]=candidate
     return "APPLIED"
 def advance(c,prior,target):
@@ -135,10 +141,12 @@ def advance(c,prior,target):
         if not due: break
         need(len(events)<200000,"Event budget exceeded; no partial state")
         t,k=min(due); need(t>start,"Invalid pending schedule")
+        guards.accrue(c,s,t)
         r=rules[k]; v=s["rules"][k]; result=apply(c,s,r)
         v["runs" if result=="APPLIED" else "blocked"]+=1; v["next_due"]+=r["period_minutes"]
         events.append(dict(id=k+":"+str(t),minute=t,rule=k,actor=r["actor"],kind=r["kind"],
                            cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]) if result=="APPLIED" else []))
+    guards.accrue(c,s,end)
     s["clock"]=end; s["head"]=copy.deepcopy(target)
     return s,events
 def replay(root,head):
@@ -147,11 +155,10 @@ def replay(root,head):
     for p in files:
         j=read(p); h=j["target"]
         need(p.name==f'{h["sequence"]:09d}.json' and j["previous_sha256"]==digest(s),"Journal chain broken")
-        closure_check(root,h)
+        closed=closure_check(root,h)
         s,events=advance(c,s,h)
         need(j["events"]==events and j["state_sha256"]==digest(s),"Replay divergence")
-        review=read(d/"claims"/(h["episode_id"]+".json"))
-        need(digest(review)==j["claim_review_sha256"],"Claim review changed")
+        need(validate_claims(root,s,h,closed)==j["claim_review_sha256"],"Claim review changed")
     need(s["head"]==head_ref(head),"Stale projection; no invented catch-up")
     snap=d/"snapshot.json"
     if snap.exists(): need(read(snap)==s,"Snapshot differs from replay")
@@ -171,6 +178,7 @@ def validate_claims(root,state,target,closure):
         need(integer(i) and 0<i<=len(lines) and isinstance(a,str) and a.strip() and a in lines[i-1],"Claim anchor mismatch")
         need(e in state["metrics"] and m in state["metrics"][e] and integer(x["value"])
              and state["metrics"][e][m]==x["value"],"Claim conflicts with projected state")
+    guards.check_population_review(lines,r,need)
     return digest(r)
 def prepare_close(root,head,new_head,closure):
     d=root/BASE
@@ -189,20 +197,51 @@ def persist(prepared):
     return "SIMULATED"
 def query(root,entity=None):
     h=read(root/"canon/HEAD.json")
-    if not (root/BASE/"config.json").exists(): return dict(status="NOT_CONFIGURED",head=head_ref(h),metrics=None)
+    if not (root/BASE/"config.json").exists():
+        need(not (root/BASE/"snapshot.json").exists() and not (root/BASE/"journal").exists(),"Config removed")
+        return dict(status="NOT_CONFIGURED",head=head_ref(h),metrics=None)
     c,s=replay(root,h)
     need(entity is None or entity in s["metrics"],"Unknown entity")
     return dict(status="MODEL_PROJECTION",head=s["head"],clock=s["clock"],
         metrics=s["metrics"] if entity is None else s["metrics"][entity],
         coverage={e:x["coverage"] for e,x in c["entities"].items() if entity is None or e==entity},
         model_sha256=s["config_sha256"],note="Modeled state, not independently measured census; null is unknown.")
+def census(root,entity):
+    q=query(root,entity)
+    if q["status"]=="NOT_CONFIGURED": return q
+    c,s=replay(root,read(root/"canon/HEAD.json"))
+    need("population" in s["metrics"][entity],"Entity has no population metric")
+    baseline=c["entities"][entity]["metrics"]["population"]["value"]
+    flows={"births":0,"deaths":0,"immigration":0,"emigration":0}
+    for p in sorted((root/BASE/"journal").glob("*.json")):
+        for ev in read(p)["events"]:
+            if ev["status"]!="APPLIED": continue
+            for x in ev["changes"]:
+                if x["entity"]!=entity or x["metric"]!="population": continue
+                d=x["delta"]; k=ev["kind"]
+                name="births" if k=="birth" else "deaths" if k=="death" else "immigration" if d>0 else "emigration"
+                flows[name]+=abs(d)
+    current=s["metrics"][entity]["population"]
+    if baseline is not None:
+        need(current==baseline+flows["births"]-flows["deaths"]+flows["immigration"]-flows["emigration"],"Population balance mismatch")
+    limits=c["entities"][entity]["metrics"]["population"]["limits"]
+    return dict(status="UNKNOWN_BASELINE" if baseline is None else "MODEL_PROJECTION",
+        entity=entity,head=s["head"],baseline_head=c["baseline"],baseline_population=baseline,
+        population=current,recorded_model_flows=flows if baseline is not None else None,
+        capacity={k:s["metrics"][entity][k] for k in limits},model_sha256=s["config_sha256"],
+        note="Model flows since baseline, not independently measured vital statistics.")
+
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__); p.add_argument("--archive-root",type=Path,required=True)
     sub=p.add_subparsers(dest="action",required=True)
     q=sub.add_parser("query"); q.add_argument("--entity")
+    q=sub.add_parser("census"); q.add_argument("--entity",required=True)
+    q=sub.add_parser("population-review"); q.add_argument("--literal",type=Path,required=True)
     q=sub.add_parser("preview"); q.add_argument("--day",type=int,required=True); q.add_argument("--hour",required=True)
     a=p.parse_args(argv); root=a.archive_root
     if a.action=="query": result=query(root,a.entity)
+    elif a.action=="census": result=census(root,a.entity)
+    elif a.action=="population-review": result={"status":"CANDIDATES_NOT_FACTS","candidates":guards.population_candidates(a.literal.read_text(encoding="utf-8").splitlines())}
     else:
         h=read(root/"canon/HEAD.json"); c,s=replay(root,h)
         target=dict(head_ref(h),sequence=h["sequence"]+1,day=a.day,hour=a.hour)
