@@ -1,0 +1,60 @@
+{
+  "schema": "worldroot-r36-omega-v17-concurrent-update-v1",
+  "checkpoint": "ba05f4c35c146d2d5bc3b8d328fb16360e9c347f",
+  "status": "EXTERNAL_ENGINE_ADVANCED_AFTER_STAGING_AUDIT_NO_OMEGA_PRODUCTION_CHANGE",
+  "external": {
+    "main": "3fd09258c449275e667c38b909bad24a1021f022",
+    "archive": "03807bc4a36a147a2f206355d29b4e89e86f6620",
+    "policy_blob": "f4e4f19007243444c45a5a2bb40b85ec0e3d34cd",
+    "operational_pin": "3fd09258c449275e667c38b909bad24a1021f022",
+    "activation_blob": "41bc08976ea709b2df9e874b90acf2551077ef0e",
+    "activation_status": "AUTHOR_APPROVED_STAGED",
+    "engine_blob": "462b64451553be53743e0098f8807004e4830288",
+    "requires_runs_supported_in_new_source": true,
+    "policy_status": "STAGED_OPERATIONAL_ACTIVATION_ON_GENUINE_D580_CLOSURE"
+  },
+  "verified_ci": {
+    "candidate": "8d9a7b5397ff8625b6ae21ac27b93dc89a4293c3",
+    "merge_checkout": "7bab52e",
+    "regression": {
+      "run": 46266919043,
+      "job": 141358840684,
+      "conclusion": "success",
+      "tests": 882
+    },
+    "stress": {
+      "run": 46266919054,
+      "job": 141358912708,
+      "conclusion": "success",
+      "tests": 882,
+      "archive_checkout": "497260b"
+    },
+    "activation": {
+      "run": 46266919071,
+      "job": 141358840609,
+      "conclusion": "success",
+      "archive_checkout": "5403e1da9627c80dbda813f44bc6de0281c6a6d7",
+      "status": "ARCHIVE_PREACTIVATION_PASS",
+      "disposable_bootstrap_replay": "PASS",
+      "canonical_packages": 50,
+      "frozen_artifacts": 9,
+      "preview_days": 7,
+      "preview_events": 264,
+      "preview_deliverables": 12,
+      "rules": 25,
+      "population_unknown": true
+    }
+  },
+  "protection": {
+    "head_day": 579,
+    "head_sequence": 50,
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "frozen_blobs_verified": 9,
+    "native_config": {
+      "present": false,
+      "error": "404"
+    }
+  },
+  "interpretation": "V17 adapter intentionally targets requested 4e8ff8e and retains 12 milestone holds for that version. New external engine implements cumulative dependencies and external candidate CI verified. Retarget adapter and verify exact merged tree before relaxing hold; no pin changes performed by this execution. No independent benchmark.",
+  "next": "Compare candidate merge tree vs new main; retarget staging adapter, run its regressions and native replay on current authorized version; continue semantics 901."
+}
