@@ -1,0 +1,240 @@
+{
+  "schema": "worldroot-editorial-demographic-reconstruction-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "entity": "tres-arcos",
+  "status": "AUTHOR_APPROVED_ESTIMATE_PENDING_CANONICAL_VALIDATION",
+  "approval": {
+    "source": "USER_MESSAGE",
+    "literal": "Aprovo como proposta editorial de reconstrução demográfica D367–D579 o cenário com 11007 residentes projetados, 8807 imigrantes, 738 emigrantes, 84 nascimentos, 32 óbitos ordinários e 32 perdas extraordinárias hipotéticas. Preserve a classificação de estimativa e execute a validação das capacidades, origens migratórias e requisitos de integração antes de qualquer promoção canônica. Não altere D580."
+  },
+  "boundary": {
+    "day": 579,
+    "hour": "23h02",
+    "sequence": 50,
+    "episode_id": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+    "closure_sha256": "9a6519869169a24bded6d06961756d9f44634642f59a0326682d45273ce9bfa8",
+    "archive_before": "03807bc4a36a147a2f206355d29b4e89e86f6620",
+    "operational_engine": "3fd09258c449275e667c38b909bad24a1021f022"
+  },
+  "historical_baseline": {
+    "day": 367,
+    "value": 2918,
+    "classification": "LEGACY_ATLAS_HISTORICAL_REFERENCE",
+    "scope": "PERMANENT_RESIDENTS",
+    "includes_original_legionaries": 300,
+    "excludes": "Calderva",
+    "source": {
+      "spreadsheet_id": "1m72eMkgyYbz6UpfgcJs03ayf2cqvltNcDa4ZhiBF7no",
+      "sheet": "FATOS_V27",
+      "range": "A147:I147",
+      "record": "V27:FP16_146",
+      "corroborating_path": "history/sources/03_DIA_431_A_457_FONTE_LITERAL.txt",
+      "line": 13230
+    }
+  },
+  "estimate": {
+    "closing_population": 11007,
+    "opening_population": 2918,
+    "days": 212,
+    "immigration": 8807,
+    "emigration": 738,
+    "births": 84,
+    "ordinary_deaths": 32,
+    "extraordinary_losses_hypothetical": 32,
+    "closing_before_extraordinary_losses": 11039,
+    "net_growth": 8089,
+    "growth_percent": 277.21041809458535,
+    "classification": "EDITORIAL_ESTIMATE_NOT_MEASURED_CENSUS",
+    "rates": {
+      "births_per_million_resident_days": 70,
+      "ordinary_deaths_per_million_resident_days": 27,
+      "classification": "APPROVED_SCENARIO_ASSUMPTIONS_NOT_SPECIES_MEASUREMENTS"
+    },
+    "phases": [
+      {
+        "from": 367,
+        "to": 448,
+        "days": 81,
+        "arrivals_per_day": 18,
+        "departures_per_day": 2,
+        "immigration": 1458,
+        "emigration": 162,
+        "births": 20,
+        "ordinary_deaths": 7,
+        "closing_before_extraordinary_losses": 4227
+      },
+      {
+        "from": 448,
+        "to": 505,
+        "days": 57,
+        "arrivals_per_day": 36,
+        "departures_per_day": 3,
+        "immigration": 2052,
+        "emigration": 171,
+        "births": 20,
+        "ordinary_deaths": 8,
+        "closing_before_extraordinary_losses": 6120
+      },
+      {
+        "from": 505,
+        "to": 539,
+        "days": 34,
+        "arrivals_per_day": 63,
+        "departures_per_day": 5,
+        "immigration": 2142,
+        "emigration": 170,
+        "births": 17,
+        "ordinary_deaths": 7,
+        "closing_before_extraordinary_losses": 8102
+      },
+      {
+        "from": 539,
+        "to": 549,
+        "days": 10,
+        "arrivals_per_day": 105,
+        "departures_per_day": 8,
+        "immigration": 1050,
+        "emigration": 80,
+        "births": 6,
+        "ordinary_deaths": 2,
+        "closing_before_extraordinary_losses": 9076
+      },
+      {
+        "from": 549,
+        "to": 554,
+        "days": 5,
+        "arrivals_per_day": 6,
+        "departures_per_day": 6,
+        "immigration": 30,
+        "emigration": 30,
+        "births": 3,
+        "ordinary_deaths": 1,
+        "closing_before_extraordinary_losses": 9078
+      },
+      {
+        "from": 554,
+        "to": 579,
+        "days": 25,
+        "arrivals_per_day": 83,
+        "departures_per_day": 5,
+        "immigration": 2075,
+        "emigration": 125,
+        "births": 18,
+        "ordinary_deaths": 7,
+        "closing_before_extraordinary_losses": 11039
+      }
+    ],
+    "method": "Daily integer accrual with carried birth/death remainders, simultaneous end-day net flows. Extraordinary losses subtracted only at endpoint; no attribution, date or confirmed casualties. Do not treat modeled phase numbers as observations."
+  },
+  "validation": {
+    "arithmetic": {
+      "status": "PASS",
+      "identity": "2918+8807-738+84-32-32=11007",
+      "daily_replay": "PASS",
+      "days": 212,
+      "peak_daily_arrivals": 105,
+      "mean_daily_arrivals": 41.54245283018868
+    },
+    "housing": {
+      "status": "DESIGN_PLAUSIBILITY_ONLY",
+      "created_homes": 40000,
+      "design_capacity": 100000,
+      "design_ratio_if_all_estimated_residents_were_in_new_district": 0.11007,
+      "actual_occupancy": null,
+      "actual_operational_resident_capacity": null,
+      "evidence": [
+        {
+          "episode": "LVI-C01-PIII-D539-AUTHOR-SOURCE",
+          "line": 3657,
+          "anchor": "Horizonte Aberto fisicamente construído, com 40 mil moradias e capacidade projetada para 100 mil futuros residentes"
+        },
+        {
+          "episode": "LVI-C02-PII-D543-AUTHOR-SOURCE",
+          "line": 63,
+          "anchor": "O novo distrito ainda não tinha cem mil moradores."
+        }
+      ],
+      "note": "Design capacity is not certified operating capacity, nor population; no occupancy distribution inferred."
+    },
+    "services": {
+      "status": "PARTIAL_PHYSICAL_EVIDENCE_NO_QUANTIFIED_SERVICE_CAPACITY",
+      "actual_operational_resident_capacity": null,
+      "evidence": [
+        {
+          "episode": "LVI-C01-PIV-D540-AUTHOR-SOURCE",
+          "line": 947,
+          "anchor": "operação setorial de energia, água e manutenção"
+        },
+        {
+          "episode": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+          "line": 1106,
+          "anchor": "O Centro de Saúde conservava sua função própria; o Hospital Civil seguia com Reva e a equipe em atendimento."
+        }
+      ],
+      "open": "Operational housing, water, sanitation, food, health, education, staffing, supply reserves and post-war recovery require measured capacity; D540 staffing not closed."
+    },
+    "migration": {
+      "status": "ROUTES_EXIST_BUT_COHORTS_UNRECONCILED",
+      "origin_allocations": null,
+      "destination_allocations": null,
+      "departure_and_arrival_ledgers": null,
+      "route_throughput": null,
+      "configured_migration_routes": 0,
+      "evidence": [
+        {
+          "episode": "LVI-C04-PIII-D556-AUTHOR-SOURCE",
+          "line": 1290,
+          "anchor": "Termo limitado de acolhimento e autorização de estudo"
+        },
+        {
+          "episode": "LVI-C04-PIV-D557-AUTHOR-SOURCE",
+          "line": 895,
+          "anchor": "oito tripulantes e noventa e dois passageiros: cem ocupantes no total"
+        },
+        {
+          "episode": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+          "line": 735,
+          "anchor": "31,6 km de guia física, ponte e terminal civil do Campo Aurora concluídos"
+        },
+        {
+          "episode": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+          "line": 2007,
+          "anchor": "Lysa encaminhou a confirmação das entregas"
+        }
+      ],
+      "route_atlas": {
+        "path": "planning/book-vi/atlas-avaren-geografia-rotas-v11-PROPOSTA.json",
+        "status": "PROPOSTA_GEOGRAFICA_NAO_CANONICA",
+        "note": "Proposed distances and speeds cannot certify historical migration."
+      },
+      "note": "Visitors, delegates, crew, residents commuting internally, and displaced residents still domiciled in the city do not constitute migration. Do not assign origins, species, settlements, transfers or departures without evidence; no retroactive use of D557 aircraft or D578 railway."
+    },
+    "extraordinary_losses": {
+      "status": "HYPOTHETICAL_ONLY",
+      "value": 32,
+      "confirmed": null,
+      "allocation": null,
+      "note": "No canonical death count inferred from war, wounded or displaced."
+    },
+    "integration": {
+      "status": "BLOCKED_FOR_CANONICAL_PROMOTION",
+      "population_metric_value": null,
+      "requires": [
+        "Genuine future author-selected canonical closure; D580 immutable and exempt",
+        "Measured operational housing and service capacity sufficient for observed resident population",
+        "Source-bound civil census of permanent residents with distinct sector subtotals reconciled to total; source anchors and exact narrative SHA",
+        "Historical flow reconciliation or explicitly documented historical gap; no manufactured cohorts or deaths",
+        "For subsequent demographic simulation: calibrated species vital rates and migration routes with verified travel times, group limits, capacity and origin/destination balances; separately authorized model revision if applicable",
+        "Immutable preparation and review sidecar, validation before archiving and after canonical closure"
+      ],
+      "policy": "worldroot/world_simulation_revisions.py: observed(), approved_model_change(); active simulation configuration keeps population null and routes empty.",
+      "prohibited": [
+        "Do not seed 11007 as measured population",
+        "Do not modify frozen D580, HEAD, activation configuration, engine pin, snapshot or historical receipts",
+        "Do not auto-promote this approved proposal"
+      ]
+    }
+  },
+  "canon_promotion": false,
+  "narrative_generation": false
+}
