@@ -19,7 +19,7 @@ def observed(root,c,s,target,review,lines):
     observations=review.get("first_observations",[])
     w.need(isinstance(observations,list),"Invalid first observations")
     applied=[]; seen=set()
-    for x in observations:
+    for x in sorted(observations,key=lambda item:item.get("metric")=="population"):
         e,m,value=x.get("entity"),x.get("metric"),x.get("value")
         w.need(e in s["metrics"] and m in s["metrics"][e] and (e,m) not in seen
             and s["metrics"][e][m] is None and w.integer(value),"First observation must resolve a unique unknown metric")
@@ -32,6 +32,26 @@ def observed(root,c,s,target,review,lines):
                 and not re.search(r"capacidade|planejad|proje[cç]|capacity|estim|futur|meta",source["anchor"],re.I)
                 and any(a["value"]==value for a in w.guards.population_candidates([source["anchor"]])),
                 "Census needs actual resident count, not forecast/capacity")
+            if c.get("require_bound_preparation"):
+                limits=c["entities"][e]["metrics"][m]["limits"]
+                w.need(all(s["metrics"][e][k] is not None and value<=s["metrics"][e][k] for k in limits),
+                    "First census requires measured housing and service capacity")
+                parts=x.get("components",[])
+                w.need(isinstance(parts,list) and len(parts)>=c["entities"][e].get("min_census_components",2),
+                    "First census needs independently evidenced sector subtotals")
+                ids=set();anchors=set();total=0
+                for part in parts:
+                    sid=part.get("sector");count=part.get("value");src=part.get("source")
+                    check_source(review,lines,src)
+                    akey=(src["line"],src["anchor"])
+                    w.need(w.ident(sid) and sid not in ids and akey not in anchors and w.integer(count)
+                        and w.guards.quantity_present(src["anchor"],count),"Invalid/duplicate sector observation")
+                    ids.add(sid);anchors.add(akey);total+=count
+                w.need(total==value,"Sector census does not reconcile")
+                rec=x.get("historical_reconciliation",{})
+                w.need(rec.get("status") in ("FLOW_RECONCILED","HISTORICAL_GAP_EXPLICIT")
+                    and isinstance(rec.get("reason"),str) and rec["reason"].strip(),
+                    "Historical population discrepancy requires explicit reconciliation or documented gap")
         else:
             w.need(x.get("classification")=="MEASURED_VALUE" and w.guards.quantity_present(source["anchor"],value),
                 "Non-population observation requires measured quantity")
