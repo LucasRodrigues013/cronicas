@@ -1,0 +1,1374 @@
+{
+  "schema": "worldroot-r36-world-codex-omega-checkpoint-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "date": "2026-11-29",
+  "status": "OMEGA_006_LITERAL_COVERAGE_COMPLETE_PARTIAL_SEMANTIC_007_REFERENCE_GRAPH_008_PREFLIGHT_PRODUCTION_HOLD",
+  "baseline": {
+    "day": 579,
+    "sequence": 50,
+    "refs": {
+      "main": {
+        "commit": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+        "tree": "bf31aaf8523ed874d155f8d379cd6d6d8849fbc4"
+      },
+      "story-archive": {
+        "commit": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "tree": "d1061fb018e67e0ff475679c95235145d0ff64fe"
+      },
+      "review/r36-codex-editorial-d579": {
+        "commit": "05f227546918967b51097c1f3c5dcb27a98919ad",
+        "tree": "6d15c31898ea0add02bbf602860554cdc0d16057"
+      },
+      "review/r36-world-codex-omega-d579": {
+        "commit": "7b8075533e45c6d51b934b7d84d882fabdb8c9a1",
+        "tree": "b4146ef7f32e698aaee6416788f2d185281f3ea4"
+      }
+    }
+  },
+  "protected": {
+    "existing_blobs": 1394,
+    "protected_files": 669,
+    "existing_blobs_changed": 0,
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "state_sqlite_blob": "0b139b087502f72d51029293adf081c182cb75c2",
+    "d580_preparation_blob": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+    "d580_literal_blob": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+    "existing_blobs_before_lot003": 1398,
+    "verified_against_previous_checkpoint": true,
+    "existing_blobs_before_lot004": 1401,
+    "ratification_blob": "9a211acf0b47c6d33f5a9c81d0cfca12212ae533",
+    "existing_blobs_before_lot005": 1405
+  },
+  "artifacts": [
+    {
+      "lot": "001",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-001.json",
+      "commit": "971b1a38d76a2491254b0f39d548ad0577919041",
+      "blob": "332171b08311a9f24b806cbc37b5a92e64e2ba77",
+      "observations": 22,
+      "verified": 22
+    },
+    {
+      "lot": "002",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-002.json",
+      "commit": "da632eaf4a5c2ca5a9824cc7978ff28ed86bd32d",
+      "blob": "1fc3a8b318421c21f16c318de8c924592594f620",
+      "observations": 20,
+      "verified": 20,
+      "identity_candidate": 1,
+      "prospective": 2
+    },
+    {
+      "lot": "benchmark",
+      "path": "editorial/codex-staging/r36-world-codex-omega-benchmark-168-v1.json",
+      "commit": "a48b55f7fab730dd2fc4d72b5ce651756aba133d",
+      "blob": "35d9aee54972f4224dfb127ad38a02765bb854f6",
+      "questions": 168,
+      "domains": 14,
+      "executed": 0
+    },
+    {
+      "lot": "003A",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-003a.json",
+      "commit": "0ea15fdf61849c7d6db0460cd703ab5a397e94af",
+      "blob": "79f1be258dd35ba2ca6b229ba0e4bdd48f3355ec",
+      "observations": 60,
+      "verified": 60
+    },
+    {
+      "lot": "003B",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-003b.json",
+      "commit": "6441bde45022220a81e3e00b4cfb281390c71362",
+      "blob": "de4014558c2d6812117b17483143306c909f66f1",
+      "observations": 16,
+      "verified": 16
+    },
+    {
+      "lot": "004A",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-004a-source-access.json",
+      "commit": "cfe29956c9e92f806e62d1dcea02c6b777ba4055",
+      "blob": "b2c89447605f291ce24c2818d692e342efe0eb92",
+      "verified_sources": 1,
+      "bytes": 6823025
+    },
+    {
+      "lot": "004B",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-004b-source-access.json",
+      "commit": "d6f5928be7cdac2bf12608a66bf99abf4de9e915",
+      "blob": "a66bfd1282fed0f3ce3fb85c25c48fa5ef52d46b",
+      "verified_sources": 5,
+      "bytes": 7105782
+    },
+    {
+      "lot": "004C",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-004c-stage-b-438-460.json",
+      "commit": "646bd8888b6e0cf8ce7ef5b10fd4c5364fb3a3ad",
+      "blob": "abf5e2fd5691bd8df13d62d61db109b29762cdf0",
+      "ledger_reviewed": 23,
+      "observations": 13,
+      "verified": 13
+    },
+    {
+      "lot": "005A",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-005a-reconciliation-index.json",
+      "commit": "580254f0d776060d62632d34a64c3a07cf74079c",
+      "blob": "617bdaa8ae14608385cf5d1b1508846cd8b3dc98",
+      "ids": 195,
+      "links": 32,
+      "source_blobs_verified": 8
+    },
+    {
+      "lot": "005B",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-005b-stage-b-461-482.json",
+      "commit": "64c2c389a0b16a724a711693925c5fce059855c0",
+      "blob": "98b0898cd791788a3814b1f20e42dd4401701dd1",
+      "ledger_reviewed": 22,
+      "observations": 11,
+      "verified": 11
+    },
+    {
+      "lot": "005C",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-005c-supplement-verification.json",
+      "commit": "7b8075533e45c6d51b934b7d84d882fabdb8c9a1",
+      "blob": "3537c845e52e9578b62d2ae1e356f9d96ce91e9b",
+      "supplement_checks": 64,
+      "approved_design_ages": 17
+    },
+    {
+      "lot": "006A",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006a-multidisciplinary.json",
+      "blob": "402540d673e73bdeb767e577c2583e55689f442b",
+      "observations": 23,
+      "selected_anchors": 106
+    },
+    {
+      "lot": "006B",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006b-stage-b-483-500.json",
+      "blob": "4c469643b30621dcfa3b8f3dc09ee8a7f4544b9a",
+      "ledger_reviewed": 18,
+      "from": 483,
+      "to": 500
+    },
+    {
+      "lot": "006C",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006c-multidisciplinary.json",
+      "blob": "e44d3e57a50f5949c22870b5f097549f827584bc",
+      "observations": 19,
+      "selected_anchors": 91,
+      "classification_holds": 2,
+      "hold_anchors": 9
+    },
+    {
+      "lot": "006D",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006d-stage-b-501-528.json",
+      "blob": "6a1ac18695801f4f9ba0537d76270333d225d390",
+      "ledger_reviewed": 28,
+      "from": 501,
+      "to": 528
+    },
+    {
+      "lot": "006E",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006e-multidisciplinary.json",
+      "blob": "4329786b094388dcea4289811e46a463ec6edc98",
+      "observations": 22,
+      "selected_anchors": 95,
+      "identity_holds": 1,
+      "hold_anchors": 10
+    },
+    {
+      "lot": "006F",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006f-stage-b-529-554.json",
+      "blob": "042d0990a653c1657a832be4d3344036a17f475c",
+      "ledger_reviewed": 26,
+      "from": 529,
+      "to": 554
+    },
+    {
+      "lot": "006G",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006g-multidisciplinary.json",
+      "blob": "d9b666fdfc95840d30d27172ba85fc2fb60f99ea",
+      "observations": 22,
+      "selected_anchors": 94,
+      "identity_holds": 1,
+      "hold_anchors": 28
+    },
+    {
+      "lot": "006H",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006h-stage-b-555-580.json",
+      "blob": "e40e2a642377c06fc6c3bedda3d2941034707649",
+      "ledger_reviewed": 26,
+      "from": 555,
+      "to": 580
+    },
+    {
+      "lot": "006I",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006i-multidisciplinary.json",
+      "commit": "61c40a980ff68d5b2d464b37e270a271c0987564",
+      "blob": "90a384cba1978a8c3dde5b99a3a4ee220616f58e",
+      "observations": 27,
+      "selected_anchors": 167,
+      "unique_anchor_lines": 164,
+      "classification_holds": 3
+    },
+    {
+      "lot": "006J",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006j-stage-b-581-600.json",
+      "commit": "eafdbd4518d55b72baf86f0e908ee8369e1725d9",
+      "blob": "caf458949dc1ec70877ef18e3f9d34ccdf1e5c9f",
+      "ledger_reviewed": 20,
+      "from": 581,
+      "to": 600
+    },
+    {
+      "lot": "006K",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006k-stage-b-601-625.json",
+      "commit": "fd8821b02d190222cd2e6662a166ede8ce095779",
+      "blob": "00bb8000d472185070f6595cb5f6cfd037abec8c",
+      "ledger_reviewed": 25,
+      "from": 601,
+      "to": 625,
+      "observations": 16,
+      "selected_anchors": 83,
+      "prior_observations_index_screened": 27
+    },
+    {
+      "lot": "006L",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006l-stage-b-626-650.json",
+      "commit": "d84ebdf34cab2e18d45484b954f44eefaaf44db8",
+      "blob": "f3cdf0087cd371decde381b43313b5fb8c99bc55",
+      "ledger_reviewed": 25,
+      "from": 626,
+      "to": 650,
+      "observations": 17,
+      "selected_anchors": 118,
+      "prior_relations": 16
+    },
+    {
+      "lot": "006M",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-006m-stage-b-651-700.json",
+      "commit": "7087ed99543d45448d0371af303b65d914016782",
+      "blob": "69bd13f1617e1276352f345e83d2fc2b1a6f5f72",
+      "ledger_reviewed": 50,
+      "from": 651,
+      "to": 700,
+      "observations": 15,
+      "selected_anchors": 106,
+      "prior_and_internal_relations": 16
+    },
+    {
+      "lot": "TURBO-01",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-01a-701-1700.json",
+      "commit": "788ad7634cb2b50c775a69af9e38d26f5a9e2505",
+      "blob": "41a8106d52cf2cfd69ddf347d2c68f004add3271",
+      "range": [
+        701,
+        1700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-01",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-01b-1701-2700.json",
+      "commit": "89f90c7c07983f17a2dc891e3bf19becdfa9bb42",
+      "blob": "9d2fb5fdc5b1c37681b2e2dd3f6394228ff36cc0",
+      "range": [
+        1701,
+        2700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-01",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-01c1-2701-3200.json",
+      "commit": "bf9fe4409015e176859a52d44b84dc18d0831294",
+      "blob": "d0e932096162e412e9b1aa8696ed7f967024e076",
+      "range": [
+        2701,
+        3200
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-01",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-01c2-3201-3700.json",
+      "commit": "366bb0b4665b4118bfc6d321d8d021e6f474f9ee",
+      "blob": "0d0d98c0d8e60d1e888254a5578884840118cc5c",
+      "range": [
+        3201,
+        3700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-01-CONSOLIDATION",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-01-consolidation.json",
+      "commit": "360d31f6d0bf395876ba94ea4161db20716b6d67",
+      "blob": "1df133136dfd6e8f69379a220a29a85617f72352",
+      "range": [
+        701,
+        3700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-02-3701-4200.json",
+      "commit": "a56a0e65d69207d6a95e6f67e4d1cdc18faf02e0",
+      "blob": "0b7c845dd7b5b199ac5672efdaa8d5cb4d0239bd",
+      "range": [
+        3701,
+        4200
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-02-4201-4700.json",
+      "commit": "6f3e95a0617fbcedf242ad23d48b3d411df3b001",
+      "blob": "9786dc7f998d3cf403c99b7754fe7506abb148cb",
+      "range": [
+        4201,
+        4700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-02-4701-5200.json",
+      "commit": "f6dcaef28d85fa82100f2cb5b05eec1e53b659fb",
+      "blob": "1f69e7be2a5ae8d6bb21a41500b5f109781049aa",
+      "range": [
+        4701,
+        5200
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-02-5201-5700.json",
+      "commit": "5ff462fd1de9d2a7385a7d2c9e007baeb6570589",
+      "blob": "fa35b72711e8b7626306b0125c5c066c807e1806",
+      "range": [
+        5201,
+        5700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-02-5701-6200.json",
+      "commit": "d9c5214bee1535b62ee8efa2b68ca04a0adf37ee",
+      "blob": "6cd7a7e7c4063d423de01927c948aeab92c878c8",
+      "range": [
+        5701,
+        6200
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-02-6201-6700.json",
+      "commit": "424633b2321eb256ac195aef050e0db88c29a09e",
+      "blob": "11ea036fdc12c4f312441aacf35351d49ed3a739",
+      "range": [
+        6201,
+        6700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-02-SEMANTIC",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-02-semantic-701-713-3701-3720.json",
+      "commit": "570eac098c121ba2ce0bfd1bfeb1efdb7e900695",
+      "blob": "b5ea15e96ccae6e3db94f3e7ab0e33174261187f",
+      "stage": "EDITORIAL_ADJUDICATION_NOT_CERTIFICATION",
+      "ranges": [
+        [
+          701,
+          713
+        ],
+        [
+          3701,
+          3720
+        ]
+      ],
+      "rows": 33
+    },
+    {
+      "lot": "TURBO-03",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-03-6701-7200.json",
+      "commit": "bdb58289811802ffff5e1587259c3ab311ba34ed",
+      "blob": "da1961fc18c409e5c101ee5ac009a319cb145750",
+      "range": [
+        6701,
+        7200
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-03",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-03-7201-7700.json",
+      "commit": "a06d8016bc7f56478a2ff9ad0dc52bcc47f19808",
+      "blob": "a45e1ebeeefa5b91c2bd977fa3f47b0a2f4a65cc",
+      "range": [
+        7201,
+        7700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-03",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-03-7701-8200.json",
+      "commit": "bb8c8e33eaa04b87ff4854ed92b1be2b6a620308",
+      "blob": "55bd9db55f4303b40c9fdf3c3918bcca2ee0fdb4",
+      "range": [
+        7701,
+        8200
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-03",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-03-8201-8700.json",
+      "commit": "abafe3ddbc49765aef990afb1152ea520c9ed5b3",
+      "blob": "cbc0ec459a13a63a031dab8f979086b1cff50c2d",
+      "range": [
+        8201,
+        8700
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-03",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-03-8701-9200.json",
+      "commit": "05df7a0591f8f34b0d2d8883c3d7d7efe3b69ca4",
+      "blob": "d334d3c93ac897577f48f55e09285c28280ea244",
+      "range": [
+        8701,
+        9200
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-03",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-03-9201-9229.json",
+      "commit": "434a2d96d868a8e2ef73b5cb12b2db41b342bfde",
+      "blob": "77e3bfffebc47063f90926feb59b4db5a1b7d500",
+      "range": [
+        9201,
+        9229
+      ],
+      "stage": "LITERAL_TRIAGE_ONLY"
+    },
+    {
+      "lot": "TURBO-03-SEMANTIC",
+      "path": "editorial/codex-staging/r36-world-codex-omega-turbo-03-semantic-714-744.json",
+      "commit": "f91fb60967ddf857e137dde5888e903a08714f04",
+      "blob": "9cfc2a3274861ac88ed5057e79cb95142e65c90d",
+      "range": [
+        714,
+        744
+      ],
+      "stage": "EDITORIAL_ADJUDICATION_NOT_CERTIFICATION"
+    },
+    {
+      "lot": "CROSS-TURBO-01-02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-cross-turbo-01-02-index.json",
+      "commit": "ba737a96550b73310fcab5076d7c99a8cb170dc4",
+      "blob": "79d4fa3ae3144d5a8ee3cac82b6626fdcc440cb5",
+      "stage": "REFERENCE_ONLY"
+    },
+    {
+      "lot": "CROSS-TURBO-FINAL",
+      "path": "editorial/codex-staging/r36-world-codex-omega-cross-turbo-final-index.json",
+      "commit": "c941bf417b9e54defbf5b3060f3815228c0bd6cf",
+      "blob": "bd16a71904bd15be475d3408a08b471017ed853d",
+      "stage": "REFERENCE_ONLY"
+    },
+    {
+      "lot": "OMEGA-007",
+      "path": "editorial/codex-staging/r36-world-codex-omega-007-reference-graph-v1.json",
+      "commit": "86896a4d351cb2dfe958c7b2b5abf81badc196d5",
+      "blob": "e4687fcd387e92f190331a2841015ef5229cfd48",
+      "stage": "STRUCTURAL_REFERENCE_GRAPH_NOT_NATIVE"
+    },
+    {
+      "lot": "OMEGA-008",
+      "path": "editorial/codex-staging/r36-world-codex-omega-008-blind-input-v1.json",
+      "commit": "5fd514c9b470f43c012714ef377f070c4a104f02",
+      "blob": "79408a29db396c39bb1b5f62a33d659e75a8440e",
+      "stage": "PREFLIGHT_ONLY_NOT_EXECUTED"
+    }
+  ],
+  "evaluation": {
+    "literal_anchor_readbacks": "142/142 cumulative selected observations (not unique new facts); supplementary 64 source checks tracked separately, may overlap existing facts; 45 Stage B ledger rows in OMEGA004/005",
+    "identity_index_matches": "11/11 single match; not semantic certification",
+    "artifact_readback": "11/11 plus checkpoints V1-V3; V4 verified after commit",
+    "native_runtime_replay": false,
+    "native_ci": false,
+    "independent_semantic_test": false,
+    "blind_benchmark_executed": false,
+    "global_grade": null,
+    "homologation": false,
+    "lot003": {
+      "episode_files_scanned": 25,
+      "source_lines": 51575,
+      "observations": 76,
+      "exact_records": 76,
+      "anchor_count": 96,
+      "entity_counts": {
+        "varo": 14,
+        "cirn": 6,
+        "seron": 14,
+        "rhem": 9,
+        "tavren": 4,
+        "darius": 4,
+        "malrek": 5,
+        "edric": 8,
+        "toran": 5,
+        "candidate:sael-engenheira-d534": 9,
+        "lucas": 18
+      },
+      "semantic_scope": "Selected source-context evidence; not exhaustive semantic review of all 25 episodes",
+      "native_ci": false,
+      "independent": false
+    },
+    "lot004": {
+      "source_integrity": {
+        "sources": 6,
+        "git_blobs": 11,
+        "bytes": 13928807,
+        "sha1_match": 11,
+        "sha256_match": 6,
+        "method": "fetch_blob, recomputed hashes on bytes; known vector tests PASS"
+      },
+      "large_registries": {
+        "v15": "JSON parsed, 96 character records",
+        "v13_world": "JSON parsed, 96 records and 25 links",
+        "v16": "JSON parsed, 99 profiles",
+        "note": "Full field-level reconciliation and byte digest verification remain OMEGA005."
+      },
+      "stage_b": {
+        "official_registry_reviewed_through": 437,
+        "staged_reviewed_from": 438,
+        "staged_reviewed_through": 460,
+        "next_staged_id": 461,
+        "official_coverage_advanced": false,
+        "ledger_records": 23,
+        "groups": 18,
+        "exact_context_comparisons": 207,
+        "observation_anchors_readback": 72,
+        "observations": 13,
+        "classification_counts": {
+          "FATO_NARRADO": 11,
+          "OPCAO_NAO_EXECUTADA": 1,
+          "ERRO_DE_CLASSIFICACAO": 7,
+          "FATO_NARRADO_CAMPO_INADEQUADO": 4
+        },
+        "independent_certification": false
+      },
+      "sael": "Explicit original roster and Brannik engineering continuity, masculine historical vs feminine D534/D554; identity unresolved, no merge."
+    },
+    "lot005": {
+      "source_blobs_hash_verified": 8,
+      "index": {
+        "v13char_fields": 3858,
+        "v15_fields": 3858,
+        "v13world_fields": 2065,
+        "v16_fields": 3978,
+        "v15_status": {
+          "RECUPERADO": 408,
+          "COMPLETADO": 1459,
+          "PENDENTE_FONTE": 1920,
+          "CANONICO": 22,
+          "SEGREDO": 29,
+          "NAO_APLICAVEL": 18,
+          "DEDUZIDO": 2
+        },
+        "v13world_status": {
+          "RECUPERADO": 580,
+          "PENDENTE_FONTE": 1417,
+          "COMPLETADO": 57,
+          "CANONICO": 7,
+          "SEGREDO": 4
+        },
+        "v16_status": {
+          "RECUPERADO": 434,
+          "COMPLETADO": 1459,
+          "PENDENTE_FONTE": 2014,
+          "CANONICO": 22,
+          "SEGREDO": 29,
+          "NAO_APLICAVEL": 18,
+          "DEDUZIDO": 2
+        },
+        "v13_to_v15_changes": 61,
+        "projection": {
+          "equal": 3829,
+          "redacted_secret": 29,
+          "other": [],
+          "missing": [],
+          "extra_fields": []
+        },
+        "character_ids": 99,
+        "world_ids": 96,
+        "combined_unique": 195,
+        "duplicates": {
+          "v15": 0,
+          "v16": 0,
+          "world": 0,
+          "cross": []
+        },
+        "base_missing": [],
+        "missing_required": [],
+        "structural_field_issues": [],
+        "link_count": 32,
+        "orphan_links": [],
+        "alias_issues": [],
+        "native_runtime_executed": false
+      },
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 482,
+        "next_staged": 483,
+        "records": 22,
+        "groups": 15,
+        "context_comparisons": 195,
+        "observation_anchors_readback": 67,
+        "observations": 11,
+        "classification_counts": {
+          "PLANEJAMENTO_NAO_EXECUTADO": 2,
+          "ERRO_DE_CLASSIFICACAO": 6,
+          "FATO_NARRADO_CAMPO_INADEQUADO": 7,
+          "FATO_NARRADO": 3,
+          "OPCAO_NAO_EXECUTADA": 4
+        }
+      },
+      "supplements": {
+        "historical_additions_exact": 14,
+        "historical_addition_anchors": 49,
+        "ages_matching_profile": 17,
+        "ages_explicit_author_entry": 17,
+        "champion_checks": 27,
+        "champion_exact": 27,
+        "later_checks": 16,
+        "later_exact": 16,
+        "link_checks": 7,
+        "link_exact": 7,
+        "unique_blobs_read": 9
+      },
+      "typed_elyrien": "Typed spell ID and historical prose preserved separately; 8 exact anchors, native replay pending.",
+      "argos": "Original relation retained, D579 correct anchor checked.",
+      "native_validation": false,
+      "independent_certification": false
+    },
+    "lot006": {
+      "observations": 23,
+      "selected_anchors": 106,
+      "source_blobs": 5,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 500,
+        "next_staged": 501,
+        "records": 18,
+        "context_comparisons": 162,
+        "classification_counts": {
+          "FATO_NARRADO": 5,
+          "FATO_NARRADO_CAMPO_INADEQUADO": 5,
+          "SONHO_NAO_EVENTO": 1,
+          "ERRO_DE_CLASSIFICACAO": 6,
+          "OPCAO_NAO_EXECUTADA": 1
+        }
+      },
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "Pending external post-commit tree and blob comparison; do not infer pass from this checkpoint alone."
+    },
+    "lot006_continuation": {
+      "observations": 19,
+      "selected_anchors": 91,
+      "hold_anchors": 9,
+      "source_blobs": 7,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 528,
+        "next_staged": 529,
+        "records": 28,
+        "context_comparisons": 246,
+        "classification_counts": {
+          "ERRO_DE_CLASSIFICACAO": 10,
+          "FATO_NARRADO_CAMPO_INADEQUADO": 7,
+          "PLANEJAMENTO_NAO_EXECUTADO": 6,
+          "FATO_NARRADO": 5
+        },
+        "inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-006.json",
+          "blob": "96ebb393cb2e95975cb81948e78519c46da7b9f0",
+          "from": 501,
+          "to": 528,
+          "next_staged": 529,
+          "group_boundary": "529 distinct next anchor",
+          "shard_range": [
+            501,
+            600
+          ]
+        }
+      },
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "External post-commit verification required; checkpoint alone does not certify readback."
+    },
+    "lot006_continuation_v7": {
+      "observations": 22,
+      "selected_anchors": 95,
+      "hold_anchors": 10,
+      "source_blobs": 8,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 554,
+        "next_staged": 555,
+        "records": 26,
+        "context_comparisons": 234,
+        "classification_counts": {
+          "PLANEJAMENTO_NAO_EXECUTADO": 3,
+          "ERRO_DE_CLASSIFICACAO": 12,
+          "FATO_NARRADO_CAMPO_INADEQUADO": 7,
+          "FATO_NARRADO": 3,
+          "OPCAO_NAO_EXECUTADA": 1
+        },
+        "reference_only_records": 8,
+        "inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-006.json",
+          "blob": "96ebb393cb2e95975cb81948e78519c46da7b9f0",
+          "from": 529,
+          "to": 554,
+          "next_staged": 555,
+          "group_boundary": "555 distinct next anchor",
+          "shard_range": [
+            501,
+            600
+          ]
+        }
+      },
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "External post-commit verification required; checkpoint alone does not certify readback."
+    },
+    "lot006_continuation_v8": {
+      "observations": 22,
+      "selected_anchors": 94,
+      "hold_anchors": 28,
+      "source_blobs": 8,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 580,
+        "next_staged": 581,
+        "records": 26,
+        "context_comparisons": 234,
+        "classification_counts": {
+          "FATO_NARRADO": 4,
+          "ERRO_DE_CLASSIFICACAO": 9,
+          "FATO_NARRADO_CAMPO_INADEQUADO": 10,
+          "PLANEJAMENTO_NAO_EXECUTADO": 3
+        },
+        "reference_only_records": 3,
+        "inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-006.json",
+          "blob": "96ebb393cb2e95975cb81948e78519c46da7b9f0",
+          "from": 555,
+          "to": 580,
+          "next_staged": 581,
+          "group_boundary": "581 distinct next anchor; next source part offset requires independent verification",
+          "shard_range": [
+            501,
+            600
+          ]
+        }
+      },
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "External post-commit verification required; checkpoint alone does not certify readback."
+    },
+    "lot006_continuation_v9": {
+      "observations": 27,
+      "selected_anchors": 167,
+      "unique_anchor_lines": 164,
+      "classification_holds": 3,
+      "source_blobs": 1,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 600,
+        "next_staged": 601,
+        "records": 20,
+        "context_comparisons": 180,
+        "exact_anchors": 20,
+        "classification_counts": {
+          "FATO_NARRADO": 1,
+          "FATO_NARRADO_CAMPO_INADEQUADO": 8,
+          "PLANEJAMENTO_NAO_EXECUTADO": 4,
+          "ERRO_DE_CLASSIFICACAO": 7
+        },
+        "reference_only_records": 20,
+        "inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-006.json",
+          "blob": "96ebb393cb2e95975cb81948e78519c46da7b9f0",
+          "from": 581,
+          "to": 600,
+          "next_staged": 601,
+          "group_boundary": "600 final row; 601 in batch-007 distinct anchor, verified offset",
+          "shard_range": [
+            501,
+            600
+          ]
+        },
+        "next_inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-007.json",
+          "blob": "ec269849f971085b9bbdf2cb6a0ed0c1276f246c",
+          "range": [
+            601,
+            700
+          ],
+          "first_id": 601,
+          "first_global_line": 169448,
+          "first_local_line": 28458,
+          "first_anchor_verified": true,
+          "reviewed": false
+        },
+        "batch_006_complete": true
+      },
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "Both lots read back byte-for-text identical; 167 selected anchors checked against pinned source; comparison from V8 to pre-checkpoint head shows only two additions, zero deletions. Main, story-archive and editorial branch refs match V8. V9 itself requires post-commit readback."
+    },
+    "lot006_continuation_v10": {
+      "ledger": 25,
+      "contexts": 225,
+      "unique_anchors": 21,
+      "classification_counts": {
+        "FATO_NARRADO": 7,
+        "FATO_NARRADO_CAMPO_INADEQUADO": 7,
+        "PLANEJAMENTO_NAO_EXECUTADO": 4,
+        "ERRO_DE_CLASSIFICACAO": 7
+      },
+      "observations": 16,
+      "observation_anchors": 83,
+      "prior_observations_index_screened": 27,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 625,
+        "next_staged": 626,
+        "inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-007.json",
+          "blob": "ec269849f971085b9bbdf2cb6a0ed0c1276f246c",
+          "from": 601,
+          "to": 625,
+          "next": 626,
+          "range": [
+            601,
+            700
+          ],
+          "next_global_line": 178915,
+          "next_local_line": 37925,
+          "next_anchor_verified": true
+        }
+      },
+      "index_scope": "ID/label and selected field status cross-check; no complete semantic deduplication; no source secrets copied.",
+      "index_ids": 195,
+      "index_links": 32,
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "006K exact text readback and 83 source anchors verified; pre-checkpoint compare shows one added file; main, archive and editorial refs unchanged; post-V10 readback required."
+    },
+    "lot006_continuation_v11": {
+      "ledger": 25,
+      "contexts": 225,
+      "unique_anchors": 22,
+      "classification_counts": {
+        "FATO_NARRADO": 7,
+        "FATO_NARRADO_CAMPO_INADEQUADO": 9,
+        "ERRO_DE_CLASSIFICACAO": 2,
+        "OPCAO_NAO_EXECUTADA": 3,
+        "PLANEJAMENTO_NAO_EXECUTADO": 4
+      },
+      "observations": 17,
+      "observation_anchors": 118,
+      "prior_lots_read": 6,
+      "prior_observations_screened": 129,
+      "prior_relations": 16,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 650,
+        "next_staged": 651,
+        "inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-007.json",
+          "blob": "ec269849f971085b9bbdf2cb6a0ed0c1276f246c",
+          "from": 626,
+          "to": 650,
+          "next": 651,
+          "range": [
+            601,
+            700
+          ],
+          "next_global_line": 188777,
+          "next_local_line": 47787,
+          "next_anchor_verified": true,
+          "partition_transition_required_before_id": 673
+        },
+        "transition": {
+          "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-005",
+          "blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "first_ledger_id": 673,
+          "first_global_line": 196081,
+          "first_local_line": 51,
+          "offset_candidates": 1,
+          "verified_anchors": 28,
+          "verified_contexts": 252,
+          "verified_range": [
+            673,
+            700
+          ],
+          "semantic_review": false,
+          "method": "Unique exact anchor and nine-line context match; all 28 remaining ledger rows in partition 005 matched literal context."
+        }
+      },
+      "index_scope": "Selected field status and explicit semantic cross-links; prior six lots screened for matching terms, not exhaustive deduplication.",
+      "index_ids": 195,
+      "index_links": 32,
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "006L exact text readback and 118 anchors verified; pre-checkpoint compare only one added file; main, archive and editorial refs unchanged; post-V11 readback required."
+    },
+    "lot006_continuation_v12": {
+      "ledger": 50,
+      "contexts": 450,
+      "unique_anchors": 45,
+      "classification_counts": {
+        "FATO_NARRADO": 12,
+        "FATO_NARRADO_CAMPO_INADEQUADO": 23,
+        "ERRO_DE_CLASSIFICACAO": 8,
+        "PLANEJAMENTO_NAO_EXECUTADO": 7
+      },
+      "observations": 15,
+      "observation_anchors": 106,
+      "prior_lots_read": 7,
+      "prior_observations_screened": 146,
+      "keyword_matches": 36,
+      "prior_and_internal_relations": 16,
+      "partition4_records": 22,
+      "partition5_records": 28,
+      "stage_b": {
+        "official_through": 437,
+        "staged_through": 700,
+        "next_staged": 701,
+        "closed_batch": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-007.json",
+          "blob": "ec269849f971085b9bbdf2cb6a0ed0c1276f246c",
+          "range": [
+            601,
+            700
+          ],
+          "from": 651,
+          "to": 700,
+          "next": 701,
+          "batch_closed_staging": true
+        },
+        "next_inventory": {
+          "branch": "audit/universal-codex-d580",
+          "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-008.json",
+          "blob": "65323f7c64eaf84f98212848ff50b4d2e3e1458f",
+          "range": [
+            701,
+            800
+          ],
+          "first_global_line": 222143,
+          "first_local_line": 26113,
+          "first_anchor_verified": true,
+          "first_context_verified": true,
+          "partition": 5,
+          "offset": 196030,
+          "reviewed": false
+        },
+        "transition": {
+          "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-005",
+          "blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "first_ledger_id": 673,
+          "first_global_line": 196081,
+          "first_local_line": 51,
+          "offset_candidates": 1,
+          "verified_anchors": 28,
+          "verified_contexts": 252,
+          "verified_range": [
+            673,
+            700
+          ],
+          "semantic_review": true,
+          "method": "Unique exact anchor and nine-line context match; all 28 remaining ledger rows in partition 005 matched literal context."
+        }
+      },
+      "index_scope": "All prior observations loaded and screened by terms, selected explicit semantic relations and field status; no exhaustive semantic deduplication.",
+      "index_ids": 195,
+      "index_links": 32,
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "006M exact text readback and 106 selected literal anchors verified; pre-checkpoint comparison only one addition; protected refs unchanged; post-V12 readback required."
+    },
+    "turbo01": {
+      "records": 3000,
+      "exact": 3000,
+      "index_exact": 3000,
+      "reported_context_lines": 26992,
+      "context_metric_note": "First two blocks count nine per record; remaining blocks count actual stored context lengths. All stored contexts compared; total exact count should be rederived for first two if needed.",
+      "source_blobs": 15,
+      "unique_source_line_groups": 2169,
+      "shared_anchor_groups": 414,
+      "entity_field_groups": 490,
+      "flagged": 88,
+      "flag_review": {
+        "METATEXTO_NAO_PROVA_EVENTO": 23,
+        "CABECALHO_REFERENCIA_CONTEXTUAL": 30,
+        "DIALOGO_SISTEMA_REVISAR_CONTEXTO": 31,
+        "OPCAO_NAO_PROVA_EXECUCAO": 4
+      },
+      "domain_candidate_counts": {
+        "economia_geografia": 1392,
+        "povos_cultura": 203,
+        "magia_artefatos": 422,
+        "fauna_botanica": 141,
+        "arqueologia_dungeons": 63
+      },
+      "semantic_certified": 0,
+      "new_facts_promoted": 0,
+      "official_reviewed_through": 437,
+      "semantic_staged_through": 700,
+      "literal_triage_through": 3700,
+      "semantic_next": 701,
+      "literal_triage_next": 3701,
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "Five artifacts re-read; precheckpoint comparison five added files, no deletions or modifications; protected branches unchanged."
+    },
+    "turbo02": {
+      "range": [
+        3701,
+        6700
+      ],
+      "batches": [
+        38,
+        67
+      ],
+      "records": 3000,
+      "exact": 3000,
+      "index_exact": 3000,
+      "context_lines_compared": 26954,
+      "source_blobs": 24,
+      "unique_source_line_groups": 1989,
+      "shared_anchor_groups": 514,
+      "entity_field_groups": 491,
+      "inventory_flagged_rows": 1455,
+      "flag_occurrences": {
+        "NEGATION_OR_MODALITY": 1126,
+        "REPORTED_KNOWLEDGE": 67,
+        "SHORT_ANCHOR": 299
+      },
+      "semantic_adjudicated": 33,
+      "contiguous_semantic_rows": 13,
+      "targeted_semantic_rows": 20,
+      "semantic_certified": 0,
+      "new_facts_promoted": 0,
+      "official_reviewed_through": 437,
+      "semantic_staged_through": 713,
+      "literal_triage_through": 6700,
+      "semantic_next": 714,
+      "literal_triage_next": 6701,
+      "source_sha256_recomputed": false,
+      "native_validation": false,
+      "independent_certification": false,
+      "readback": "Six triage artifacts re-read and parsed; all 3000 IDs sequential, literal and index checks retained; semantic artifact exact-text readback. Precheckpoint comparison seven additions only, no deletion or modification; protected main, archive and editorial refs identical to V13 baseline."
+    },
+    "turbo03": {
+      "range": [
+        6701,
+        9229
+      ],
+      "batches": [
+        68,
+        93
+      ],
+      "records": 2529,
+      "exact": 2529,
+      "index_exact": 2529,
+      "context_lines_compared": 22723,
+      "source_blobs": 21,
+      "unique_source_line_groups": 1657,
+      "shared_anchor_groups": 436,
+      "entity_field_groups": 495,
+      "inventory_flagged_rows": 920,
+      "flag_occurrences": {
+        "NEGATION_OR_MODALITY": 651,
+        "SHORT_ANCHOR": 243,
+        "REPORTED_KNOWLEDGE": 38,
+        "POSSIBLE_NON_NARRATIVE": 4
+      },
+      "source_statuses": {
+        "CLOSED": 2384,
+        "PENDING_NOT_CLOSED": 145
+      },
+      "pending_source_range": [
+        9085,
+        9229
+      ],
+      "semantic_adjudicated": 31,
+      "context_lines_semantic": 279,
+      "semantic_staged_through": 744,
+      "semantic_next": 745,
+      "semantic_certified": 0,
+      "new_facts_promoted": 0,
+      "source_sha256_recomputed": false,
+      "readback": "Six artifacts re-read, sequence and exact checks verified; semantic artifact exact-text readback."
+    },
+    "cross_turbo": {
+      "range": [
+        701,
+        9229
+      ],
+      "records": 8529,
+      "exact": 8529,
+      "index_exact": 8529,
+      "source_blobs": 58,
+      "unique_anchor_groups": 5815,
+      "shared_anchor_groups": 1364,
+      "entity_field_groups": 820,
+      "source_statuses": {
+        "HISTORICAL_RESPONSE_UNREVIEWED": 2303,
+        "CLOSED": 6081,
+        "PENDING_NOT_CLOSED": 145
+      },
+      "reported_context_lines": 76669,
+      "base_prior_coverage": 700,
+      "accumulated_literal_coverage": 9229,
+      "context_metric_note": "First 2000 inherited context counts; first 700 prior cursor not independently re-read in this regrouping."
+    },
+    "omega007": {
+      "entities": 195,
+      "observations": 161,
+      "original_links": 32,
+      "orphan_original_links": 0,
+      "observation_edges": 214,
+      "observations_with_exact_targets": 115,
+      "observations_unattached": 46,
+      "prior_edges": 32,
+      "unresolved_prior_edges": 0,
+      "stage": "REFERENCE_GRAPH_ONLY",
+      "native_validation": false,
+      "semantic_deduplication_complete": false
+    },
+    "omega008": {
+      "questions": 168,
+      "domains": 14,
+      "preflight_checks": 11,
+      "preflight_passed": 11,
+      "blind_executed": 0,
+      "score": null,
+      "native_replay": false,
+      "native_ci": false,
+      "independent_certification": false,
+      "homologation": false
+    }
+  },
+  "queue": [
+    {
+      "id": "OMEGA-003",
+      "scope": "Resume champion named-mention scan at LVI-C03-PI-D549-AUTHOR-SOURCE through D573; later D574-D579 inspected; continue context-based semantic extraction, including Lucas, not only names.",
+      "status": "BOUNDED_LOT_COMPLETE",
+      "residual": "Full semantic extraction for all 25 episodes, including unselected magic and contextual details, remains in OMEGA-006; later recovery and native integration pending."
+    },
+    {
+      "id": "OMEGA-004",
+      "scope": "Resolve exact historical corpus read access for files >1MB; use exact Drive source or supported range mechanism; restart existing Book II Stage B at ID 438 only after reconciling manifest. Validate identity Sael and original ten roster; do not merge Edric/Edrik.; D554 explicitly describes the Sael occurrence as a woman, retain distinct candidate until identity evidence resolves.",
+      "status": "BOUNDED_LOT_COMPLETE",
+      "residual": "Identity requires explicit bridge or author decision; Stage B staging resumes ID461, official through ID437 until native validation. Full semantic traversal remains pending."
+    },
+    {
+      "id": "OMEGA-005",
+      "scope": "Read full V15/V13/V16 or verified partitioned representations. Reconcile field schema and links, including Elyrien; do not rewrite prior data.; direct fetch_blob route verified for historical files, parsed V15/V13/V16. Continue Stage B from ID461 as parallel subqueue without marking official coverage.",
+      "status": "BOUNDED_LOT_COMPLETE",
+      "residual": "Composite index complete for listed registries; semantic provenance review of every individual base field not completed; native overlay and consumer replay remain pending OMEGA008. Stage B next ID483. No promotion."
+    },
+    {
+      "id": "OMEGA-006",
+      "scope": "Continue ecology, fauna, geography, dungeons, schools, city, technology, item/custody, politics/economy/culture, timeline and mystery recovery. Confirm project excerpts against archive. Expand proposals only separately.; use reconciliation index and source-integrity route; continue Stage B from ID483 in parallel. Do not expose secrets or merge unresolved identities.",
+      "status": "LITERAL_COVERAGE_COMPLETE_SEMANTIC_ADJUDICATION_ONGOING",
+      "residual": "Semantic next 745; targeted 3701–3720 staged; skip already reviewed IDs and quarantine 9085–9229. Complete semantic field mapping, source scope, observation deduplication and identity holds."
+    },
+    {
+      "id": "OMEGA-007",
+      "scope": "Complete graph integration and knowledge-scope checks; private author secrets access gated; no disclosure.",
+      "status": "REFERENCE_GRAPH_STAGED_NATIVE_INTEGRATION_HOLD",
+      "residual": "115 mapped observations, 46 unattached; semantic deduplication and access control/native consumer replay outstanding."
+    },
+    {
+      "id": "OMEGA-008",
+      "scope": "Run blind benchmark and native R36 compatibility, temporal, regression and independent review; score only domains with evidence; no activation if critical failure.",
+      "status": "BLIND_INPUT_AND_PREFLIGHT_COMPLETE_EXECUTION_HOLD",
+      "residual": "Run independent blind retrieval, native replay/CI against new main 4e8ff8e; simulation seed only after proven baseline and approval. No grade yet."
+    }
+  ],
+  "limitations": [
+    "Large files yielded incomplete JSON or empty text ranges; no full V15/V13/V16 readback.",
+    "SQLite binary cannot be decoded by text connector; Git blob identity compared only.",
+    "Some older anchors are prior sidecar references, not independently re-read.",
+    "Benchmark prepared and structurally checked, not executed; uneven historical distribution.",
+    "No full D001-D579 traversal, no all-domain certification, no native runtime integration.",
+    "OMEGA 003 did not scan all narrative semantics; keyword scan and selected context only. Three end summaries in 003A complemented with primary prose in 003B. Candidate IDs not native integration. No medical discharge inferred.",
+    "Legacy large-file access blocker resolved by SHA-bound blob read. Historical byte integrity is not semantic canon certification.",
+    "Stage B 438-460 review staged separately, native publication and official coverage advance not performed. Conflicting Sael descriptions not resolved into single identity.",
+    "V15/V13/V16 parsed; full field reconciliation and their byte digests pending; no native CI or blind benchmark.",
+    "V15/V13/V16 direct Git blob digest verified for pinned registries; full field-level structural comparison performed, not every field semantically audited.",
+    "V16 is a projection missing original native entry provenance/justification; no native load_overlay or consumer replay. Typed Elyrien adapter is staging only.",
+    "Stage B 461-482 staged, official through 437. 14 V16.1 additions, 27 champion sources, 16 later observations, 7 link sources and 17 design ages revalidated; no new author approvals assumed.",
+    "OMEGA006 selective historical evidence; not exhaustive, no independent or native validation.",
+    "OMEGA006C/D: selective source review, 19 observations, 2 classification holds, 28 ledger entries. No complete episode or all-domain certification. No formal dungeon promoted; no invented schools.",
+    "OMEGA006E/F: selected 22 observations (including one historical proposal, not performed), one taxonomic hold, 26 ledger records, eight reference-only reserved-context records. No exhaustive episode review or native certification.",
+    "OMEGA006G/H: 22 selected observations, 1 reinforced taxonomic hold, 26 ledger records, 3 reserved reference-only rows. No exhaustive review or native certification. Next source partition must be verified.",
+    "OMEGA006I/J: 27 selected observations, 167 anchor occurrences (164 distinct lines), 20 ledger rows checked; historical partition offset verified; batch-006 closed in staging only. No proof of novel unique registry entries, no exhaustive or independent semantic certification, no runtime replay. Prior checkpoints and protected files not modified; post-V9 comparison required.",
+    "006K: 25 ledger records/225 context comparisons, 16 observations/83 anchors; 27 prior observations screened by ID/label and related entity only. Not exhaustive semantic deduplication; no native validation or promotion.",
+    "006L: 25 ledger rows and 225 context comparisons, 17 observations with 118 anchor occurrences, 16 prior observation relations; six earlier lots/129 observations screened by terms; not exhaustive semantic deduplication. Part 005 transition independently located through matching ledger contexts, not semantic classification. No native validation, no promotion.",
+    "006M: 50 records and 450 context comparisons across partitions 004/005; 15 observations and 106 anchor occurrences; 146 prior observations loaded and term-screened, 36 matches and 16 explicit prior/internal relations, no exhaustive semantic deduplication. Batch008 first anchor/context only. Native validation and independent certification pending.",
+    "TURBO01: 3000 records have exact literal anchor/context matches and exact ID presence in OMEGA005, not semantic identity validation. 88 flags reviewed, 31 dialogue false positives corrected, no new facts promoted; first 2000 context counts calculated as nine per record, precise sum not independently recomputed. Semantic coverage remains staged through700 and official through437. No native CI, blind benchmark or homologation. 161 previous multidisciplinary observations preserved, not fully reconciled.",
+    "TURBO02: 3000 literal and context matches plus exact index membership; SHA-256 values copied as inventory references, not recomputed; 1455 flagged rows require contextual judgment, not rejected automatically. 33 rows adjudicated in staging, 13 contiguous and 20 targeted; no independent certification, no promotion, no native replay or CI; no comprehensive reconciliation of 161 prior observations. Existing protected refs unchanged by compare; post-V14 readback required.",
+    "TURBO03: 2529 exact literal and index matches, 145 pending D580 rows quarantined, hashes not recomputed; 31 editorial adjudications only. Cross-TURBO consolidation inherits first 700 cursor and first 2000 context count conventions. OMEGA007 reference graph only; 46 observations without exact target; native access controls and semantic deduplication not verified. OMEGA008 11/11 static checks, benchmark unexecuted. Concurrent main advanced 11 commits externally; no compatibility certification against new engine. Post-V15 readback and branch comparison required."
+  ],
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "narrative_started": false,
+    "production_activation": false,
+    "merge": false,
+    "secret_export": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "external_main_changed": true,
+    "engine_change_by_this_execution": false
+  },
+  "previous_checkpoint": {
+    "commit": "535e453d36b672a5498312cb5df9cf2376ecc60b",
+    "path": "editorial/codex-staging/r36-world-codex-omega-checkpoint-v14.json",
+    "blob": "60a43ee790ae621deb71015f9660fa1b11da52b1"
+  },
+  "next_lot": "OMEGA-006-SEMANTIC-ADJUDICATION_007-NATIVE-INTEGRATION_008-INDEPENDENT-VALIDATION",
+  "subqueue": {
+    "book_ii_stage_b_next_staged": 745,
+    "official_reviewed_through": 437,
+    "sael_identity": "HOLD_EXPLICIT_BRIDGE_OR_AUTHOR_DECISION",
+    "typed_elyrien": "HOLD_NATIVE_REPLAY",
+    "native_overlay": "HOLD_NO_PRODUCTION_ACTIVATION",
+    "inventory": {
+      "branch": "audit/universal-codex-d580",
+      "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-008.json",
+      "blob": "65323f7c64eaf84f98212848ff50b4d2e3e1458f",
+      "range": [
+        701,
+        800
+      ],
+      "next_staged": 745,
+      "next_global_line": 243599,
+      "offset": 196030,
+      "reviewed": false
+    },
+    "velarios_identity": "HOLD_TAXONOMIC_IDENTITY_D448_D562_D563",
+    "next_source_partition": {
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-005",
+      "blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "offset": 196030,
+      "verified_against_ids": "673–700 plus anchor/context 701",
+      "last_split_line": 252887,
+      "note": "Batch008 extends beyond partition005; validate next transition before review."
+    },
+    "batch_006_closed_staging": true,
+    "mantas_identity": "HOLD_NO_TAXONOMIC_MERGE",
+    "velas_de_prata_identity": "HOLD_NO_TAXONOMIC_MERGE",
+    "memoria_horizonte_identity": "EXPLICIT_HISTORICAL_NAMING_BRIDGE_D210_STAGED_NO_NATIVE_MERGE",
+    "elo_horizonte_identity": "DISTINCT_APPLICATION_AND_RECEIVER_NO_MERGE",
+    "veskan_identity": "EXPLICIT_HISTORICAL_NAME_ROHL_IDS_652_657_661_STAGED_ATTRIBUTION_NO_MERGE",
+    "batch_007_closed_staging": true,
+    "turbo": {
+      "macro_batch_size": 3000,
+      "macro_01_range": [
+        701,
+        3700
+      ],
+      "macro_01_status": "LITERAL_TRIAGE_COMPLETE_SEMANTIC_PENDING",
+      "literal_triage_next": null,
+      "next_macro_range": null,
+      "final_macro_range": [
+        6701,
+        9229
+      ],
+      "semantic_next": 745,
+      "semantic_staged_through": 744,
+      "next_inventory": {
+        "triage_id": null,
+        "semantic_id": 745,
+        "batch": 8,
+        "first_anchor_context_verified": false
+      },
+      "consolidation_blob": "1df133136dfd6e8f69379a220a29a85617f72352",
+      "mandatory_before_activation": [
+        "semantic evidence adjudication and field mapping",
+        "reconcile prior observations",
+        "knowledge graph and access-scope validation",
+        "native R36 replay and CI",
+        "blind 168-question benchmark and independent evaluation",
+        "approved release and immutable D580 check"
+      ],
+      "macro_02_range": [
+        3701,
+        6700
+      ],
+      "macro_02_status": "LITERAL_TRIAGE_COMPLETE_PARTIAL_SEMANTIC_ADJUDICATION",
+      "targeted_semantic_ranges": [
+        [
+          3701,
+          3720
+        ]
+      ],
+      "macro_03_range": [
+        6701,
+        9229
+      ],
+      "macro_03_status": "LITERAL_TRIAGE_COMPLETE",
+      "pending_source_range": [
+        9085,
+        9229
+      ],
+      "consolidated_index_blob": "bd16a71904bd15be475d3408a08b471017ed853d"
+    }
+  },
+  "concurrent_main": {
+    "baseline_commit": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+    "observed_commit": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+    "ahead": 11,
+    "behind": 0,
+    "external_to_this_execution": true,
+    "changed_paths": [
+      "docs/r36-world-simulation.md",
+      "tests/test_world_simulation.py",
+      "worldroot/git_cycle.py",
+      "worldroot/world_simulation.py",
+      "worldroot/world_simulation_guards.py"
+    ],
+    "documentation_reviewed": true,
+    "compatibility": "HOLD_NATIVE_REPLAY_AGAINST_NEW_MAIN",
+    "action": "No merge, revert, or production config. Preserve frozen D580 and existing policy; explicit approved simulation baseline/census/rates required."
+  }
+}
