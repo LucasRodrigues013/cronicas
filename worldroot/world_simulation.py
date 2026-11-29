@@ -207,6 +207,7 @@ def replay(root,head):
         need(p.name==f'{h["sequence"]:09d}.json' and j["previous_sha256"]==digest(s),"Journal chain broken")
         closed=closure_check(root,h)
         prior=s; review,lines=load_review(root,h,closed)
+        if c.get("require_bound_preparation"):need(review.get("snapshot_sha256")==digest(prior),"Review snapshot differs from replay")
         ext=source_interventions(c,prior,h,review,lines)
         s,events=advance(c,prior,h,ext)
         from .world_simulation_revisions import revise
@@ -231,7 +232,11 @@ def load_review(root,target,closure):
     need(hashlib.sha256(raw).hexdigest()==closure["story_sha256"],"Draft source changed")
     if config.get("require_bound_preparation"):
         prep=read(root/"preparations"/(target["episode_id"]+".json"))
-        need(r.get("snapshot_sha256")==prep.get("world_simulation",{}).get("snapshot_sha256"),"Review not bound to preparation")
+        manifest=read(root/"episodes"/target["episode_id"]/"draft/manifesto_imutavel.json")
+        copy_prep=dict(prep); seal=copy_prep.pop("preparation_sha256",None)
+        need(seal==digest(copy_prep) and prep.get("delivery_id")==target["episode_id"] and
+             manifest.get("world_simulation_review_sha256")==digest(r) and
+             r.get("snapshot_sha256")==prep.get("world_simulation",{}).get("snapshot_sha256"),"Review not sealed and bound to preparation")
     return r,lines
 def anchor_ok(lines,i,a):
     return integer(i) and 0<i<=len(lines) and isinstance(a,str) and bool(a.strip()) and a in lines[i-1]
@@ -288,6 +293,7 @@ def prepare_close(root,head,new_head,closure):
         return prepare_bootstrap(root,head,new_head,closure)
     c,s=replay(root,head); h=head_ref(new_head)
     packet,lines=load_review(root,h,closure)
+    if c.get("require_bound_preparation"):need(packet.get("snapshot_sha256")==digest(s),"Review snapshot differs from current state")
     ext=source_interventions(c,s,h,packet,lines)
     nxt,events=advance(c,s,h,ext)
     from .world_simulation_revisions import revise
