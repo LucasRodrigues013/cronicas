@@ -1,0 +1,100 @@
+{
+  "schema": "worldroot-editorial-source-recovery-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "source_episode_id": "LVI-C09-PV-D583-AUTHOR-SOURCE",
+  "scope": "AUTHOR_CONFIRMED_CONTINUITY_RECOVERY_NOT_CANON_PROMOTION",
+  "author_feedback": "editorial/feedback/2026-11-29-d583-musician-continuity-and-conference-payoff.json",
+  "recovered": [
+    {
+      "id": "lucas-professional-musician",
+      "domain": "identity",
+      "source": "02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line_start": 1163,
+      "line_end": 1195,
+      "anchor_sha": "55b809d6cd986f0a684438bfd25696fb2371616dae96b354ff24ad86b69fe46d",
+      "claim": "Lucas estudou e tocou profissionalmente por anos; criou o Violão dos Três Horizontes a partir de domínio técnico prévio. Não é iniciante.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    {
+      "id": "studio-inaugurated-d411",
+      "domain": "location",
+      "source": "02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line_start": 47243,
+      "line_end": 47395,
+      "anchor_sha": "7001c54e08aed77820fdfad3ae2f3f57f97fbbbada19ea5604caa603bccbd5ff",
+      "claim": "D411: Estúdio dos Horizontes, Casa da Música e da Memória Sonora, infraestrutura de gravação e reprodução operante, bateria, equipe e instrumentos.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    {
+      "id": "studio-rock-d411",
+      "domain": "inventory",
+      "source": "02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line_start": 47440,
+      "line_end": 47569,
+      "anchor_sha": "ee9c37a50a124da1cc58d1e80bfc46990496cb4ea74383e18be1514f6ad9e4d5",
+      "claim": "D411: guitarra ligada à amplificação, bateria, baixo, percussão local, ensaios, composições e técnica avançada de Lucas; Sem Coroa, Sem Correntes.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    {
+      "id": "concert-d414",
+      "domain": "event",
+      "source": "02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line_start": 49581,
+      "line_end": 49735,
+      "anchor_sha": "dbf0916dcfc29f4aab56dda7a2ae4383292f6b044f11d871524812d305f15fb9",
+      "claim": "D414: concerto no Coliseu de Três Arcos, Séria, Véria, percussionista e Lucas apresentado como músico, guitarra elétrica, bateria e baixo.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    {
+      "id": "studio-team-d493",
+      "domain": "relationship",
+      "source": "05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "line_start": 24533,
+      "line_end": 24645,
+      "anchor_sha": "2a2f172217d467e9393165d1724f7f4a3d2255aff8820896293cf8e91ff8f7e5",
+      "claim": "D493: Séria, Véria, Déron e Otmer recebem Lucas; Véria recorda demonstração pesada do D393; estúdio tem isolamento, suportes e gravações.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    {
+      "id": "studio-guitar-d493",
+      "domain": "inventory",
+      "source": "05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "line_start": 24695,
+      "line_end": 24801,
+      "anchor_sha": "815efbe9f97f6a3a1aa39feb985890be068a0412c66a399f07ecbd2574ffa587",
+      "claim": "D493: guitarra original preta, detalhes azul-escuros, estrela prateada; Séria conservou, Lucas toca riff complexo profissionalmente.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    {
+      "id": "studio-custody-d493",
+      "domain": "inventory",
+      "source": "05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "line_start": 24895,
+      "line_end": 24899,
+      "anchor_sha": "e73000d312dcd9bf3075c22818dd1d3aceae27cf3b59a93aa448e2e9c31ed00b",
+      "claim": "D493: por escolha de Lucas, a guitarra elétrica permanece em seu espaço de guarda no estúdio.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    {
+      "id": "studio-location-d493",
+      "domain": "location",
+      "source": "05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "line_start": 24411,
+      "line_end": 24435,
+      "anchor_sha": "14b87c2e335f6ab32fd03931aa04d633040cb0391e8a44527816a45575e4c6fe",
+      "claim": "D493 09h14: Estúdio dos Horizontes na Rua dos Artesãos, aberto e em uso por músicos; não confundir com Torre residencial.",
+      "status": "REVIEWED_SUPPORTED"
+    }
+  ],
+  "diagnosis": {
+    "v15_lucas_fields": "occupation, skills, proficiencies omit music; V13/world and base registry lack named studio/music records in indexed names.",
+    "literal_source_priority": true
+  },
+  "author_confirmed": [
+    "Lucas músico profissional; apresentações históricas; estúdio com guitarra, bateria, violão e demais instrumentos."
+  ],
+  "pending": [
+    "Atualização cumulativa dos registros estruturados do Codex; nenhuma alteração de engine, HEAD ou arquivos imutáveis."
+  ],
+  "canon_changed": false
+}
