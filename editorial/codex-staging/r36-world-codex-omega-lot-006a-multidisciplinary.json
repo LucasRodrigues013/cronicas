@@ -1,0 +1,998 @@
+{
+  "schema": "worldroot-r36-omega-multidisciplinary-recovery-v1",
+  "lot": "006A",
+  "base_checkpoint": "8c39da1450bc1a6c3493d898d9581ec9c5770208",
+  "status": "EDITORIAL_RECOVERY_STAGED_NO_PROMOTION",
+  "index": {
+    "blob": "617bdaa8ae14608385cf5d1b1508846cd8b3dc98",
+    "entities": 195,
+    "links": 32
+  },
+  "approved_complements": {
+    "commit": "1ee0ae1605740814f5c4c59d05e81a1cf87d5aaa",
+    "verification_blob": "3537c845e52e9578b62d2ae1e356f9d96ce91e9b",
+    "policy": "Preserve all links and author approval scopes; no duplicate promotion."
+  },
+  "sources": [
+    {
+      "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+      "method": "SHA-bound blob read; selected literal line checks, no new full-file SHA256 claim"
+    },
+    {
+      "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+      "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+      "method": "SHA-bound blob read; selected literal line checks, no new full-file SHA256 claim"
+    },
+    {
+      "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+      "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks, no new full-file SHA256 claim"
+    },
+    {
+      "git_blob": "917fcf0fec0f9e6aa2e9e8ee7a8be5b28e706b0a",
+      "path": "episodes/LVI-C07-PII-D570-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks, no new full-file SHA256 claim"
+    },
+    {
+      "git_blob": "9bbabb594f59900820073d1ffd9ea4f90d1e39ae",
+      "path": "history/sources/05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "method": "SHA-bound blob read; selected literal line checks, no new full-file SHA256 claim"
+    }
+  ],
+  "observations": [
+    {
+      "id": "omega-006a-001",
+      "entities": [
+        "tavren",
+        "legiao"
+      ],
+      "day": 167,
+      "domain": "tecnologia/defesa",
+      "value": "Comunicações melhoraram com Rede da Aurora; ainda havia áreas dependentes de mensageiros e Tavren solicitou contingência.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 480,
+            "global_line": 89032,
+            "anchor": "TAVREN apontou para os postos de observação."
+          },
+          {
+            "local_line": 482,
+            "global_line": 89034,
+            "anchor": "— Nossas comunicações melhoraram com a Rede da Aurora, mas ainda existem áreas em que dependemos de mensageiros. Precisamos de procedimentos de contingência."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-002",
+      "entities": [
+        "lucas",
+        "miren",
+        "casa-jardim-branco"
+      ],
+      "day": 167,
+      "domain": "cronologia/controle",
+      "value": "Incêndio da residência foi sonho de Lucas, explicitamente encerrado ao despertar; não registrar dano físico.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 1084,
+            "global_line": 89636,
+            "anchor": "I — O pesadelo do Criador"
+          },
+          {
+            "local_line": 1232,
+            "global_line": 89784,
+            "anchor": "A Casa do Jardim Branco estava em chamas."
+          },
+          {
+            "local_line": 1276,
+            "global_line": 89828,
+            "anchor": "E acordou."
+          },
+          {
+            "local_line": 1308,
+            "global_line": 89860,
+            "anchor": "— Foi um sonho — murmurou ela. — Você está em casa."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-003",
+      "entities": [
+        "astra",
+        "sael",
+        "brannik",
+        "miren",
+        "lucas",
+        "forja-aurora"
+      ],
+      "day": 168,
+      "domain": "tecnologia",
+      "value": "Motor conversor: campos mágicos produzem rotação; arquitetura aproveita reguladores dos autômatos; máquina não necessita de CREATION ativa para manter forma; teste indicou rotação estável e consumo de energia. Sael histórico sem fusão.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 1708,
+            "global_line": 90260,
+            "anchor": "ASTRA e SAEL escolheram uma arquitetura em que campos mágicos controlados produziriam movimento rotativo através de elementos materiais preparados."
+          },
+          {
+            "local_line": 1710,
+            "global_line": 90262,
+            "anchor": "Não era um motor que criava energia."
+          },
+          {
+            "local_line": 1712,
+            "global_line": 90264,
+            "anchor": "Era um conversor."
+          },
+          {
+            "local_line": 1714,
+            "global_line": 90266,
+            "anchor": "A estrutura aproveitava conhecimentos dos autômatos já existentes e de seus reguladores, agora organizados num conjunto padronizado e independente."
+          },
+          {
+            "local_line": 1750,
+            "global_line": 90302,
+            "anchor": "Nenhum componente de CREATION precisou permanecer ativo para manter a forma da máquina."
+          },
+          {
+            "local_line": 1798,
+            "global_line": 90350,
+            "anchor": "SAEL observou o instrumento."
+          },
+          {
+            "local_line": 1800,
+            "global_line": 90352,
+            "anchor": "— Rotação estável."
+          },
+          {
+            "local_line": 1806,
+            "global_line": 90358,
+            "anchor": "MIREN verificou a célula energética."
+          },
+          {
+            "local_line": 1808,
+            "global_line": 90360,
+            "anchor": "— A energia está diminuindo conforme o trabalho realizado."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-004",
+      "entities": [
+        "lucas",
+        "kairon",
+        "genese",
+        "canal-soberano"
+      ],
+      "day": 168,
+      "domain": "magia",
+      "value": "Astra identifica criação de Káiron como demonstração de Gênese Vital individual de Lucas com Canal Soberano; não é poder de Káiron.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 2501,
+            "global_line": 91053,
+            "anchor": "— Sim. A origem coletiva dos trezentos prova que o princípio existe. A criação de KÁIRON confirma que você consegue realizar Gênese Vital individual com o Canal Soberano."
+          },
+          {
+            "local_line": 2503,
+            "global_line": 91055,
+            "anchor": "MIREN completou:"
+          },
+          {
+            "local_line": 2505,
+            "global_line": 91057,
+            "anchor": "— Falta demonstrar a coordenação consciente de várias Centelhas no mesmo ato, preservando sua individualidade."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-005",
+      "entities": [
+        "lucas",
+        "aurel",
+        "naira",
+        "chr-elion-genese",
+        "genese"
+      ],
+      "day": 168,
+      "domain": "magia/cronologia",
+      "value": "Sistema reconhece Gênese Coordenada I de Lucas, com três origens conscientes independentes, energia e matéria próprias; teto absoluto desconhecido naquele dia.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 2939,
+            "global_line": 91491,
+            "anchor": "ASTRA finalmente examinou o registro completo."
+          },
+          {
+            "local_line": 2941,
+            "global_line": 91493,
+            "anchor": "O Sistema reconheceu aquilo que LUCAS acabara de realizar."
+          },
+          {
+            "local_line": 2945,
+            "global_line": 91497,
+            "anchor": "GÊNESE COORDENADA I"
+          },
+          {
+            "local_line": 2947,
+            "global_line": 91499,
+            "anchor": "Capacidade permanente demonstrada"
+          },
+          {
+            "local_line": 2949,
+            "global_line": 91501,
+            "anchor": "O portador realizou uma manifestação coordenada com três novas origens conscientes individualizadas, preservando autonomia vital e identidades independentes."
+          },
+          {
+            "local_line": 2951,
+            "global_line": 91503,
+            "anchor": "A estrutura de preparação compartilhada reduziu repetições de controle, mas cada nova vida exigiu energia e matéria próprias."
+          },
+          {
+            "local_line": 2953,
+            "global_line": 91505,
+            "anchor": "Fluxo: estável durante a manifestação."
+          },
+          {
+            "local_line": 2957,
+            "global_line": 91509,
+            "anchor": "Próximo limite absoluto: desconhecido. Não há evidência de um teto fixo de três ou trezentas novas criações."
+          },
+          {
+            "local_line": 3159,
+            "global_line": 91711,
+            "anchor": "Gênese Coordenada I: desbloqueada permanentemente após a criação simultânea de AUREL, NAIRA e ELION."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-006",
+      "entities": [
+        "naira",
+        "brannik"
+      ],
+      "day": 169,
+      "domain": "personagens",
+      "value": "Naira examina inclinação das pedras, pergunta autoria e deseja conhecer engenheiros; interesse contextual, não nomeação.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 3439,
+            "global_line": 91991,
+            "anchor": "Ela se agachou."
+          },
+          {
+            "local_line": 3441,
+            "global_line": 91993,
+            "anchor": "Examinou a inclinação das pedras."
+          },
+          {
+            "local_line": 3443,
+            "global_line": 91995,
+            "anchor": "— Quem projetou?"
+          },
+          {
+            "local_line": 3445,
+            "global_line": 91997,
+            "anchor": "— BRANNIK, NÉRIA e os demais engenheiros, com colaboração dos responsáveis pelas obras."
+          },
+          {
+            "local_line": 3449,
+            "global_line": 92001,
+            "anchor": "— Gostaria de conhecê-los."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-007",
+      "entities": [
+        "naira",
+        "lucas"
+      ],
+      "day": 169,
+      "domain": "personagens/cultura",
+      "value": "Lucas não exige trabalho antes da oportunidade de compreender o mundo; Naira expressa interesse em visitar estação de água.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 3835,
+            "global_line": 92387,
+            "anchor": "— Isso significa que precisamos estudar antes de trabalhar?"
+          },
+          {
+            "local_line": 3839,
+            "global_line": 92391,
+            "anchor": "— Significa que ninguém deverá exigir que vocês comecem a trabalhar sem antes terem a oportunidade de entender onde estão."
+          },
+          {
+            "local_line": 3843,
+            "global_line": 92395,
+            "anchor": "— Mas eu gostaria de conhecer a estação de água amanhã."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-008",
+      "entities": [],
+      "unindexed_label_or_subject": "varthos / Vale das Pedras Cantantes",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 446,
+      "domain": "fauna/cultura",
+      "value": "Varthos observados no Vale das Pedras Cantantes. Ariem relata travessia mais cedo naquela estação e causa desconhecida; sinal local pede compartilhar passagem e verificar travessia.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+        "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+        "evidence": [
+          {
+            "local_line": 11666,
+            "anchor": "DIA 446 · 13h06 · VALE DAS PEDRAS CANTANTES — PONTO DE OBSERVAÇÃO"
+          },
+          {
+            "local_line": 11780,
+            "anchor": "ARIEM — Nós os chamamos de varthos."
+          },
+          {
+            "local_line": 11788,
+            "anchor": "ARIEM — Costumam atravessar mais tarde nesta estação. Mas estão se movendo agora. Não sabemos ainda por quê."
+          },
+          {
+            "local_line": 11794,
+            "anchor": "ARIEM — Avisava que precisávamos dividir a passagem."
+          },
+          {
+            "local_line": 11800,
+            "anchor": "ARIEM — Indica que não devemos tratar nenhum dos dois como livre sem verificar a travessia."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-009",
+      "entities": [
+        "candidate:varandas-altas"
+      ],
+      "unindexed_label_or_subject": "Vigias de Lastro",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 447,
+      "domain": "ruínas/arqueologia",
+      "value": "Rúvena relata referências antigas a dispositivos chamados vigias de lastro; a hipótese de relação com varthos/vibrações não comprova causa. Não equiparar automaticamente a dungeon.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+        "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+        "evidence": [
+          {
+            "local_line": 18199,
+            "anchor": "DIA 447 · 17h06 · GALERIA DOS CANAIS INFERIORES"
+          },
+          {
+            "local_line": 18227,
+            "anchor": "RÚVENA — Algumas referências antigas sugerem que determinados dispositivos eram chamados de vigias de lastro."
+          },
+          {
+            "local_line": 18704,
+            "anchor": "Conhecimento assimétrico: a Casa dos Horizontes e o atlas planetário não são conhecidos automaticamente por outras pessoas. As relações entre Vigias de Lastro, varthos e vibrações continuam hipotéticas; não há ligação comprovada com Talis ou Tecelã."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-010",
+      "entities": [
+        "candidate:cabelos-de-luz",
+        "eren",
+        "candidate:nemia"
+      ],
+      "unindexed_label_or_subject": "Campinas da Borda Alta",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 448,
+      "domain": "flora/bioma",
+      "value": "Campinas da Borda Alta: campos dourados, árvores espaçadas, riachos e flores roxas; sementes claras refletem luz. Cabelos-de-luz é nome utilizado por algumas comunidades; não afirmar bioluminescência.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+        "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+        "evidence": [
+          {
+            "local_line": 21953,
+            "anchor": "DIA 448 · 12h41 · CAMPINAS DA BORDA ALTA — ESTRADA COMERCIAL"
+          },
+          {
+            "local_line": 21965,
+            "anchor": "O verde profundo das encostas cedeu lugar a uma extensão de campos dourados."
+          },
+          {
+            "local_line": 21969,
+            "anchor": "Havia árvores espaçadas, riachos estreitos e manchas de flores roxas que pareciam se mover quando o vento passava."
+          },
+          {
+            "local_line": 21973,
+            "anchor": "Em determinados pontos, as plantas possuíam sementes tão claras que refletiam pequenos pontos luminosos."
+          },
+          {
+            "local_line": 21999,
+            "anchor": "EREN — Chamamos essas plantas de cabelos-de-luz, pelo menos nas rotas comerciais daqui."
+          },
+          {
+            "local_line": 22005,
+            "anchor": "EREN — Por algumas. Não sei se todas."
+          },
+          {
+            "local_line": 22013,
+            "anchor": "NEMIA — Não arranquem as sementes!"
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-011",
+      "entities": [
+        "candidate:velarios",
+        "eren"
+      ],
+      "day": 448,
+      "domain": "fauna/ecologia",
+      "value": "Velários com corpos alongados do tamanho aproximado de grandes aves, asas membranosas translúcidas em camadas, planam com membranas laterais; Eren associa aparições à subida de vento da várzea. Não inferir taxonomia ou magia.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+        "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+        "evidence": [
+          {
+            "local_line": 22021,
+            "anchor": "Pouco depois, viram os primeiros velários."
+          },
+          {
+            "local_line": 22025,
+            "anchor": "Tinham corpos alongados, aproximadamente do tamanho de grandes aves, mas suas asas eram muito diferentes."
+          },
+          {
+            "local_line": 22027,
+            "anchor": "Eram estruturas membranosas, translúcidas, formadas por várias camadas finas que se abriam como folhas."
+          },
+          {
+            "local_line": 22029,
+            "anchor": "Quando o vento passava por elas, pequenas manchas luminosas percorriam sua superfície."
+          },
+          {
+            "local_line": 22047,
+            "anchor": "Os velários não bateram as asas com frequência."
+          },
+          {
+            "local_line": 22049,
+            "anchor": "Planavam."
+          },
+          {
+            "local_line": 22051,
+            "anchor": "Moviam pequenas membranas laterais."
+          },
+          {
+            "local_line": 22053,
+            "anchor": "Ajustavam o corpo às correntes de vento."
+          },
+          {
+            "local_line": 22069,
+            "anchor": "EREN — Costumam aparecer quando o vento sobe da várzea. Mas nem sempre passam tão perto da estrada."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-012",
+      "entities": [
+        "candidate:varzea-fornos-baixos"
+      ],
+      "day": 449,
+      "domain": "geografia/cidade",
+      "value": "Assentamento de tijolos escuros e fornos, telhados inclinados, plataformas elevadas e drenagem adaptada à várzea; sem estimativa populacional.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+        "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+        "evidence": [
+          {
+            "local_line": 22407,
+            "anchor": "DIA 449 · 09h57 · VÁRZEA DOS FORNOS BAIXOS"
+          },
+          {
+            "local_line": 22415,
+            "anchor": "Pequenas construções de tijolos escuros se erguiam ao redor de um conjunto de fornos, cujas chaminés lançavam fumaça úmida para o céu."
+          },
+          {
+            "local_line": 22421,
+            "anchor": "O cheiro de argila molhada se misturava ao de cinzas e lenha."
+          },
+          {
+            "local_line": 22423,
+            "anchor": "Em certos pontos, o chão estava tão encharcado que os moradores haviam colocado tábuas sobre a lama para permitir a passagem."
+          },
+          {
+            "local_line": 22443,
+            "anchor": "MIREN — Observe os telhados inclinados, as plataformas elevadas e os canais de drenagem. Há muita adaptação ao terreno."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-013",
+      "entities": [
+        "candidate:sarela",
+        "candidate:ceramica-fornos-baixos",
+        "candidate:varzea-fornos-baixos"
+      ],
+      "day": 449,
+      "domain": "economia/tecnologia",
+      "value": "Produção de vasos, placas vitrificadas, recipientes e componentes hidráulicos; minerais locais misturados à cobertura antes da queima; temperatura e tempo alteram resultado.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+        "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+        "evidence": [
+          {
+            "local_line": 22657,
+            "anchor": "Havia vasos de cerâmica, placas vitrificadas, recipientes de armazenamento e pequenas peças utilizadas em mecanismos hidráulicos."
+          },
+          {
+            "local_line": 22659,
+            "anchor": "Algumas possuíam superfícies iridescentes."
+          },
+          {
+            "local_line": 22669,
+            "anchor": "SARELA — Misturamos minerais da região à cobertura antes da queima."
+          },
+          {
+            "local_line": 22675,
+            "anchor": "Mas, quando as colocou sob a luz, uma refletiu tons verdes e a outra revelou linhas azuis muito finas."
+          },
+          {
+            "local_line": 22677,
+            "anchor": "SARELA — A temperatura e o tempo alteram o resultado."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-014",
+      "entities": [
+        "candidate:sarela",
+        "lucas",
+        "miren"
+      ],
+      "unindexed_label_or_subject": "duas canecas de Fornos Baixos",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 449,
+      "domain": "equipamentos/custódia",
+      "value": "Duas canecas de cerâmica foram oferecidas por Sarela; registro histórico de aquisição, sem localização atual inferida.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/04_DIA_457_A_469_FONTE_LITERAL.txt",
+        "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+        "evidence": [
+          {
+            "local_line": 23377,
+            "anchor": "Dentro havia duas canecas de cerâmica."
+          },
+          {
+            "local_line": 23409,
+            "anchor": "SARELA — São apenas canecas."
+          },
+          {
+            "local_line": 30032,
+            "anchor": "Cada um segurava uma das canecas que Sarela havia lhes dado na Várzea dos Fornos Baixos."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-015",
+      "entities": [
+        "neris",
+        "elyrien"
+      ],
+      "unindexed_label_or_subject": "Abóbada de Naeryn",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 564,
+      "domain": "geografia/cultura",
+      "value": "Garganta ao norte do vale, passagem entre cristas por raízes antigas até lago subterrâneo; acesso exige conhecimento sazonal; não rota comercial. Relato de guardiões antigos sobre águas profundas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+        "evidence": [
+          {
+            "local_line": 197,
+            "anchor": "**NERIS —** Porque não consta dos mapas de passagem. Eu fui lá uma vez quando era criança. Ouvi minha mãe descrever o lugar a meu pai durante anos e, até hoje, tenho dúvidas de que tenha visto tudo o que dizia ter visto."
+          },
+          {
+            "local_line": 205,
+            "anchor": "Uma garganta montanhosa estendia-se ao norte do vale. Entre duas cristas, uma passagem de raízes antigas conduzia a um lago subterrâneo. A trilha não era proibida; simplesmente exigia conhecimento de suas mudanças sazonais, e a comunidade não a utilizava como rota comercial."
+          },
+          {
+            "local_line": 207,
+            "anchor": "**ELYRIEN —** Antes de perdermos a árvore ancestral, os guardiões mais antigos iam até lá para ouvir a chegada das águas profundas. Depois da agressão, deixamos o lugar em paz. Ninguém sabia se as mudanças no solo tinham alcançado aquela região."
+          },
+          {
+            "local_line": 211,
+            "anchor": "**ILVEN —** Um grupo nosso percorreu a primeira metade do caminho antes das chuvas. As passagens estavam transitáveis. Não exploramos o interior completo."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-016",
+      "entities": [],
+      "unindexed_label_or_subject": "fauna e flora sem nome de Naeryn",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 564,
+      "domain": "flora/fauna",
+      "value": "Ponte de raízes sobre riacho com pequenos peixes transparentes e ossos luminosos; plantas pálidas em fendas abrem folhas na aproximação; outras crescem sem sol direto.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+        "evidence": [
+          {
+            "local_line": 331,
+            "anchor": "A trilha atravessou uma ponte feita de raízes que se cruzavam sobre um riacho. Na água, pequenos peixes transparentes se moviam em grupos. Seus ossos brilhavam em linhas finas, de modo que pareciam desenhos vivos atravessando o leito."
+          },
+          {
+            "local_line": 427,
+            "anchor": "Havia riachos correndo pelas paredes — mas alguns avançavam de lado, em finas fitas de água que percorriam os veios do cristal sem cair. Pequenas gotas soltavam-se da rocha, descreviam círculos no ar e voltavam a tocar a superfície mais acima. Das fendas nasciam plantas muito pálidas, com folhas capazes de se abrir como mãos quando alguém se aproximava."
+          },
+          {
+            "local_line": 479,
+            "anchor": "O piso da caverna também guardava água: um lago escuro ocupava sua parte central, tão imóvel que refletia o mar suspenso. Entre os dois, havia ilhas de pedra e pontes de raízes vivas, ligando plataformas onde plantas luminosas cresciam sem receber sol direto."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-017",
+      "entities": [],
+      "unindexed_label_or_subject": "Abóbada de Naeryn",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 564,
+      "domain": "bioma/exploração",
+      "value": "Salão subterrâneo colossal, oceano suspenso, fluxos de água que retornam para cima, lago inferior, ilhas e pontes de raízes vivas; mecanismo não estabelecido. Classificar como local explorado, não dungeon formal.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+        "evidence": [
+          {
+            "local_line": 467,
+            "anchor": "Diante deles se abria um salão subterrâneo tão colossal que o limite oposto desaparecia sob uma neblina azul. A montanha fora escavada pela água ao longo de eras, formando arcos de rocha com centenas de metros de altura. Colunas naturais subiam do fundo e se perdiam na sombra."
+          },
+          {
+            "local_line": 473,
+            "anchor": "Um oceano inteiro permanecia suspenso sobre a cabeça dos viajantes."
+          },
+          {
+            "local_line": 475,
+            "anchor": "Sua superfície inferior ondulava lentamente, como se fosse o verdadeiro teto do mundo. Milhares de estrelas verdes, azuis e violeta brilhavam em suas profundezas. Havia peixes que cruzavam a água acima deles, imensas folhas translúcidas que flutuavam como barcos e faixas de névoa presas entre correntes que pareciam pertencer a outras estações."
+          },
+          {
+            "local_line": 477,
+            "anchor": "Em alguns pontos, pequenas quedas-d'água desciam do oceano suspenso, chegavam a poucos metros do chão e então faziam uma curva impossível, voltando para cima como fitas de cristal."
+          },
+          {
+            "local_line": 479,
+            "anchor": "O piso da caverna também guardava água: um lago escuro ocupava sua parte central, tão imóvel que refletia o mar suspenso. Entre os dois, havia ilhas de pedra e pontes de raízes vivas, ligando plataformas onde plantas luminosas cresciam sem receber sol direto."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-018",
+      "entities": [
+        "neris",
+        "elyrien",
+        "naira"
+      ],
+      "unindexed_label_or_subject": "criatura colossal de Naeryn",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "day": 564,
+      "domain": "fauna/cultura",
+      "value": "Animal colossal de corpo achatado, placas semelhantes a nácar, algas luminosas e filamentos; Neris recorda tradição da mãe dos lagos; Elyrien ouvira a história. Nome taxonômico não confirmado.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+        "evidence": [
+          {
+            "local_line": 969,
+            "anchor": "**DIA 564 · 14h09 — ABÓBADA DE NAERYN, PASSAGEM DAS DUAS ÁGUAS**"
+          },
+          {
+            "local_line": 975,
+            "anchor": "O animal não tinha a forma de um dragão."
+          },
+          {
+            "local_line": 979,
+            "anchor": "Era parecido com uma ilha viva que houvesse aprendido a nadar."
+          },
+          {
+            "local_line": 981,
+            "anchor": "Seu corpo, largo e achatado, parecia coberto por grandes placas de nácar. Entre elas, jardins de algas luminosas se moviam como florestas submersas. Filamentos transparentes saíam de suas bordas e terminavam em pequenas estruturas que brilhavam com o ritmo de sua respiração. Algumas das criaturas menores seguiam junto à superfície de seu dorso, como pássaros acompanhando uma embarcação."
+          },
+          {
+            "local_line": 983,
+            "anchor": "Era tão grande que Lucas não conseguiu avaliar suas dimensões de imediato."
+          },
+          {
+            "local_line": 987,
+            "anchor": "**NAIRA —** A criatura está alterando o fluxo ao redor do corpo. A água se move com ela, não contra ela."
+          },
+          {
+            "local_line": 995,
+            "anchor": "**NERIS —** Ou conheço uma história. Minha mãe me mostrava desenhos nas paredes de uma casa antiga. Dizia que havia uma mãe dos lagos, um animal que atravessava as águas profundas e carregava pequenos jardins nas costas."
+          },
+          {
+            "local_line": 999,
+            "anchor": "**ELYRIEN —** Eu ouvi essa história. Nunca vi o animal."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-019",
+      "entities": [
+        "elyrien",
+        "lucas",
+        "genese"
+      ],
+      "day": 564,
+      "domain": "magia/cultura",
+      "value": "Elyrien usa Cântico do Equinócio aprendido com a avó; arqui-ritual de transmissão entre gerações, exige conhecimento ambiental. Distinto de GÊNESE; manter ID tipado anterior.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+        "evidence": [
+          {
+            "local_line": 667,
+            "anchor": "**LUCAS —** Posso proteger todas as pessoas e qualquer parte que vocês indiquem. O que deseja fazer com a floresta é uma escolha sua."
+          },
+          {
+            "local_line": 675,
+            "anchor": "**ELYRIEN —** Vou entoar o Cântico do Equinócio. É uma arte que aprendi com minha avó, mas só a usei antes junto de árvores que conheço. Quero oferecer o ritmo a estas raízes; não sei quais irão acompanhá-lo."
+          },
+          {
+            "local_line": 681,
+            "anchor": "Quando criança, ouvira os adultos chamarem aquele canto de arqui-ritual. Não era uma fórmula que qualquer pessoa poderia copiar depois de escutar uma única vez. Exigia conhecimento de raízes, estações, água e memória local. Fora ensinado de pessoa para pessoa, ao longo de gerações, e sua execução dependia da atenção de quem o entoava à floresta real que o cercava."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-020",
+      "entities": [
+        "tres-arcos"
+      ],
+      "day": 570,
+      "domain": "economia/cultura",
+      "value": "Feirante relata retorno de pequenos produtores às entregas cedo, e menor medo após guardas explicarem rotas e alarmes. Testemunho localizado, não indicador macroeconômico.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C07-PII-D570-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "917fcf0fec0f9e6aa2e9e8ee7a8be5b28e706b0a",
+        "evidence": [
+          {
+            "local_line": 638,
+            "anchor": "**FEIRANTE —** Os pequenos produtores voltaram a trazer mercadorias cedo. Antes, cada rumor de ataque fazia a gente guardar tudo e correr para casa. Agora os guardas explicam as rotas e os alarmes. Ficamos menos assustados."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-021",
+      "entities": [
+        "lysa",
+        "miren",
+        "astra"
+      ],
+      "day": 570,
+      "domain": "economia/política",
+      "value": "Debate sobre rede de transporte e efeitos em mercados locais, comércio de estrada, dependência política e abertura de mercados; não afirmar implantação nem efeitos realizados.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C07-PII-D570-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "917fcf0fec0f9e6aa2e9e8ee7a8be5b28e706b0a",
+        "evidence": [
+          {
+            "local_line": 1930,
+            "anchor": "**LYSA —** Se os mercados locais puderem vender alimentos e mercadorias nas estações, teremos novas oportunidades. Mas podemos destruir comerciantes de estrada se deslocarmos todas as rotas sem planejar a transição."
+          },
+          {
+            "local_line": 2172,
+            "anchor": "**MIREN —** Lucas consegue criar algo que faça centenas de pessoas atravessarem um reino em uma manhã. Isso pode salvar vidas. Também pode tornar um governante dependente de estações que não controla, deslocar comunidades, abrir florestas e tornar o comércio de uma vila desnecessário."
+          },
+          {
+            "local_line": 2176,
+            "anchor": "**ASTRA —** Ou oferecer à vila acesso a mercados que nunca pôde alcançar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-022",
+      "entities": [
+        "nox",
+        "lucas"
+      ],
+      "day": 570,
+      "domain": "equipamentos/personagens",
+      "value": "Estrutura mecânica de treino é distinta de NÓX, armadura viva que escolhe acompanhar Lucas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C07-PII-D570-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "917fcf0fec0f9e6aa2e9e8ee7a8be5b28e706b0a",
+        "evidence": [
+          {
+            "local_line": 43,
+            "anchor": "O oponente era uma estrutura mecânica de treino, não uma pessoa aprisionada dentro de uma armadura."
+          },
+          {
+            "local_line": 75,
+            "anchor": "A armadura viva permanecia próxima, escolhendo acompanhá-lo. NÓX não era o autômato de treino; não pertencia a nenhum conjunto de máquinas."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006a-023",
+      "entities": [
+        "observatorio-criador",
+        "candidate:observatorio-dimensional",
+        "candidate:passos-criador",
+        "tres-arcos"
+      ],
+      "day": 495,
+      "domain": "cidade/cronologia",
+      "value": "Observatório físico distinto do dimensional; correção editorial explicita construção D171, retorno D495. Não duplicar estrutura.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/05_DIA_469_A_496_FONTE_LITERAL.txt",
+        "git_blob": "9bbabb594f59900820073d1ffd9ea4f90d1e39ae",
+        "evidence": [
+          {
+            "local_line": 29008,
+            "anchor": "Você estava certo sobre o observatório. O Observatório do Criador já existe fisicamente em Três Arcos, na Crista do Vento Claro. Ele aparece como local confirmado no Atlas Vivo e foi palco do jantar romântico com violão e canções que Lucas preparou para Miren no Dia 400."
+          },
+          {
+            "local_line": 29016,
+            "anchor": "A consulta ao relato original trouxe uma confirmação ainda mais importante: Lucas construiu o Observatório do Criador no Dia 171, na Crista do Vento Claro. Não era apenas um nome numa ficha."
+          },
+          {
+            "local_line": 29028,
+            "anchor": "Correção definitiva: existem o Observatório do Criador, fisicamente na Crista do Vento Claro, e o observatório interno da Casa dos Horizontes. O primeiro será o destino central do encerramento do capítulo, sem ser substituído pelo segundo."
+          },
+          {
+            "local_line": 29374,
+            "anchor": "O Observatório do Criador."
+          },
+          {
+            "local_line": 31320,
+            "anchor": "O Observatório do Criador permanece na Crista do Vento Claro, construído no Dia 171. O caderno de visitantes e o painel removível são acréscimos narrativos desta continuação, sem alteração permanente dos marcos originais. Miren continua sem confirmação do paradeiro de Talis. Círan permanece sem retorno comprovado de Calderva. NÓX continua integrado a Lucas. A semana de férias chegou ao fim; nenhuma nova obrigação foi assumida automaticamente."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    }
+  ],
+  "prospective": [
+    {
+      "id": "omega-006p-001",
+      "domain": "ecologia",
+      "proposal": "Criar fichas de campo para varthos, velários e Naeryn com taxonomia, migração e relações ecológicas a investigar; nenhum valor preenchido sem fonte."
+    },
+    {
+      "id": "omega-006p-002",
+      "domain": "dungeons/ruínas",
+      "proposal": "Separar sítios arqueológicos, estruturas naturais e dungeons efetivamente classificadas; registrar entradas, perigos e custódia somente quando narrados."
+    },
+    {
+      "id": "omega-006p-003",
+      "domain": "economia/cultura",
+      "proposal": "Mapear cadeias produtivas, práticas locais e rotas com datas, testemunhos e evidência de execução; sem moeda, tarifas ou volumes inventados."
+    }
+  ],
+  "prospective_policy": "NOT_CANON_NOT_APPROVED_NO_NARRATIVE",
+  "limitations": [
+    "Lote seletivo, não varredura completa D001-D579 ou D549-D573.",
+    "Candidatos sem ID não ampliam o índice 195; propostas não autorizadas.",
+    "Dungeons formais e escolas mágicas ainda exigem recuperação específica.",
+    "Complementos existentes referenciados, não revalidados integralmente neste lote.",
+    "Não houve replay nativo, benchmark cego, CI ou revisão independente."
+  ],
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}

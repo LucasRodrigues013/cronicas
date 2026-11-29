@@ -1,0 +1,1129 @@
+{
+  "schema": "worldroot-r36-omega-book-ii-stage-b-review-v1",
+  "lot": "006B",
+  "book": 2,
+  "stage": "B",
+  "batch": 8,
+  "status": "EDITORIAL_REVIEW_STAGED_NO_NATIVE_PUBLICATION",
+  "base_checkpoint": "8c39da1450bc1a6c3493d898d9581ec9c5770208",
+  "prior_review": {
+    "blob": "98b0898cd791788a3814b1f20e42dd4401701dd1",
+    "staged_through": 482,
+    "official_through": 437
+  },
+  "inventory": {
+    "blob": "11a271c9612d33cfb249190928f8d9a06a980158",
+    "from": 483,
+    "to": 500,
+    "next_staged": 501,
+    "inventory_scope": "End of this inventory shard only; locate next shard before review."
+  },
+  "source": {
+    "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+    "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+    "global_to_local_line_offset": 88552
+  },
+  "ledger": [
+    {
+      "original_id": 483,
+      "entity_id": "tavren",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 89032,
+      "anchor": "TAVREN apontou para os postos de observação.",
+      "anchor_sha256": "df8cfa8469b05c8fec576b72d7dbbe50cb698b5fb27fee1260d89d05b61bb4ef",
+      "context": [
+        {
+          "line": 89028,
+          "text": "RHEM assentiu."
+        },
+        {
+          "line": 89029,
+          "text": ""
+        },
+        {
+          "line": 89030,
+          "text": "— Precisamos continuar aumentando nossa capacidade de proteção sem depender de uma batalha travada fora das muralhas."
+        },
+        {
+          "line": 89031,
+          "text": ""
+        },
+        {
+          "line": 89032,
+          "text": "TAVREN apontou para os postos de observação."
+        },
+        {
+          "line": 89033,
+          "text": ""
+        },
+        {
+          "line": 89034,
+          "text": "— Nossas comunicações melhoraram com a Rede da Aurora, mas ainda existem áreas em que dependemos de mensageiros. Precisamos de procedimentos de contingência."
+        },
+        {
+          "line": 89035,
+          "text": ""
+        },
+        {
+          "line": 89036,
+          "text": "SAEL abriu os desenhos da Forja."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Tavren identifica lacunas de comunicação e necessidade de contingência; não prova que procedimentos foram implantados.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 167,
+      "local_line": 480,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 484,
+      "entity_id": "casa-jardim-branco",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 89638,
+      "anchor": "Dia 167 — 02h43 da madrugada | Casa do Jardim Branco",
+      "anchor_sha256": "76f7e2c6976ae05ea8773e9703b052e5739b0c653f5668404f87fe05afe001e2",
+      "context": [
+        {
+          "line": 89634,
+          "text": "Um motor."
+        },
+        {
+          "line": 89635,
+          "text": ""
+        },
+        {
+          "line": 89636,
+          "text": "I — O pesadelo do Criador"
+        },
+        {
+          "line": 89637,
+          "text": ""
+        },
+        {
+          "line": 89638,
+          "text": "Dia 167 — 02h43 da madrugada | Casa do Jardim Branco"
+        },
+        {
+          "line": 89639,
+          "text": ""
+        },
+        {
+          "line": 89640,
+          "text": "A primeira coisa que LUCAS ouviu foi o sino."
+        },
+        {
+          "line": 89641,
+          "text": ""
+        },
+        {
+          "line": 89642,
+          "text": "Não o sino tranquilo da Academia."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Cabeçalho de localização e horário da sequência do pesadelo, não comportamento de uma casa.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 167,
+      "local_line": 1086,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 485,
+      "entity_id": "casa-jardim-branco",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 89784,
+      "anchor": "A Casa do Jardim Branco estava em chamas.",
+      "anchor_sha256": "a541c623f5818b0852d959a49a056fa6818cf0400b9822feae9a630964b338ae",
+      "context": [
+        {
+          "line": 89780,
+          "text": "As muralhas desapareceram numa onda de luz."
+        },
+        {
+          "line": 89781,
+          "text": ""
+        },
+        {
+          "line": 89782,
+          "text": "LUCAS se virou."
+        },
+        {
+          "line": 89783,
+          "text": ""
+        },
+        {
+          "line": 89784,
+          "text": "A Casa do Jardim Branco estava em chamas."
+        },
+        {
+          "line": 89785,
+          "text": ""
+        },
+        {
+          "line": 89786,
+          "text": "— MIREN!"
+        },
+        {
+          "line": 89787,
+          "text": ""
+        },
+        {
+          "line": 89788,
+          "text": "Correu."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Incêndio ocorre no pesadelo; despertar e Miren confirmam que não foi incêndio real.",
+      "semantic_certified": false,
+      "classification": "SONHO_NAO_EVENTO",
+      "historical_day": 167,
+      "local_line": 1232,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 486,
+      "entity_id": "sael",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 90260,
+      "anchor": "ASTRA e SAEL escolheram uma arquitetura em que campos mágicos controlados produziriam movimento rotativo através de elementos materiais preparados.",
+      "anchor_sha256": "40fe65b2d1cd9198ab72c01ddef5190d15f4cccae1543f7a3d51995273673c95",
+      "context": [
+        {
+          "line": 90256,
+          "text": "Uma célula externa de energia."
+        },
+        {
+          "line": 90257,
+          "text": ""
+        },
+        {
+          "line": 90258,
+          "text": "E um mecanismo de interrupção independente."
+        },
+        {
+          "line": 90259,
+          "text": ""
+        },
+        {
+          "line": 90260,
+          "text": "ASTRA e SAEL escolheram uma arquitetura em que campos mágicos controlados produziriam movimento rotativo através de elementos materiais preparados."
+        },
+        {
+          "line": 90261,
+          "text": ""
+        },
+        {
+          "line": 90262,
+          "text": "Não era um motor que criava energia."
+        },
+        {
+          "line": 90263,
+          "text": ""
+        },
+        {
+          "line": 90264,
+          "text": "Era um conversor."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Sael e Astra escolhem arquitetura conversora do motor; manter ocorrência histórica Sael, sem fundir com candidata D534.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 168,
+      "local_line": 1708,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 487,
+      "entity_id": "sael",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 90350,
+      "anchor": "SAEL observou o instrumento.",
+      "anchor_sha256": "8e37ba35633895ef9612f093c234f5e965f619d6c25d83076e63364063794ebf",
+      "context": [
+        {
+          "line": 90346,
+          "text": "BRANNIK ficou imóvel."
+        },
+        {
+          "line": 90347,
+          "text": ""
+        },
+        {
+          "line": 90348,
+          "text": "— Está girando."
+        },
+        {
+          "line": 90349,
+          "text": ""
+        },
+        {
+          "line": 90350,
+          "text": "SAEL observou o instrumento."
+        },
+        {
+          "line": 90351,
+          "text": ""
+        },
+        {
+          "line": 90352,
+          "text": "— Rotação estável."
+        },
+        {
+          "line": 90353,
+          "text": ""
+        },
+        {
+          "line": 90354,
+          "text": "ASTRA começou a sorrir."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Sael observa instrumento e informa rotação estável no ensaio.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 168,
+      "local_line": 1798,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 488,
+      "entity_id": "kairon",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91053,
+      "anchor": "— Sim. A origem coletiva dos trezentos prova que o princípio existe. A criação de KÁIRON confirma que você consegue realizar Gênese Vital individual com o Canal Soberano.",
+      "anchor_sha256": "004f4a49582e1f75baae97bc0fd4e9cc5e1367734a402c411447894bcc958188",
+      "context": [
+        {
+          "line": 91049,
+          "text": "— Acredita que seja possível?"
+        },
+        {
+          "line": 91050,
+          "text": ""
+        },
+        {
+          "line": 91051,
+          "text": "Ela não hesitou."
+        },
+        {
+          "line": 91052,
+          "text": ""
+        },
+        {
+          "line": 91053,
+          "text": "— Sim. A origem coletiva dos trezentos prova que o princípio existe. A criação de KÁIRON confirma que você consegue realizar Gênese Vital individual com o Canal Soberano."
+        },
+        {
+          "line": 91054,
+          "text": ""
+        },
+        {
+          "line": 91055,
+          "text": "MIREN completou:"
+        },
+        {
+          "line": 91056,
+          "text": ""
+        },
+        {
+          "line": 91057,
+          "text": "— Falta demonstrar a coordenação consciente de várias Centelhas no mesmo ato, preservando sua individualidade."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "A criação individual de Káiron é evidência de capacidade de Lucas, não cargo de Káiron.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 168,
+      "local_line": 2501,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 489,
+      "entity_id": "kairon",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91053,
+      "anchor": "— Sim. A origem coletiva dos trezentos prova que o princípio existe. A criação de KÁIRON confirma que você consegue realizar Gênese Vital individual com o Canal Soberano.",
+      "anchor_sha256": "004f4a49582e1f75baae97bc0fd4e9cc5e1367734a402c411447894bcc958188",
+      "context": [
+        {
+          "line": 91049,
+          "text": "— Acredita que seja possível?"
+        },
+        {
+          "line": 91050,
+          "text": ""
+        },
+        {
+          "line": 91051,
+          "text": "Ela não hesitou."
+        },
+        {
+          "line": 91052,
+          "text": ""
+        },
+        {
+          "line": 91053,
+          "text": "— Sim. A origem coletiva dos trezentos prova que o princípio existe. A criação de KÁIRON confirma que você consegue realizar Gênese Vital individual com o Canal Soberano."
+        },
+        {
+          "line": 91054,
+          "text": ""
+        },
+        {
+          "line": 91055,
+          "text": "MIREN completou:"
+        },
+        {
+          "line": 91056,
+          "text": ""
+        },
+        {
+          "line": 91057,
+          "text": "— Falta demonstrar a coordenação consciente de várias Centelhas no mesmo ato, preservando sua individualidade."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Gênese Vital e Canal Soberano pertencem ao portador Lucas, não poderes atribuídos a Káiron.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 168,
+      "local_line": 2501,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 490,
+      "entity_id": "naira",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91445,
+      "anchor": "NAIRA observou sua altura.",
+      "anchor_sha256": "5fdd0f24507ce99933aa58fbf46a9e7fc10c59ef62f027753bf2541b2f3bb0f9",
+      "context": [
+        {
+          "line": 91441,
+          "text": "KÁIRON assentiu."
+        },
+        {
+          "line": 91442,
+          "text": ""
+        },
+        {
+          "line": 91443,
+          "text": "— Sim."
+        },
+        {
+          "line": 91444,
+          "text": ""
+        },
+        {
+          "line": 91445,
+          "text": "NAIRA observou sua altura."
+        },
+        {
+          "line": 91446,
+          "text": ""
+        },
+        {
+          "line": 91447,
+          "text": "— Você é muito grande."
+        },
+        {
+          "line": 91448,
+          "text": ""
+        },
+        {
+          "line": 91449,
+          "text": "O guerreiro pensou."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Naira observa altura de Káiron e comenta; não traço permanente.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 168,
+      "local_line": 2893,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 491,
+      "entity_id": "naira",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91485,
+      "anchor": "AUREL, NAIRA e ELION não eram três respostas prontas.",
+      "anchor_sha256": "c54ee61419c753d3804d1d82a6a38247aacc86c7f71c623ed4c9e9dc55a8087d",
+      "context": [
+        {
+          "line": 91481,
+          "text": "Outra queria melhorar um canal."
+        },
+        {
+          "line": 91482,
+          "text": ""
+        },
+        {
+          "line": 91483,
+          "text": "E outra desejava conhecer um céu que nunca tinha visto."
+        },
+        {
+          "line": 91484,
+          "text": ""
+        },
+        {
+          "line": 91485,
+          "text": "AUREL, NAIRA e ELION não eram três respostas prontas."
+        },
+        {
+          "line": 91486,
+          "text": ""
+        },
+        {
+          "line": 91487,
+          "text": "Eram três novos começos."
+        },
+        {
+          "line": 91488,
+          "text": ""
+        },
+        {
+          "line": 91489,
+          "text": "XIV — A conquista que nem os trezentos haviam demonstrado conscientemente"
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Metáfora sobre autonomia dos três novos habitantes, não vínculo familiar ou hierárquico.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 168,
+      "local_line": 2933,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 492,
+      "entity_id": "naira",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91689,
+      "anchor": "Por alguns segundos, os dois observaram AUREL, NAIRA e ELION.",
+      "anchor_sha256": "45419548e68d470d44903d9b7837b6ba7514b2caf35824ce49458492b07dae71",
+      "context": [
+        {
+          "line": 91685,
+          "text": "MIREN o beijou."
+        },
+        {
+          "line": 91686,
+          "text": ""
+        },
+        {
+          "line": 91687,
+          "text": "Depois colocou a cabeça sobre seu peito."
+        },
+        {
+          "line": 91688,
+          "text": ""
+        },
+        {
+          "line": 91689,
+          "text": "Por alguns segundos, os dois observaram AUREL, NAIRA e ELION."
+        },
+        {
+          "line": 91690,
+          "text": ""
+        },
+        {
+          "line": 91691,
+          "text": "O futuro da Cidade Livre acabara de ganhar três novos habitantes."
+        },
+        {
+          "line": 91692,
+          "text": ""
+        },
+        {
+          "line": 91693,
+          "text": "Não três ferramentas."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Lucas e Miren observam os três; não comportamento de Naira.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 168,
+      "local_line": 3137,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 493,
+      "entity_id": "naira",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91711,
+      "anchor": "Gênese Coordenada I: desbloqueada permanentemente após a criação simultânea de AUREL, NAIRA e ELION.",
+      "anchor_sha256": "17f28a70e53b877f0b7e4d4001c7f7a659769029e0be960f071610b80455a9da",
+      "context": [
+        {
+          "line": 91707,
+          "text": "Estado da campanha — Noite do Dia 168"
+        },
+        {
+          "line": 91708,
+          "text": ""
+        },
+        {
+          "line": 91709,
+          "text": "Motor Aurora M-01: primeiro motor mágico de rotação independente, testado acionando uma bomba."
+        },
+        {
+          "line": 91710,
+          "text": ""
+        },
+        {
+          "line": 91711,
+          "text": "Gênese Coordenada I: desbloqueada permanentemente após a criação simultânea de AUREL, NAIRA e ELION."
+        },
+        {
+          "line": 91712,
+          "text": ""
+        },
+        {
+          "line": 91713,
+          "text": "Primeira Legião: os 300 originais continuam vivos e preservam sua identidade histórica."
+        },
+        {
+          "line": 91714,
+          "text": ""
+        },
+        {
+          "line": 91715,
+          "text": "Novas vidas: KAEL, ASTRA, KÁIRON e agora os três recém-criados são existências distintas, posteriores à Primeira Geração."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Gênese Coordenada I é poder de Lucas, não de Naira.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 168,
+      "local_line": 3159,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 494,
+      "entity_id": "naira",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91711,
+      "anchor": "Gênese Coordenada I: desbloqueada permanentemente após a criação simultânea de AUREL, NAIRA e ELION.",
+      "anchor_sha256": "17f28a70e53b877f0b7e4d4001c7f7a659769029e0be960f071610b80455a9da",
+      "context": [
+        {
+          "line": 91707,
+          "text": "Estado da campanha — Noite do Dia 168"
+        },
+        {
+          "line": 91708,
+          "text": ""
+        },
+        {
+          "line": 91709,
+          "text": "Motor Aurora M-01: primeiro motor mágico de rotação independente, testado acionando uma bomba."
+        },
+        {
+          "line": 91710,
+          "text": ""
+        },
+        {
+          "line": 91711,
+          "text": "Gênese Coordenada I: desbloqueada permanentemente após a criação simultânea de AUREL, NAIRA e ELION."
+        },
+        {
+          "line": 91712,
+          "text": ""
+        },
+        {
+          "line": 91713,
+          "text": "Primeira Legião: os 300 originais continuam vivos e preservam sua identidade histórica."
+        },
+        {
+          "line": 91714,
+          "text": ""
+        },
+        {
+          "line": 91715,
+          "text": "Novas vidas: KAEL, ASTRA, KÁIRON e agora os três recém-criados são existências distintas, posteriores à Primeira Geração."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Criação simultânea dos três no D168, sem fundir identidades; resumo corroborado pelo registro do Sistema.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 168,
+      "local_line": 3159,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 495,
+      "entity_id": "naira",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91731,
+      "anchor": "Transformar o Motor Aurora numa plataforma tecnológica comum da Cidade Livre, colocando AUREL, NAIRA e ELION em contato com os engenheiros e pesquisadores existentes, sem obrigá-los a assumir funções, enquanto ASTRA e MIREN continuam os estudos sobre Gênese e os Arquitetos.",
+      "anchor_sha256": "b53acd3da353dbeb4d0292f431178cca4c4a75dc63dbe71211b0a3bd2be76286",
+      "context": [
+        {
+          "line": 91727,
+          "text": "Na manhã seguinte, o Conselho não pretende apresentar outra lista de dezenas de invenções."
+        },
+        {
+          "line": 91728,
+          "text": ""
+        },
+        {
+          "line": 91729,
+          "text": "Ele deseja que LUCAS decida sobre uma única direção estratégica para a nova etapa de CREATION:"
+        },
+        {
+          "line": 91730,
+          "text": ""
+        },
+        {
+          "line": 91731,
+          "text": "Transformar o Motor Aurora numa plataforma tecnológica comum da Cidade Livre, colocando AUREL, NAIRA e ELION em contato com os engenheiros e pesquisadores existentes, sem obrigá-los a assumir funções, enquanto ASTRA e MIREN continuam os estudos sobre Gênese e os Arquitetos."
+        },
+        {
+          "line": 91732,
+          "text": ""
+        },
+        {
+          "line": 91733,
+          "text": "Isso significa investir na capacidade de produzir máquinas, veículos, sistemas hidráulicos e instrumentos científicos, em vez de depender de LUCAS para cada invenção."
+        },
+        {
+          "line": 91734,
+          "text": ""
+        },
+        {
+          "line": 91735,
+          "text": "A proposta já possui o apoio técnico inicial de BRANNIK, NÉRIA, ASTRA e KAEL. Os termos de financiamento, proteção do conhecimento e participação dos novos habitantes ainda poderão ser definidos por você."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Proposta de plataforma comum e contatos voluntários, sem nomeação automática.",
+      "semantic_certified": false,
+      "classification": "OPCAO_NAO_EXECUTADA",
+      "historical_day": 168,
+      "local_line": 3179,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 496,
+      "entity_id": "naira",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91731,
+      "anchor": "Transformar o Motor Aurora numa plataforma tecnológica comum da Cidade Livre, colocando AUREL, NAIRA e ELION em contato com os engenheiros e pesquisadores existentes, sem obrigá-los a assumir funções, enquanto ASTRA e MIREN continuam os estudos sobre Gênese e os Arquitetos.",
+      "anchor_sha256": "b53acd3da353dbeb4d0292f431178cca4c4a75dc63dbe71211b0a3bd2be76286",
+      "context": [
+        {
+          "line": 91727,
+          "text": "Na manhã seguinte, o Conselho não pretende apresentar outra lista de dezenas de invenções."
+        },
+        {
+          "line": 91728,
+          "text": ""
+        },
+        {
+          "line": 91729,
+          "text": "Ele deseja que LUCAS decida sobre uma única direção estratégica para a nova etapa de CREATION:"
+        },
+        {
+          "line": 91730,
+          "text": ""
+        },
+        {
+          "line": 91731,
+          "text": "Transformar o Motor Aurora numa plataforma tecnológica comum da Cidade Livre, colocando AUREL, NAIRA e ELION em contato com os engenheiros e pesquisadores existentes, sem obrigá-los a assumir funções, enquanto ASTRA e MIREN continuam os estudos sobre Gênese e os Arquitetos."
+        },
+        {
+          "line": 91732,
+          "text": ""
+        },
+        {
+          "line": 91733,
+          "text": "Isso significa investir na capacidade de produzir máquinas, veículos, sistemas hidráulicos e instrumentos científicos, em vez de depender de LUCAS para cada invenção."
+        },
+        {
+          "line": 91734,
+          "text": ""
+        },
+        {
+          "line": 91735,
+          "text": "A proposta já possui o apoio técnico inicial de BRANNIK, NÉRIA, ASTRA e KAEL. Os termos de financiamento, proteção do conhecimento e participação dos novos habitantes ainda poderão ser definidos por você."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Proposta de engenharia não prova poder pessoal de Naira.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 168,
+      "local_line": 3179,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 497,
+      "entity_id": "naira",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91853,
+      "anchor": "NAIRA ergueu os olhos.",
+      "anchor_sha256": "ccadee212462a8d831415151c91d5013d2b3a004cf9b19f0209630d3d1cb46c4",
+      "context": [
+        {
+          "line": 91849,
+          "text": "Ele sorriu."
+        },
+        {
+          "line": 91850,
+          "text": ""
+        },
+        {
+          "line": 91851,
+          "text": "— Gostaria de convidar vocês para uma coisa."
+        },
+        {
+          "line": 91852,
+          "text": ""
+        },
+        {
+          "line": 91853,
+          "text": "NAIRA ergueu os olhos."
+        },
+        {
+          "line": 91854,
+          "text": ""
+        },
+        {
+          "line": 91855,
+          "text": "— Outro experimento?"
+        },
+        {
+          "line": 91856,
+          "text": ""
+        },
+        {
+          "line": 91857,
+          "text": "— Não."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Erguer olhos é ação, não aparência física.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 169,
+      "local_line": 3301,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 498,
+      "entity_id": "naira",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 91999,
+      "anchor": "NAIRA sorriu.",
+      "anchor_sha256": "e8f4f22b60f788d241a08073ff7e8806a2cae0298425f756b9ecca3a8f2fd88f",
+      "context": [
+        {
+          "line": 91995,
+          "text": "— Quem projetou?"
+        },
+        {
+          "line": 91996,
+          "text": ""
+        },
+        {
+          "line": 91997,
+          "text": "— BRANNIK, NÉRIA e os demais engenheiros, com colaboração dos responsáveis pelas obras."
+        },
+        {
+          "line": 91998,
+          "text": ""
+        },
+        {
+          "line": 91999,
+          "text": "NAIRA sorriu."
+        },
+        {
+          "line": 92000,
+          "text": ""
+        },
+        {
+          "line": 92001,
+          "text": "— Gostaria de conhecê-los."
+        },
+        {
+          "line": 92002,
+          "text": ""
+        },
+        {
+          "line": 92003,
+          "text": "KÁIRON olhou para LUCAS."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorrir não descreve timbre; pedido de conhecer engenheiros é observação contextual.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 169,
+      "local_line": 3447,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 499,
+      "entity_id": "naira",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 92393,
+      "anchor": "NAIRA franziu levemente a testa.",
+      "anchor_sha256": "82ff216725cf1756ea1a3063ae4d6ef130c056ad8a082a0e4d50e1c73897b614",
+      "context": [
+        {
+          "line": 92389,
+          "text": "LUCAS sorriu."
+        },
+        {
+          "line": 92390,
+          "text": ""
+        },
+        {
+          "line": 92391,
+          "text": "— Significa que ninguém deverá exigir que vocês comecem a trabalhar sem antes terem a oportunidade de entender onde estão."
+        },
+        {
+          "line": 92392,
+          "text": ""
+        },
+        {
+          "line": 92393,
+          "text": "NAIRA franziu levemente a testa."
+        },
+        {
+          "line": 92394,
+          "text": ""
+        },
+        {
+          "line": 92395,
+          "text": "— Mas eu gostaria de conhecer a estação de água amanhã."
+        },
+        {
+          "line": 92396,
+          "text": ""
+        },
+        {
+          "line": 92397,
+          "text": "ASTRA começou a rir."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Interesse pela estação de água, não evento biológico ou ciclo vital.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 169,
+      "local_line": 3841,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 500,
+      "entity_id": "bandeira-cinzenta",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 94621,
+      "anchor": "— Quanto à Bandeira Cinzenta, a inteligência continuará trabalhando antes, durante e depois do evento. Se alguém envolvido nos ataques aparecer, precisaremos de evidências e de uma resposta proporcional.",
+      "anchor_sha256": "2908aad1e6dbcd3f54a524ea96974e51d0d1bbc86eafeb6c6888ac0044510aff",
+      "context": [
+        {
+          "line": 94617,
+          "text": "— Isso preserva a proposta cultural e permite planejamento defensivo legítimo."
+        },
+        {
+          "line": 94618,
+          "text": ""
+        },
+        {
+          "line": 94619,
+          "text": "SERON olhou para LUCAS."
+        },
+        {
+          "line": 94620,
+          "text": ""
+        },
+        {
+          "line": 94621,
+          "text": "— Quanto à Bandeira Cinzenta, a inteligência continuará trabalhando antes, durante e depois do evento. Se alguém envolvido nos ataques aparecer, precisaremos de evidências e de uma resposta proporcional."
+        },
+        {
+          "line": 94622,
+          "text": ""
+        },
+        {
+          "line": 94623,
+          "text": "LUCAS observou o desenho."
+        },
+        {
+          "line": 94624,
+          "text": ""
+        },
+        {
+          "line": 94625,
+          "text": "Uma construção magnífica."
+        }
+      ],
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Seron declara intenção de manter inteligência e resposta proporcional; não vínculo novo nem resultado executado.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 169,
+      "local_line": 6069,
+      "exact_anchor": true,
+      "exact_context": true
+    }
+  ],
+  "observations": [
+    "omega-006a-001",
+    "omega-006a-002",
+    "omega-006a-003",
+    "omega-006a-004",
+    "omega-006a-005",
+    "omega-006a-006",
+    "omega-006a-007"
+  ],
+  "verification": {
+    "records": 18,
+    "exact": 18,
+    "context_comparisons": 162,
+    "classification_counts": {
+      "FATO_NARRADO": 5,
+      "FATO_NARRADO_CAMPO_INADEQUADO": 5,
+      "SONHO_NAO_EVENTO": 1,
+      "ERRO_DE_CLASSIFICACAO": 6,
+      "OPCAO_NAO_EXECUTADA": 1
+    },
+    "native_validation": false,
+    "independent_certification": false
+  },
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}
