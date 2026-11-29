@@ -1,0 +1,119 @@
+{
+  "schema": "worldroot-r36-world-codex-omega-checkpoint-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "date": "2026-11-28",
+  "status": "PARTIAL_EDITORIAL_RECOVERY_PRODUCTION_HOLD",
+  "baseline": {
+    "day": 579,
+    "sequence": 50,
+    "refs": {
+      "main": {
+        "commit": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+        "tree": "bf31aaf8523ed874d155f8d379cd6d6d8849fbc4"
+      },
+      "story-archive": {
+        "commit": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "tree": "d1061fb018e67e0ff475679c95235145d0ff64fe"
+      },
+      "review/r36-codex-editorial-d579": {
+        "commit": "05f227546918967b51097c1f3c5dcb27a98919ad",
+        "tree": "6d15c31898ea0add02bbf602860554cdc0d16057"
+      },
+      "review/r36-world-codex-omega-d579": {
+        "commit": "a48b55f7fab730dd2fc4d72b5ce651756aba133d",
+        "tree": "70fd2f7be51a602547a42e2a2daff6c3f25cb98a"
+      }
+    }
+  },
+  "protected": {
+    "existing_blobs": 1394,
+    "protected_files": 669,
+    "existing_blobs_changed": 0,
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "state_sqlite_blob": "0b139b087502f72d51029293adf081c182cb75c2",
+    "d580_preparation_blob": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+    "d580_literal_blob": "f32396c47cf59b501d5dbe76d14dd4083473ad43"
+  },
+  "artifacts": [
+    {
+      "lot": "001",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-001.json",
+      "commit": "971b1a38d76a2491254b0f39d548ad0577919041",
+      "blob": "332171b08311a9f24b806cbc37b5a92e64e2ba77",
+      "observations": 22,
+      "verified": 22
+    },
+    {
+      "lot": "002",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-002.json",
+      "commit": "da632eaf4a5c2ca5a9824cc7978ff28ed86bd32d",
+      "blob": "1fc3a8b318421c21f16c318de8c924592594f620",
+      "observations": 20,
+      "verified": 20,
+      "identity_candidate": 1,
+      "prospective": 2
+    },
+    {
+      "lot": "benchmark",
+      "path": "editorial/codex-staging/r36-world-codex-omega-benchmark-168-v1.json",
+      "commit": "a48b55f7fab730dd2fc4d72b5ce651756aba133d",
+      "blob": "35d9aee54972f4224dfb127ad38a02765bb854f6",
+      "questions": 168,
+      "domains": 14,
+      "executed": 0
+    }
+  ],
+  "evaluation": {
+    "literal_anchor_readbacks": "42/42 records plus separate Sael candidate; not unique new facts",
+    "identity_index_matches": "11/11 single match; not semantic certification",
+    "artifact_readback": "3/3",
+    "native_runtime_replay": false,
+    "native_ci": false,
+    "independent_semantic_test": false,
+    "blind_benchmark_executed": false,
+    "global_grade": null,
+    "homologation": false
+  },
+  "queue": [
+    {
+      "id": "OMEGA-003",
+      "scope": "Resume champion named-mention scan at LVI-C03-PI-D549-AUTHOR-SOURCE through D573; later D574-D579 inspected; continue context-based semantic extraction, including Lucas, not only names."
+    },
+    {
+      "id": "OMEGA-004",
+      "scope": "Resolve exact historical corpus read access for files >1MB; use exact Drive source or supported range mechanism; restart existing Book II Stage B at ID 438 only after reconciling manifest. Validate identity Sael and original ten roster; do not merge Edric/Edrik."
+    },
+    {
+      "id": "OMEGA-005",
+      "scope": "Read full V15/V13/V16 or verified partitioned representations. Reconcile field schema and links, including Elyrien; do not rewrite prior data."
+    },
+    {
+      "id": "OMEGA-006",
+      "scope": "Continue ecology, fauna, geography, dungeons, schools, city, technology, item/custody, politics/economy/culture, timeline and mystery recovery. Confirm project excerpts against archive. Expand proposals only separately."
+    },
+    {
+      "id": "OMEGA-007",
+      "scope": "Complete graph integration and knowledge-scope checks; private author secrets access gated; no disclosure."
+    },
+    {
+      "id": "OMEGA-008",
+      "scope": "Run blind benchmark and native R36 compatibility, temporal, regression and independent review; score only domains with evidence; no activation if critical failure."
+    }
+  ],
+  "limitations": [
+    "Large files yielded incomplete JSON or empty text ranges; no full V15/V13/V16 readback.",
+    "SQLite binary cannot be decoded by text connector; Git blob identity compared only.",
+    "Some older anchors are prior sidecar references, not independently re-read.",
+    "Benchmark prepared and structurally checked, not executed; uneven historical distribution.",
+    "No full D001-D579 traversal, no all-domain certification, no native runtime integration."
+  ],
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "narrative_started": false,
+    "production_activation": false,
+    "merge": false,
+    "secret_export": false
+  }
+}
