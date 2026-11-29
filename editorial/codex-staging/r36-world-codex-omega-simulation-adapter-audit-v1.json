@@ -1,0 +1,4397 @@
+{
+  "schema": "omega-simulation-adapter-audit-v1",
+  "base": "986b749193f4f6af9934df7d3cdd532beaf91a02",
+  "adapter": {
+    "path": "editorial/codex-staging/omega-simulation-adapter-v1.mjs",
+    "commit": "242013eaaeeea21940b2f0d00a9465af80a80039",
+    "blob": "491de226c994d7dbb5e0c2814a3315076a1eb7ab",
+    "exact_readback": true
+  },
+  "sources": [
+    {
+      "ref": "986b749193f4f6af9934df7d3cdd532beaf91a02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-007-reference-graph-v1.json",
+      "blob": "e4687fcd387e92f190331a2841015ef5229cfd48"
+    },
+    {
+      "ref": "986b749193f4f6af9934df7d3cdd532beaf91a02",
+      "path": "editorial/codex-staging/r36-world-codex-omega-007-observation-reconciliation-v2.json",
+      "blob": "2fe4ab197ac9af8d46dc84fc15b4fe7d386a5095"
+    },
+    {
+      "ref": "3f8ff809feb26d76597f2aad4f728a051616f736",
+      "path": "ops/WORLD_SIMULATION_ACTIVATION.json",
+      "blob": "118ffaeca78d6edd494ef7932f6f72c5394efb93"
+    },
+    {
+      "ref": "5403e1da9627c80dbda813f44bc6de0281c6a6d7",
+      "path": "ops/WORLD_SIMULATION_ACTIVATION.json",
+      "blob": "41bc08976ea709b2df9e874b90acf2551077ef0e"
+    }
+  ],
+  "original": {
+    "schema": "omega-simulation-adapter-staging-v1",
+    "mode": "DIRECTOR_ONLY_NO_NATIVE_CONFIG",
+    "identity": [
+      {
+        "codex_id": "lucas",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "miren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "varo",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "kael",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "lysa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nox",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sistema",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rumo",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "kairon",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "caedren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "astra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "brannik",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "naira",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sael",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "dorek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "maelis",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "reva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ysol",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "seron",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "luren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "edric",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nixa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tavren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rhem",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "cirn",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "thalor-althea",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "thaeron",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "iriel",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "talis",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tharvek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "bressa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "elyrien",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "virandor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "elen",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "neris",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "velkar",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "serakh",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "varkhess",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "orelia",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rhazek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "lethira",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "serina",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "morvek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "avelna",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ithran",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vesra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nelo",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "maia",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ira",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "adela",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "edran",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "enna",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veskan",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "lyra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "aeldric",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ilva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "serenna",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "yra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "seris",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ivena",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ordan",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "edrik",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sella",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "merovan",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vessa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "aurel",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "seyra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rael",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "eren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "hedra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "orven",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nemi",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "candidate:tessa-maren",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:beren-tol",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:sarela",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:nemia",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:aida",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:teria",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:aliria",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:darien",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:severo",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "chr-tessa-arin",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-tessa-morven",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-tessa-municipal",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-marek-solen",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-ferran-dosk",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-loris-marinheiro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-veskan-rohl",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-durghan-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-grazha-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-korr-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-elyan-legiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-oren-legiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-elion-genese",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-fen-registro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-halden-cozinheiro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "darius",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "malrek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "toran",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "egide-dupla",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "muralha-viva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tridente-runico",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sol-feerico",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "anel-cronos",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "raizes-pedra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ancoras-limiar",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "coracoes-reserva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "oraculo-aurora",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "malha-dissipacao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veu-ruptura",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veu-mil-horizontes",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "canto-vigilia",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sentinelas-ebano",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vaga-lumes-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "portoes-verdade",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "circulos-socorro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ceu-respirante",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "casa-abraca",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ultimo-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "base-aurora",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "torre-criador",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "horizonte-aberto",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "malha-aurora",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "argos",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "asa-livre",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sete-caminhos-cedro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ponte-retorno",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ferro-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "coracao-aerun",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "niraven",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "aerun-instituto",
+        "syntax_valid": true,
+        "simulation_id": "aerun",
+        "route": "EXPLICIT_TYPED_ALIAS_STAGING"
+      },
+      {
+        "codex_id": "aerun-guardiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tres-arcos",
+        "syntax_valid": true,
+        "simulation_id": "tres-arcos",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "arvendell",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "thalor",
+        "syntax_valid": true,
+        "simulation_id": "thalor",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "halvern-region",
+        "syntax_valid": true,
+        "simulation_id": "halvern",
+        "route": "EXPLICIT_TYPED_ALIAS_STAGING"
+      },
+      {
+        "codex_id": "calderva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "renshar",
+        "syntax_valid": true,
+        "simulation_id": "renshar",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "serevan",
+        "syntax_valid": true,
+        "simulation_id": "serevan",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "seral",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veyra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vale-oficios",
+        "syntax_valid": true,
+        "simulation_id": "vale-dos-oficios-baixos",
+        "route": "EXPLICIT_TYPED_ALIAS_STAGING"
+      },
+      {
+        "codex_id": "pedras-claras",
+        "syntax_valid": true,
+        "simulation_id": "pedras-claras",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "golfo-exterior",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "casa-tres-poderes",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "casa-jardim-branco",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "forja-aurora",
+        "syntax_valid": true,
+        "simulation_id": "forja-aurora",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "observatorio-criador",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "academia-tres-arcos",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "academia-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "hz-1",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "campo-aurora",
+        "syntax_valid": true,
+        "simulation_id": "campo-aurora",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "legiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "dominato",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "bandeira-cinzenta",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "genese",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "canal-soberano",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "circulacao-retorno",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "convergencia-voluntaria",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "matriz-germinal",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "plot:halvern",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:velkar",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:seis-marcas",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:talis",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:nira",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:ithran",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:ferro",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:conferencia",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:asa",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:mar",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:coracao",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:velarios",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:cafe-egua",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:segunda-feira-egua",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:casa-horizontes",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:observatorio-dimensional",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:varandas-altas",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:varzea-fornos-baixos",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:cabelos-de-luz",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:passos-criador",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:pedras-assobiam",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:academia-projeto-pessoas",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:ceramica-fornos-baixos",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:lema-nenhum-fica-para-tras",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:caderno-historias-vivendo",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:lira-caderno-d305",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:vareth-placa-d253",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:iana-placa-d240",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:desenho-calderva-d366",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:caedren-bone-d393",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:caedren-espada-observada",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:argos-gravetos-d579",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "org-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "place-pedreira-oriental-arvendell",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "place-camara-origem",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      }
+    ],
+    "metrics": [
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "horizonte_aberto_design_capacity",
+        "category": "HISTORICAL_DESIGN_CAPACITY",
+        "value": 100000,
+        "unit": "persons",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "horizonte_aberto_homes_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 40000,
+        "unit": "homes",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "malha_original_units_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 3600,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "malha_additional_units_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 1500,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "transit_compositions_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 24,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "collective_vehicles_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 96,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "civil_supply_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "artisan_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "forja-aurora",
+        "codex_id": "forja-aurora",
+        "metric": "engineering_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "aerun",
+        "codex_id": "aerun-instituto",
+        "metric": "research_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "aerun",
+        "codex_id": "aerun-instituto",
+        "metric": "cooperation_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "campo-aurora",
+        "codex_id": "campo-aurora",
+        "metric": "logistics_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "civil_health_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "custody_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "market_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "political_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "archive_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "reconnaissance_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "diplomatic_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      }
+    ],
+    "rules": [
+      {
+        "id": "tres-arcos_civil_supply_work",
+        "kind": "activity",
+        "actor": "lysa",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "tres-arcos_artisan_work",
+        "kind": "activity",
+        "actor": "ilva",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "forja-aurora_engineering_work",
+        "kind": "activity",
+        "actor": "dorek",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "aerun_research_work",
+        "kind": "activity",
+        "actor": "astra",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "aerun_cooperation_work",
+        "kind": "activity",
+        "actor": "miren",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "campo-aurora_logistics_work",
+        "kind": "activity",
+        "actor": "naira",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "halvern_civil_health_work",
+        "kind": "activity",
+        "actor": "ivena",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "pedras-claras_custody_work",
+        "kind": "activity",
+        "actor": "posto-civil",
+        "actor_registry_status": "EXTERNAL_ROLE_NOT_IDENTITY",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "renshar_market_work",
+        "kind": "activity",
+        "actor": "orelia",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "renshar_political_work",
+        "kind": "activity",
+        "actor": "avelna",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "vale-dos-oficios-baixos_archive_work",
+        "kind": "activity",
+        "actor": "bressa",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "serevan_reconnaissance_work",
+        "kind": "activity",
+        "actor": "serina",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "thalor_diplomatic_work",
+        "kind": "activity",
+        "actor": "representacao-thalor",
+        "actor_registry_status": "EXTERNAL_ROLE_NOT_IDENTITY",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      }
+    ],
+    "observations": [
+      {
+        "id": "omega-006a-008",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006a-016",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "D564_ECOLOGY_AND_EXPLORED_SITE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006a-017",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "D564_ECOLOGY_AND_EXPLORED_SITE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006c-006",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006e-010",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006g-018",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "WAR_MANIFESTATIONS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006g-020",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "WAR_MANIFESTATIONS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-01",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-02",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "STORM_MANTAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-03",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "STORM_MANTAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-04",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-05",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-06",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-07",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "JARDIM_ERRANTE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-08",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-09",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-10",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-11",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "JARDIM_ERRANTE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-12",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-13",
+        "subject_id": null,
+        "contextual_ids": [
+          "astra",
+          "academia-tres-arcos"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-14",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-15",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-16",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-17",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-18",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-19",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-20",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-21",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-22",
+        "subject_id": null,
+        "contextual_ids": [
+          "varo",
+          "maelis"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-23",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-24",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "HORIZON_MEMORY",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-25",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-26",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-27",
+        "subject_id": null,
+        "contextual_ids": [
+          "lysa",
+          "edran",
+          "kael",
+          "lucas",
+          "veyra"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-6",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-8",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-9",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-15",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "HORIZON_MEMORY",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-1",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "CANTORAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-3",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-5",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-8",
+        "subject_id": null,
+        "contextual_ids": [
+          "yra",
+          "miren",
+          "lucas"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-9",
+        "subject_id": null,
+        "contextual_ids": [
+          "miren",
+          "lucas"
+        ],
+        "group": "HORIZON_MEMORY",
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-10",
+        "subject_id": null,
+        "contextual_ids": [
+          "miren",
+          "lucas"
+        ],
+        "group": "HORIZON_MEMORY",
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-11",
+        "subject_id": null,
+        "contextual_ids": [
+          "miren",
+          "lucas"
+        ],
+        "group": "HORIZON_MEMORY",
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006M-4",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "CANTORAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      }
+    ],
+    "counts": {
+      "registry": 195,
+      "namespace_excluded": 41,
+      "mapped": 10,
+      "aliases": 3,
+      "metrics": 40,
+      "rules": 13,
+      "held_milestones": 0,
+      "unknown_metrics": 21,
+      "observations": 46
+    },
+    "production_activation": false
+  },
+  "updated": {
+    "schema": "omega-simulation-adapter-staging-v1",
+    "mode": "DIRECTOR_ONLY_NO_NATIVE_CONFIG",
+    "identity": [
+      {
+        "codex_id": "lucas",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "miren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "varo",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "kael",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "lysa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nox",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sistema",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rumo",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "kairon",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "caedren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "astra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "brannik",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "naira",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sael",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "dorek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "maelis",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "reva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ysol",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "seron",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "luren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "edric",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nixa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tavren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rhem",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "cirn",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "thalor-althea",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "thaeron",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "iriel",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "talis",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tharvek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "bressa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "elyrien",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "virandor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "elen",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "neris",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "velkar",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "serakh",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "varkhess",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "orelia",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rhazek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "lethira",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "serina",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "morvek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "avelna",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ithran",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vesra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nelo",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "maia",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ira",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "adela",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "edran",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "enna",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veskan",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "lyra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "aeldric",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ilva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "serenna",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "yra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "seris",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ivena",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ordan",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "edrik",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sella",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "merovan",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vessa",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "aurel",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "seyra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "rael",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "eren",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "hedra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "orven",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "nemi",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "candidate:tessa-maren",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:beren-tol",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:sarela",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:nemia",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:aida",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:teria",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:aliria",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:darien",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:severo",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "chr-tessa-arin",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-tessa-morven",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-tessa-municipal",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-marek-solen",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-ferran-dosk",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-loris-marinheiro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-veskan-rohl",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-durghan-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-grazha-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-korr-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-elyan-legiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-oren-legiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-elion-genese",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-fen-registro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "chr-halden-cozinheiro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "darius",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "malrek",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "toran",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "egide-dupla",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "muralha-viva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tridente-runico",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sol-feerico",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "anel-cronos",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "raizes-pedra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ancoras-limiar",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "coracoes-reserva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "oraculo-aurora",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "malha-dissipacao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veu-ruptura",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veu-mil-horizontes",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "canto-vigilia",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sentinelas-ebano",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vaga-lumes-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "portoes-verdade",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "circulos-socorro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ceu-respirante",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "casa-abraca",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ultimo-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "base-aurora",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "torre-criador",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "horizonte-aberto",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "malha-aurora",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "argos",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "asa-livre",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "sete-caminhos-cedro",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ponte-retorno",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "ferro-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "coracao-aerun",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "niraven",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "aerun-instituto",
+        "syntax_valid": true,
+        "simulation_id": "aerun",
+        "route": "EXPLICIT_TYPED_ALIAS_STAGING"
+      },
+      {
+        "codex_id": "aerun-guardiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "tres-arcos",
+        "syntax_valid": true,
+        "simulation_id": "tres-arcos",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "arvendell",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "thalor",
+        "syntax_valid": true,
+        "simulation_id": "thalor",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "halvern-region",
+        "syntax_valid": true,
+        "simulation_id": "halvern",
+        "route": "EXPLICIT_TYPED_ALIAS_STAGING"
+      },
+      {
+        "codex_id": "calderva",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "renshar",
+        "syntax_valid": true,
+        "simulation_id": "renshar",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "serevan",
+        "syntax_valid": true,
+        "simulation_id": "serevan",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "seral",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "veyra",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "vale-oficios",
+        "syntax_valid": true,
+        "simulation_id": "vale-dos-oficios-baixos",
+        "route": "EXPLICIT_TYPED_ALIAS_STAGING"
+      },
+      {
+        "codex_id": "pedras-claras",
+        "syntax_valid": true,
+        "simulation_id": "pedras-claras",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "golfo-exterior",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "casa-tres-poderes",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "casa-jardim-branco",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "forja-aurora",
+        "syntax_valid": true,
+        "simulation_id": "forja-aurora",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "observatorio-criador",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "academia-tres-arcos",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "academia-horizonte",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "hz-1",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "campo-aurora",
+        "syntax_valid": true,
+        "simulation_id": "campo-aurora",
+        "route": "EXACT_ID_STAGING"
+      },
+      {
+        "codex_id": "legiao",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "dominato",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "bandeira-cinzenta",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "genese",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "canal-soberano",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "circulacao-retorno",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "convergencia-voluntaria",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "matriz-germinal",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "plot:halvern",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:velkar",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:seis-marcas",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:talis",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:nira",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:ithran",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:ferro",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:conferencia",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:asa",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:mar",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "plot:coracao",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:velarios",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:cafe-egua",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:segunda-feira-egua",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:casa-horizontes",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:observatorio-dimensional",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:varandas-altas",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:varzea-fornos-baixos",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:cabelos-de-luz",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:passos-criador",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:pedras-assobiam",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:academia-projeto-pessoas",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:ceramica-fornos-baixos",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:lema-nenhum-fica-para-tras",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "candidate:caderno-historias-vivendo",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:lira-caderno-d305",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:vareth-placa-d253",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:iana-placa-d240",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:desenho-calderva-d366",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:caedren-bone-d393",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:caedren-espada-observada",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "item:argos-gravetos-d579",
+        "syntax_valid": false,
+        "simulation_id": null,
+        "route": "EXCLUDE_NAMESPACE_FROM_SIMULATION"
+      },
+      {
+        "codex_id": "org-uzgor",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "place-pedreira-oriental-arvendell",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      },
+      {
+        "codex_id": "place-camara-origem",
+        "syntax_valid": true,
+        "simulation_id": null,
+        "route": "UNSELECTED_REFERENCE_ONLY"
+      }
+    ],
+    "metrics": [
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "horizonte_aberto_design_capacity",
+        "category": "HISTORICAL_DESIGN_CAPACITY",
+        "value": 100000,
+        "unit": "persons",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "horizonte_aberto_homes_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 40000,
+        "unit": "homes",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "malha_original_units_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 3600,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "malha_additional_units_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 1500,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "transit_compositions_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 24,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "collective_vehicles_created",
+        "category": "HISTORICAL_CREATION_NOT_CURRENT_STOCK",
+        "value": 96,
+        "unit": "units",
+        "route": "HISTORICAL_REFERENCE_ONLY"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "civil_supply_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "artisan_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "supply_reconciliation_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "tres-arcos",
+        "codex_id": "tres-arcos",
+        "metric": "fitting_plan_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "forja-aurora",
+        "codex_id": "forja-aurora",
+        "metric": "engineering_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "forja-aurora",
+        "codex_id": "forja-aurora",
+        "metric": "technical_packet_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "aerun",
+        "codex_id": "aerun-instituto",
+        "metric": "research_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "aerun",
+        "codex_id": "aerun-instituto",
+        "metric": "cooperation_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "aerun",
+        "codex_id": "aerun-instituto",
+        "metric": "research_method_packet_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "aerun",
+        "codex_id": "aerun-instituto",
+        "metric": "cooperation_packet_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "campo-aurora",
+        "codex_id": "campo-aurora",
+        "metric": "logistics_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "campo-aurora",
+        "codex_id": "campo-aurora",
+        "metric": "load_plan_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "civil_health_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "halvern",
+        "codex_id": "halvern-region",
+        "metric": "health_needs_review_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "custody_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "pedras-claras",
+        "codex_id": "pedras-claras",
+        "metric": "custody_review_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "market_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "political_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "renshar",
+        "codex_id": "renshar",
+        "metric": "market_review_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "archive_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "vale-dos-oficios-baixos",
+        "codex_id": "vale-oficios",
+        "metric": "document_comparison_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "reconnaissance_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "serevan",
+        "codex_id": "serevan",
+        "metric": "search_plan_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "population",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "resident_housing_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "resident_service_capacity",
+        "category": "UNKNOWN",
+        "value": null,
+        "unit": "persons",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "diplomatic_work",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "scheduled_work_block",
+        "route": "STAGED_NO_ACTIVATION"
+      },
+      {
+        "simulation_id": "thalor",
+        "codex_id": "thalor",
+        "metric": "representation_brief_ready",
+        "category": "MODEL_COUNTER",
+        "value": 0,
+        "unit": "modeled_work_product",
+        "route": "STAGED_NO_ACTIVATION"
+      }
+    ],
+    "rules": [
+      {
+        "id": "tres-arcos_civil_supply_work",
+        "kind": "activity",
+        "actor": "lysa",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "tres-arcos_artisan_work",
+        "kind": "activity",
+        "actor": "ilva",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "forja-aurora_engineering_work",
+        "kind": "activity",
+        "actor": "dorek",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "aerun_research_work",
+        "kind": "activity",
+        "actor": "astra",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "aerun_cooperation_work",
+        "kind": "activity",
+        "actor": "miren",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "campo-aurora_logistics_work",
+        "kind": "activity",
+        "actor": "naira",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "halvern_civil_health_work",
+        "kind": "activity",
+        "actor": "ivena",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "pedras-claras_custody_work",
+        "kind": "activity",
+        "actor": "posto-civil",
+        "actor_registry_status": "EXTERNAL_ROLE_NOT_IDENTITY",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "renshar_market_work",
+        "kind": "activity",
+        "actor": "orelia",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "renshar_political_work",
+        "kind": "activity",
+        "actor": "avelna",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "vale-dos-oficios-baixos_archive_work",
+        "kind": "activity",
+        "actor": "bressa",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "serevan_reconnaissance_work",
+        "kind": "activity",
+        "actor": "serina",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "thalor_diplomatic_work",
+        "kind": "activity",
+        "actor": "representacao-thalor",
+        "actor_registry_status": "EXTERNAL_ROLE_NOT_IDENTITY",
+        "route": "STAGED_RELATIVE_SCHEDULE_NO_BASELINE"
+      },
+      {
+        "id": "forja-aurora_technical_packet_ready",
+        "kind": "milestone",
+        "actor": "dorek",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "aerun_research_method_packet_ready",
+        "kind": "milestone",
+        "actor": "astra",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "aerun_cooperation_packet_ready",
+        "kind": "milestone",
+        "actor": "miren",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "tres-arcos_supply_reconciliation_ready",
+        "kind": "milestone",
+        "actor": "lysa",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "tres-arcos_fitting_plan_ready",
+        "kind": "milestone",
+        "actor": "ilva",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "campo-aurora_load_plan_ready",
+        "kind": "milestone",
+        "actor": "naira",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "halvern_health_needs_review_ready",
+        "kind": "milestone",
+        "actor": "ivena",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "pedras-claras_custody_review_ready",
+        "kind": "milestone",
+        "actor": "posto-civil",
+        "actor_registry_status": "EXTERNAL_ROLE_NOT_IDENTITY",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "renshar_market_review_ready",
+        "kind": "milestone",
+        "actor": "orelia",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "vale-dos-oficios-baixos_document_comparison_ready",
+        "kind": "milestone",
+        "actor": "bressa",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "serevan_search_plan_ready",
+        "kind": "milestone",
+        "actor": "serina",
+        "actor_registry_status": "EXACT_REFERENCE",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      },
+      {
+        "id": "thalor_representation_brief_ready",
+        "kind": "milestone",
+        "actor": "representacao-thalor",
+        "actor_registry_status": "EXTERNAL_ROLE_NOT_IDENTITY",
+        "route": "HOLD_NATIVE_REQUIRES_RUNS_UNSUPPORTED"
+      }
+    ],
+    "observations": [
+      {
+        "id": "omega-006a-008",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006a-016",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "D564_ECOLOGY_AND_EXPLORED_SITE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006a-017",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "D564_ECOLOGY_AND_EXPLORED_SITE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006c-006",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006e-010",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006g-018",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "WAR_MANIFESTATIONS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "omega-006g-020",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "WAR_MANIFESTATIONS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-01",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-02",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "STORM_MANTAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-03",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "STORM_MANTAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-04",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-05",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-06",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-07",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "JARDIM_ERRANTE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-08",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-09",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-10",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-11",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "JARDIM_ERRANTE",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-12",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-13",
+        "subject_id": null,
+        "contextual_ids": [
+          "astra",
+          "academia-tres-arcos"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-14",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-15",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-16",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-17",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-18",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-19",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-20",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-21",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-22",
+        "subject_id": null,
+        "contextual_ids": [
+          "varo",
+          "maelis"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-23",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-24",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "HORIZON_MEMORY",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-25",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-26",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006I-27",
+        "subject_id": null,
+        "contextual_ids": [
+          "lysa",
+          "edran",
+          "kael",
+          "lucas",
+          "veyra"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-6",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-8",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-9",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006K-15",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "HORIZON_MEMORY",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-1",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "CANTORAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-3",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-5",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": null,
+        "route": "HOLD_NO_EXACT_SUBJECT_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-8",
+        "subject_id": null,
+        "contextual_ids": [
+          "yra",
+          "miren",
+          "lucas"
+        ],
+        "group": null,
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-9",
+        "subject_id": null,
+        "contextual_ids": [
+          "miren",
+          "lucas"
+        ],
+        "group": "HORIZON_MEMORY",
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-10",
+        "subject_id": null,
+        "contextual_ids": [
+          "miren",
+          "lucas"
+        ],
+        "group": "HORIZON_MEMORY",
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006L-11",
+        "subject_id": null,
+        "contextual_ids": [
+          "miren",
+          "lucas"
+        ],
+        "group": "HORIZON_MEMORY",
+        "route": "CONTEXTUAL_ENTITY_REFERENCE",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      },
+      {
+        "id": "006M-4",
+        "subject_id": null,
+        "contextual_ids": [],
+        "group": "CANTORAS",
+        "route": "OBSERVATION_GROUP_NO_NATIVE_ID",
+        "scope": "DIRECTOR_REFERENCE_ONLY_NO_EXPORT"
+      }
+    ],
+    "counts": {
+      "registry": 195,
+      "namespace_excluded": 41,
+      "mapped": 10,
+      "aliases": 3,
+      "metrics": 52,
+      "rules": 25,
+      "held_milestones": 12,
+      "unknown_metrics": 21,
+      "observations": 46
+    },
+    "production_activation": false
+  },
+  "tests": [
+    {
+      "name": "195 original IDs",
+      "pass": true
+    },
+    {
+      "name": "41 namespace exclusions",
+      "pass": true
+    },
+    {
+      "name": "10 selected mappings",
+      "pass": true
+    },
+    {
+      "name": "AERUN institute not guardian",
+      "pass": true
+    },
+    {
+      "name": "Halvern and Vale typed aliases",
+      "pass": true
+    },
+    {
+      "name": "original 40/13",
+      "pass": true
+    },
+    {
+      "name": "updated 52/25",
+      "pass": true
+    },
+    {
+      "name": "12 unsupported cumulative milestones held",
+      "pass": true
+    },
+    {
+      "name": "21 unknowns preserved",
+      "pass": true
+    },
+    {
+      "name": "46 observations no subject assignment",
+      "pass": true
+    },
+    {
+      "name": "no input mutation",
+      "pass": true
+    },
+    {
+      "name": "deterministic",
+      "pass": true
+    },
+    {
+      "name": "reject false AERUN alias",
+      "pass": true
+    },
+    {
+      "name": "reject population value",
+      "pass": true
+    },
+    {
+      "name": "reject forged counter",
+      "pass": true
+    },
+    {
+      "name": "reject population delta",
+      "pass": true
+    },
+    {
+      "name": "reject missing limit",
+      "pass": true
+    },
+    {
+      "name": "reject unknown entity",
+      "pass": true
+    },
+    {
+      "name": "reject duplicate rule",
+      "pass": true
+    },
+    {
+      "name": "reject premature milestone",
+      "pass": true
+    },
+    {
+      "name": "reject demographic rate",
+      "pass": true
+    },
+    {
+      "name": "no activation output",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "passed": 22,
+    "total": 22
+  },
+  "limitations": [
+    "JS adapter function executed directly in tool runtime; exact function source persisted and reread, not invoked from disk. Not native Python replay or configuration. All output director-only; no secret field values exported. Typed aliases resolved in staging only, no production change. Historical metrics not promoted."
+  ]
+}
