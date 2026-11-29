@@ -1,0 +1,109 @@
+{
+  "schema": "omega-convergence-02-native-evidence-v1",
+  "base": "986b749193f4f6af9934df7d3cdd532beaf91a02",
+  "archive": "5403e1da9627c80dbda813f44bc6de0281c6a6d7",
+  "main": "4e8ff8e4c2a11738407162e1c54f0ddbac9803bd",
+  "activation_blob": "41bc08976ea709b2df9e874b90acf2551077ef0e",
+  "policy_blob": "4ab1bff3fa339ed61397801775f5a4a2cb0e1275",
+  "operational_pin": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+  "version_resolution": "DUAL_PIN_STAGING_ONLY_KEEP_PRODUCTION_PIN; NATIVE_CUMULATIVE_DEPENDENCIES_HOLD",
+  "native_evidence": {
+    "run": 46266213863,
+    "job": 141356649157,
+    "status": "success",
+    "code_checkout": "09d8cd1 (PR merge abbbe5e8221ed0cc8b46c5aba0c4da095909a2d5 into 4e8ff8e4c2a11738407162e1c54f0ddbac9803bd)",
+    "archive_checkout": "3f8ff809feb26d76597f2aad4f728a051616f736",
+    "command": "PYTHONPATH=. python audit/run_world_simulation_activation.py --archive-root archive",
+    "reported_status": "ARCHIVE_PREACTIVATION_PASS",
+    "canonical_packages_verified": 50,
+    "legacy_sources_verified": 6,
+    "legacy_bytes_verified": 13928807,
+    "preview_days": 7,
+    "preview_events": 252,
+    "entities": 10,
+    "rules": 13,
+    "population_unknown": true,
+    "executed_by_this_session": false,
+    "scope": "External PR merge audit; not exact main full suite, not latest 25-rule activation, not independent semantic benchmark"
+  },
+  "protection": {
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "head_day": 579,
+    "head_sequence": 50,
+    "frozen": [
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/checkpoint_candidato.json",
+        "expected": "3746ca89477c103b23765f78cb288820f664e990",
+        "actual": "3746ca89477c103b23765f78cb288820f664e990",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/episode_draft.json",
+        "expected": "54b8b5a8bfc58eb71e5afec9abdb915142e55f5d",
+        "actual": "54b8b5a8bfc58eb71e5afec9abdb915142e55f5d",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/eventos_e_consequencias.json",
+        "expected": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+        "actual": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/manifesto_imutavel.json",
+        "expected": "21fbfcbc948cf187bd714641d83491bb196f598c",
+        "actual": "21fbfcbc948cf187bd714641d83491bb196f598c",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "expected": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+        "actual": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/opcoes.json",
+        "expected": "bf864c0bcedd4c4e205b30aee64591b53e4abe22",
+        "actual": "bf864c0bcedd4c4e205b30aee64591b53e4abe22",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/source_proof.json",
+        "expected": "5737f7b5fe6e817a63f2b68c6251f75fe77b07f1",
+        "actual": "5737f7b5fe6e817a63f2b68c6251f75fe77b07f1",
+        "pass": true
+      },
+      {
+        "path": "preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+        "expected": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+        "actual": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+        "pass": true
+      },
+      {
+        "path": "requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+        "expected": "2546330ab482c507ec4d0bafee3d4f42a0a9333c",
+        "actual": "2546330ab482c507ec4d0bafee3d4f42a0a9333c",
+        "pass": true
+      }
+    ],
+    "all_match": true,
+    "config": {
+      "present": false,
+      "error": "404"
+    }
+  },
+  "benchmark": {
+    "total": 168,
+    "prior_internal_pilot": 12,
+    "independent_executed": 0,
+    "new_questions": 0,
+    "score": null,
+    "blocker": "No independent evaluator or dispatchable isolated workflow available. Current context exposed to prior benchmark."
+  },
+  "guards": {
+    "canon_changed": false,
+    "narrative_started": false,
+    "production_activation": false,
+    "pin_changed": false
+  }
+}
