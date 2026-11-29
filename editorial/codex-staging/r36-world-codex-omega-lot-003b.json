@@ -1,0 +1,515 @@
+{
+  "schema": "worldroot-r36-world-codex-omega-editorial-lot-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "lot": "003",
+  "part": "B",
+  "base_checkpoint": "0ea15fdf61849c7d6db0460cd703ab5a397e94af",
+  "status": "EDITORIAL_STAGING_ONLY",
+  "checkpoint": {
+    "day": 579,
+    "sequence": 50
+  },
+  "observations": [
+    {
+      "id": "omega-003b-001",
+      "entities": [
+        "tavren"
+      ],
+      "day": 551,
+      "field": "execucao_confirmada",
+      "value": "Conferiu substituições individualmente, não apenas propôs escalonamento.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PIII-D551-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "47d41bef54ad62c35aeea776127513ab5b65c347",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1029,
+            "anchor": "Tavren conferiu as substituições uma a uma."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-002",
+      "entities": [
+        "rhem"
+      ],
+      "day": 551,
+      "field": "evolucao_valores",
+      "value": "Reconhece valor pessoal das evacuações e do resgate, contraste com D001.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PIII-D551-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "47d41bef54ad62c35aeea776127513ab5b65c347",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1061,
+            "anchor": "**RHEM —** Naquela época, se alguém me dissesse que eu terminaria discutindo rotas de evacuação e carregando criança em carroça, teria achado que era uma punição."
+          },
+          {
+            "line": 1071,
+            "anchor": "**RHEM —** Agora é a parte pela qual vale a pena continuar."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-003",
+      "entities": [
+        "legiao",
+        "reva",
+        "seron",
+        "luren"
+      ],
+      "day": 551,
+      "field": "evento_coletivo",
+      "value": "Reunião dos 300 no pátio contínuo à galeria clínica; pacientes participaram sem transporte indevido. Complementa omega-003-021 com prosa primária, não nova contagem.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PIII-D551-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "47d41bef54ad62c35aeea776127513ab5b65c347",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1077,
+            "anchor": "Na galeria clínica, Reva abriu as janelas autorizadas e permitiu que os que não podiam sair dos leitos participassem sem serem transportados."
+          },
+          {
+            "line": 1083,
+            "anchor": "As presenças foram conferidas com cuidado."
+          },
+          {
+            "line": 1089,
+            "anchor": "**Trezentos.**"
+          },
+          {
+            "line": 1097,
+            "anchor": "Trezentas pessoas que haviam acordado juntas no primeiro dia de um mundo estranho."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-004",
+      "entities": [
+        "edric"
+      ],
+      "day": 552,
+      "field": "ferimento_e_resgate",
+      "value": "Afastou criança de muro que cedia; fragmento atingiu armadura e torceu tornozelo ao apoiar em terreno irregular; menino ileso; suspeita de entorse encaminhada à avaliação. Complementa registro de encerramento.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PIV-D552-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "d7381d02abae8609970feedeb560e72c4105c72b",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1233,
+            "anchor": "Edric viu a pedra se deslocar."
+          },
+          {
+            "line": 1235,
+            "anchor": "Afastou a criança."
+          },
+          {
+            "line": 1237,
+            "anchor": "Sua armadura recebeu um fragmento sobre a perna, torcendo o tornozelo ao se apoiar em terreno irregular."
+          },
+          {
+            "line": 1241,
+            "anchor": "O menino não se feriu."
+          },
+          {
+            "line": 1255,
+            "anchor": "Edric foi atendido por um socorrista no local. A suspeita de entorse exigiria avaliação, não bravata."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-005",
+      "entities": [
+        "edric"
+      ],
+      "day": 552,
+      "field": "valores_e_autocritica",
+      "value": "Prioriza família após ferimento e reconhece que podia ter sido mais cuidadoso.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PIV-D552-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "d7381d02abae8609970feedeb560e72c4105c72b",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1247,
+            "anchor": "**EDRIC —** Estou consciente. Ajude a família primeiro. Não force a passagem com eles dentro da casa."
+          },
+          {
+            "line": 1257,
+            "anchor": "**EDRIC —** Eu podia ter sido mais cuidadoso."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-006",
+      "entities": [
+        "edric",
+        "reva"
+      ],
+      "day": 552,
+      "field": "tratamento",
+      "value": "Imobilização para avaliação, tornozelo ainda sob exame; sem alta ou cura presumida.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PIV-D552-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "d7381d02abae8609970feedeb560e72c4105c72b",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1291,
+            "anchor": "Uma plataforma de transporte chegava com Edric. A perna do legionário estava imobilizada para avaliação, e um socorrista conduzia a maca de forma estável."
+          },
+          {
+            "line": 1337,
+            "anchor": "**REVA —** Muito bem. Edric, vamos examinar esse tornozelo. E nenhum de vocês vai me explicar que uma entorse é insignificante porque a guerra está acontecendo."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-007",
+      "entities": [
+        "ithran",
+        "varo"
+      ],
+      "day": 553,
+      "field": "rendicao",
+      "value": "Ithran ordenou cessar-fogo das posições ainda alcançáveis; derrota operacional, não absolvição.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PV-D553-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "0a171b6ad77d567b039f7c437c9d8bb246da7b57",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1228,
+            "anchor": "**ITHRAN —** Transmita. Cessar fogo em todas as posições que ainda obedecem a este comando. Armas abaixadas. Feridos retirados sob as condições de segurança acordadas. Equipamentos entregues."
+          },
+          {
+            "line": 1250,
+            "anchor": "**ITHRAN —** A ofensiva terminou."
+          },
+          {
+            "line": 1266,
+            "anchor": "Ithran Veyk havia perdido a primeira guerra de Aurora."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-008",
+      "entities": [
+        "varo",
+        "ithran"
+      ],
+      "day": 553,
+      "field": "custodia_justica",
+      "value": "Varo recusa destruir provas ou liberar custódia por negociação particular.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PV-D553-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "0a171b6ad77d567b039f7c437c9d8bb246da7b57",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1220,
+            "anchor": "**VARO —** E não haverá autorização para destruir provas nem sair da custódia por uma negociação particular."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-009",
+      "entities": [
+        "lucas",
+        "genese"
+      ],
+      "day": 553,
+      "field": "manifestacao",
+      "value": "Ergue contenção segura para rendição; preserva GÊNESE plena sem execução sumária.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C03-PV-D553-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "0a171b6ad77d567b039f7c437c9d8bb246da7b57",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1258,
+            "anchor": "Sua GÊNESE permanecia plena."
+          },
+          {
+            "line": 1260,
+            "anchor": "Escolheu apenas erguer uma contenção segura para que a rendição acontecesse sem que ninguém precisasse temer outro golpe."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-010",
+      "entities": [
+        "lucas",
+        "genese",
+        "candidate:argos-ascendente"
+      ],
+      "day": 557,
+      "field": "transformacao_identidade",
+      "value": "ARGOS original incorporado à transformação; preservados assinatura, registros, núcleo e componentes aprovados. Não criar aeronave desvinculada.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C04-PIV-D557-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "12c483d7ebf31c01ee3792a04a81490ac71bff5c",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 257,
+            "anchor": "Sua assinatura de construção, seus registros, o núcleo de propulsão e componentes aprovados foram incorporados a uma transformação real."
+          },
+          {
+            "line": 261,
+            "anchor": "**LUCAS — GÊNESE. DOMÍNIO DA FORMA.**"
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-011",
+      "entities": [
+        "candidate:argos-ascendente"
+      ],
+      "day": 557,
+      "field": "dimensoes",
+      "value": "86 m comprimento, 72 m envergadura, 19 m altura e dois níveis; VTOL por naceles arcanas. Dimensões externas não comprovam folgas internas.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C04-PIV-D557-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "12c483d7ebf31c01ee3792a04a81490ac71bff5c",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 271,
+            "anchor": "O nariz alongou-se, ganhou linhas aerodinâmicas e uma ponte de comando com vista ampla. A fuselagem ergueu dois níveis internos completos. As asas se estenderam até setenta e dois metros de envergadura, apoiadas por estruturas inteligentes e naceles arcanas de empuxo vetorial, capazes de sustentar decolagem e pouso vertical."
+          },
+          {
+            "line": 273,
+            "anchor": "O corpo alcançou oitenta e seis metros de comprimento e dezenove de altura."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-012",
+      "entities": [
+        "candidate:argos-ascendente",
+        "naira"
+      ],
+      "day": 557,
+      "field": "capacidade_demonstrada",
+      "value": "Embarque inaugural com 8 tripulantes e 92 passageiros, 100 ocupantes no total.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C04-PIV-D557-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "12c483d7ebf31c01ee3792a04a81490ac71bff5c",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 895,
+            "anchor": "Ao fim do embarque, a equipe conferiu **oito tripulantes e noventa e dois passageiros: cem ocupantes no total**."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-013",
+      "entities": [
+        "candidate:argos-ascendente",
+        "naira"
+      ],
+      "day": 557,
+      "field": "certificacao_contextual",
+      "value": "Naira confirmou voo local com cem, prontidão para primeira missão dentro do envelope demonstrado; travessias longas requerem avaliação própria.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C04-PIV-D557-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "12c483d7ebf31c01ee3792a04a81490ac71bff5c",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 1139,
+            "anchor": "**NAIRA —** Confirmo o voo local com cem ocupantes, saídas, controle, pouso e redundâncias dentro do perfil demonstrado. O ARGOS ASCENDENTE está pronto para sua primeira missão sob um plano de rota e carga que respeite esse envelope. Longas travessias terão avaliação própria."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-014",
+      "entities": [
+        "lucas",
+        "genese",
+        "dorek",
+        "candidate:demonstrador-horizonte"
+      ],
+      "day": 572,
+      "field": "tecnologia_prototipo",
+      "value": "Manifestou guia e unidade ferroviária experimental em escala real; sem autorização de passageiros, não trem continental completo.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C07-PIV-D572-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "4fee87e87f7d11fb0e9e881f7599305be4d77782",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 240,
+            "anchor": "Uma guia de metal claro ergueu-se em seções articuladas sobre suportes de pedra e cristal. Canais arcanos percorreram seu interior como rios de luz. Elementos de contenção apareceram junto à faixa de ensaio."
+          },
+          {
+            "line": 252,
+            "anchor": "Quando a luz se dissipou, havia uma unidade ferroviária experimental em escala real diante deles."
+          },
+          {
+            "line": 262,
+            "anchor": "O veículo tinha o aspecto que Lucas imaginara dois dias antes. Não era ainda uma composição continental de dezesseis vagões. Era um primeiro veículo completo para ensaios desocupados, com módulos técnicos e uma seção de passageiros ainda sem autorização de viagem."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-015",
+      "entities": [
+        "lucas",
+        "genese"
+      ],
+      "day": 573,
+      "field": "manifestacao_resgate",
+      "value": "Ponte de metal e pedra com dois apoios, arco sobre leito, guardas e cobertura; macas e abrigo aquecido. Complementa recuperação anterior D573.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C07-PV-D573-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "93afd644479e7b6b5780aafa97789ba2f0d010b7",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 300,
+            "anchor": "Dois grandes apoios nasceram nas áreas firmes indicadas. Entre eles, uma ponte de metal e pedra formou um arco que não tocava o leito turbulento. O tabuleiro se completou, com guardas laterais e superfície aderente. Uma cobertura protegeu o caminho da chuva."
+          },
+          {
+            "line": 316,
+            "anchor": "Os guardas verificaram a passagem e conduziram as pessoas em grupos. Lucas manifestou macas e um abrigo aquecido junto ao posto. Os curadores locais atenderam os feridos. Lysa ajudou a reencontrar familiares."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    },
+    {
+      "id": "omega-003b-016",
+      "entities": [
+        "lucas",
+        "candidate:ponte-resgate-halvern-d573"
+      ],
+      "day": 573,
+      "field": "transferencia",
+      "value": "Lucas autorizou autoridade local a manter ponte e recusou cobrança; não inferir escritura formal.",
+      "status": "RECUPERADO",
+      "source": {
+        "path": "episodes/LVI-C07-PV-D573-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "93afd644479e7b6b5780aafa97789ba2f0d010b7",
+        "kind": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 322,
+            "anchor": "**CAPITÃ —** Podemos manter a ponte?"
+          },
+          {
+            "line": 326,
+            "anchor": "**LUCAS —** Claro. É de vocês."
+          },
+          {
+            "line": 334,
+            "anchor": "**LUCAS —** Não vim cobrar uma ponte."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "integration": "append_or_deduplicate_only_no_overwrite"
+    }
+  ],
+  "scope_notes": [
+    "Complements 003A; repeated facts and prior records are not unique discoveries.",
+    "Candidate technology IDs are temporary editorial references; native matching pending.",
+    "No invented ranks, current custody, healing or new powers."
+  ],
+  "audit": {
+    "records": 16,
+    "exact_pass": 16,
+    "anchors": 36,
+    "failed": [],
+    "native_ci": false,
+    "independent_semantic_review": false
+  },
+  "next": "OMEGA 004: resolve legacy source access, continue champion identity and Book II Stage B from id438; wider semantics still pending.",
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "narrative_started": false,
+    "production_hold": true
+  }
+}
