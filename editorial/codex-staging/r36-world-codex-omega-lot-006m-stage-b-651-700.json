@@ -1,0 +1,3034 @@
+{
+  "schema": "worldroot-r36-omega-bounded-review-v1",
+  "lot": "006M",
+  "status": "BATCH_007_CLOSED_STAGED_NO_NATIVE_PUBLICATION",
+  "base_checkpoint": "b2ae83b4a91c3ebe19d61ed582c41a4bc3a5bbd8",
+  "sources": [
+    {
+      "partition": 4,
+      "blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "offset": 140990,
+      "range": [
+        651,
+        672
+      ]
+    },
+    {
+      "partition": 5,
+      "blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "offset": 196030,
+      "range": [
+        673,
+        700
+      ]
+    }
+  ],
+  "inventory": {
+    "branch": "audit/universal-codex-d580",
+    "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-007.json",
+    "blob": "ec269849f971085b9bbdf2cb6a0ed0c1276f246c",
+    "range": [
+      601,
+      700
+    ],
+    "from": 651,
+    "to": 700,
+    "next": 701,
+    "batch_closed_staging": true
+  },
+  "next_inventory": {
+    "branch": "audit/universal-codex-d580",
+    "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-008.json",
+    "blob": "65323f7c64eaf84f98212848ff50b4d2e3e1458f",
+    "range": [
+      701,
+      800
+    ],
+    "first_global_line": 222143,
+    "first_local_line": 26113,
+    "first_anchor_verified": true,
+    "first_context_verified": true,
+    "partition": 5,
+    "offset": 196030,
+    "reviewed": false
+  },
+  "index": {
+    "blob": "617bdaa8ae14608385cf5d1b1508846cd8b3dc98",
+    "world_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+    "character_blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+    "ids": 195,
+    "links": 32,
+    "prior_lots": [
+      {
+        "lot": "006A",
+        "blob": "402540d673e73bdeb767e577c2583e55689f442b",
+        "observations": 23
+      },
+      {
+        "lot": "006C",
+        "blob": "e44d3e57a50f5949c22870b5f097549f827584bc",
+        "observations": 19
+      },
+      {
+        "lot": "006E",
+        "blob": "4329786b094388dcea4289811e46a463ec6edc98",
+        "observations": 22
+      },
+      {
+        "lot": "006G",
+        "blob": "d9b666fdfc95840d30d27172ba85fc2fb60f99ea",
+        "observations": 22
+      },
+      {
+        "lot": "006I",
+        "blob": "90a384cba1978a8c3dde5b99a3a4ee220616f58e",
+        "observations": 27
+      },
+      {
+        "lot": "006K",
+        "blob": "00bb8000d472185070f6595cb5f6cfd037abec8c",
+        "observations": 16
+      },
+      {
+        "lot": "006L",
+        "blob": "f3cdf0087cd371decde381b43313b5fb8c99bc55",
+        "observations": 17
+      }
+    ],
+    "keyword_match_ids": [
+      "omega-006a-005",
+      "omega-006a-006",
+      "omega-006a-007",
+      "omega-006a-009",
+      "omega-006a-018",
+      "omega-006a-019",
+      "omega-006a-023",
+      "omega-006c-001",
+      "omega-006c-004",
+      "omega-006c-006",
+      "omega-006c-007",
+      "omega-006c-010",
+      "omega-006e-004",
+      "omega-006e-009",
+      "omega-006e-011",
+      "omega-006e-014",
+      "omega-006g-007",
+      "omega-006g-008",
+      "omega-006g-009",
+      "006I-24",
+      "006K-2",
+      "006K-7",
+      "006K-10",
+      "006K-11",
+      "006K-13",
+      "006K-15",
+      "006L-1",
+      "006L-2",
+      "006L-3",
+      "006L-6",
+      "006L-9",
+      "006L-10",
+      "006L-11",
+      "006L-13",
+      "006L-14",
+      "006L-16"
+    ],
+    "scope": "All prior observations loaded and screened by terms, selected explicit semantic relations and field status; no exhaustive semantic deduplication."
+  },
+  "ledger": [
+    {
+      "original_id": 651,
+      "entity_id": "veskan",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 188777,
+      "anchor_sha256": "e1da916eaa686e1b510fcde6543f69295cda54f86596d10c277bc1568ebe7a4d",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Sinal dado a comandante na cena; candidato chr-veskan-rohl por contexto nominal, não fundir com veskan.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 47787,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        188773,
+        188774,
+        188775,
+        188776,
+        188777,
+        188778,
+        188779,
+        188780,
+        188781
+      ]
+    },
+    {
+      "original_id": 652,
+      "entity_id": "veskan",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189277,
+      "anchor_sha256": "047a838eea52085370ec1fbf61266a04462537d612066240227d1c0b3798a744",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Nome completo e estado emocional, não localização exata; apontar chr-veskan-rohl.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 48287,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189273,
+        189274,
+        189275,
+        189276,
+        189277,
+        189278,
+        189279,
+        189280,
+        189281
+      ]
+    },
+    {
+      "original_id": 653,
+      "entity_id": "veskan",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189319,
+      "anchor_sha256": "efd3ea90fcf3f60e80659b30ce2b9965992b5d40889cd9f51e0a25d0428c19ef",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Expressão facial, não voz; candidato chr-veskan-rohl.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 48329,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189315,
+        189316,
+        189317,
+        189318,
+        189319,
+        189320,
+        189321,
+        189322,
+        189323
+      ]
+    },
+    {
+      "original_id": 654,
+      "entity_id": "veskan",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189387,
+      "anchor_sha256": "d8284ca8c88c00e3183a68b6f8cb2d0bd92e1427b7bf3d78e4c4c4f3646e9fa7",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Observação contextual, não localização; referência reservada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 48397,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189383,
+        189384,
+        189385,
+        189386,
+        189387,
+        189388,
+        189389,
+        189390,
+        189391
+      ]
+    },
+    {
+      "original_id": 655,
+      "entity_id": "lyra",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189433,
+      "anchor_sha256": "948b2e0b518782babcbabb698058ca43742e4c01a8da43d30666f7b0dec393d8",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Gesto e expressão emocional, não aparência permanente.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 48443,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189429,
+        189430,
+        189431,
+        189432,
+        189433,
+        189434,
+        189435,
+        189436,
+        189437
+      ]
+    },
+    {
+      "original_id": 656,
+      "entity_id": "veskan",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189649,
+      "anchor_sha256": "2a739f4af3cd33bb7bf4b9907b323cc98aa73faf50db3164c3e2e6539a13bf81",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Observação em cena, sem generalizar; candidato chr-veskan-rohl.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 48659,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189645,
+        189646,
+        189647,
+        189648,
+        189649,
+        189650,
+        189651,
+        189652,
+        189653
+      ]
+    },
+    {
+      "original_id": 657,
+      "entity_id": "veskan",
+      "field": "governance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189723,
+      "anchor_sha256": "157fd4373eee0d0409f8611a21edd978858d6043ba2de896d85d1b20d8376803",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Exigência de identificação de autoridade pela Guarda, não governança própria; chr-veskan-rohl.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 48733,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189719,
+        189720,
+        189721,
+        189722,
+        189723,
+        189724,
+        189725,
+        189726,
+        189727
+      ]
+    },
+    {
+      "original_id": 658,
+      "entity_id": "veskan",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189805,
+      "anchor_sha256": "b81ea116c8b42943d18dbdacc6272f1e1f60d044161382b8e9107b2427352272",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Reação contextual, candidato chr-veskan-rohl.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 48815,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189801,
+        189802,
+        189803,
+        189804,
+        189805,
+        189806,
+        189807,
+        189808,
+        189809
+      ]
+    },
+    {
+      "original_id": 659,
+      "entity_id": "veskan",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 189995,
+      "anchor_sha256": "d7f7dc811e5bcaa5092dda92372e7d38b2432ef761f9ea69a3ac4f7c60a228b6",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Gesto de surpresa, não aparência; candidato chr-veskan-rohl.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 49005,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        189991,
+        189992,
+        189993,
+        189994,
+        189995,
+        189996,
+        189997,
+        189998,
+        189999
+      ]
+    },
+    {
+      "original_id": 660,
+      "entity_id": "lyra",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 190091,
+      "anchor_sha256": "dc8998c61643194f317102f7a4b884089769800ca75a7fabf11b2196ca362f7e",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Aproximação de Miren, não função de Lira.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 215,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 49101,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        190087,
+        190088,
+        190089,
+        190090,
+        190091,
+        190092,
+        190093,
+        190094,
+        190095
+      ]
+    },
+    {
+      "original_id": 661,
+      "entity_id": "veskan",
+      "field": "governance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 190215,
+      "anchor_sha256": "4c167a9fb7e762ed76edd80ff630ed70e68114a53a9239fdda3023e9765afc89",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Custódia e procedimento institucional, não governança pessoal; chr-veskan-rohl explícito.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 49225,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        190211,
+        190212,
+        190213,
+        190214,
+        190215,
+        190216,
+        190217,
+        190218,
+        190219
+      ]
+    },
+    {
+      "original_id": 662,
+      "entity_id": "enna",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 190563,
+      "anchor_sha256": "8d948c35a0e8aba668797e0b7a4b8f05a244610ee1d76d63e39daabaa17f17e1",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Preocupação de outra personagem, não localização de Enna.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 49573,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        190559,
+        190560,
+        190561,
+        190562,
+        190563,
+        190564,
+        190565,
+        190566,
+        190567
+      ]
+    },
+    {
+      "original_id": 663,
+      "entity_id": "enna",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 191307,
+      "anchor_sha256": "da0c791070bdd168e7665e9f5e5f7501b1f23fba1d324fdfa3b10c2837172872",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sobrevivência narrada, não localização precisa.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 50317,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        191303,
+        191304,
+        191305,
+        191306,
+        191307,
+        191308,
+        191309,
+        191310,
+        191311
+      ]
+    },
+    {
+      "original_id": 664,
+      "entity_id": "enna",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 191364,
+      "anchor_sha256": "d4d572cbe8ecd4159088d888081388be0a7ffaf9728e6ec89ef83d574b30efd4",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Síntese de sobrevivência e ação institucional, não capacidades de Enna.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 50374,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        191360,
+        191361,
+        191362,
+        191363,
+        191364,
+        191365,
+        191366,
+        191367,
+        191368
+      ]
+    },
+    {
+      "original_id": 665,
+      "entity_id": "lyra",
+      "field": "governance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 191438,
+      "anchor_sha256": "e9e9fbf9550956d661cd9f86e0f84d29a45e2f88b4a4a9ab52030660f154f8b4",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Metatexto de planejamento, não governança; referência reservada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 50448,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        191434,
+        191435,
+        191436,
+        191437,
+        191438,
+        191439,
+        191440,
+        191441,
+        191442
+      ]
+    },
+    {
+      "original_id": 666,
+      "entity_id": "lyra",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 191444,
+      "anchor_sha256": "99622a2c9e78973d5b8dc578aa73f7f3599b4529169876e3f79824727d0f23f1",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Metatexto, não arquitetura; referência reservada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 50454,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        191440,
+        191441,
+        191442,
+        191443,
+        191444,
+        191445,
+        191446,
+        191447,
+        191448
+      ]
+    },
+    {
+      "original_id": 667,
+      "entity_id": "casa-abraca",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 193314,
+      "anchor_sha256": "abff1fc6ac50f960c802a28fcd077ddfe28338096a655acbea83b245b349a067",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Direitos portuários citados por personagem; nada comprova poder de casa-abraca.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 52324,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        193310,
+        193311,
+        193312,
+        193313,
+        193314,
+        193315,
+        193316,
+        193317,
+        193318
+      ]
+    },
+    {
+      "original_id": 668,
+      "entity_id": "casa-abraca",
+      "field": "governance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 193314,
+      "anchor_sha256": "abff1fc6ac50f960c802a28fcd077ddfe28338096a655acbea83b245b349a067",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Direitos portuários, não governança de casa-abraca; manter separação.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 52324,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        193310,
+        193311,
+        193312,
+        193313,
+        193314,
+        193315,
+        193316,
+        193317,
+        193318
+      ]
+    },
+    {
+      "original_id": 669,
+      "entity_id": "academia-horizonte",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 194826,
+      "anchor_sha256": "d5340fd2b386d94da3f98bb3f96cd3924ab9b64e66f3606c119f24ff7b55ca5d",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Cabeçalho de localização histórica, não arquitetura detalhada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 53836,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        194822,
+        194823,
+        194824,
+        194825,
+        194826,
+        194827,
+        194828,
+        194829,
+        194830
+      ]
+    },
+    {
+      "original_id": 670,
+      "entity_id": "forja-aurora",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 194878,
+      "anchor_sha256": "d4a120d78465a54340667ef433eac6a92eaa151f64623d1be4cc20b77b41e740",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Processo industrial e limites materiais, não poder inato.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 53888,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        194874,
+        194875,
+        194876,
+        194877,
+        194878,
+        194879,
+        194880,
+        194881,
+        194882
+      ]
+    },
+    {
+      "original_id": 671,
+      "entity_id": "forja-aurora",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 194878,
+      "anchor_sha256": "d4a120d78465a54340667ef433eac6a92eaa151f64623d1be4cc20b77b41e740",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Produção de componentes por procedimentos testados; capacidade histórica.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 53888,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        194874,
+        194875,
+        194876,
+        194877,
+        194878,
+        194879,
+        194880,
+        194881,
+        194882
+      ]
+    },
+    {
+      "original_id": 672,
+      "entity_id": "forja-aurora",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 194878,
+      "anchor_sha256": "d4a120d78465a54340667ef433eac6a92eaa151f64623d1be4cc20b77b41e740",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Operação histórica, não ciclo de vida completo.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 216,
+      "partition": 4,
+      "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+      "local_line": 53888,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        194874,
+        194875,
+        194876,
+        194877,
+        194878,
+        194879,
+        194880,
+        194881,
+        194882
+      ]
+    },
+    {
+      "original_id": 673,
+      "entity_id": "lyra",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 196081,
+      "anchor_sha256": "ede780a942f46ad7178cf800ddb23411b2639e4fdea62a8a52a7f90faaf2df08",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Presença contextual em sala de atendimento, não arquitetura de Lira.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 51,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        196077,
+        196078,
+        196079,
+        196080,
+        196081,
+        196082,
+        196083,
+        196084,
+        196085
+      ]
+    },
+    {
+      "original_id": 674,
+      "entity_id": "calderva",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 196927,
+      "anchor_sha256": "1eb8432eab5516dbd5f2293aad54ef224876643107b95ef91b6a2b3e92f68a25",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Voz de interlocutor não identificado na âncora, não voz da cidade.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 897,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        196923,
+        196924,
+        196925,
+        196926,
+        196927,
+        196928,
+        196929,
+        196930,
+        196931
+      ]
+    },
+    {
+      "original_id": 675,
+      "entity_id": "casa-jardim-branco",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 199491,
+      "anchor_sha256": "65d7e468f5986bbb1c181b7f122e6ed072884adda7f3d43b1a358975ea9ac73f",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Imaginação de Lucas, não descrição factual da casa ou filiação.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 3461,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        199487,
+        199488,
+        199489,
+        199490,
+        199491,
+        199492,
+        199493,
+        199494,
+        199495
+      ]
+    },
+    {
+      "original_id": 676,
+      "entity_id": "torre-criador",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 199812,
+      "anchor_sha256": "f3a9dcc035a84ecb5a597863aaec59f682b7ee6b425c4fab2fdc126eda2a52da",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Título de capítulo não comprova existência ou arquitetura da Torre do Criador.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 3782,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        199808,
+        199809,
+        199810,
+        199811,
+        199812,
+        199813,
+        199814,
+        199815,
+        199816
+      ]
+    },
+    {
+      "original_id": 677,
+      "entity_id": "calderva",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 199814,
+      "anchor_sha256": "2d85a5b66c9b55c7d32e69c93f3cbedeb6e284796bc202774c9f9fab349ddf41",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "POSSIBLE_NON_NARRATIVE"
+      ],
+      "verdict": "Próximo arco anunciado; não relação efetivada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 3784,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        199810,
+        199811,
+        199812,
+        199813,
+        199814,
+        199815,
+        199816,
+        199817,
+        199818
+      ]
+    },
+    {
+      "original_id": 678,
+      "entity_id": "lyra",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 199814,
+      "anchor_sha256": "2d85a5b66c9b55c7d32e69c93f3cbedeb6e284796bc202774c9f9fab349ddf41",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "POSSIBLE_NON_NARRATIVE"
+      ],
+      "verdict": "Próximo arco anunciado; não relação efetivada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 3784,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        199810,
+        199811,
+        199812,
+        199813,
+        199814,
+        199815,
+        199816,
+        199817,
+        199818
+      ]
+    },
+    {
+      "original_id": 679,
+      "entity_id": "torre-criador",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 199876,
+      "anchor_sha256": "f3a9dcc035a84ecb5a597863aaec59f682b7ee6b425c4fab2fdc126eda2a52da",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Título de capítulo, não arquitetura física da torre.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 3846,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        199872,
+        199873,
+        199874,
+        199875,
+        199876,
+        199877,
+        199878,
+        199879,
+        199880
+      ]
+    },
+    {
+      "original_id": 680,
+      "entity_id": "lyra",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 202070,
+      "anchor_sha256": "382ad5ead67d0634f58a72987e27c311d8e37a8869a05d24581a7acf8599449e",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Percepção contextual, não papel formal.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 6040,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        202066,
+        202067,
+        202068,
+        202069,
+        202070,
+        202071,
+        202072,
+        202073,
+        202074
+      ]
+    },
+    {
+      "original_id": 681,
+      "entity_id": "yra",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 203498,
+      "anchor_sha256": "de2934d078b0a6440ac9bf13d983e7bb7fc6c5d4e95b9b41360c31105f98fc98",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Chegada histórica de Yra e Nável, sem afirmar localização atual.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 7468,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        203494,
+        203495,
+        203496,
+        203497,
+        203498,
+        203499,
+        203500,
+        203501,
+        203502
+      ]
+    },
+    {
+      "original_id": 682,
+      "entity_id": "lyra",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 203592,
+      "anchor_sha256": "8ea93f709ddd80045ede972f74fcf44db6546a7fb700ea766aff347804594dd0",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Ocorrência resumida pelo Sistema; referência reservada, temporalidade preservada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 217,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 7562,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        203588,
+        203589,
+        203590,
+        203591,
+        203592,
+        203593,
+        203594,
+        203595,
+        203596
+      ]
+    },
+    {
+      "original_id": 683,
+      "entity_id": "yra",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 204029,
+      "anchor_sha256": "93c7dcf1ed81f781aaf03aa12b9e9a379c58f407200f8eb68d6f47d6e90ba667",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Yra compara observações de patrulhas, competência contextual.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 218,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 7999,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        204025,
+        204026,
+        204027,
+        204028,
+        204029,
+        204030,
+        204031,
+        204032,
+        204033
+      ]
+    },
+    {
+      "original_id": 684,
+      "entity_id": "calderva",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 204353,
+      "anchor_sha256": "08afc872b2f6b6eb6c1fec136beb217560f581c225c0a62f6208864ee889ede8",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Capacidade regional de intervenção mencionada, não sucesso ou jurisdição irrestrita.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 218,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 8323,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        204349,
+        204350,
+        204351,
+        204352,
+        204353,
+        204354,
+        204355,
+        204356,
+        204357
+      ]
+    },
+    {
+      "original_id": 685,
+      "entity_id": "calderva",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 205697,
+      "anchor_sha256": "5ff40525c524082ee65fdf64b6cecbb24b366be6e9a5a73cc470cacedb120956",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Relato de vínculo familiar de terceira pessoa com residente, não relação institucional da cidade.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 218,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 9667,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        205693,
+        205694,
+        205695,
+        205696,
+        205697,
+        205698,
+        205699,
+        205700,
+        205701
+      ]
+    },
+    {
+      "original_id": 686,
+      "entity_id": "yra",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 206465,
+      "anchor_sha256": "42d082fc2eda520a33845ca55ad4edfe6ab1104c54a1c43aadbd82b599ee7540",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Magia atribuída a outra pessoa que auxilia Yra, não poder próprio de Yra.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 218,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 10435,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        206461,
+        206462,
+        206463,
+        206464,
+        206465,
+        206466,
+        206467,
+        206468,
+        206469
+      ]
+    },
+    {
+      "original_id": 687,
+      "entity_id": "lyra",
+      "field": "governance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 209132,
+      "anchor_sha256": "f4e216f32d4c2a4b7bd00221cd808c5965026dc01292458f8d3cc2fa7e94e36f",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Síntese de situação de terceira pessoa, não governança de Lira; referência reservada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 218,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 13102,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        209128,
+        209129,
+        209130,
+        209131,
+        209132,
+        209133,
+        209134,
+        209135,
+        209136
+      ]
+    },
+    {
+      "original_id": 688,
+      "entity_id": "enna",
+      "field": "population",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 209376,
+      "anchor_sha256": "39e89d3e5422efbb62f5aeae8728c5d3ad4a3754f40efbcb22c5494efe41de4a",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Fala sobre ajuda prestada a Enna, não população.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 218,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 13346,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        209372,
+        209373,
+        209374,
+        209375,
+        209376,
+        209377,
+        209378,
+        209379,
+        209380
+      ]
+    },
+    {
+      "original_id": 689,
+      "entity_id": "forja-aurora",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 209964,
+      "anchor_sha256": "1f554bceaab3c8484050c77e1471d52923d6703904a9e194110fa01608c6aee1",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Objetivo declarado de produção e autonomia, não arquitetura concluída.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 218,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 13934,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        209960,
+        209961,
+        209962,
+        209963,
+        209964,
+        209965,
+        209966,
+        209967,
+        209968
+      ]
+    },
+    {
+      "original_id": 690,
+      "entity_id": "lyra",
+      "field": "population",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 210450,
+      "anchor_sha256": "b945e49ca32192adc3ca8b934cf63b3a856ba812a2776a36c4bdae205578f04e",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Carta de agradecimento e intenção futura, não população.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 219,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 14420,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        210446,
+        210447,
+        210448,
+        210449,
+        210450,
+        210451,
+        210452,
+        210453,
+        210454
+      ]
+    },
+    {
+      "original_id": 691,
+      "entity_id": "forja-aurora",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 211362,
+      "anchor_sha256": "92234f471a8b7cad5f021c65772b222c46a2f57930b4f11fd2f9ceef8ff4f418",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Cabeçalho de complexo industrial e operação, não arquitetura detalhada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 225,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 15332,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        211358,
+        211359,
+        211360,
+        211361,
+        211362,
+        211363,
+        211364,
+        211365,
+        211366
+      ]
+    },
+    {
+      "original_id": 692,
+      "entity_id": "forja-aurora",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 211850,
+      "anchor_sha256": "788447c57da090eada5d7a1d48401679cc38537709a0f346c4f4702397351dc3",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Estudo proposto de produtos, não poderes.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 225,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 15820,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        211846,
+        211847,
+        211848,
+        211849,
+        211850,
+        211851,
+        211852,
+        211853,
+        211854
+      ]
+    },
+    {
+      "original_id": 693,
+      "entity_id": "academia-horizonte",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 211914,
+      "anchor_sha256": "4fe836afe3fd7d397a604667cc2337cd23170280f21dc651ca97b62f48e07673",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Cabeçalho de local e atividade científica, não descrição arquitetônica.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 225,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 15884,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        211910,
+        211911,
+        211912,
+        211913,
+        211914,
+        211915,
+        211916,
+        211917,
+        211918
+      ]
+    },
+    {
+      "original_id": 694,
+      "entity_id": "observatorio-criador",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 212545,
+      "anchor_sha256": "e6295052be56f0f69f07bd99e10bd85d26fe26590b0aa584cebc43a583fd5614",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Cabeçalho de local e presença histórica, não arquitetura.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 226,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 16515,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        212541,
+        212542,
+        212543,
+        212544,
+        212545,
+        212546,
+        212547,
+        212548,
+        212549
+      ]
+    },
+    {
+      "original_id": 695,
+      "entity_id": "forja-aurora",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 212988,
+      "anchor_sha256": "48ff158c7533488a7c8220f59d7d13baf3d193f964bb4d594a7f01fb475cd8ec",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Possibilidade futura condicionada a testes, recursos e acordos, não ciclo de vida realizado.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 226,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 16958,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        212984,
+        212985,
+        212986,
+        212987,
+        212988,
+        212989,
+        212990,
+        212991,
+        212992
+      ]
+    },
+    {
+      "original_id": 696,
+      "entity_id": "naira",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 215106,
+      "anchor_sha256": "f1743b535ae311a9e6874b7302daf51cc76abd6d798ed594d871e15d0e4e702c",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Melhoria de módulos de energia relatada por Naira, sem métricas ou especificação.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 232,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 19076,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        215102,
+        215103,
+        215104,
+        215105,
+        215106,
+        215107,
+        215108,
+        215109,
+        215110
+      ]
+    },
+    {
+      "original_id": 697,
+      "entity_id": "calderva",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 215948,
+      "anchor_sha256": "0f99cf104e454a6b65d97caae5b9a4934023f6f809029fc387be2260e73bb8b8",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Encomenda preparada de componentes de sustentação e reparo; não entrega concluída.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 233,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 19918,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        215944,
+        215945,
+        215946,
+        215947,
+        215948,
+        215949,
+        215950,
+        215951,
+        215952
+      ]
+    },
+    {
+      "original_id": 698,
+      "entity_id": "forja-aurora",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 215948,
+      "anchor_sha256": "0f99cf104e454a6b65d97caae5b9a4934023f6f809029fc387be2260e73bb8b8",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Encomenda preparada com uso condicional da Forja; não fabricação concluída.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 233,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 19918,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        215944,
+        215945,
+        215946,
+        215947,
+        215948,
+        215949,
+        215950,
+        215951,
+        215952
+      ]
+    },
+    {
+      "original_id": 699,
+      "entity_id": "casa-jardim-branco",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 219247,
+      "anchor_sha256": "41ad71cc2c18376bf14863df63d297e63ca61d071125ec467f96fd1872ef3a1d",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Saudade do Jardim Branco não prova localização física na casa.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 240,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 23217,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        219243,
+        219244,
+        219245,
+        219246,
+        219247,
+        219248,
+        219249,
+        219250,
+        219251
+      ]
+    },
+    {
+      "original_id": 700,
+      "entity_id": "aeldric",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 222091,
+      "anchor_sha256": "465a7d565ab8b94bf879091cd608e874666ca05909259825e4b9181fc1b76a4f",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Aeldric observa carta, contexto de parentesco explícito reservado; não generalizar comportamento.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 242,
+      "partition": 5,
+      "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+      "local_line": 26061,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        222087,
+        222088,
+        222089,
+        222090,
+        222091,
+        222092,
+        222093,
+        222094,
+        222095
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "006M-1",
+      "domain": "governanca",
+      "label": "Concordata dos Faróis",
+      "day": 216,
+      "status": "RELATO_DOCUMENTAL",
+      "knowledge": "Tradição de acordos de autoridades e comunidades marítimas; documentos citam passagem protegida, limites a cobranças arbitrárias e contestação. Vigência atual exige documentação válida.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "governance",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006K-1",
+          "relation": "COMPLEMENTO_HISTORICO_SEM_CESSAO"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 192496,
+          "local_line": 51506,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Havia nomes de antigos magistrados marítimos."
+        },
+        {
+          "global_line": 192502,
+          "local_line": 51512,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Casas de comércio."
+        },
+        {
+          "global_line": 192506,
+          "local_line": 51516,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "CONCORDATA DOS FARÓIS."
+        },
+        {
+          "global_line": 192514,
+          "local_line": 51524,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Uma tradição de acordos entre autoridades e comunidades marítimas. Não podemos afirmar, com base apenas neste volume, quais obrigações continuam válidas ou como são exercidas atualmente."
+        },
+        {
+          "global_line": 192524,
+          "local_line": 51534,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Este documento menciona a obrigação de manter determinados portos como lugares de passagem protegida, com limites às cobranças arbitrárias e mecanismos de contestação por moradores e operadores."
+        },
+        {
+          "global_line": 192532,
+          "local_line": 51542,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— É possível. Precisamos de registros posteriores, decisões e documentação jurídica válida."
+        }
+      ]
+    },
+    {
+      "id": "006M-2",
+      "domain": "geografia",
+      "label": "Quatro domínios de navegação",
+      "day": 216,
+      "status": "RELATO_DOCUMENTAL",
+      "knowledge": "Cartas incompletas reconhecem quatro grandes áreas de responsabilidade de navegação, não necessariamente quatro oceanos. Estreitos, trajetos e áreas de cautela; relatos de tempestades arcanas sazonais requerem comparação atual.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006L-13",
+          "relation": "COMPLEMENTA_CARTOGRAFIA"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 193176,
+          "local_line": 52186,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Não representava o mundo inteiro."
+        },
+        {
+          "global_line": 193180,
+          "local_line": 52190,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Havia espaços em branco."
+        },
+        {
+          "global_line": 193186,
+          "local_line": 52196,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "QUATRO DOMÍNIOS DE NAVEGAÇÃO RECONHECIDOS PELA CONCORDATA DOS FARÓIS."
+        },
+        {
+          "global_line": 193192,
+          "local_line": 52202,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Não significa necessariamente quatro oceanos separados."
+        },
+        {
+          "global_line": 193196,
+          "local_line": 52206,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Correto. A expressão se refere a grandes áreas de responsabilidade de navegação nas cartas desta tradição."
+        },
+        {
+          "global_line": 193206,
+          "local_line": 52216,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Havia referências a longos trajetos costeiros."
+        },
+        {
+          "global_line": 193208,
+          "local_line": 52218,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Estreitos sujeitos a correntes violentas."
+        },
+        {
+          "global_line": 193214,
+          "local_line": 52224,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Algumas cartas eram antigas demais para garantir condições atuais de navegação."
+        },
+        {
+          "global_line": 193226,
+          "local_line": 52236,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Aqui há referências a tempestades arcanas sazonais."
+        },
+        {
+          "global_line": 193230,
+          "local_line": 52240,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Alguns navegadores registraram fenômenos desse tipo. Seria necessário comparar os relatos com observações atuais."
+        }
+      ]
+    },
+    {
+      "id": "006M-3",
+      "domain": "arqueologia",
+      "label": "Farol da Coroa — matriz residual",
+      "day": 216,
+      "status": "FATO_NARRADO",
+      "knowledge": "Matriz histórica projeta costa, passagens e três marcas; precisão insuficiente para substituir cartas modernas. Ensaio interrompido ao enfraquecer; mecanismo central não ativado.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006L-16",
+          "relation": "EVOLUCAO_HISTORICA_SEM_REPARO_CERTIFICADO"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 193814,
+          "local_line": 52824,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Uma costa."
+        },
+        {
+          "global_line": 193816,
+          "local_line": 52826,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Depois um conjunto de passagens marítimas."
+        },
+        {
+          "global_line": 193818,
+          "local_line": 52828,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Três marcações de referência."
+        },
+        {
+          "global_line": 193828,
+          "local_line": 52838,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Uma referência parcial de navegação."
+        },
+        {
+          "global_line": 193842,
+          "local_line": 52852,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "O desenho não mostrava o mundo inteiro."
+        },
+        {
+          "global_line": 193846,
+          "local_line": 52856,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Não possuía precisão suficiente para substituir cartas modernas."
+        },
+        {
+          "global_line": 193848,
+          "local_line": 52858,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Mas era uma resposta real de uma matriz histórica."
+        },
+        {
+          "global_line": 193856,
+          "local_line": 52866,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "DASHA acompanhou o consumo e interrompeu o ensaio quando a resposta começou a enfraquecer."
+        },
+        {
+          "global_line": 195637,
+          "local_line": 54647,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Uma matriz histórica residual demonstrou projeção parcial de referências de navegação. Mecanismo principal continua inativo; função e integridade completas desconhecidas."
+        }
+      ]
+    },
+    {
+      "id": "006M-4",
+      "domain": "fauna",
+      "label": "Cantoras do Abismo Claro — observação no golfo",
+      "day": 216,
+      "status": "FATO_NARRADO",
+      "knowledge": "Corpos escuros com marcas luminosas, canto e faixas de luz na água por interação de magia natural. Presença perto do golfo incomum para navegadores locais.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED"
+      },
+      "prior_relations": [
+        {
+          "target": "006L-1",
+          "relation": "NOVA_OBSERVACAO_MESMA_DENOMINACAO"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 194574,
+          "local_line": 53584,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— As Cantoras... — murmurou."
+        },
+        {
+          "global_line": 194576,
+          "local_line": 53586,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "As criaturas emergiram numa região afastada das instalações portuárias."
+        },
+        {
+          "global_line": 194578,
+          "local_line": 53588,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Grandes corpos escuros."
+        },
+        {
+          "global_line": 194580,
+          "local_line": 53590,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Marcas luminosas percorrendo a pele."
+        },
+        {
+          "global_line": 194586,
+          "local_line": 53596,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Seu canto atravessou o golfo."
+        },
+        {
+          "global_line": 194604,
+          "local_line": 53614,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Aquelas criaturas eram conhecidas por parte dos navegadores costeiros, mas sua presença tão próxima do golfo não era algo cotidiano."
+        },
+        {
+          "global_line": 194612,
+          "local_line": 53622,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "O mar começou a apresentar longas faixas luminosas."
+        },
+        {
+          "global_line": 194616,
+          "local_line": 53626,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Mas porque a magia natural das criaturas interagia com a água ao redor."
+        }
+      ]
+    },
+    {
+      "id": "006M-5",
+      "domain": "magia",
+      "label": "Cantoras e Farol — ressonância observada",
+      "day": 216,
+      "status": "OBSERVACAO_E_HIPOTESE",
+      "knowledge": "Placa antiga vibra discretamente durante canto. Miren levanta hipótese de interação e registra passivamente. Não demonstrada causalidade nem conhecimento dos navegadores antigos.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006L-1",
+          "relation": "RELACAO_HIPOTETICA_NAO_PROMOVIDA"
+        },
+        {
+          "target": "006L-16",
+          "relation": "MECANISMO_PRINCIPAL_INATIVO"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 194628,
+          "local_line": 53638,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "O canto atravessou novamente o golfo."
+        },
+        {
+          "global_line": 194632,
+          "local_line": 53642,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Uma das placas antigas no terraço do Farol respondeu com uma vibração muito discreta."
+        },
+        {
+          "global_line": 194634,
+          "local_line": 53644,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Não se acendeu plenamente."
+        },
+        {
+          "global_line": 194636,
+          "local_line": 53646,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Não ativou a grande lente."
+        },
+        {
+          "global_line": 194638,
+          "local_line": 53648,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Mas produziu uma pequena ressonância."
+        },
+        {
+          "global_line": 194654,
+          "local_line": 53664,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Acho que existe uma interação entre o canto dessas criaturas e algum componente antigo da estrutura."
+        },
+        {
+          "global_line": 194660,
+          "local_line": 53670,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Apenas registrou o fenômeno passivo."
+        },
+        {
+          "global_line": 194668,
+          "local_line": 53678,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "— Não sei. Mas é uma pergunta excelente."
+        }
+      ]
+    },
+    {
+      "id": "006M-6",
+      "domain": "geografia",
+      "label": "Passagem de Ressaca",
+      "day": 216,
+      "status": "FATO_NARRADO_RESUMO",
+      "knowledge": "Instalação externa identificada em cartas e registros; sinal luminoso incomum observado. Origem desconhecida; não classificar dungeon ou divulgar vínculo reservado.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006L-13",
+          "relation": "CONTEXTO_CARTOGRAFICO"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 195638,
+          "local_line": 54648,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Passagem de Ressaca"
+        },
+        {
+          "global_line": 195639,
+          "local_line": 54649,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Instalação externa identificada em cartas e registros. Sinal luminoso incomum observado à noite. Sua origem e relação com TAREN ainda não verificadas."
+        }
+      ]
+    },
+    {
+      "id": "006M-7",
+      "domain": "tecnologia",
+      "label": "Forja Aurora — reprodução mecânica",
+      "day": 216,
+      "status": "FATO_NARRADO",
+      "knowledge": "Aprendizes usam procedimentos testados, energia e materiais disponíveis; máquina prepara componentes, trabalhadores verificam e responsáveis corrigem; documentação preservada. Não CREATION direta ou matéria do nada.",
+      "index_reconciliation": {
+        "id": "forja-aurora",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "capabilities",
+            "status": "NO_NATIVE_FIELD",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "lifecycle",
+            "status": "RECUPERADO",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 194872,
+          "local_line": 53882,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Do outro lado da oficina, dois aprendizes examinavam uma matriz de reprodução mecânica."
+        },
+        {
+          "global_line": 194874,
+          "local_line": 53884,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Não estavam criando matéria do nada."
+        },
+        {
+          "global_line": 194876,
+          "local_line": 53886,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Nem operando CREATION."
+        },
+        {
+          "global_line": 194878,
+          "local_line": 53888,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Utilizavam a Forja Aurora dentro de um conjunto de procedimentos testados, com materiais e energia disponíveis."
+        },
+        {
+          "global_line": 194880,
+          "local_line": 53890,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "A máquina preparava componentes."
+        },
+        {
+          "global_line": 194882,
+          "local_line": 53892,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Os trabalhadores verificavam."
+        },
+        {
+          "global_line": 194884,
+          "local_line": 53894,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "Os responsáveis corrigiam os problemas."
+        },
+        {
+          "global_line": 194886,
+          "local_line": 53896,
+          "source_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+          "literal": "E o conhecimento permanecia documentado."
+        }
+      ]
+    },
+    {
+      "id": "006M-8",
+      "domain": "economia",
+      "label": "Forja Aurora — manutenção urbana",
+      "day": 225,
+      "status": "FATO_NARRADO",
+      "knowledge": "Peças em produção e engrenagens verificadas; preparação de conjunto de içamento para manutenção urbana. Lina, Aurel, Naira e Brannik atuam na oficina.",
+      "index_reconciliation": {
+        "id": "forja-aurora",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "capabilities",
+            "status": "NO_NATIVE_FIELD",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006M-7",
+          "relation": "CONTINUIDADE_INDUSTRIAL"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 211362,
+          "local_line": 15332,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "11h07 | TRÊS ARCOS — COMPLEXO DA FORJA AURORA"
+        },
+        {
+          "global_line": 211366,
+          "local_line": 15336,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Peças estavam sendo produzidas."
+        },
+        {
+          "global_line": 211368,
+          "local_line": 15338,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Engrenagens eram verificadas."
+        },
+        {
+          "global_line": 211370,
+          "local_line": 15340,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Uma equipe preparava um conjunto de içamento destinado a trabalhos de manutenção urbana."
+        },
+        {
+          "global_line": 211372,
+          "local_line": 15342,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "LINA OREST conferia um relatório."
+        },
+        {
+          "global_line": 211374,
+          "local_line": 15344,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "AUREL examinava a articulação de um mecanismo."
+        },
+        {
+          "global_line": 211376,
+          "local_line": 15346,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "NAIRA discutia com dois aprendizes sobre a resistência de um suporte."
+        }
+      ]
+    },
+    {
+      "id": "006M-9",
+      "domain": "educacao",
+      "label": "Academia do Horizonte — reprodução autônoma",
+      "day": 225,
+      "status": "FATO_NARRADO",
+      "knowledge": "Renno e aprendizes reproduzem conjunto de elevação a partir de documentação da Forja, materiais de estoque e processos validados. Demonstração com carga, parada programada e registros de custos, ensaios e falhas. Versão pequena não prova equipamentos portuários gigantes.",
+      "index_reconciliation": {
+        "id": "academia-horizonte",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "capabilities",
+            "status": "NO_NATIVE_FIELD",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006M-7",
+          "relation": "TRANSFERENCIA_DE_CONHECIMENTO"
+        },
+        {
+          "target": "006M-8",
+          "relation": "APLICACAO_EDUCACIONAL"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 211918,
+          "local_line": 15888,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Ao seu lado, ÍRIA NEMAR examinava uma sequência de leituras mágicas."
+        },
+        {
+          "global_line": 211920,
+          "local_line": 15890,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "FEN acompanhava quatro aprendizes."
+        },
+        {
+          "global_line": 211986,
+          "local_line": 15956,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "— Nós conseguimos reproduzir o conjunto a partir da documentação da Forja Aurora."
+        },
+        {
+          "global_line": 211994,
+          "local_line": 15964,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "— Sem Gênese direta."
+        },
+        {
+          "global_line": 211998,
+          "local_line": 15968,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "— Utilizamos materiais de estoque, ferramentas convencionais e processos da Forja já validados. Cada componente foi produzido por uma sequência que nossos operadores conseguem repetir."
+        },
+        {
+          "global_line": 212016,
+          "local_line": 15986,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "RENNO posicionou uma carga de ensaio dentro das condições estabelecidas."
+        },
+        {
+          "global_line": 212030,
+          "local_line": 16000,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "A carga foi elevada."
+        },
+        {
+          "global_line": 212032,
+          "local_line": 16002,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "E o sistema interrompeu o movimento no ponto programado pelo operador."
+        },
+        {
+          "global_line": 212050,
+          "local_line": 16020,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Havia custos de materiais."
+        },
+        {
+          "global_line": 212054,
+          "local_line": 16024,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Ensaios."
+        },
+        {
+          "global_line": 212058,
+          "local_line": 16028,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Falhas anteriores."
+        },
+        {
+          "global_line": 212064,
+          "local_line": 16034,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "— É uma versão pequena. Não significa que possamos fabricar imediatamente equipamentos portuários gigantes."
+        }
+      ]
+    },
+    {
+      "id": "006M-10",
+      "domain": "magia",
+      "label": "Matriz de alimentação conhecida",
+      "day": 225,
+      "status": "FATO_NARRADO",
+      "knowledge": "Íria descreve alimentação arcana de consumo mensurável e desligamento independente no conjunto de elevação; demonstração contextual, não novo poder ou escola formal.",
+      "index_reconciliation": {
+        "id": "academia-horizonte",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "capabilities",
+            "status": "NO_NATIVE_FIELD",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006M-9",
+          "relation": "SUBSISTEMA_DEMONSTRADO"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 212002,
+          "local_line": 15972,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "— E a parte arcana utiliza uma matriz de alimentação conhecida, com consumo mensurável e possibilidade de desligamento independente."
+        },
+        {
+          "global_line": 212020,
+          "local_line": 15990,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "ÍRIA verificou a alimentação."
+        },
+        {
+          "global_line": 212022,
+          "local_line": 15992,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "O mecanismo começou a operar."
+        },
+        {
+          "global_line": 212032,
+          "local_line": 16002,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "E o sistema interrompeu o movimento no ponto programado pelo operador."
+        }
+      ]
+    },
+    {
+      "id": "006M-11",
+      "domain": "geografia",
+      "label": "Observatório do Criador — vista urbana",
+      "day": 226,
+      "status": "FATO_NARRADO",
+      "knowledge": "Mirante com vista sobre praça, telhados, oficinas, Academia, vias, parte das defesas e campos. Não deduzir planta ou arquitetura da Torre do Criador.",
+      "index_reconciliation": {
+        "id": "observatorio-criador",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "RECUPERADO",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "location",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "architecture",
+            "status": "RECUPERADO",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 212545,
+          "local_line": 16515,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "DIA 226 · 08h36 | Três Arcos — Observatório do Criador"
+        },
+        {
+          "global_line": 212559,
+          "local_line": 16529,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Quando alcançou o observatório, permaneceu diante da paisagem."
+        },
+        {
+          "global_line": 212561,
+          "local_line": 16531,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Três Arcos se estendia abaixo dele."
+        },
+        {
+          "global_line": 212563,
+          "local_line": 16533,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "A Praça dos Três Arcos."
+        },
+        {
+          "global_line": 212567,
+          "local_line": 16537,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "As oficinas."
+        },
+        {
+          "global_line": 212569,
+          "local_line": 16539,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "A Academia."
+        },
+        {
+          "global_line": 212571,
+          "local_line": 16541,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "As vias que continuavam se expandindo."
+        },
+        {
+          "global_line": 212573,
+          "local_line": 16543,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Parte das estruturas defensivas."
+        },
+        {
+          "global_line": 212575,
+          "local_line": 16545,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "E, além delas, os campos que ainda precisariam de muito trabalho para sustentar a cidade que desejavam construir."
+        }
+      ]
+    },
+    {
+      "id": "006M-12",
+      "domain": "povos",
+      "label": "Naira — módulos de energia",
+      "day": 232,
+      "status": "RELATO_NARRADO",
+      "knowledge": "Naira explica melhoria nos módulos de energia ao reencontrar Lucas; detalhes técnicos e medidas não apresentados.",
+      "index_reconciliation": {
+        "id": "naira",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "capabilities",
+            "status": "NO_NATIVE_FIELD",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006M-8",
+          "relation": "CONTEXTO_DE_ENGENHARIA"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 215100,
+          "local_line": 19070,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Dia 232 · 10h04 | Entrada superior de Calderva"
+        },
+        {
+          "global_line": 215104,
+          "local_line": 19074,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "AUREL havia mostrado uma ferramenta de precisão."
+        },
+        {
+          "global_line": 215106,
+          "local_line": 19076,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "NAIRA explicara uma melhoria nos módulos de energia."
+        },
+        {
+          "global_line": 215108,
+          "local_line": 19078,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "ASTRA entregara a MIREN uma caixa de instrumentos de pesquisa."
+        }
+      ]
+    },
+    {
+      "id": "006M-13",
+      "domain": "arqueologia",
+      "label": "Antiga Galeria dos Pescadores",
+      "day": 233,
+      "status": "FATO_NARRADO",
+      "knowledge": "Estrutura danificada examinada por engenheiros e restauradora Mara Fendel; registros de mosaicos e apoios, proteção temporária e identificação de setores estáveis. Não reconstrução integral nem dungeon.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "culture",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006L-13",
+          "relation": "PATRIMONIO_URBANO_DISTINTO"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 215864,
+          "local_line": 19834,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "DIA 233 · 08h44 | CALDERVA - ANTIGA GALERIA DOS PESCADORES"
+        },
+        {
+          "global_line": 215866,
+          "local_line": 19836,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "LUCAS encontrou LYSA diante de uma parede destruída."
+        },
+        {
+          "global_line": 215870,
+          "local_line": 19840,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "OREN, BRANNIK, AUREL e NAIRA examinavam as condições da estrutura."
+        },
+        {
+          "global_line": 215872,
+          "local_line": 19842,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "MARA FENDEL, a restauradora, estava ao lado de três aprendizes."
+        },
+        {
+          "global_line": 215930,
+          "local_line": 19900,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Não tentaram reconstruir toda a Galeria."
+        },
+        {
+          "global_line": 215932,
+          "local_line": 19902,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Primeiro identificaram os setores estáveis."
+        },
+        {
+          "global_line": 215934,
+          "local_line": 19904,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Depois organizaram medidas de proteção temporária."
+        },
+        {
+          "global_line": 215936,
+          "local_line": 19906,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "MARA apresentou os registros dos mosaicos."
+        },
+        {
+          "global_line": 215938,
+          "local_line": 19908,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "NAIRA estudou os apoios."
+        }
+      ]
+    },
+    {
+      "id": "006M-14",
+      "domain": "economia",
+      "label": "Encomenda de sustentação e reparo",
+      "day": 233,
+      "status": "FATO_NARRADO",
+      "knowledge": "Encomenda preparada para oficinas de Calderva e, quando necessário, Forja Aurora; trabalhadores pagos, aprendizes supervisionados, materiais identificados e procedimentos repetíveis. Não afirmar entrega.",
+      "index_reconciliation": {
+        "id": "forja-aurora",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "capabilities",
+            "status": "NO_NATIVE_FIELD",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006M-7",
+          "relation": "CONTINUIDADE_DE_PROCESSO"
+        },
+        {
+          "target": "006M-13",
+          "relation": "INTERVENCAO_PATRIMONIAL"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 215944,
+          "local_line": 19914,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "E, naquele mesmo dia, uma primeira encomenda foi preparada."
+        },
+        {
+          "global_line": 215948,
+          "local_line": 19918,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Para produzir componentes de sustentação e reparo nas oficinas de Calderva e, quando necessário, nas instalações da Forja Aurora."
+        },
+        {
+          "global_line": 215950,
+          "local_line": 19920,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "O projeto usaria trabalhadores pagos."
+        },
+        {
+          "global_line": 215952,
+          "local_line": 19922,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Aprendizes supervisionados."
+        },
+        {
+          "global_line": 215954,
+          "local_line": 19924,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Materiais identificados."
+        },
+        {
+          "global_line": 215956,
+          "local_line": 19926,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "E procedimentos que pudessem ser repetidos."
+        }
+      ]
+    },
+    {
+      "id": "006M-15",
+      "domain": "economia",
+      "label": "Casa Vareth — reputação comercial",
+      "day": 242,
+      "status": "FATO_NARRADO_E_RELATO",
+      "knowledge": "Patriarca de uma das famílias mais ricas conhecidas pelas instituições comerciais da Concordata. Alegação de ser a mais rica do mundo não comprovada; não expor relação familiar reservada.",
+      "index_reconciliation": {
+        "id": "aeldric",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          },
+          {
+            "field": "occupation",
+            "status": "RECUPERADO",
+            "route": "HISTORICAL_STAGING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006M-1",
+          "relation": "CONTEXTO_INSTITUCIONAL"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 222081,
+          "local_line": 26051,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "AELDRIC VARETH."
+        },
+        {
+          "global_line": 222083,
+          "local_line": 26053,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Patriarca da Casa Vareth."
+        },
+        {
+          "global_line": 222085,
+          "local_line": 26055,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Uma das famílias mais ricas conhecidas pelas instituições comerciais da Concordata — e, segundo alguns mercadores, possivelmente a mais rica de todas."
+        },
+        {
+          "global_line": 222087,
+          "local_line": 26057,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "literal": "Nenhum contador possuía informações suficientes sobre o patrimônio de todas as potências do mundo para provar essa última afirmação."
+        }
+      ]
+    }
+  ],
+  "holds": [
+    "Veskan Rohl named explicitly in ledger IDs 652,657,661; historical attribution to chr-veskan-rohl candidate only; no merge with veskan",
+    "Lira/Aeldric family evidence reference only; preserve chronological reveal and access restrictions",
+    "No formal dungeon classification",
+    "No new school or ability",
+    "No tower built from chapter title",
+    "All previous holds retained"
+  ],
+  "metrics": {
+    "ledger": 50,
+    "contexts": 450,
+    "unique_anchors": 45,
+    "classification_counts": {
+      "FATO_NARRADO": 12,
+      "FATO_NARRADO_CAMPO_INADEQUADO": 23,
+      "ERRO_DE_CLASSIFICACAO": 8,
+      "PLANEJAMENTO_NAO_EXECUTADO": 7
+    },
+    "observations": 15,
+    "observation_anchors": 106,
+    "prior_lots_read": 7,
+    "prior_observations_screened": 146,
+    "keyword_matches": 36,
+    "prior_and_internal_relations": 16,
+    "partition4_records": 22,
+    "partition5_records": 28
+  },
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "narrative_started": false,
+    "production_activation": false,
+    "merge": false,
+    "secret_export": false,
+    "official_coverage_advanced": false
+  },
+  "limitations": [
+    "Selected historical observations, not exhaustive semantic deduplication or full source reading. No runtime/CI or independent certification. No secret context reproduced in ledger. Batch008 first anchor/context only, further partitions require verification."
+  ]
+}
