@@ -27,7 +27,7 @@ jobs:
       - name: Checkout audited SHA-bound r14 chronology exception engine at immutable commit
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          ref: e1b27dac71275f6b4b76456b8ca8af87eeecb0cd
+          ref: 3fd09258c449275e667c38b909bad24a1021f022
           path: engine
           persist-credentials: false
       - name: Setup Python
@@ -52,7 +52,7 @@ jobs:
       - name: Checkout audited SHA-bound r14 chronology exception engine (never execute archive code)
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          ref: e1b27dac71275f6b4b76456b8ca8af87eeecb0cd
+          ref: 3fd09258c449275e667c38b909bad24a1021f022
           path: engine
           persist-credentials: false
       - name: Checkout latest private data branch

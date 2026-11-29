@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 'e1b27dac71275f6b4b76456b8ca8af87eeecb0cd'
+          ref: '3fd09258c449275e667c38b909bad24a1021f022'
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -27,6 +27,7 @@ jobs:
           sparse-checkout: |
             /.github/workflows/
             /ops/ENGINE_PUBLISHING_POLICY.json
+            /ops/WORLD_SIMULATION_ACTIVATION.json
       - name: Verify selective release pins and unchanged story tree without reading corpus
         run: |
           python - <<'PY'
@@ -38,7 +39,13 @@ jobs:
           p=json.loads((r/"ops/ENGINE_PUBLISHING_POLICY.json").read_text())
           c=p["r36_convergence"];m=p["r36_maturity"]
           assert p["engine_code_commit"]==c["engine_commit"]==m["engine_commit"]==git("engine","rev-parse","HEAD")
-          assert git("archive","rev-parse","HEAD^")==m["rollback"]["configuration_commit"]
+          sim=p["world_simulation"]
+          assert sim["engine_commit"]==p["engine_code_commit"] and sim["canon_promotion"] is False
+          assert git("archive","rev-parse","HEAD^")==sim["previous_archive_config"]
+          assert git("archive","hash-object","ops/WORLD_SIMULATION_ACTIVATION.json")==sim["activation_git_blob_sha1"]
+          assert sim["validation"]["tests"]==882 and sim["validation"]["disposable_bootstrap_replay"] is True
+          for frozen in ("canon/HEAD.json","canon/state.sqlite","ops/RESUME.json","preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json","requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json"):
+              assert git("archive","rev-parse","HEAD:"+frozen)==git("archive","rev-parse","HEAD^:"+frozen)
           assert git("engine","hash-object","worldroot/editorial_policy.json")=="615151fc89228ddb222ea01613c23e977f8c418b"
           ep=json.loads(Path("engine/worldroot/editorial_policy.json").read_text())
           assert ep["version"]==22 and len(ep["rules"])==130
@@ -48,7 +55,7 @@ jobs:
           allowed={"ops/ENGINE_PUBLISHING_POLICY.json",*(f".github/workflows/{n}" for n in names),".github/workflows/worldroot-r36-convergence-config.yml"}
           assert set(git("archive","diff-tree","--no-commit-id","--name-only","-r","HEAD^","HEAD").splitlines())==allowed
           assert m["validation"]["tests"]==856 and m["formal_level7_certified"] is False and m["canon_promotion"] is False
-          print("R36_MATURITY_CONFIG_READBACK_PASS: exact pins; policy v22/130; configuration-only diff; no story data read; no choice executed; no real replay certification")
+          print("R36_WORLD_SIMULATION_CONFIG_READBACK_PASS: exact pins; policy v22/130; staged activation; frozen HEAD and D580; no author choice or canon change")
           PY
   verify-private-historical:
     if: github.event.repository.private == true
@@ -57,7 +64,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 'e1b27dac71275f6b4b76456b8ca8af87eeecb0cd'
+          ref: '3fd09258c449275e667c38b909bad24a1021f022'
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
