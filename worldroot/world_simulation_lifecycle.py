@@ -97,11 +97,16 @@ def pending_query(root,head,entity=None):
 def brief(root,head):
     if not (root/w.BASE/"config.json").exists(): return None
     c,s=w.replay(root,head)
+    preview_target=dict(w.head_ref(head),episode_id="NON_CANONICAL_FORECAST",sequence=head["sequence"]+1,day=head["day"]+1)
+    forecast,events=w.advance(c,s,preview_target)
     return {"schema":"worldroot-simulation-preparation-v1","head":s["head"],
             "snapshot_sha256":w.digest(s),"config_sha256":w.digest(c),
             "metrics":s["metrics"],"rules":s["rules"],
             "entity_coverage":{k:v["coverage"] for k,v in c["entities"].items()},
-            "rule_catalog":c["rules"],"metric_catalog":{k:v["metrics"] for k,v in c["entities"].items()},
+            "rule_catalog":c["rules"],"forecast":{"status":"NON_CANONICAL_CONDITIONAL_NEXT_24H",
+                "from_minute":s["clock"],"to_minute":forecast["clock"],"events":events,
+                "note":"Only events due within the actually elapsed episode and reconciled with its source can be closed. Forecast is not fact."},
+            "metric_catalog":{k:v["metrics"] for k,v in c["entities"].items()},
             "note":"Plan against this state. Model work counters are not measured output. Preview only until actual author choice. Submit world_simulation_review with exact full_text line anchors and causal interventions; unknown stays unknown."}
 
 def preflight(root,head,payload):
