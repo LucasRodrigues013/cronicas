@@ -1,0 +1,971 @@
+{
+  "schema": "worldroot-r36-omega-multidisciplinary-recovery-v1",
+  "lot": "006E",
+  "base_checkpoint": "d92a5c82ef050fb78d934164610f96e236ce08a3",
+  "status": "EDITORIAL_RECOVERY_STAGED_NO_PROMOTION",
+  "index": {
+    "blob": "617bdaa8ae14608385cf5d1b1508846cd8b3dc98",
+    "entities": 195,
+    "links": 32
+  },
+  "sources": [
+    {
+      "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+      "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "3ae489500b546537e0e4e141fc9659f793937aae",
+      "path": "episodes/LVI-C05-PV-D563-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "ef7179bc718038e982c88fc4f56b0b5ab5ffbc41",
+      "path": "episodes/LVI-C06-PIV-D567-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "7112e9abdd8c8059f65a3aa6e23c6ab2299ca699",
+      "path": "episodes/LVI-C06-PV-D568-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "6c9a48b5c7c1f4ad3fdd17a385435e5a230be334",
+      "path": "episodes/LVI-C07-PIII-D571-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "4fee87e87f7d11fb0e9e881f7599305be4d77782",
+      "path": "episodes/LVI-C07-PIV-D572-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+      "method": "SHA-bound blob read; selected literal line checks"
+    },
+    {
+      "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+      "path": "history/raw/04_DIA_457_A_469_FONTE_LITERAL.txt",
+      "method": "SHA-bound blob read; selected literal line checks"
+    }
+  ],
+  "observations": [
+    {
+      "id": "omega-006e-001",
+      "entities": [
+        "lucas",
+        "circulacao-retorno"
+      ],
+      "day": 178,
+      "domain": "magia",
+      "value": "Registro histórico indica consumo elevado, reserva reduzida e Circulação de Retorno I disponível; repouso necessário naquele momento. Não extrapolar limite atual.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 20878,
+            "global_line": 109430,
+            "anchor": "Consumo"
+          },
+          {
+            "local_line": 20879,
+            "global_line": 109431,
+            "anchor": "Elevado; reserva significativamente reduzida"
+          },
+          {
+            "local_line": 20881,
+            "global_line": 109433,
+            "anchor": "Circulação de Retorno I disponível; repouso necessário"
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-002",
+      "entities": [
+        "maelis",
+        "lucas"
+      ],
+      "day": 178,
+      "domain": "medicina/personagens",
+      "value": "Maelis avalia condição estável dos recém-criados sem eliminar acompanhamento, alimentação e descanso; Lucas apresenta desgaste após consumo elevado.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 21037,
+            "global_line": 109589,
+            "anchor": "Os seis apresentavam condições compatíveis com uma manifestação vital estável. Isso não eliminava a necessidade de acompanhamento, descanso, alimentação ou adaptação."
+          },
+          {
+            "local_line": 21039,
+            "global_line": 109591,
+            "anchor": "LUCAS, por sua vez, demonstrava o desgaste esperado após o consumo elevado de CREATION."
+          },
+          {
+            "local_line": 21043,
+            "global_line": 109595,
+            "anchor": "Estava interessada em que ele descansasse."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-003",
+      "entities": [
+        "lysa",
+        "tres-arcos"
+      ],
+      "day": 178,
+      "domain": "civilização/governança",
+      "value": "Lysa declara reorganização dos registros civis devido ao crescimento populacional mais rápido que registros; sem número populacional inferido.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 22618,
+            "global_line": 111170,
+            "anchor": "A história cotidiana da cidade transformada em documentos."
+          },
+          {
+            "local_line": 22620,
+            "global_line": 111172,
+            "anchor": "LYSA apresentou a estrutura."
+          },
+          {
+            "local_line": 22622,
+            "global_line": 111174,
+            "anchor": "— Estamos reorganizando nosso sistema civil. A população cresceu mais depressa do que os registros."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-004",
+      "entities": [
+        "ira",
+        "astra",
+        "miren",
+        "academia-tres-arcos"
+      ],
+      "day": 178,
+      "domain": "escolas mágicas",
+      "value": "Íria chega à Academia antes da apresentação formal, pergunta sobre diferença de mana da cidade e do vale; pergunta não prova diferença.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 22828,
+            "global_line": 111380,
+            "anchor": "MIREN estava ao lado dela."
+          },
+          {
+            "local_line": 22830,
+            "global_line": 111382,
+            "anchor": "As duas haviam sido informadas de que os novos cidadãos visitariam a Academia e o parque depois do almoço."
+          },
+          {
+            "local_line": 22832,
+            "global_line": 111384,
+            "anchor": "Mas ÍRIA chegara com tantas perguntas que o encontro começou antes de qualquer apresentação formal."
+          },
+          {
+            "local_line": 22834,
+            "global_line": 111386,
+            "anchor": "— A mana desta cidade é diferente da mana do vale?"
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-005",
+      "entities": [
+        "nixa",
+        "candidate:teria"
+      ],
+      "day": 178,
+      "domain": "economia/cultura",
+      "value": "Morador expressa preocupação sobre competição entre filhos e pessoas criadas com aptidões; Téria reconhece preocupação. Não implica desemprego ocorrido ou vínculo com Casa Abraça.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 23506,
+            "global_line": 112058,
+            "anchor": "— Eu respeito o Criador. Minha família encontrou abrigo aqui. Mas não quero que um dia digam que nossos filhos não conseguem competir com alguém que nasceu sabendo tudo."
+          },
+          {
+            "local_line": 23528,
+            "global_line": 112080,
+            "anchor": "— É uma preocupação legítima."
+          },
+          {
+            "local_line": 23534,
+            "global_line": 112086,
+            "anchor": "— Acho que as pessoas precisam saber que não serão substituídas simplesmente porque alguém nasceu com aptidões diferentes."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-006",
+      "entities": [
+        "nixa"
+      ],
+      "day": 179,
+      "domain": "personagens",
+      "value": "Nixa observa o céu no jardim; Dárien pergunta sobre sono. Episódio cotidiano, sem inferir arquitetura.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Dárien (ocorrência histórica)",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 25174,
+            "global_line": 113726,
+            "anchor": "Algum tempo depois, DÁRIEN encontrou NIXA no jardim."
+          },
+          {
+            "local_line": 25176,
+            "global_line": 113728,
+            "anchor": "Ela observava o céu."
+          },
+          {
+            "local_line": 25178,
+            "global_line": 113730,
+            "anchor": "— Não consegue dormir? — perguntou."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-007",
+      "entities": [
+        "tres-arcos"
+      ],
+      "day": 179,
+      "domain": "governança",
+      "value": "Conferência e correção de inconsistências de registros civis prosseguem; não se confunde com conferência diplomática.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+        "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+        "evidence": [
+          {
+            "local_line": 25582,
+            "global_line": 114134,
+            "anchor": "Registro Civil"
+          },
+          {
+            "local_line": 25583,
+            "global_line": 114135,
+            "anchor": "Conferência e correção de inconsistências antigas prosseguem. A criação de novos habitantes aumenta a importância de registros individuais e precisos."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-008",
+      "entities": [
+        "rumo"
+      ],
+      "day": 562,
+      "domain": "artefatos/botânica",
+      "value": "Rumo encontra perto da colina uma semente alada de veios prateados e deseja guardá-la para observar como plana; Lucas reconhece que é sua. Custódia histórica, não atual.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "semente alada de Rumo",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+        "evidence": [
+          {
+            "local_line": 180,
+            "anchor": "Rumo chegou logo depois, trazendo sobre uma bandeja uma peça muito pequena de madeira clara."
+          },
+          {
+            "local_line": 182,
+            "anchor": "— Encontrei isso perto da colina — anunciou."
+          },
+          {
+            "local_line": 186,
+            "anchor": "Era uma semente alada, parecida com as que árvores comuns espalham ao vento, exceto pelo desenho natural de seus veios prateados."
+          },
+          {
+            "local_line": 190,
+            "anchor": "— Gostaria de guardá-la para observar como plana — disse Rumo."
+          },
+          {
+            "local_line": 192,
+            "anchor": "— Claro. É sua."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-009",
+      "entities": [
+        "neris",
+        "naira",
+        "argos",
+        "candidate:velarios"
+      ],
+      "day": 562,
+      "domain": "bestiário",
+      "value": "Nas Escarpas Claras, Neris denomina velários quatro criaturas imensas; corpo alongado, placas azul-escuras, quatro membranas, canto grave; uma menor de placas quase prateadas. Manter ocorrência separada de D448 até reconciliação taxonômica.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "velários das Escarpas Claras — ocorrência D562",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+        "evidence": [
+          {
+            "local_line": 336,
+            "anchor": "**DIA 562 · 08h29 — CÉU DAS ESCARPAS CLARAS**"
+          },
+          {
+            "local_line": 342,
+            "anchor": "Era uma criatura viva, imensa, que atravessava as correntes de ar sobre as escarpas. Possuía um corpo alongado coberto por placas de cor azul-escura e quatro grandes membranas translúcidas que se abriam como velas ao redor de suas costas. Pequenas luzes percorriam seu ventre, pulsando no ritmo de um canto grave que NÓX detectou antes que Lucas conseguisse ouvi-lo."
+          },
+          {
+            "local_line": 346,
+            "anchor": "Parecia nadar."
+          },
+          {
+            "local_line": 348,
+            "anchor": "Acima dela, outras três formas surgiram da névoa."
+          },
+          {
+            "local_line": 350,
+            "anchor": "Uma era menor, com placas quase prateadas."
+          },
+          {
+            "local_line": 362,
+            "anchor": "— Pelas histórias de viajantes das alturas. Chamam-nas de **velários**. Nem todos acreditam que existam."
+          },
+          {
+            "local_line": 364,
+            "anchor": "Naira reduziu a velocidade de aproximação e corrigiu a trajetória, mantendo uma separação prudente."
+          },
+          {
+            "local_line": 366,
+            "anchor": "— Não conhecemos sua reação a esta aeronave — explicou. — Vamos observá-las sem entrar no grupo."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-010",
+      "entities": [],
+      "day": 562,
+      "domain": "bioma/geografia",
+      "value": "Garganta entre montanhas de pedra branca, rio azul-escuro em canais, vegetação dourada e cachoeira com gotas ascendentes; mecanismo local desconhecido, interação natural/mágica descrita sem explicação completa.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "garganta da cachoeira ascendente",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+        "evidence": [
+          {
+            "local_line": 616,
+            "anchor": "Abaixo do ARGOS, uma garganta imensa se abria entre montanhas de pedra branca. Um rio azul-escuro corria por seu interior, dividido em canais que desapareciam sob arcos naturais de rocha. As encostas estavam cobertas por vegetação de folhas largas e douradas, e uma névoa brilhante preenchia o centro do vale."
+          },
+          {
+            "local_line": 620,
+            "anchor": "Uma cachoeira despencava de uma borda alta."
+          },
+          {
+            "local_line": 622,
+            "anchor": "Mas a água, depois de cair quase até o fundo do desfiladeiro, encontrava uma corrente ascendente de névoa e partículas luminosas. Parte dela se elevava novamente em milhares de gotas, formando uma espiral que subia como uma estrada feita de chuva."
+          },
+          {
+            "local_line": 624,
+            "anchor": "Não desafiava toda a gravidade do mundo."
+          },
+          {
+            "local_line": 626,
+            "anchor": "Era um fenômeno local, belo e ainda desconhecido para eles, sustentado por alguma interação entre ar, água e magia natural."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-011",
+      "entities": [
+        "neris",
+        "naira",
+        "argos"
+      ],
+      "day": 562,
+      "domain": "botânica/ecologia",
+      "value": "Jardins do Vento: sementes aladas e pequenos organismos viajam em correntes ascendentes; Neris relata observação anual pelos guardiões. Naira contorna faixa densa.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Jardins do Vento",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+        "evidence": [
+          {
+            "local_line": 924,
+            "anchor": "Milhares de sementes aladas flutuavam numa corrente ascendente entre as árvores."
+          },
+          {
+            "local_line": 926,
+            "anchor": "Eram tão numerosas que pareciam formar ilhas de luz no céu. Algumas carregavam membranas transparentes, outras brilhavam em tons dourados ou violetas. Não havia motores. Não havia pessoas pilotando. Era o movimento de um fenômeno natural e mágico daquela região, um ciclo de dispersão que a floresta repetia muito antes da chegada de Lucas."
+          },
+          {
+            "local_line": 930,
+            "anchor": "— Os Jardins do Vento."
+          },
+          {
+            "local_line": 936,
+            "anchor": "— Muitas são. Outras são pequenos organismos que viajam junto delas. Os guardiões observam essa migração todos os anos, mas quase ninguém a vê do alto."
+          },
+          {
+            "local_line": 946,
+            "anchor": "Naira manteve a aeronave fora da faixa mais densa."
+          },
+          {
+            "local_line": 948,
+            "anchor": "— Vamos contornar. Não quero espalhar as sementes com o deslocamento do casco."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-012",
+      "entities": [
+        "neris",
+        "elyrien"
+      ],
+      "day": 562,
+      "domain": "civilização/arquitetura",
+      "value": "Povoado élfico possui passarelas de madeira e raízes vivas guiadas por anos, casas curvas, escadas acompanhando casca, jardins suspensos e fontes; pequenos seres alados iluminam varanda.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "povoado élfico visitado D562",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+        "evidence": [
+          {
+            "local_line": 1206,
+            "anchor": "Ilven fez sinal para que o grupo o acompanhasse por uma trilha elevada sobre um riacho."
+          },
+          {
+            "local_line": 1210,
+            "anchor": "Árvores tão altas que as copas desapareciam na névoa sustentavam passarelas delicadas. Algumas haviam sido construídas em madeira; outras utilizavam raízes vivas cuidadosamente guiadas ao longo de muitos anos. Casas pequenas, de formas curvas, surgiam entre os troncos. Havia escadas que acompanhavam espirais naturais da casca, jardins suspensos e fontes que derramavam água em bacias de pedra cobertas por musgo."
+          },
+          {
+            "local_line": 1222,
+            "anchor": "Lucas olhou para uma casa cuja varanda era iluminada por pequenos seres alados."
+          },
+          {
+            "local_line": 1224,
+            "anchor": "— Eu esperava uma floresta bonita. Não esperava uma cidade inteira que parece ter sido construída conversando com as árvores."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-013",
+      "entities": [
+        "candidate:velarios",
+        "elyrien"
+      ],
+      "day": 563,
+      "domain": "ecologia/cultura",
+      "value": "Troncos ocos ressoam ao vento, insetos translúcidos e sementes produzem som; velários luminosos em fenómeno observado; canto élfico antigo acompanha sem dominar natureza.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Jardins do Vento / ocorrência de velários D563",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C05-PV-D563-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "3ae489500b546537e0e4e141fc9659f793937aae",
+        "evidence": [
+          {
+            "local_line": 351,
+            "anchor": "Havia água por toda parte."
+          },
+          {
+            "local_line": 357,
+            "anchor": "As árvores não cantavam com vozes humanas. Seus troncos, ocos em certas regiões, recebiam o vento e produziam notas prolongadas. Insetos de asas translúcidas respondiam em frequências mais altas. As sementes dos Jardins do Vento, que Lucas vira do ARGOS, roçavam umas nas outras como sinos diminutos."
+          },
+          {
+            "local_line": 913,
+            "anchor": "Não se parecia com a luz artificial dos arcos feitos por Lucas. Era verde, azul e dourada ao mesmo tempo, um brilho que percorria as membranas dos velários enquanto milhares de pequenas sementes aladas subiam da floresta."
+          },
+          {
+            "local_line": 921,
+            "anchor": "E então os velários abriram as membranas ao mesmo tempo."
+          },
+          {
+            "local_line": 925,
+            "anchor": "Elyrien começou a cantar."
+          },
+          {
+            "local_line": 931,
+            "anchor": "Era um canto élfico antigo, que não dominava a natureza e não dava ordens às criaturas. Eles conheciam o ritmo e o repetiam como forma de acompanhar uma história que seus ancestrais haviam escutado antes deles."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-014",
+      "entities": [
+        "varkhess",
+        "morvek",
+        "serina",
+        "dominato"
+      ],
+      "day": 563,
+      "domain": "tecnologia/magia",
+      "value": "Em Varesh, navio com placas escuras, três mastros e runas de navegação; cartas marítimas de capitanias registram profundidade, ventos, marés arcanas e interferências. Vidência de maré requer ensaio; não equivale a previsão infalível.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Porto de Varesh",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C05-PV-D563-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "3ae489500b546537e0e4e141fc9659f793937aae",
+        "evidence": [
+          {
+            "local_line": 1057,
+            "anchor": "**DIA 563 · 14h42 — DOMINATO DAS NOVE COROAS, PORTO DE VARESH**"
+          },
+          {
+            "local_line": 1061,
+            "anchor": "O casco estava revestido por placas escuras, e três mastros erguiam velas parcialmente recolhidas. Nas laterais, runas de navegação refletiam a luz do sol, acompanhando a correnteza sob a quilha. Não eram ornamentos. Haviam sido instaladas por especialistas que conheciam a diferença entre usar magia numa embarcação e confiar cegamente nela."
+          },
+          {
+            "local_line": 1067,
+            "anchor": "— Avaliação, sim — respondeu Varkhess. — Não apresentação triunfal."
+          },
+          {
+            "local_line": 1071,
+            "anchor": "Sobre elas havia anotações feitas por capitanias diferentes: profundidades, ventos sazonais, marés arcanas registradas em estreitos, regiões nas quais antigos feitiços costeiros perturbavam instrumentos de direção."
+          },
+          {
+            "local_line": 1107,
+            "anchor": "— E os instrumentos de vidência de maré?"
+          },
+          {
+            "local_line": 1109,
+            "anchor": "— Devem ser testados — respondeu Serina. — Conseguem antecipar certos padrões observados, mas não substituir a informação recolhida por navegadores. Há correntes que mudam por magia natural e outras por intervenção deliberada. Confundir uma com a outra seria perigoso."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-015",
+      "entities": [
+        "tharvek"
+      ],
+      "day": 568,
+      "domain": "economia/geografia",
+      "value": "No Vale das Bigornas, transporte de minério, ferramentas, tecidos e mantimentos sofre aumento de custo pelo desvio após queda da ponte; comunidades afetadas de modo desigual.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Vale das Bigornas",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C06-PV-D568-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "7112e9abdd8c8059f65a3aa6e23c6ab2299ca699",
+        "evidence": [
+          {
+            "local_line": 1202,
+            "anchor": "Do outro lado do vale, uma fileira de carroças aguardava."
+          },
+          {
+            "local_line": 1204,
+            "anchor": "Havia carregamentos de minério, ferramentas, tecidos e mantimentos."
+          },
+          {
+            "local_line": 1206,
+            "anchor": "O desvio utilizado desde a queda da antiga ponte aumentara o custo das viagens."
+          },
+          {
+            "local_line": 1208,
+            "anchor": "Algumas comunidades ainda conseguiam manter suas trocas."
+          },
+          {
+            "local_line": 1210,
+            "anchor": "Outras começavam a enfrentar dificuldades."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-016",
+      "entities": [
+        "tharvek",
+        "lucas"
+      ],
+      "day": 568,
+      "domain": "ruínas/engenharia",
+      "value": "Antiga passagem no Vale das Bigornas tem trecho preso à margem oriental, metade perdida, água violenta; plataformas, correntes, escadas e caminho temporário evidenciam obras locais. Ruína de infraestrutura, não dungeon.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "ruínas da antiga passagem",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C06-PV-D568-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "7112e9abdd8c8059f65a3aa6e23c6ab2299ca699",
+        "evidence": [
+          {
+            "local_line": 2278,
+            "anchor": "**DIA 568 · 17h06 · VALE DAS BIGORNAS — RUÍNAS DA ANTIGA PASSAGEM**"
+          },
+          {
+            "local_line": 2286,
+            "anchor": "A antiga estrutura atravessava uma garganta monumental."
+          },
+          {
+            "local_line": 2290,
+            "anchor": "Parte dela permanecia presa à margem oriental."
+          },
+          {
+            "local_line": 2292,
+            "anchor": "A outra metade desaparecera entre pedras partidas."
+          },
+          {
+            "local_line": 2294,
+            "anchor": "Abaixo, a água corria violentamente."
+          },
+          {
+            "local_line": 2298,
+            "anchor": "Plataformas provisórias."
+          },
+          {
+            "local_line": 2300,
+            "anchor": "Correntes."
+          },
+          {
+            "local_line": 2302,
+            "anchor": "Escadas."
+          },
+          {
+            "local_line": 2304,
+            "anchor": "E um caminho temporário ainda limitado por barreiras de segurança."
+          },
+          {
+            "local_line": 2306,
+            "anchor": "A obra continuava."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-017",
+      "entities": [
+        "velkar",
+        "dominato"
+      ],
+      "day": 568,
+      "domain": "civilização/política",
+      "value": "Velkar afirma que as coroas vieram por tratados, derrotas e dependência de infraestrutura e mercados; declaração do governante, não verificação independente de cada conquista.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PV-D568-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "7112e9abdd8c8059f65a3aa6e23c6ab2299ca699",
+        "evidence": [
+          {
+            "local_line": 3992,
+            "anchor": "**VELKAR —** As coroas que governamos não foram todas conquistadas pela mesma guerra."
+          },
+          {
+            "local_line": 3996,
+            "anchor": "**VELKAR —** Algumas vieram por tratados. Outras por derrotas. Algumas porque seus governantes compreenderam que precisavam de estradas, proteção e mercados que não conseguiam sustentar sozinhos."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-018",
+      "entities": [
+        "halvern-region",
+        "dominato"
+      ],
+      "day": 571,
+      "domain": "geografia/cronologia",
+      "value": "Mensageira em Halvern distingue ocupação de Kheran que viu pessoalmente de identidade do atacante e descrição da magia relatadas por sobreviventes. Informação limitada à sala em Halvern naquele momento.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "unindexed_label_or_subject": "Kheran",
+      "identity_route": "CANDIDATE_ONLY_NO_NATIVE_ID_CREATION",
+      "source": {
+        "path": "episodes/LVI-C07-PIII-D571-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "6c9a48b5c7c1f4ad3fdd17a385435e5a230be334",
+        "evidence": [
+          {
+            "local_line": 471,
+            "anchor": "**MENSAGEIRA —** Vi o arco caído. Vi soldados imperiais ocupando os acessos. Não vi o combate. Os refugiados dizem que o Grande Imperador fez uma fenda na própria magia da muralha."
+          },
+          {
+            "local_line": 481,
+            "anchor": "O nome não chegou a Três Arcos."
+          },
+          {
+            "local_line": 487,
+            "anchor": "Foi ouvido por pessoas que estavam naquela sala de Halvern, diante de uma mesa de madeira manchada pelo uso."
+          },
+          {
+            "local_line": 493,
+            "anchor": "**MENSAGEIRA —** Não. Confirma-se a ocupação de Kheran pelo que vi. O nome do homem e a descrição da magia são relatos dos sobreviventes."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-019",
+      "entities": [
+        "thalor",
+        "thalor-althea"
+      ],
+      "day": 571,
+      "domain": "economia",
+      "value": "Relatórios anteriores recebidos por Althea apontam partidas de caravanas adiadas, renegociação de seguros e restrições à entrada de tropas; não quantificar perdas nem generalizar a todos os reinos.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C07-PIII-D571-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "6c9a48b5c7c1f4ad3fdd17a385435e5a230be334",
+        "evidence": [
+          {
+            "local_line": 1865,
+            "anchor": "A rainha Althea acabara de receber um conjunto de relatórios de rotas comerciais, reunidos durante dias anteriores por funcionários de fronteira. Eram anteriores ao depoimento completo recolhido naquela manhã em Halvern e não traziam ainda descrição confiável da luta em Kheran."
+          },
+          {
+            "local_line": 1869,
+            "anchor": "Caravanas adiavam partidas."
+          },
+          {
+            "local_line": 1871,
+            "anchor": "Mercadores renegociavam seguros."
+          },
+          {
+            "local_line": 1873,
+            "anchor": "Pequenas comunidades recusavam permitir a entrada de tropas estrangeiras."
+          },
+          {
+            "local_line": 1875,
+            "anchor": "E representantes de cidades distantes perguntavam se Thalor poderia garantir estradas que nem mesmo estavam sob sua autoridade."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-020",
+      "entities": [
+        "adela",
+        "tres-arcos"
+      ],
+      "day": 572,
+      "domain": "geografia/agricultura",
+      "value": "Adela relata cultivo familiar por três gerações e caminho antigo de frutas ao mercado; passagem ausente nos registros recentes e encontrada em faixa de terreno alterada distante das raízes principais do pomar.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C07-PIV-D572-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "4fee87e87f7d11fb0e9e881f7599305be4d77782",
+        "evidence": [
+          {
+            "local_line": 42,
+            "anchor": "Nelo e Maia os acompanhavam. A engenheira municipal que havia participado da escuta pública no dia anterior trazia seus instrumentos. Kael enviara dois cartógrafos para registrar a visita, sem autorizar uma obra."
+          },
+          {
+            "local_line": 44,
+            "anchor": "A senhora levou o grupo até uma elevação baixa, de onde era possível ver o Eixo Aurora estendendo-se na direção da Base."
+          },
+          {
+            "local_line": 46,
+            "anchor": "**ADELA —** Minha família planta aqui há três gerações. Quando chove demais, a água desce por aquela depressão. Mas existe uma passagem do outro lado da elevação. Os antigos usavam para levar frutas ao mercado."
+          },
+          {
+            "local_line": 50,
+            "anchor": "A passagem não aparecia em seus registros recentes."
+          },
+          {
+            "local_line": 54,
+            "anchor": "Entre pedras cobertas de musgo, encontraram uma faixa de terreno já alterada pelo antigo caminho, distante das principais raízes do pomar."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-021",
+      "entities": [
+        "astra",
+        "aerun-instituto"
+      ],
+      "day": 572,
+      "domain": "escolas/ciência",
+      "value": "Astra propõe exposições científicas paralelas, com pesquisas em magia, água, agricultura e transporte; proposta, não exposições executadas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_PROPOSAL_NOT_EXECUTED",
+      "source": {
+        "path": "episodes/LVI-C07-PIV-D572-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "4fee87e87f7d11fb0e9e881f7599305be4d77782",
+        "evidence": [
+          {
+            "local_line": 746,
+            "anchor": "Astra acrescentou:"
+          },
+          {
+            "local_line": 748,
+            "anchor": "**ASTRA —** E podemos organizar exposições científicas em paralelo. As pesquisas sobre magia, água, agricultura e transporte não precisam interromper a atividade normal do Instituto."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    },
+    {
+      "id": "omega-006e-022",
+      "entities": [
+        "astra"
+      ],
+      "day": 567,
+      "domain": "artefatos/civilização",
+      "value": "Astra defende discussão de preservação de conhecimento e respeito a pesquisas de cada povo; conferência não autoriza retirada de artefatos ou segredos estrangeiros.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C06-PIV-D567-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "ef7179bc718038e982c88fc4f56b0b5ab5ffbc41",
+        "evidence": [
+          {
+            "local_line": 2486,
+            "anchor": "**ASTRA —** Também quero uma discussão sobre preservação de conhecimento e respeito às pesquisas de cada povo. Não podemos transformar uma conferência em autorização para retirar artefatos ou segredos de territórios estrangeiros."
+          }
+        ]
+      },
+      "integration": "append_or_deduplicate_only"
+    }
+  ],
+  "identity_holds": [
+    {
+      "id": "omega-006e-hold-001",
+      "status": "HOLD_TAXONOMIC_IDENTITY",
+      "entity": "candidate:velarios",
+      "reason": "D448 descreve tamanho aproximado de grandes aves e membranas multicamadas; D562 descreve criaturas imensas de quatro membranas e placas. Nome coincidente não prova identidade taxonômica; não inventar subespécies, fases de vida ou retcon.",
+      "sources": [
+        {
+          "path": "history/raw/04_DIA_457_A_469_FONTE_LITERAL.txt",
+          "git_blob": "d974d93f18ebfb7c682edb40adf009f083c7f18d",
+          "evidence": [
+            {
+              "local_line": 22021,
+              "anchor": "Pouco depois, viram os primeiros velários."
+            },
+            {
+              "local_line": 22025,
+              "anchor": "Tinham corpos alongados, aproximadamente do tamanho de grandes aves, mas suas asas eram muito diferentes."
+            },
+            {
+              "local_line": 22027,
+              "anchor": "Eram estruturas membranosas, translúcidas, formadas por várias camadas finas que se abriam como folhas."
+            },
+            {
+              "local_line": 22047,
+              "anchor": "Os velários não bateram as asas com frequência."
+            },
+            {
+              "local_line": 22049,
+              "anchor": "Planavam."
+            }
+          ]
+        },
+        {
+          "path": "episodes/LVI-C05-PIV-D562-AUTHOR-SOURCE/draft/narrativa_integral.md",
+          "git_blob": "34f0e92551355d67311c967a9349a044047b346d",
+          "evidence": [
+            {
+              "local_line": 336,
+              "anchor": "**DIA 562 · 08h29 — CÉU DAS ESCARPAS CLARAS**"
+            },
+            {
+              "local_line": 342,
+              "anchor": "Era uma criatura viva, imensa, que atravessava as correntes de ar sobre as escarpas. Possuía um corpo alongado coberto por placas de cor azul-escura e quatro grandes membranas translúcidas que se abriam como velas ao redor de suas costas. Pequenas luzes percorriam seu ventre, pulsando no ritmo de um canto grave que NÓX detectou antes que Lucas conseguisse ouvi-lo."
+            },
+            {
+              "local_line": 348,
+              "anchor": "Acima dela, outras três formas surgiram da névoa."
+            },
+            {
+              "local_line": 350,
+              "anchor": "Uma era menor, com placas quase prateadas."
+            },
+            {
+              "local_line": 362,
+              "anchor": "— Pelas histórias de viajantes das alturas. Chamam-nas de **velários**. Nem todos acreditam que existam."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prospective": [],
+  "limitations": [
+    "Selected extraction, not exhaustive. No formal dungeon or named new magic school confirmed. No new identity or relation promoted. Historical proposal distinguished from performed events. Restricted ledger context referenced without copying."
+  ],
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}

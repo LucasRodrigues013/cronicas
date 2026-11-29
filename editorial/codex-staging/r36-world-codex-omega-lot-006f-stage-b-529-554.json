@@ -1,0 +1,1406 @@
+{
+  "schema": "worldroot-r36-omega-book-ii-stage-b-review-v1",
+  "lot": "006F",
+  "book": 2,
+  "stage": "B",
+  "batch": 10,
+  "status": "EDITORIAL_REVIEW_STAGED_NO_NATIVE_PUBLICATION",
+  "base_checkpoint": "d92a5c82ef050fb78d934164610f96e236ce08a3",
+  "prior_review": {
+    "blob": "6a1ac18695801f4f9ba0537d76270333d225d390",
+    "staged_through": 528,
+    "official_through": 437
+  },
+  "inventory": {
+    "branch": "audit/universal-codex-d580",
+    "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-006.json",
+    "blob": "96ebb393cb2e95975cb81948e78519c46da7b9f0",
+    "from": 529,
+    "to": 554,
+    "next_staged": 555,
+    "group_boundary": "555 distinct next anchor",
+    "shard_range": [
+      501,
+      600
+    ]
+  },
+  "source": {
+    "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-003",
+    "git_blob": "9b12c9ff6a0a2546d6153d4aaf2f1cdb49cede9b",
+    "global_to_local_line_offset": 88552
+  },
+  "ledger": [
+    {
+      "original_id": 529,
+      "entity_id": "nixa",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109034,
+      "anchor_sha256": "ccaaa134354a3f0dab0eb9b7429d7767fa9bff3f2e63837d5c4afc7a0f25a1bd",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Planejamento editorial, não vínculo realizado.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        109030,
+        109031,
+        109032,
+        109033,
+        109034,
+        109035,
+        109036,
+        109037,
+        109038
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 20482,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 530,
+      "entity_id": "nixa",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109034,
+      "anchor_sha256": "ccaaa134354a3f0dab0eb9b7429d7767fa9bff3f2e63837d5c4afc7a0f25a1bd",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Planejamento editorial, não ciclo de vida.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        109030,
+        109031,
+        109032,
+        109033,
+        109034,
+        109035,
+        109036,
+        109037,
+        109038
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 20482,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 531,
+      "entity_id": "nixa",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109264,
+      "anchor_sha256": "c6b794057066c8953157a9fb8b8394b812594289363720aa34ae7db71670a242",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Pergunta de Nixa não estabelece localização.",
+      "semantic_certified": false,
+      "anchor": "— Então ele nos criou porque estava com medo? — perguntou NIXA.",
+      "context": [
+        {
+          "line": 109260,
+          "text": "Estavam tentando compreender o que acontecera."
+        },
+        {
+          "line": 109261,
+          "text": ""
+        },
+        {
+          "line": 109262,
+          "text": "O primeiro desacordo"
+        },
+        {
+          "line": 109263,
+          "text": ""
+        },
+        {
+          "line": 109264,
+          "text": "— Então ele nos criou porque estava com medo? — perguntou NIXA."
+        },
+        {
+          "line": 109265,
+          "text": ""
+        },
+        {
+          "line": 109266,
+          "text": "KAEL observou a jovem."
+        },
+        {
+          "line": 109267,
+          "text": ""
+        },
+        {
+          "line": 109268,
+          "text": "— Essa é uma parte importante da situação."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 20712,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 532,
+      "entity_id": "nixa",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109294,
+      "anchor_sha256": "cce36b147f657412619d2b6d83c6a15632f36ea61414f1ca1f2e35850019ead5",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso e fala não descrevem timbre.",
+      "semantic_certified": false,
+      "anchor": "NIXA sorriu.",
+      "context": [
+        {
+          "line": 109290,
+          "text": "TÉRIA falou pela primeira vez desde a conversa sobre o estado de LUCAS."
+        },
+        {
+          "line": 109291,
+          "text": ""
+        },
+        {
+          "line": 109292,
+          "text": "— Isso sugere que ele sabe que precisa de limites."
+        },
+        {
+          "line": 109293,
+          "text": ""
+        },
+        {
+          "line": 109294,
+          "text": "NIXA sorriu."
+        },
+        {
+          "line": 109295,
+          "text": ""
+        },
+        {
+          "line": 109296,
+          "text": "— Ou que tem medo de assumir as consequências sozinho."
+        },
+        {
+          "line": 109297,
+          "text": ""
+        },
+        {
+          "line": 109298,
+          "text": "VARO ficou sério."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 20742,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 533,
+      "entity_id": "circulacao-retorno",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109433,
+      "anchor_sha256": "e9005a2486fa8d4c3458aeef05bb9f282cdc4944bf86411feb09f326c22c9a18",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Disponibilidade histórica de técnica e necessidade de repouso, não localização.",
+      "semantic_certified": false,
+      "anchor": "Circulação de Retorno I disponível; repouso necessário",
+      "context": [
+        {
+          "line": 109429,
+          "text": "Manifestação coordenada demonstrada"
+        },
+        {
+          "line": 109430,
+          "text": "Consumo"
+        },
+        {
+          "line": 109431,
+          "text": "Elevado; reserva significativamente reduzida"
+        },
+        {
+          "line": 109432,
+          "text": "Recuperação"
+        },
+        {
+          "line": 109433,
+          "text": "Circulação de Retorno I disponível; repouso necessário"
+        },
+        {
+          "line": 109434,
+          "text": "Autonomia dos indivíduos"
+        },
+        {
+          "line": 109435,
+          "text": "Preservada; nenhuma sujeição mental estabelecida"
+        },
+        {
+          "line": 109436,
+          "text": ""
+        },
+        {
+          "line": 109437,
+          "text": "Questões ainda não determinadas"
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 178,
+      "local_line": 20881,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 534,
+      "entity_id": "maelis",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109549,
+      "anchor_sha256": "c2a5ea83dc1a3726ea225d46b100524d8741c76d94056020f704e73f472cecb4",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Abrir olhos é gesto e não descrição física.",
+      "semantic_certified": false,
+      "anchor": "MAELIS abriu os olhos.",
+      "context": [
+        {
+          "line": 109545,
+          "text": "KAEL assentiu."
+        },
+        {
+          "line": 109546,
+          "text": ""
+        },
+        {
+          "line": 109547,
+          "text": "— Seis novos cidadãos."
+        },
+        {
+          "line": 109548,
+          "text": ""
+        },
+        {
+          "line": 109549,
+          "text": "MAELIS abriu os olhos."
+        },
+        {
+          "line": 109550,
+          "text": ""
+        },
+        {
+          "line": 109551,
+          "text": "— Seis?"
+        },
+        {
+          "line": 109552,
+          "text": ""
+        },
+        {
+          "line": 109553,
+          "text": "Seu olhar percorreu a sala quando entrou."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 20997,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 535,
+      "entity_id": "nixa",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109557,
+      "anchor_sha256": "0781cba2e5c4cad4a2c8c236c49184f2852831cbf84e8c4bf407166c364df33c",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Nixa observa chegada de Maelis; ação localizada.",
+      "semantic_certified": false,
+      "anchor": "NIXA observando atentamente sua chegada.",
+      "context": [
+        {
+          "line": 109553,
+          "text": "Seu olhar percorreu a sala quando entrou."
+        },
+        {
+          "line": 109554,
+          "text": ""
+        },
+        {
+          "line": 109555,
+          "text": "Encontrou DÁRIEN oferecendo água a LUCAS."
+        },
+        {
+          "line": 109556,
+          "text": ""
+        },
+        {
+          "line": 109557,
+          "text": "NIXA observando atentamente sua chegada."
+        },
+        {
+          "line": 109558,
+          "text": ""
+        },
+        {
+          "line": 109559,
+          "text": "SÉVERO escrevendo."
+        },
+        {
+          "line": 109560,
+          "text": ""
+        },
+        {
+          "line": 109561,
+          "text": "ÍRIA analisando as próprias mãos."
+        }
+      ],
+      "classification": "FATO_NARRADO",
+      "historical_day": 178,
+      "local_line": 21005,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 536,
+      "entity_id": "maelis",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109593,
+      "anchor_sha256": "de2b57a707d3182cfbe6473892daa124219c39c4290e9b9616db596712dba627",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Prioridade médica pelo descanso de Lucas, não poder de Maelis.",
+      "semantic_certified": false,
+      "anchor": "MAELIS não estava interessada em quantos guerreiros o fundador poderia criar numa próxima manifestação.",
+      "context": [
+        {
+          "line": 109589,
+          "text": "Os seis apresentavam condições compatíveis com uma manifestação vital estável. Isso não eliminava a necessidade de acompanhamento, descanso, alimentação ou adaptação."
+        },
+        {
+          "line": 109590,
+          "text": ""
+        },
+        {
+          "line": 109591,
+          "text": "LUCAS, por sua vez, demonstrava o desgaste esperado após o consumo elevado de CREATION."
+        },
+        {
+          "line": 109592,
+          "text": ""
+        },
+        {
+          "line": 109593,
+          "text": "MAELIS não estava interessada em quantos guerreiros o fundador poderia criar numa próxima manifestação."
+        },
+        {
+          "line": 109594,
+          "text": ""
+        },
+        {
+          "line": 109595,
+          "text": "Estava interessada em que ele descansasse."
+        },
+        {
+          "line": 109596,
+          "text": ""
+        },
+        {
+          "line": 109597,
+          "text": "E deixou isso muito claro."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 21041,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 537,
+      "entity_id": "nixa",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109704,
+      "anchor_sha256": "a4806c889a060e44bcc7c264c5c18c639fa378255c592f93e7be3f34baa81db7",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Diálogo contextual não estabelece cargo; conteúdo reservado mantido na fonte.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        109700,
+        109701,
+        109702,
+        109703,
+        109704,
+        109705,
+        109706,
+        109707,
+        109708
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 178,
+      "local_line": 21152,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 538,
+      "entity_id": "nixa",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109704,
+      "anchor_sha256": "a4806c889a060e44bcc7c264c5c18c639fa378255c592f93e7be3f34baa81db7",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Reação contextual; não divulgar escopo reservado.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        109700,
+        109701,
+        109702,
+        109703,
+        109704,
+        109705,
+        109706,
+        109707,
+        109708
+      ],
+      "classification": "FATO_NARRADO",
+      "historical_day": 178,
+      "local_line": 21152,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 539,
+      "entity_id": "maelis",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109714,
+      "anchor_sha256": "1dd240c4a59d3b25d0c9a8f101db4ba2affe03573129df025714f110691245f7",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Conclusão de atendimentos, não evento de ciclo de vida.",
+      "semantic_certified": false,
+      "anchor": "Enquanto MAELIS concluía os atendimentos, KAEL apresentou a VARO um documento que preparara para a integração pública.",
+      "context": [
+        {
+          "line": 109710,
+          "text": "V — Seis caminhos para uma cidade inteira"
+        },
+        {
+          "line": 109711,
+          "text": ""
+        },
+        {
+          "line": 109712,
+          "text": "07h27 | Gabinete anexo"
+        },
+        {
+          "line": 109713,
+          "text": ""
+        },
+        {
+          "line": 109714,
+          "text": "Enquanto MAELIS concluía os atendimentos, KAEL apresentou a VARO um documento que preparara para a integração pública."
+        },
+        {
+          "line": 109715,
+          "text": ""
+        },
+        {
+          "line": 109716,
+          "text": "Não era uma ordem de incorporação."
+        },
+        {
+          "line": 109717,
+          "text": ""
+        },
+        {
+          "line": 109718,
+          "text": "Era uma proposta de formação com mentores, responsabilidades progressivas e direito de escolha."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 178,
+      "local_line": 21162,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 540,
+      "entity_id": "edric",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 109730,
+      "anchor_sha256": "6523e132a8d93905fb0b819ff93ce2f9f31e2acef23f762d19b04213af12e2fe",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Proposta de formação condicionada a aceitação, não poder de Edric.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        109726,
+        109727,
+        109728,
+        109729,
+        109730,
+        109731,
+        109732,
+        109733,
+        109734
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": 178,
+      "local_line": 21178,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 541,
+      "entity_id": "nixa",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 110200,
+      "anchor_sha256": "3eb3ed58cc6dae8ca35a2370d0aaabff30f273681323eaa98efb169cbcfae6a9",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Resumo de tendência de Nixa, não vínculo interpessoal.",
+      "semantic_certified": false,
+      "anchor": "NIXA desconfiava de respostas simples.",
+      "context": [
+        {
+          "line": 110196,
+          "text": "Seis maneiras diferentes de olhar para o mesmo mundo."
+        },
+        {
+          "line": 110197,
+          "text": ""
+        },
+        {
+          "line": 110198,
+          "text": "DÁRIEN já demonstrava preocupação com quem precisava de ajuda."
+        },
+        {
+          "line": 110199,
+          "text": ""
+        },
+        {
+          "line": 110200,
+          "text": "NIXA desconfiava de respostas simples."
+        },
+        {
+          "line": 110201,
+          "text": ""
+        },
+        {
+          "line": 110202,
+          "text": "SÉVERO desejava compreender as regras."
+        },
+        {
+          "line": 110203,
+          "text": ""
+        },
+        {
+          "line": 110204,
+          "text": "ÍRIA estava fascinada pela magia."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 178,
+      "local_line": 21648,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 542,
+      "entity_id": "ira",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 110204,
+      "anchor_sha256": "b542b6f36cbe578610e6511c8de45552f68d49dc104dbffb3dd787959686f5de",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Interesse por magia não demonstra poder.",
+      "semantic_certified": false,
+      "anchor": "ÍRIA estava fascinada pela magia.",
+      "context": [
+        {
+          "line": 110200,
+          "text": "NIXA desconfiava de respostas simples."
+        },
+        {
+          "line": 110201,
+          "text": ""
+        },
+        {
+          "line": 110202,
+          "text": "SÉVERO desejava compreender as regras."
+        },
+        {
+          "line": 110203,
+          "text": ""
+        },
+        {
+          "line": 110204,
+          "text": "ÍRIA estava fascinada pela magia."
+        },
+        {
+          "line": 110205,
+          "text": ""
+        },
+        {
+          "line": 110206,
+          "text": "RAEL queria conhecer o horizonte."
+        },
+        {
+          "line": 110207,
+          "text": ""
+        },
+        {
+          "line": 110208,
+          "text": "TÉRIA parecia determinada a descobrir quem poderia questionar uma decisão antes que fosse tarde."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 21652,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 543,
+      "entity_id": "ira",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 110204,
+      "anchor_sha256": "b542b6f36cbe578610e6511c8de45552f68d49dc104dbffb3dd787959686f5de",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Interesse por magia não demonstra localização.",
+      "semantic_certified": false,
+      "anchor": "ÍRIA estava fascinada pela magia.",
+      "context": [
+        {
+          "line": 110200,
+          "text": "NIXA desconfiava de respostas simples."
+        },
+        {
+          "line": 110201,
+          "text": ""
+        },
+        {
+          "line": 110202,
+          "text": "SÉVERO desejava compreender as regras."
+        },
+        {
+          "line": 110203,
+          "text": ""
+        },
+        {
+          "line": 110204,
+          "text": "ÍRIA estava fascinada pela magia."
+        },
+        {
+          "line": 110205,
+          "text": ""
+        },
+        {
+          "line": 110206,
+          "text": "RAEL queria conhecer o horizonte."
+        },
+        {
+          "line": 110207,
+          "text": ""
+        },
+        {
+          "line": 110208,
+          "text": "TÉRIA parecia determinada a descobrir quem poderia questionar uma decisão antes que fosse tarde."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 21652,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 544,
+      "entity_id": "sistema",
+      "field": "population",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 111174,
+      "anchor_sha256": "7bb55b19407dd483feb37a09481259695bded8ac24cfc813671abaa9bf54c4ef",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Sistema civil municipal não é a entidade SISTEMA.",
+      "semantic_certified": false,
+      "anchor": "— Estamos reorganizando nosso sistema civil. A população cresceu mais depressa do que os registros.",
+      "context": [
+        {
+          "line": 111170,
+          "text": "A história cotidiana da cidade transformada em documentos."
+        },
+        {
+          "line": 111171,
+          "text": ""
+        },
+        {
+          "line": 111172,
+          "text": "LYSA apresentou a estrutura."
+        },
+        {
+          "line": 111173,
+          "text": ""
+        },
+        {
+          "line": 111174,
+          "text": "— Estamos reorganizando nosso sistema civil. A população cresceu mais depressa do que os registros."
+        },
+        {
+          "line": 111175,
+          "text": ""
+        },
+        {
+          "line": 111176,
+          "text": "SÉVERO examinou um livro."
+        },
+        {
+          "line": 111177,
+          "text": ""
+        },
+        {
+          "line": 111178,
+          "text": "— Posso perguntar como vocês verificam divergências?"
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 22622,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 545,
+      "entity_id": "ira",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 111384,
+      "anchor_sha256": "5468975aba5af7af9ed64f05d4bc8406f8f50df08d4e85a196536fe0c07e3c28",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Íria chega à Academia com perguntas; presença contextual.",
+      "semantic_certified": false,
+      "anchor": "Mas ÍRIA chegara com tantas perguntas que o encontro começou antes de qualquer apresentação formal.",
+      "context": [
+        {
+          "line": 111380,
+          "text": "MIREN estava ao lado dela."
+        },
+        {
+          "line": 111381,
+          "text": ""
+        },
+        {
+          "line": 111382,
+          "text": "As duas haviam sido informadas de que os novos cidadãos visitariam a Academia e o parque depois do almoço."
+        },
+        {
+          "line": 111383,
+          "text": ""
+        },
+        {
+          "line": 111384,
+          "text": "Mas ÍRIA chegara com tantas perguntas que o encontro começou antes de qualquer apresentação formal."
+        },
+        {
+          "line": 111385,
+          "text": ""
+        },
+        {
+          "line": 111386,
+          "text": "— A mana desta cidade é diferente da mana do vale?"
+        },
+        {
+          "line": 111387,
+          "text": ""
+        },
+        {
+          "line": 111388,
+          "text": "ASTRA sorriu."
+        }
+      ],
+      "classification": "FATO_NARRADO",
+      "historical_day": 178,
+      "local_line": 22832,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 546,
+      "entity_id": "casa-abraca",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 112058,
+      "anchor_sha256": "b704cd3f2fc1dc4539b7ce2202fdbb33d2bbf71b0a248715b23ab6d4b1342d5e",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Relato de abrigo familiar não identifica a entidade casa-abraca.",
+      "semantic_certified": false,
+      "anchor": "— Eu respeito o Criador. Minha família encontrou abrigo aqui. Mas não quero que um dia digam que nossos filhos não conseguem competir com alguém que nasceu sabendo tudo.",
+      "context": [
+        {
+          "line": 112054,
+          "text": "Mas porque a pergunta a interessou."
+        },
+        {
+          "line": 112055,
+          "text": ""
+        },
+        {
+          "line": 112056,
+          "text": "O comerciante continuou:"
+        },
+        {
+          "line": 112057,
+          "text": ""
+        },
+        {
+          "line": 112058,
+          "text": "— Eu respeito o Criador. Minha família encontrou abrigo aqui. Mas não quero que um dia digam que nossos filhos não conseguem competir com alguém que nasceu sabendo tudo."
+        },
+        {
+          "line": 112059,
+          "text": ""
+        },
+        {
+          "line": 112060,
+          "text": "NIXA sentiu algo estranho."
+        },
+        {
+          "line": 112061,
+          "text": ""
+        },
+        {
+          "line": 112062,
+          "text": "Não era raiva."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 23506,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 547,
+      "entity_id": "nixa",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 112082,
+      "anchor_sha256": "7295ca00b4226858152c5b612d881a933f6f2fe16a969b0dde1f3d27c7b3ad32",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Expressão facial não demonstra ciclo de vida.",
+      "semantic_certified": false,
+      "anchor": "NIXA franziu a testa.",
+      "context": [
+        {
+          "line": 112078,
+          "text": "TÉRIA permaneceu pensativa."
+        },
+        {
+          "line": 112079,
+          "text": ""
+        },
+        {
+          "line": 112080,
+          "text": "— É uma preocupação legítima."
+        },
+        {
+          "line": 112081,
+          "text": ""
+        },
+        {
+          "line": 112082,
+          "text": "NIXA franziu a testa."
+        },
+        {
+          "line": 112083,
+          "text": ""
+        },
+        {
+          "line": 112084,
+          "text": "— Você acha?"
+        },
+        {
+          "line": 112085,
+          "text": ""
+        },
+        {
+          "line": 112086,
+          "text": "— Acho que as pessoas precisam saber que não serão substituídas simplesmente porque alguém nasceu com aptidões diferentes."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 178,
+      "local_line": 23530,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 548,
+      "entity_id": "nixa",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 112822,
+      "anchor_sha256": "c65d6f953fe106694c96fcd0498bdbfd1d4f2fe4b8ba57ec591ac3ecf4be8ba8",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Limite institucional, não habilidade pessoal; conteúdo reservado na fonte.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        112818,
+        112819,
+        112820,
+        112821,
+        112822,
+        112823,
+        112824,
+        112825,
+        112826
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 178,
+      "local_line": 24270,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 549,
+      "entity_id": "ira",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 112826,
+      "anchor_sha256": "680fdaccf4f9d2f8ac2b3b46724e654e7b0c7a707efa88c49decc5f859b32fa5",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Restrição de autorização, não capacidade mágica demonstrada.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        112822,
+        112823,
+        112824,
+        112825,
+        112826,
+        112827,
+        112828,
+        112829,
+        112830
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 178,
+      "local_line": 24274,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 550,
+      "entity_id": "nixa",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 113648,
+      "anchor_sha256": "0f3a7ad71a0ac85c2ad4a5f24f3a4c750b542fce0f82e2dde48f1e93372fcfc1",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Fechar os olhos é gesto, não traço físico.",
+      "semantic_certified": false,
+      "anchor": "NIXA fechou os olhos.",
+      "context": [
+        {
+          "line": 113644,
+          "text": "SÉVERO corrigiu:"
+        },
+        {
+          "line": 113645,
+          "text": ""
+        },
+        {
+          "line": 113646,
+          "text": "— Hoje."
+        },
+        {
+          "line": 113647,
+          "text": ""
+        },
+        {
+          "line": 113648,
+          "text": "NIXA fechou os olhos."
+        },
+        {
+          "line": 113649,
+          "text": ""
+        },
+        {
+          "line": 113650,
+          "text": "— Obrigada, SÉVERO."
+        },
+        {
+          "line": 113651,
+          "text": ""
+        },
+        {
+          "line": 113652,
+          "text": "Ele assentiu."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 179,
+      "local_line": 25096,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 551,
+      "entity_id": "nixa",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 113726,
+      "anchor_sha256": "3f8d009ce5fee4881f8af269ecdba93f61f6d2b13e1481cce9678df0f23e4304",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Encontro no jardim, não arquitetura de Nixa.",
+      "semantic_certified": false,
+      "anchor": "Algum tempo depois, DÁRIEN encontrou NIXA no jardim.",
+      "context": [
+        {
+          "line": 113722,
+          "text": "— Especialmente nesse caso, porque alguém precisará descobrir onde você foi parar."
+        },
+        {
+          "line": 113723,
+          "text": ""
+        },
+        {
+          "line": 113724,
+          "text": "A gargalhada atravessou a pequena casa."
+        },
+        {
+          "line": 113725,
+          "text": ""
+        },
+        {
+          "line": 113726,
+          "text": "Algum tempo depois, DÁRIEN encontrou NIXA no jardim."
+        },
+        {
+          "line": 113727,
+          "text": ""
+        },
+        {
+          "line": 113728,
+          "text": "Ela observava o céu."
+        },
+        {
+          "line": 113729,
+          "text": ""
+        },
+        {
+          "line": 113730,
+          "text": "— Não consegue dormir? — perguntou."
+        }
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 179,
+      "local_line": 25174,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 552,
+      "entity_id": "plot:conferencia",
+      "field": "population",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 114135,
+      "anchor_sha256": "944f1b5f836285931e13839aac910bd04e83379d81a0c1655f209d102b637f0e",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Conferência de registros civis não é a trama da Conferência.",
+      "semantic_certified": false,
+      "anchor": "Conferência e correção de inconsistências antigas prosseguem. A criação de novos habitantes aumenta a importância de registros individuais e precisos.",
+      "context": [
+        {
+          "line": 114131,
+          "text": "Interrupção independente demonstrada em módulo isolado. Ainda precisa ser validada em sistemas maiores e nas futuras torres."
+        },
+        {
+          "line": 114132,
+          "text": "CREATION"
+        },
+        {
+          "line": 114133,
+          "text": "Gênese coordenada de seis permanece uma capacidade comprovada. Sem novo desbloqueio; reserva em recuperação após o consumo elevado."
+        },
+        {
+          "line": 114134,
+          "text": "Registro Civil"
+        },
+        {
+          "line": 114135,
+          "text": "Conferência e correção de inconsistências antigas prosseguem. A criação de novos habitantes aumenta a importância de registros individuais e precisos."
+        },
+        {
+          "line": 114136,
+          "text": "Defesa e Arsenal"
+        },
+        {
+          "line": 114137,
+          "text": "Primeira Torre de Vigília ainda experimental. Armas mágicas não distribuídas. Os 300 legionários originais continuam vivos."
+        },
+        {
+          "line": 114138,
+          "text": "Coliseu e indústria"
+        },
+        {
+          "line": 114139,
+          "text": "Reconstrução planejada por etapas. Motor Aurora e fábrica seguem em desenvolvimento, sujeitos à energia, materiais e capacidade operacional."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 179,
+      "local_line": 25583,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 553,
+      "entity_id": "plot:conferencia",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 114135,
+      "anchor_sha256": "944f1b5f836285931e13839aac910bd04e83379d81a0c1655f209d102b637f0e",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Conferência de registros civis não estabelece ciclo de vida da trama.",
+      "semantic_certified": false,
+      "anchor": "Conferência e correção de inconsistências antigas prosseguem. A criação de novos habitantes aumenta a importância de registros individuais e precisos.",
+      "context": [
+        {
+          "line": 114131,
+          "text": "Interrupção independente demonstrada em módulo isolado. Ainda precisa ser validada em sistemas maiores e nas futuras torres."
+        },
+        {
+          "line": 114132,
+          "text": "CREATION"
+        },
+        {
+          "line": 114133,
+          "text": "Gênese coordenada de seis permanece uma capacidade comprovada. Sem novo desbloqueio; reserva em recuperação após o consumo elevado."
+        },
+        {
+          "line": 114134,
+          "text": "Registro Civil"
+        },
+        {
+          "line": 114135,
+          "text": "Conferência e correção de inconsistências antigas prosseguem. A criação de novos habitantes aumenta a importância de registros individuais e precisos."
+        },
+        {
+          "line": 114136,
+          "text": "Defesa e Arsenal"
+        },
+        {
+          "line": 114137,
+          "text": "Primeira Torre de Vigília ainda experimental. Armas mágicas não distribuídas. Os 300 legionários originais continuam vivos."
+        },
+        {
+          "line": 114138,
+          "text": "Coliseu e indústria"
+        },
+        {
+          "line": 114139,
+          "text": "Reconstrução planejada por etapas. Motor Aurora e fábrica seguem em desenvolvimento, sujeitos à energia, materiais e capacidade operacional."
+        }
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 179,
+      "local_line": 25583,
+      "exact_anchor": true,
+      "exact_context": true
+    },
+    {
+      "original_id": 554,
+      "entity_id": "edric",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 114179,
+      "anchor_sha256": "dfee4cd88d9d5f91fd2e313f2b3120a097a65eb179ed3213fb26ab4de7063115",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Opção de continuação, não fato ou poder adquirido.",
+      "semantic_certified": false,
+      "evidence_policy": "REFERENCE_ONLY_RESERVED_CONTEXT",
+      "context_line_refs": [
+        114175,
+        114176,
+        114177,
+        114178,
+        114179,
+        114180,
+        114181,
+        114182,
+        114183
+      ],
+      "classification": "OPCAO_NAO_EXECUTADA",
+      "historical_day": 179,
+      "local_line": 25627,
+      "exact_anchor": true,
+      "exact_context": true
+    }
+  ],
+  "observations": [
+    "omega-006e-001",
+    "omega-006e-002",
+    "omega-006e-003",
+    "omega-006e-004",
+    "omega-006e-005",
+    "omega-006e-006",
+    "omega-006e-007"
+  ],
+  "verification": {
+    "records": 26,
+    "exact": 26,
+    "context_comparisons": 234,
+    "classification_counts": {
+      "PLANEJAMENTO_NAO_EXECUTADO": 3,
+      "ERRO_DE_CLASSIFICACAO": 12,
+      "FATO_NARRADO_CAMPO_INADEQUADO": 7,
+      "FATO_NARRADO": 3,
+      "OPCAO_NAO_EXECUTADA": 1
+    },
+    "reference_only_records": 8,
+    "native_validation": false,
+    "independent_certification": false
+  },
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "official_coverage_advanced": false,
+    "production_activated": false,
+    "secret_export": false,
+    "narrative_started": false,
+    "merge": false
+  }
+}
