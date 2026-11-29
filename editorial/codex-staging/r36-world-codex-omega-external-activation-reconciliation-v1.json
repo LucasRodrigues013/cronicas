@@ -1,0 +1,117 @@
+{
+  "schema": "worldroot-r36-omega-external-activation-reconciliation-v1",
+  "base": "8deb8119d1b4ebf0d1e772d572a828f145744b9f",
+  "external_archive_commit": "3f8ff809feb26d76597f2aad4f728a051616f736",
+  "activation_blob": "118ffaeca78d6edd494ef7932f6f72c5394efb93",
+  "mode": "READ_ONLY_CONVERGENCE_NO_ACTIVATION",
+  "external_status": "AUTHOR_APPROVED_STAGED",
+  "protected": {
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "head_day": 579,
+    "head_sequence": 50,
+    "frozen_blobs": [
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/checkpoint_candidato.json",
+        "expected": "3746ca89477c103b23765f78cb288820f664e990",
+        "actual": "3746ca89477c103b23765f78cb288820f664e990",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/episode_draft.json",
+        "expected": "54b8b5a8bfc58eb71e5afec9abdb915142e55f5d",
+        "actual": "54b8b5a8bfc58eb71e5afec9abdb915142e55f5d",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/eventos_e_consequencias.json",
+        "expected": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+        "actual": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/manifesto_imutavel.json",
+        "expected": "21fbfcbc948cf187bd714641d83491bb196f598c",
+        "actual": "21fbfcbc948cf187bd714641d83491bb196f598c",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "expected": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+        "actual": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/opcoes.json",
+        "expected": "bf864c0bcedd4c4e205b30aee64591b53e4abe22",
+        "actual": "bf864c0bcedd4c4e205b30aee64591b53e4abe22",
+        "pass": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/source_proof.json",
+        "expected": "5737f7b5fe6e817a63f2b68c6251f75fe77b07f1",
+        "actual": "5737f7b5fe6e817a63f2b68c6251f75fe77b07f1",
+        "pass": true
+      },
+      {
+        "path": "preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+        "expected": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+        "actual": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+        "pass": true
+      },
+      {
+        "path": "requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+        "expected": "2546330ab482c507ec4d0bafee3d4f42a0a9333c",
+        "actual": "2546330ab482c507ec4d0bafee3d4f42a0a9333c",
+        "pass": true
+      }
+    ],
+    "all_match": true,
+    "native_config": {
+      "exists": false,
+      "error": "404 NOT FOUND"
+    }
+  },
+  "reconciliation": {
+    "entities": 10,
+    "exact_codex_ids": 7,
+    "alias_holds": [
+      {
+        "simulation": "aerun",
+        "candidate": "aerun-instituto"
+      },
+      {
+        "simulation": "halvern",
+        "candidate": "halvern-region"
+      },
+      {
+        "simulation": "vale-dos-oficios-baixos",
+        "candidate": "vale-oficios"
+      }
+    ],
+    "metrics": 40,
+    "unknown_metrics": 21,
+    "work_counters": 13,
+    "historical_observations": 6,
+    "population_entities": 7,
+    "all_current_population_unknown": true,
+    "activity_rules": 13,
+    "evidence_occurrences_checked": 32,
+    "exact_literal_matches": 32,
+    "unique_source_anchors": 15,
+    "source_episodes": 4,
+    "proof_scope": "Exact substring comparison with archive literal at supplied line; SHA-256 and closure binding not independently recomputed.",
+    "historical_census_reference": "Convergence v1 D140/D367; no extrapolation to baseline.",
+    "notes": [
+      "Staged activation has separate envelope and relative first_after_minutes; do not pass directly to native validate as config.",
+      "Transport mode declared DEPARTURE_ARRIVAL while examined engine docs state arrival-only balanced transfer; no route enabled. Verify implementation before claims.",
+      "Retain population null and rates suspended, design capacity not occupancy; work counters not historical production.",
+      "No mapping or simulation activation performed."
+    ]
+  },
+  "guards": {
+    "narrative_started": false,
+    "canon_changed": false,
+    "production_activation": false,
+    "secret_export": false
+  }
+}
