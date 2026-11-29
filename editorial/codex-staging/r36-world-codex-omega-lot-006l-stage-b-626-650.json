@@ -1,0 +1,2030 @@
+{
+  "schema": "worldroot-r36-omega-bounded-review-v1",
+  "lot": "006L",
+  "status": "STAGED_NO_NATIVE_PUBLICATION",
+  "base_checkpoint": "9a34f2fe22685fb4b2e54bce786d348de6abf443",
+  "source": {
+    "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-004",
+    "git_blob": "94dfd877863a539b1a904cc23c4dd6540dd0426d",
+    "offset": 140990,
+    "last_split_line": 196031
+  },
+  "inventory": {
+    "branch": "audit/universal-codex-d580",
+    "path": "editorial/codex-staging/results/exact-context-ledger-v1/batch-007.json",
+    "blob": "ec269849f971085b9bbdf2cb6a0ed0c1276f246c",
+    "from": 626,
+    "to": 650,
+    "next": 651,
+    "range": [
+      601,
+      700
+    ],
+    "next_global_line": 188777,
+    "next_local_line": 47787,
+    "next_anchor_verified": true,
+    "partition_transition_required_before_id": 673
+  },
+  "index": {
+    "blob": "617bdaa8ae14608385cf5d1b1508846cd8b3dc98",
+    "world_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+    "character_blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+    "ids": 195,
+    "links": 32,
+    "prior_lots": [
+      {
+        "lot": "006A",
+        "blob": "402540d673e73bdeb767e577c2583e55689f442b",
+        "observations": 23
+      },
+      {
+        "lot": "006C",
+        "blob": "e44d3e57a50f5949c22870b5f097549f827584bc",
+        "observations": 19
+      },
+      {
+        "lot": "006E",
+        "blob": "4329786b094388dcea4289811e46a463ec6edc98",
+        "observations": 22
+      },
+      {
+        "lot": "006G",
+        "blob": "d9b666fdfc95840d30d27172ba85fc2fb60f99ea",
+        "observations": 22
+      },
+      {
+        "lot": "006I",
+        "blob": "90a384cba1978a8c3dde5b99a3a4ee220616f58e",
+        "observations": 27
+      },
+      {
+        "lot": "006K",
+        "blob": "00bb8000d472185070f6595cb5f6cfd037abec8c",
+        "observations": 16
+      }
+    ],
+    "scope": "Selected field status and explicit semantic cross-links; prior six lots screened for matching terms, not exhaustive deduplication.",
+    "identity_holds": [
+      {
+        "ids": [
+          "veskan",
+          "chr-veskan-rohl"
+        ],
+        "status": "HOLD_NO_AUTOMATIC_IDENTITY_MERGE"
+      },
+      {
+        "ids": [
+          "chr-ferran-dosk",
+          "chr-loris-marinheiro"
+        ],
+        "status": "EXISTING_INDEX_IDENTITIES_RECONFIRMED"
+      }
+    ]
+  },
+  "ledger": [
+    {
+      "original_id": 626,
+      "entity_id": "yra",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 178915,
+      "anchor_sha256": "4175e8533fce9f22d208fc3945421cce3ef308653a9a101c1ac2a1780e693c1b",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Descrição visual de Yra Beldon; ocupação e tripulação explicitadas, não deduzir idade.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 214,
+      "local_line": 37925,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        178911,
+        178912,
+        178913,
+        178914,
+        178915,
+        178916,
+        178917,
+        178918,
+        178919
+      ]
+    },
+    {
+      "original_id": 627,
+      "entity_id": "yra",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 179343,
+      "anchor_sha256": "fbd973dedcaed31948ba6e64e6e8f1db02181085538d541e15629a15dedd8d68",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso e identificação de fauna; não timbre de voz.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 214,
+      "local_line": 38353,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        179339,
+        179340,
+        179341,
+        179342,
+        179343,
+        179344,
+        179345,
+        179346,
+        179347
+      ]
+    },
+    {
+      "original_id": 628,
+      "entity_id": "yra",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 179485,
+      "anchor_sha256": "fbd973dedcaed31948ba6e64e6e8f1db02181085538d541e15629a15dedd8d68",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso e confirmação de leitura arcana; não característica vocal.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 214,
+      "local_line": 38495,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        179481,
+        179482,
+        179483,
+        179484,
+        179485,
+        179486,
+        179487,
+        179488,
+        179489
+      ]
+    },
+    {
+      "original_id": 629,
+      "entity_id": "yra",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 179697,
+      "anchor_sha256": "ea210e9cd2d927d6e54c400625f664726461c29d54d0f8f4457dd39c300d4014",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Uso de instrumentos de navegação; não arquitetura pessoal.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 214,
+      "local_line": 38707,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        179693,
+        179694,
+        179695,
+        179696,
+        179697,
+        179698,
+        179699,
+        179700,
+        179701
+      ]
+    },
+    {
+      "original_id": 630,
+      "entity_id": "yra",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 180019,
+      "anchor_sha256": "25f4db54f7982407ac5b2143443a369e672972dd20b06acd4f47b2d5fb92f004",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Presença histórica junto de Miren durante navegação; não posição atual.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 214,
+      "local_line": 39029,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        180015,
+        180016,
+        180017,
+        180018,
+        180019,
+        180020,
+        180021,
+        180022,
+        180023
+      ]
+    },
+    {
+      "original_id": 631,
+      "entity_id": "yra",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 180057,
+      "anchor_sha256": "e5d089c7a1b229e08fa739a6664d0c4340e9324d88a473397a9f5018fd7fe608",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Reação pontual e pergunta em cena; não traço permanente.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 214,
+      "local_line": 39067,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        180053,
+        180054,
+        180055,
+        180056,
+        180057,
+        180058,
+        180059,
+        180060,
+        180061
+      ]
+    },
+    {
+      "original_id": 632,
+      "entity_id": "yra",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 180065,
+      "anchor_sha256": "6e5d7c93a5649bdacc55e8b4926a59b66b9d1ccefa9371e6bab5c4f87e5d1f37",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Concentração e uso de régua arcana; não aparência.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 214,
+      "local_line": 39075,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        180061,
+        180062,
+        180063,
+        180064,
+        180065,
+        180066,
+        180067,
+        180068,
+        180069
+      ]
+    },
+    {
+      "original_id": 633,
+      "entity_id": "lyra",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 184832,
+      "anchor_sha256": "9cddbd7bcbc197edacb403b3cfb4ce6ee972abb249737b35b1bac5535cddc000",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Reação contextual; manter referência reservada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 215,
+      "local_line": 43842,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        184828,
+        184829,
+        184830,
+        184831,
+        184832,
+        184833,
+        184834,
+        184835,
+        184836
+      ]
+    },
+    {
+      "original_id": 634,
+      "entity_id": "lyra",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 185320,
+      "anchor_sha256": "bd123f4cf91ec3dc2be86c93adf89b747f3098a4ae48340c723243406c891ea6",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Limitação de comunicação e transporte de objeto, não localização precisa; contexto reservado.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "local_line": 44330,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        185316,
+        185317,
+        185318,
+        185319,
+        185320,
+        185321,
+        185322,
+        185323,
+        185324
+      ]
+    },
+    {
+      "original_id": 635,
+      "entity_id": "lyra",
+      "field": "location",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 186674,
+      "anchor_sha256": "af42e3940388ba4218766ebfbb12d6b94c417bc8ac591b1308472bf4b2752dfd",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "NEGATION_OR_MODALITY"
+      ],
+      "verdict": "Iniciativa e colaboração contextual, não localização; contexto reservado.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "local_line": 45684,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        186670,
+        186671,
+        186672,
+        186673,
+        186674,
+        186675,
+        186676,
+        186677,
+        186678
+      ]
+    },
+    {
+      "original_id": 636,
+      "entity_id": "lyra",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187426,
+      "anchor_sha256": "948b2e0b518782babcbabb698058ca43742e4c01a8da43d30666f7b0dec393d8",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Gesto não descreve aparência; contexto reservado.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 215,
+      "local_line": 46436,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187422,
+        187423,
+        187424,
+        187425,
+        187426,
+        187427,
+        187428,
+        187429,
+        187430
+      ]
+    },
+    {
+      "original_id": 637,
+      "entity_id": "lyra",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187464,
+      "anchor_sha256": "0c6007a32e31520648e33a40e386914e5627ce5f9a9e9c969e1addffa73fe425",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Expressão emocional e resposta, não timbre; contexto reservado.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "local_line": 46474,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187460,
+        187461,
+        187462,
+        187463,
+        187464,
+        187465,
+        187466,
+        187467,
+        187468
+      ]
+    },
+    {
+      "original_id": 638,
+      "entity_id": "calderva",
+      "field": "role",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187549,
+      "anchor_sha256": "3f4a0d1a0d293f5d031e9725379898795c4842fc771342b26c5cda96aa684222",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Independência de Calderva, sem cessão ou contrato; governança histórica, não papel de personagem.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "local_line": 46559,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187545,
+        187546,
+        187547,
+        187548,
+        187549,
+        187550,
+        187551,
+        187552,
+        187553
+      ]
+    },
+    {
+      "original_id": 639,
+      "entity_id": "lyra",
+      "field": "lifecycle",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187595,
+      "anchor_sha256": "8ff6c569aa7877023ce63f4d2a041e5579b2cd4d74e3efc9b1f3e704112adc9b",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Opção de escolha, não ocorrência comprovada; preservar referência reservada.",
+      "semantic_certified": false,
+      "classification": "OPCAO_NAO_EXECUTADA",
+      "historical_day": null,
+      "local_line": 46605,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187591,
+        187592,
+        187593,
+        187594,
+        187595,
+        187596,
+        187597,
+        187598,
+        187599
+      ]
+    },
+    {
+      "original_id": 640,
+      "entity_id": "lyra",
+      "field": "relationships",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187607,
+      "anchor_sha256": "d7939b3d4052d3cf80419112af0b1e23c075d724aa2d18e5d76454864eef2932",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Opção especial, não vínculo efetivado por si só; referência reservada.",
+      "semantic_certified": false,
+      "classification": "OPCAO_NAO_EXECUTADA",
+      "historical_day": null,
+      "local_line": 46617,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187603,
+        187604,
+        187605,
+        187606,
+        187607,
+        187608,
+        187609,
+        187610,
+        187611
+      ]
+    },
+    {
+      "original_id": 641,
+      "entity_id": "lyra",
+      "field": "population",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187607,
+      "anchor_sha256": "d7939b3d4052d3cf80419112af0b1e23c075d724aa2d18e5d76454864eef2932",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Mesmo texto de opção; não demografia.",
+      "semantic_certified": false,
+      "classification": "OPCAO_NAO_EXECUTADA",
+      "historical_day": null,
+      "local_line": 46617,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187603,
+        187604,
+        187605,
+        187606,
+        187607,
+        187608,
+        187609,
+        187610,
+        187611
+      ]
+    },
+    {
+      "original_id": 642,
+      "entity_id": "lyra",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187663,
+      "anchor_sha256": "72c65286968f5434328aaf0e7c11c5ad8f1bc4015eae29461a4bce7daffb05d1",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Metatexto preparatório, não poder; referência reservada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 46673,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187659,
+        187660,
+        187661,
+        187662,
+        187663,
+        187664,
+        187665,
+        187666,
+        187667
+      ]
+    },
+    {
+      "original_id": 643,
+      "entity_id": "lyra",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187663,
+      "anchor_sha256": "72c65286968f5434328aaf0e7c11c5ad8f1bc4015eae29461a4bce7daffb05d1",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Mesmo metatexto, não capacidade comprovada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 46673,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187659,
+        187660,
+        187661,
+        187662,
+        187663,
+        187664,
+        187665,
+        187666,
+        187667
+      ]
+    },
+    {
+      "original_id": 644,
+      "entity_id": "lyra",
+      "field": "powers",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187669,
+      "anchor_sha256": "2752fd98ae2ea7d42e4f98e004195d843b63fd328ba4e983d5c89a15fee188d2",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Metatexto preparatório, não poder; referência reservada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 46679,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187665,
+        187666,
+        187667,
+        187668,
+        187669,
+        187670,
+        187671,
+        187672,
+        187673
+      ]
+    },
+    {
+      "original_id": 645,
+      "entity_id": "lyra",
+      "field": "capabilities",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187669,
+      "anchor_sha256": "2752fd98ae2ea7d42e4f98e004195d843b63fd328ba4e983d5c89a15fee188d2",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Mesmo metatexto, não capacidade comprovada.",
+      "semantic_certified": false,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "historical_day": null,
+      "local_line": 46679,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187665,
+        187666,
+        187667,
+        187668,
+        187669,
+        187670,
+        187671,
+        187672,
+        187673
+      ]
+    },
+    {
+      "original_id": 646,
+      "entity_id": "calderva",
+      "field": "appearance",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 187685,
+      "anchor_sha256": "574bc84d893f5f881e8b743b235aed95a208d92a2866f709f5ba9eee44cd6355",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Descrição urbana de abertura com arcos iluminados; metáfora não é aparência física literal de dois rostos.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 215,
+      "local_line": 46695,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        187681,
+        187682,
+        187683,
+        187684,
+        187685,
+        187686,
+        187687,
+        187688,
+        187689
+      ]
+    },
+    {
+      "original_id": 647,
+      "entity_id": "lyra",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 188619,
+      "anchor_sha256": "9eff975703593c1ae86ff53e1883e5267747dd9751c8189d99e5028f0667c566",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Observação e operação contextual de objeto; referência reservada, não poder inato.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 215,
+      "local_line": 47629,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        188615,
+        188616,
+        188617,
+        188618,
+        188619,
+        188620,
+        188621,
+        188622,
+        188623
+      ]
+    },
+    {
+      "original_id": 648,
+      "entity_id": "lyra",
+      "field": "voice",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 188665,
+      "anchor_sha256": "e3243e00584efd848bfc52e2778e1b2889e1f3495e06e5c44e8e4cb9d18fc606",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [
+        "SHORT_ANCHOR"
+      ],
+      "verdict": "Sorriso e saudação, não voz; referência reservada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "historical_day": 215,
+      "local_line": 47675,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        188661,
+        188662,
+        188663,
+        188664,
+        188665,
+        188666,
+        188667,
+        188668,
+        188669
+      ]
+    },
+    {
+      "original_id": 649,
+      "entity_id": "enna",
+      "field": "behavior",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 188675,
+      "anchor_sha256": "c27de891dfecec90db5c48c68c6b23a6b5cfde4bb9a35ec4efd31bca7da75128",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Observação e pergunta contextual; referência reservada.",
+      "semantic_certified": false,
+      "classification": "FATO_NARRADO",
+      "historical_day": 215,
+      "local_line": 47685,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        188671,
+        188672,
+        188673,
+        188674,
+        188675,
+        188676,
+        188677,
+        188678,
+        188679
+      ]
+    },
+    {
+      "original_id": 650,
+      "entity_id": "veskan",
+      "field": "architecture",
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "source_sha256": "bb43d493ef3c28391345af7cd319e62af2f99f4f51b417bebb129fad6786cc4b",
+      "source_status": "HISTORICAL_RESPONSE_UNREVIEWED",
+      "day": null,
+      "line": 188715,
+      "anchor_sha256": "0d393fa122dc64e8a3da79450d271545200374a9ac403801819332961a06050f",
+      "route": "LEGACY_ROLE_AND_SEMANTIC_REVIEW",
+      "flags": [],
+      "verdict": "Olhar para ponte não descreve arquitetura de Veskan; manter possível homônimo separado, referência reservada.",
+      "semantic_certified": false,
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "historical_day": 215,
+      "local_line": 47725,
+      "exact_anchor": true,
+      "exact_context": true,
+      "evidence_policy": "REFERENCE_ONLY_SOURCE_BOUND",
+      "context_line_refs": [
+        188711,
+        188712,
+        188713,
+        188714,
+        188715,
+        188716,
+        188717,
+        188718,
+        188719
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "006L-1",
+      "domain": "fauna",
+      "label": "Cantoras do Abismo Claro",
+      "day": 214,
+      "status": "OBSERVACAO_E_RELATO_LOCAL",
+      "knowledge": "Animais marinhos maiores que a embarcação, superfície escura lisa, estruturas semelhantes a nadadeiras e linhas luminosas. Três observados; som grave quase musical. Yra relata risco por proximidade, sem confronto habitual, e estudo naturalista de comunicação.",
+      "limits": "Não estabelecer origem da magia, tamanho absoluto, taxonomia ou vínculo com mães-de-jardim.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED_STAGING"
+      },
+      "prior_relations": [
+        {
+          "target": "006I-26",
+          "relation": "DISTINCT_FAUNA_NO_MERGE"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 179321,
+          "local_line": 38331,
+          "literal": "A criatura emergiu lentamente."
+        },
+        {
+          "global_line": 179325,
+          "local_line": 38335,
+          "literal": "Depois duas grandes estruturas semelhantes a nadadeiras."
+        },
+        {
+          "global_line": 179327,
+          "local_line": 38337,
+          "literal": "Seu corpo possuía marcas luminosas, organizadas em longas linhas que brilhavam sob a água."
+        },
+        {
+          "global_line": 179331,
+          "local_line": 38341,
+          "literal": "Maior do que a embarcação."
+        },
+        {
+          "global_line": 179335,
+          "local_line": 38345,
+          "literal": "Uma segunda criatura apareceu mais distante."
+        },
+        {
+          "global_line": 179337,
+          "local_line": 38347,
+          "literal": "Depois uma terceira."
+        },
+        {
+          "global_line": 179345,
+          "local_line": 38355,
+          "literal": "— Cantoras do Abismo Claro."
+        },
+        {
+          "global_line": 179351,
+          "local_line": 38361,
+          "literal": "— São animais grandes. Podem ser perigosas para barcos pequenos se aproximarem demais, mas normalmente não procuram confronto."
+        },
+        {
+          "global_line": 179365,
+          "local_line": 38375,
+          "literal": "Quase musical."
+        },
+        {
+          "global_line": 179371,
+          "local_line": 38381,
+          "literal": "— Existe magia nesse som."
+        },
+        {
+          "global_line": 179375,
+          "local_line": 38385,
+          "literal": "— Nossos naturalistas dizem que elas se comunicam de maneiras que ainda não compreendemos completamente."
+        }
+      ]
+    },
+    {
+      "id": "006L-2",
+      "domain": "ecologia",
+      "label": "Jardins da Maré",
+      "day": 214,
+      "status": "OBSERVACAO_E_RELATO_LOCAL",
+      "knowledge": "Ilhas rochosas expostas pela mudança da maré; pedras emitem luz azul, verde-clara e dourada ao contato com ar. Nável relata reação de minerais e organismos ao ambiente; Yra usa como referência auxiliar.",
+      "limits": "Não atribuir a jurisdição de Calderva, não tratar como carta de navegação autossuficiente ou ruína construída.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006K-10",
+          "relation": "RELATED_COASTAL_ECOLOGY_NOT_SAME_SITE"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 179493,
+          "local_line": 38503,
+          "literal": "O nível da água começou a revelar uma faixa de pequenas ilhas rochosas."
+        },
+        {
+          "global_line": 179497,
+          "local_line": 38507,
+          "literal": "Apenas estavam ficando expostas conforme a maré se modificava."
+        },
+        {
+          "global_line": 179499,
+          "local_line": 38509,
+          "literal": "Mas, ao tocar o ar, algumas das pedras começaram a emitir luz."
+        },
+        {
+          "global_line": 179503,
+          "local_line": 38513,
+          "literal": "Depois verde-clara."
+        },
+        {
+          "global_line": 179505,
+          "local_line": 38515,
+          "literal": "Depois dourada."
+        },
+        {
+          "global_line": 179519,
+          "local_line": 38529,
+          "literal": "— Chamamos de Jardins da Maré. Os minerais e organismos que vivem nessas superfícies reagem às mudanças do ambiente."
+        },
+        {
+          "global_line": 179539,
+          "local_line": 38549,
+          "literal": "— Como referências auxiliares. Certas luzes aparecem apenas em determinadas condições."
+        },
+        {
+          "global_line": 179543,
+          "local_line": 38553,
+          "literal": "— Algumas, sim. Mas não podemos depender exclusivamente delas."
+        }
+      ]
+    },
+    {
+      "id": "006L-3",
+      "domain": "botanica",
+      "label": "Biota dos Jardins da Maré",
+      "day": 214,
+      "status": "OBSERVACAO",
+      "knowledge": "Plantas pequenas, conchas translúcidas, organismos semelhantes a estrelas-do-mar, filamentos luminosos e estruturas que parecem flores abrir quando a água recua.",
+      "limits": "Sem nome taxonômico; não pressupor que as estruturas florais sejam vegetais.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED_STAGING"
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 179523,
+          "local_line": 38533,
+          "literal": "Havia pequenas plantas."
+        },
+        {
+          "global_line": 179525,
+          "local_line": 38535,
+          "literal": "Conchas translúcidas."
+        },
+        {
+          "global_line": 179527,
+          "local_line": 38537,
+          "literal": "Criaturas semelhantes a estrelas-do-mar."
+        },
+        {
+          "global_line": 179529,
+          "local_line": 38539,
+          "literal": "Algumas possuíam pequenos filamentos luminosos."
+        },
+        {
+          "global_line": 179531,
+          "local_line": 38541,
+          "literal": "Outras pareciam abrir flores quando a água recuava."
+        }
+      ]
+    },
+    {
+      "id": "006L-4",
+      "domain": "geografia",
+      "label": "Recifes e depósitos minerais costeiros",
+      "day": 214,
+      "status": "OBSERVACAO_E_RELATO_LOCAL",
+      "knowledge": "Formações rochosas parcialmente submersas, depósitos minerais antigos e leitura de atividade arcana; alguns trechos não são seguros para aproximação.",
+      "limits": "Referência regional, não vincular soberania ao Seral nem inventar coordenadas.",
+      "index_reconciliation": {
+        "id": "seral",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006K-7",
+          "relation": "CONTINUATION_OF_GEOGRAPHIC_EXPLORATION"
+        },
+        {
+          "target": "omega-006g-012",
+          "relation": "DO_NOT_INFER_FULL_SERAL_VEYRA_ROUTE"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 179467,
+          "local_line": 38477,
+          "literal": "O Falcão da Espuma avançava por uma região protegida parcialmente por formações de pedra que emergiam do mar."
+        },
+        {
+          "global_line": 179471,
+          "local_line": 38481,
+          "literal": "Outras desapareciam quase completamente sob a água."
+        },
+        {
+          "global_line": 179479,
+          "local_line": 38489,
+          "literal": "— Alguns trechos possuem formações naturais e antigos depósitos minerais. Não são todos seguros para aproximação."
+        },
+        {
+          "global_line": 179483,
+          "local_line": 38493,
+          "literal": "— Há atividade arcana nelas."
+        }
+      ]
+    },
+    {
+      "id": "006L-5",
+      "domain": "tecnologia",
+      "label": "Falcão da Espuma",
+      "day": 214,
+      "status": "FATO_NARRADO",
+      "knowledge": "Veleiro de trabalho de dois mastros, casco reforçado e proa alta; peças substituídas sem comprometer conjunto, marcas de manutenção.",
+      "limits": "Não é navio de guerra; não confundir com Bruma Clara ou Andorinha do Seral.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED_STAGING"
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 178857,
+          "local_line": 37867,
+          "literal": "III — O Falcão da Espuma"
+        },
+        {
+          "global_line": 178863,
+          "local_line": 37873,
+          "literal": "Possuía dois mastros, casco reforçado e uma proa alta o suficiente para enfrentar águas mais agitadas que as do interior."
+        },
+        {
+          "global_line": 178865,
+          "local_line": 37875,
+          "literal": "Não era um navio de guerra."
+        },
+        {
+          "global_line": 178869,
+          "local_line": 37879,
+          "literal": "Era um veleiro de trabalho."
+        },
+        {
+          "global_line": 178877,
+          "local_line": 37887,
+          "literal": "Cada reforço carregava marcas de manutenção."
+        },
+        {
+          "global_line": 178879,
+          "local_line": 37889,
+          "literal": "Peças antigas haviam sido substituídas sem comprometer o conjunto."
+        }
+      ]
+    },
+    {
+      "id": "006L-6",
+      "domain": "povos",
+      "label": "Tripulação costeira — Yra, Ferran e Loris",
+      "day": 214,
+      "status": "FATO_NARRADO",
+      "knowledge": "Yra Beldon, navegadora de marés, cabelo vermelho em trança e tatuagem azul no antebraço; Ferran Dosk mestre de manutenção; Loris sinais e velas auxiliares. Nável e seus profissionais responsáveis pela navegação costeira.",
+      "limits": "Não atualizar localização D579; não confundir homônimos; fichas de Ferran e Loris já indexadas.",
+      "index_reconciliation": {
+        "id": "yra",
+        "exists": true,
+        "relation_only": false,
+        "fields": [
+          {
+            "field": "identity",
+            "status": "RECUPERADO",
+            "route": "PRESERVE_EXISTING_NO_OVERWRITE"
+          },
+          {
+            "field": "occupation",
+            "status": "RECUPERADO",
+            "route": "PRESERVE_EXISTING_NO_OVERWRITE"
+          },
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "visual_refs",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 178913,
+          "local_line": 37923,
+          "literal": "A tripulação era pequena, mas experiente."
+        },
+        {
+          "global_line": 178915,
+          "local_line": 37925,
+          "literal": "YRA BELDON, navegadora de marés, possuía cabelos vermelhos presos numa trança e uma tatuagem azul que contornava o antebraço."
+        },
+        {
+          "global_line": 178917,
+          "local_line": 37927,
+          "literal": "FERRAN DOSK, mestre de manutenção, tinha braços enormes e uma paciência aparentemente infinita."
+        },
+        {
+          "global_line": 178919,
+          "local_line": 37929,
+          "literal": "E LORIS, um jovem marinheiro, cuidava dos sinais e das velas auxiliares."
+        },
+        {
+          "global_line": 178923,
+          "local_line": 37933,
+          "literal": "A navegação costeira seria responsabilidade de NÁVEL e de seus profissionais."
+        }
+      ]
+    },
+    {
+      "id": "006L-7",
+      "domain": "magia",
+      "label": "Régua arcana de Yra — leitura de correntes",
+      "day": 214,
+      "status": "FATO_NARRADO",
+      "knowledge": "Régua manifesta linhas azuis sobre a água; leitura combinada com Miren permite identificar fluxo estável em ambiente perturbado.",
+      "limits": "Instrumento e competência contextual; não poder ilimitado ou escola formal nomeada.",
+      "index_reconciliation": {
+        "id": "yra",
+        "exists": true,
+        "relation_only": false,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "occupation",
+            "status": "RECUPERADO",
+            "route": "PRESERVE_EXISTING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 180021,
+          "local_line": 39031,
+          "literal": "A navegadora ergueu a régua arcana."
+        },
+        {
+          "global_line": 180023,
+          "local_line": 39033,
+          "literal": "Pequenas linhas azuis apareceram sobre a água."
+        },
+        {
+          "global_line": 180035,
+          "local_line": 39045,
+          "literal": "— Não é exatamente o mesmo padrão que encontramos no Seral."
+        },
+        {
+          "global_line": 180063,
+          "local_line": 39073,
+          "literal": "— Precisamos identificar a região onde nossa navegação continua independente da perturbação."
+        },
+        {
+          "global_line": 180069,
+          "local_line": 39079,
+          "literal": "A régua arcana brilhou."
+        },
+        {
+          "global_line": 180071,
+          "local_line": 39081,
+          "literal": "MIREN acompanhou a mudança das leituras."
+        },
+        {
+          "global_line": 180075,
+          "local_line": 39085,
+          "literal": "— À DIREITA DA FORMAÇÃO MAIOR! AINDA EXISTE UM FLUXO ESTÁVEL!"
+        }
+      ]
+    },
+    {
+      "id": "006L-8",
+      "domain": "economia",
+      "label": "Manutenção da sinalização marítima",
+      "day": 214,
+      "status": "FATO_NARRADO",
+      "knowledge": "Nável orienta notificação aos responsáveis e procedimentos de advertência; Yra, Ferran, Miren e Lucas documentam observação não homologada.",
+      "limits": "Não concluir reparo ou assumir responsabilidade sobre infraestrutura alheia.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED_STAGING"
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 179681,
+          "local_line": 38691,
+          "literal": "Mas o sinal pertencia à infraestrutura de navegação local."
+        },
+        {
+          "global_line": 179691,
+          "local_line": 38701,
+          "literal": "— Avisamos os responsáveis pela sinalização e, se houver necessidade imediata, adotamos os procedimentos de advertência aos navegadores."
+        },
+        {
+          "global_line": 179697,
+          "local_line": 38707,
+          "literal": "YRA utilizou os instrumentos do barco."
+        },
+        {
+          "global_line": 179699,
+          "local_line": 38709,
+          "literal": "FERRAN anotou os danos observados."
+        },
+        {
+          "global_line": 179701,
+          "local_line": 38711,
+          "literal": "MIREN acrescentou a leitura passiva."
+        },
+        {
+          "global_line": 179703,
+          "local_line": 38713,
+          "literal": "E LUCAS fez um registro visual limitado, identificado como observação não homologada."
+        },
+        {
+          "global_line": 179705,
+          "local_line": 38715,
+          "literal": "O conjunto seria entregue ao responsável competente."
+        }
+      ]
+    },
+    {
+      "id": "006L-9",
+      "domain": "artefatos",
+      "label": "Cristal do Horizonte / Memória do Horizonte — ponte nominal",
+      "day": 210,
+      "status": "FATO_NARRADO",
+      "knowledge": "Miren pega o Cristal do Horizonte, guarda-o no estojo e propõe o nome Memória do Horizonte; Lucas aceita. Síntese D210 confirma primeiro cristal experimental de registro espacial.",
+      "limits": "Equivalência nominal do objeto no D210 comprovada em staging; preservar ambos rótulos e referências 006I-24/006K-15, sem fusão ou publicação nativa.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED_STAGING"
+      },
+      "prior_relations": [
+        {
+          "target": "006I-24",
+          "relation": "EXPLICIT_NAMING_BRIDGE"
+        },
+        {
+          "target": "006K-15",
+          "relation": "EXPLICIT_NAMING_BRIDGE"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 168519,
+          "local_line": 27529,
+          "literal": "Quando se afastaram, MIREN pegou o Cristal do Horizonte."
+        },
+        {
+          "global_line": 168541,
+          "local_line": 27551,
+          "literal": "MIREN colocou o cristal no estojo."
+        },
+        {
+          "global_line": 168543,
+          "local_line": 27553,
+          "literal": "Depois apontou para a pequena estrela dourada que brilhava no interior."
+        },
+        {
+          "global_line": 168545,
+          "local_line": 27555,
+          "literal": "— E quero que ele tenha um nome."
+        },
+        {
+          "global_line": 168553,
+          "local_line": 27563,
+          "literal": "— Memória do Horizonte."
+        },
+        {
+          "global_line": 168559,
+          "local_line": 27569,
+          "literal": "— Gosto."
+        },
+        {
+          "global_line": 168829,
+          "local_line": 27839,
+          "literal": "Memória do Horizonte"
+        },
+        {
+          "global_line": 168831,
+          "local_line": 27841,
+          "literal": "Primeiro cristal experimental de registro espacial"
+        },
+        {
+          "global_line": 168839,
+          "local_line": 27849,
+          "literal": "Cristal do Horizonte"
+        },
+        {
+          "global_line": 168840,
+          "local_line": 27850,
+          "literal": "Registros espaciais locais e projeção demonstrados. Não funciona como GPS global nem conhece locais que não foram registrados. Precisão, autonomia energética e escalabilidade requerem novos testes."
+        }
+      ]
+    },
+    {
+      "id": "006L-10",
+      "domain": "artefatos",
+      "label": "Memória do Horizonte — registro costeiro",
+      "day": 214,
+      "status": "FATO_NARRADO",
+      "knowledge": "Registro externo autorizado por Nável, com formação rochosa, orientação do barco, momento e estado da maré; imagem preservada.",
+      "limits": "Não carta homologada; não confundir com Elo do Horizonte, receptor separado.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED_STAGING"
+      },
+      "prior_relations": [
+        {
+          "target": "006K-15",
+          "relation": "LATER_DOCUMENTED_APPLICATION"
+        },
+        {
+          "target": "006I-24",
+          "relation": "SAME_HISTORICAL_ARTIFACT_NAME_BRIDGE"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 179565,
+          "local_line": 38575,
+          "literal": "A Memória do Horizonte."
+        },
+        {
+          "global_line": 179573,
+          "local_line": 38583,
+          "literal": "— Apenas as referências externas, se NÁVEL autorizar."
+        },
+        {
+          "global_line": 179579,
+          "local_line": 38589,
+          "literal": "— Pode registrar o que estiver visível daqui. Mas não use isso como carta de navegação até ser validado."
+        },
+        {
+          "global_line": 179587,
+          "local_line": 38597,
+          "literal": "Uma formação rochosa identificada pelo piloto."
+        },
+        {
+          "global_line": 179589,
+          "local_line": 38599,
+          "literal": "A orientação da embarcação."
+        },
+        {
+          "global_line": 179591,
+          "local_line": 38601,
+          "literal": "O momento de observação."
+        },
+        {
+          "global_line": 179593,
+          "local_line": 38603,
+          "literal": "O estado visível da maré."
+        },
+        {
+          "global_line": 179599,
+          "local_line": 38609,
+          "literal": "A imagem foi preservada."
+        }
+      ]
+    },
+    {
+      "id": "006L-11",
+      "domain": "artefatos",
+      "label": "Memória do Horizonte — consentimento",
+      "day": 214,
+      "status": "FATO_NARRADO",
+      "knowledge": "Registro espacial pode ser apresentado a pessoas autorizadas; solicitação de registro detalhado recusada e respeitada.",
+      "limits": "Não identificar local protegido nem expor circunstâncias reservadas; referências selecionadas sem localização.",
+      "index_reconciliation": {
+        "id": null,
+        "route": "NO_EXACT_ID_ASSERTED_STAGING"
+      },
+      "prior_relations": [
+        {
+          "target": "006I-24",
+          "relation": "REINFORCES_PRIVACY_LIMIT"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 181875,
+          "local_line": 40885,
+          "literal": "A pesquisadora explicou a função limitada da Memória do Horizonte."
+        },
+        {
+          "global_line": 181877,
+          "local_line": 40887,
+          "literal": "O registro espacial."
+        },
+        {
+          "global_line": 181879,
+          "local_line": 40889,
+          "literal": "As referências."
+        },
+        {
+          "global_line": 181881,
+          "local_line": 40891,
+          "literal": "A possibilidade de mostrar a localização a outras pessoas autorizadas."
+        },
+        {
+          "global_line": 181893,
+          "local_line": 40903,
+          "literal": "— Então não vamos fazer um registro detalhado."
+        }
+      ]
+    },
+    {
+      "id": "006L-12",
+      "domain": "botanica",
+      "label": "Casa de Saúde de Calderva",
+      "day": 215,
+      "status": "FATO_NARRADO",
+      "knowledge": "Edifício antigo perto de canal interno, salas de atendimento, enfermaria e pátio com plantas medicinais em vasos; ESME RAVEN responsável.",
+      "limits": "Espécies e usos farmacológicos não nomeados. Não inventar terapias.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "culture",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [],
+      "refs": [
+        {
+          "global_line": 183758,
+          "local_line": 42768,
+          "literal": "A Casa de Saúde ocupava um edifício antigo perto de um dos canais internos."
+        },
+        {
+          "global_line": 183762,
+          "local_line": 42772,
+          "literal": "Possuía salas de atendimento, uma pequena enfermaria e um pátio onde plantas medicinais cresciam em vasos."
+        },
+        {
+          "global_line": 183764,
+          "local_line": 42774,
+          "literal": "A responsável era DOUTORA ESME RAVEN, uma mulher de cabelos curtos e grisalhos, com uma expressão que misturava inteligência e exaustão."
+        }
+      ]
+    },
+    {
+      "id": "006L-13",
+      "domain": "arqueologia",
+      "label": "Ala das Cartas Marítimas",
+      "day": 215,
+      "status": "FATO_NARRADO_E_RELATO_LOCAL",
+      "knowledge": "Levantamento municipal antigo representa Nove Arcos, canais, instalações marítimas e Farol da Coroa. Ala integra pesquisa, cartografia e administração naval, com partes ainda operacionais e autoridade contestada.",
+      "limits": "Não mapear locais restritos, não declarar dungeon, não presumir origem nos Arquitetos.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "governance",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006K-2",
+          "relation": "COMPLEMENTS_MUNICIPAL_GEOGRAPHY"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 184084,
+          "local_line": 43094,
+          "literal": "A arquivista colocou diante deles uma planta antiga da cidade."
+        },
+        {
+          "global_line": 184090,
+          "local_line": 43100,
+          "literal": "Era uma reprodução de um levantamento municipal."
+        },
+        {
+          "global_line": 184092,
+          "local_line": 43102,
+          "literal": "Mostrava os Nove Arcos."
+        },
+        {
+          "global_line": 184094,
+          "local_line": 43104,
+          "literal": "Os canais."
+        },
+        {
+          "global_line": 184096,
+          "local_line": 43106,
+          "literal": "Parte das instalações marítimas."
+        },
+        {
+          "global_line": 184098,
+          "local_line": 43108,
+          "literal": "O Farol da Coroa."
+        },
+        {
+          "global_line": 184100,
+          "local_line": 43110,
+          "literal": "E a antiga Ala das Cartas Marítimas."
+        },
+        {
+          "global_line": 184108,
+          "local_line": 43118,
+          "literal": "— Era parte de um conjunto de pesquisa, cartografia e administração naval."
+        },
+        {
+          "global_line": 184116,
+          "local_line": 43126,
+          "literal": "— Parte do edifício continua funcionando. Outra parte está sob controle de pessoas nomeadas pela administração portuária atual, cuja autoridade é contestada por alguns setores da cidade."
+        }
+      ]
+    },
+    {
+      "id": "006L-14",
+      "domain": "magia",
+      "label": "Elo do Horizonte I",
+      "day": 215,
+      "status": "FATO_NARRADO",
+      "knowledge": "Aplicação experimental de CREATION e ressonância matricial; localização relativa de núcleo correspondente demonstrada em curta distância, controles físicos, energia e materiais finitos, primeiro sinal remoto recebido.",
+      "limits": "Não localização global, visão de interiores, identificação sem dispositivo, capacidade universal ou novo poder; não divulgar custódia reservada.",
+      "index_reconciliation": {
+        "id": "genese",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "RECUPERADO",
+            "route": "PRESERVE_EXISTING_NO_OVERWRITE"
+          },
+          {
+            "field": "capabilities",
+            "status": "RECUPERADO",
+            "route": "PRESERVE_EXISTING_NO_OVERWRITE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006I-24",
+          "relation": "DISTINCT_APPLICATION_NOT_SAME_ARTIFACT"
+        },
+        {
+          "target": "006K-15",
+          "relation": "DISTINCT_RECEIVER_CONFIRMED"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 185512,
+          "local_line": 44522,
+          "literal": "SISTEMA — ELO DO HORIZONTE I"
+        },
+        {
+          "global_line": 185514,
+          "local_line": 44524,
+          "literal": "Aplicação experimental · CREATION + ressonância matricial"
+        },
+        {
+          "global_line": 185516,
+          "local_line": 44526,
+          "literal": "Demonstrado: identificação relativa de um núcleo correspondente durante ensaio em curta distância, com orientação reconhecível no receptor."
+        },
+        {
+          "global_line": 185518,
+          "local_line": 44528,
+          "literal": "Não demonstrado: rastreamento em escala de cidade inteira, transmissão através de qualquer barreira, localização global, visualização de interiores ou identificação de pessoas sem dispositivo."
+        },
+        {
+          "global_line": 185520,
+          "local_line": 44530,
+          "literal": "Segurança: ativação e desligamento físicos no núcleo transportado. Interferências, isolamento arcano, danos e perda de energia podem interromper o sinal."
+        },
+        {
+          "global_line": 185524,
+          "local_line": 44534,
+          "literal": "Custo: materiais e energia finitos. Nenhum limite máximo de CREATION estabelecido."
+        },
+        {
+          "global_line": 186546,
+          "local_line": 45556,
+          "literal": "A Memória do Horizonte permanecia guardada."
+        },
+        {
+          "global_line": 186548,
+          "local_line": 45558,
+          "literal": "Mas o novo receptor experimental estava separado, numa pequena caixa de proteção."
+        },
+        {
+          "global_line": 187528,
+          "local_line": 46538,
+          "literal": "Ressonância de localização relativa demonstrada e primeiro sinal remoto recebido"
+        }
+      ]
+    },
+    {
+      "id": "006L-15",
+      "domain": "cultura_magia",
+      "label": "Nove Arcos — sinalização cívica",
+      "day": 215,
+      "status": "FATO_NARRADO_E_RELATO_LOCAL",
+      "knowledge": "Dasha Renn, especialista em magia das correntes, aciona tradição de sinos e matrizes luminosas. Cada arco tem responsáveis próprios; Quinto Arco pede ajuda e outros oito respondem. Tradição desenvolvida por moradores, não CREATION nem Arquitetos.",
+      "limits": "Não confundir com Festival dos Nove Arcos (memória de Elen); não estabelecer rede moderna ou autoridade central.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "culture",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "governance",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006K-2",
+          "relation": "ADDITIONAL_CIVIC_MAGIC_FUNCTION"
+        },
+        {
+          "target": "006K-4",
+          "relation": "DISTINCT_TRADITION_FROM_FESTIVAL"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 186146,
+          "local_line": 45156,
+          "literal": "Porque Calderva possuía uma tradição que LUCAS desconhecia."
+        },
+        {
+          "global_line": 186150,
+          "local_line": 45160,
+          "literal": "Não dos Arquitetos."
+        },
+        {
+          "global_line": 186154,
+          "local_line": 45164,
+          "literal": "Dos próprios habitantes dos Nove Arcos."
+        },
+        {
+          "global_line": 186210,
+          "local_line": 45220,
+          "literal": "Era DASHA RENN."
+        },
+        {
+          "global_line": 186212,
+          "local_line": 45222,
+          "literal": "A especialista em magia das correntes."
+        },
+        {
+          "global_line": 186226,
+          "local_line": 45236,
+          "literal": "DASHA ergueu o pequeno sino."
+        },
+        {
+          "global_line": 186238,
+          "local_line": 45248,
+          "literal": "Pequenas linhas luminosas surgiram nas pedras do Quinto Arco."
+        },
+        {
+          "global_line": 186276,
+          "local_line": 45286,
+          "literal": "— Os Nove Arcos possuem antigos sistemas de sinalização cívica."
+        },
+        {
+          "global_line": 186280,
+          "local_line": 45290,
+          "literal": "— Em outros tempos, quando uma parte da cidade precisava de ajuda, as famílias e os responsáveis pelos bairros respondiam com os sinos e as matrizes de iluminação."
+        },
+        {
+          "global_line": 186292,
+          "local_line": 45302,
+          "literal": "— Cada arco possui seus próprios responsáveis. Nenhum deles depende de um único operador."
+        },
+        {
+          "global_line": 186302,
+          "local_line": 45312,
+          "literal": "Uma tradição arcana desenvolvida por gerações de habitantes de Calderva."
+        },
+        {
+          "global_line": 186312,
+          "local_line": 45322,
+          "literal": "As pedras refletiam padrões mágicos antigos, mantidos e ativados por grupos locais."
+        },
+        {
+          "global_line": 186370,
+          "local_line": 45380,
+          "literal": "— O Quinto Arco pediu ajuda."
+        },
+        {
+          "global_line": 186374,
+          "local_line": 45384,
+          "literal": "— E os outros oito responderam."
+        }
+      ]
+    },
+    {
+      "id": "006L-16",
+      "domain": "arqueologia",
+      "label": "Farol da Coroa — resposta parcial",
+      "day": 215,
+      "status": "FATO_NARRADO",
+      "knowledge": "Anel refletor reage brevemente à luminosidade dos arcos; faixa de luz dourada observada; mecanismo principal permanece inativo.",
+      "limits": "Sem reparo certificado, ativação plena ou atribuição arqueológica automática.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "geography",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006K-2",
+          "relation": "LATER_PARTIAL_RESPONSE_NOT_FULL_REPAIR"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 186412,
+          "local_line": 45422,
+          "literal": "No alto do Farol da Coroa, a grande estrutura apagada começou a refletir as luzes dos arcos."
+        },
+        {
+          "global_line": 186414,
+          "local_line": 45424,
+          "literal": "Não se acendeu plenamente."
+        },
+        {
+          "global_line": 186416,
+          "local_line": 45426,
+          "literal": "Seu mecanismo principal continuava inativo."
+        },
+        {
+          "global_line": 186418,
+          "local_line": 45428,
+          "literal": "Mas um antigo anel refletor, que recebera parte da luminosidade arcana das pontes, respondeu por alguns instantes."
+        },
+        {
+          "global_line": 186420,
+          "local_line": 45430,
+          "literal": "Uma faixa de luz dourada atravessou o céu."
+        },
+        {
+          "global_line": 187547,
+          "local_line": 46557,
+          "literal": "Seu anel refletor respondeu brevemente às luzes dos Nove Arcos. Mecanismo principal permanece inativo e sem reparo certificado."
+        }
+      ]
+    },
+    {
+      "id": "006L-17",
+      "domain": "governanca",
+      "label": "Calderva — independência histórica",
+      "day": 215,
+      "status": "FATO_NARRADO_RESUMO",
+      "knowledge": "Síntese do D215 reafirma independência em relação a Três Arcos e ausência de transferência territorial, contrato soberano ou decisão política.",
+      "limits": "Preservar temporalidade; não inferir estado posterior.",
+      "index_reconciliation": {
+        "id": "calderva",
+        "exists": true,
+        "relation_only": true,
+        "fields": [
+          {
+            "field": "governance",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          },
+          {
+            "field": "history",
+            "status": "PENDENTE_FONTE",
+            "route": "HISTORICAL_COMPLEMENT_CANDIDATE"
+          }
+        ]
+      },
+      "prior_relations": [
+        {
+          "target": "006K-1",
+          "relation": "COMPLEMENTS_GOVERNANCE_NO_SOVEREIGN_TRANSFER"
+        }
+      ],
+      "refs": [
+        {
+          "global_line": 187549,
+          "local_line": 46559,
+          "literal": "Calderva segue independente de Três Arcos. Nenhuma transferência territorial, contrato soberano ou decisão política foi realizada."
+        }
+      ]
+    }
+  ],
+  "holds": [
+    "No formal dungeon/school promotion",
+    "No taxonomic merge",
+    "Memória/Cristal naming bridge evidenced in staging only; no registry merge",
+    "Elo separate from Memória",
+    "All prior holds preserved"
+  ],
+  "metrics": {
+    "ledger": 25,
+    "contexts": 225,
+    "unique_anchors": 22,
+    "classification_counts": {
+      "FATO_NARRADO": 7,
+      "FATO_NARRADO_CAMPO_INADEQUADO": 9,
+      "ERRO_DE_CLASSIFICACAO": 2,
+      "OPCAO_NAO_EXECUTADA": 3,
+      "PLANEJAMENTO_NAO_EXECUTADO": 4
+    },
+    "observations": 17,
+    "observation_anchors": 118,
+    "prior_lots_read": 6,
+    "prior_observations_screened": 129,
+    "prior_relations": 16
+  },
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "narrative_started": false,
+    "production_activation": false,
+    "merge": false,
+    "secret_export": false,
+    "official_coverage_advanced": false
+  },
+  "limitations": [
+    "Bounded review 626–650 only. Partition transition not reached; source boundary observed, next partition not verified. No exhaustive semantic deduplication, native tests or independent certification. Sensitive narrative contexts are references only; no protected location copied. Index relation-only labels do not assert jurisdiction."
+  ]
+}
