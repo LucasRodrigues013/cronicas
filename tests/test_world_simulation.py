@@ -163,6 +163,53 @@ class WorldSimulationTests(unittest.TestCase):
             end,_=w.advance(c2,n2,target(n2,"02h00"))
             self.assertEqual(end["metrics"]["city"]["output"],n["metrics"]["city"]["output"]+4)
             self.assertIsNotNone(receipt["model_change"])
+    def test_milestone_requires_actual_cumulative_work(self):
+        c=fixture();c["rules"].append(dict(id="milestone",kind="milestone",actor="team",cause="prepared design",model_ref="synthetic",
+            period_minutes=60,first_due=1500,max_runs=1,requires_runs={"forge":2},deliverable="design packet",
+            changes=[dict(entity="city",metric="housing",delta=1)]))
+        s=w.initial(c);n,events=w.advance(c,s,target(s,"01h00"))
+        self.assertFalse(any(x.get("deliverable") for x in events))
+        n,events=w.advance(c,n,target(n,"02h00"))
+        self.assertEqual([x["deliverable"] for x in events if x.get("deliverable")],["design packet"])
+        n,events=w.advance(c,n,target(n,"03h00"))
+        self.assertFalse(any(x.get("deliverable") for x in events))
+    def test_false_population_exclusion_rejected(self):
+        from worldroot import world_simulation_guards as g
+        lines=["Três Arcos tem dez milhões de pessoas."]
+        x=g.population_candidates(lines)[0]
+        with self.assertRaises(w.SimulationError):
+            g.check_population_review(lines,{"claims":[],"population_non_state_mentions":[dict(x,classification="HYPOTHETICAL",reason="claimed as estimate")]},w.need)
+    def test_first_production_census_requires_capacity_and_sectors(self):
+        from worldroot.world_simulation_revisions import revise
+        c=fixture();c["entities"]["city"]["metrics"]["population"]["value"]=None
+        for r in c["rules"]:r["evidence"]={}
+        c["require_bound_preparation"]=True
+        s=w.initial(c);h=target(s,"01h00");n,_=w.advance(c,s,h)
+        lines=["Censo concluído pelo cadastro.","Population 105","Sector A: 50","Sector B: 55"]
+        def ev(i):return dict(sha256="a"*64,line=i,anchor=lines[i-1],cause_line=1,cause_anchor=lines[0])
+        observation=dict(entity="city",metric="population",value=105,minute=w.clock(h),classification="RESIDENT_COUNT",scope="PERMANENT_RESIDENTS",
+            review_status="SOURCE_BOUND_MEASURED_OBSERVATION",source=ev(2),historical_reconciliation={"status":"HISTORICAL_GAP_EXPLICIT","reason":"No reconciled prior census"})
+        review=dict(source_sha256="a"*64,claims=[],first_observations=[observation])
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            with self.assertRaises(w.SimulationError):revise(root,c,n,h,review,lines)
+            observation["components"]=[dict(sector="a",value=50,source=ev(3)),dict(sector="b",value=55,source=ev(4))]
+            c2,n2,receipt=revise(root,c,n,h,review,lines)
+            self.assertEqual(n2["metrics"]["city"]["population"],105)
+            n["metrics"]["city"]["water"]=None
+            with self.assertRaises(w.SimulationError):revise(root,c,n,h,review,lines)
+    def test_source_exceptional_death_has_no_population_assignment(self):
+        c=fixture();s=w.initial(c);h=target(s,"01h00")
+        lines=["A inundação causou 10 mortes.","A equipe confirmou as 10 mortes."]
+        event=dict(id="loss",actor="team",kind="death",minute=1470,cause="flood",review_status="SOURCE_BOUND_CAUSAL_CHANGE",
+            population_event_review="SOURCE_ONLY_NOT_ALREADY_MODELED",exceptional_death=True,exception_reason="documented catastrophe",
+            changes=[dict(entity="city",metric="population",delta=-10)],
+            source=dict(sha256="a"*64,line=2,anchor=lines[1],cause_line=1,cause_anchor=lines[0]))
+        review=dict(source_sha256="a"*64,interventions=[event])
+        ext=w.source_interventions(c,s,h,review,lines);n,events=w.advance(c,s,h,ext)
+        self.assertEqual(n["metrics"]["city"]["population"],95)
+        event["changes"][0]["delta"]=-1000
+        with self.assertRaises(w.SimulationError):w.source_interventions(c,s,h,review,lines)
     def test_unconfigured_is_inert(self):
         with tempfile.TemporaryDirectory() as t:
             root=Path(t)
