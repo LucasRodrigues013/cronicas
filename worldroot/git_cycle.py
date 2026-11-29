@@ -819,6 +819,8 @@ def main(argv=None):
         result = close(root)
     elif args.command == "restore":
         result = restore(root)
+        from .world_simulation import restore_snapshot
+        result["world_simulation"]=restore_snapshot(root,load(root/"canon/HEAD.json"))
     elif args.command == "finalize-book":
         from .book_finalizer import finalize_book
         result = finalize_book(root)
@@ -827,6 +829,9 @@ def main(argv=None):
         detail = verify_db(root, head) if args.command == "verify" else {}
         result = {"result": "VERIFIED" if args.command == "verify" else "STATUS",
                   "head": head, "sqlite": detail, "drive_changed": False}
+        if args.command=="verify":
+            from .world_simulation import verify_state
+            result["world_simulation"]=verify_state(root,head)
     print(json.dumps(result, sort_keys=True, ensure_ascii=False))
     return 0
 
