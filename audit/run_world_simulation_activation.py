@@ -1,5 +1,5 @@
 """Read-only archive validation, no literal passages or personal data in CI output."""
-import argparse, collections, hashlib, json, re
+import argparse, collections, hashlib, json, re, tempfile, shutil
 from pathlib import Path
 from worldroot import world_simulation as w
 from worldroot import world_simulation_lifecycle as lifecycle
@@ -36,6 +36,38 @@ def run(root):
     assert next_state["metrics"]["tres-arcos"]["population"] is None
     assert next_state["metrics"]["forja-aurora"]["engineering_work"]>next_state["metrics"]["vale-dos-oficios-baixos"]["archive_work"]
     assert not (root/w.BASE/"config.json").exists()
+    # Exercise the actual bootstrap contract in a disposable copy. The
+    # synthetic closure is never a choice, never written to the source checkout,
+    # and is discarded; only success/failure is reported.
+    with tempfile.TemporaryDirectory() as t:
+        scratch=Path(t)
+        paths={str(lifecycle.ACTIVATION),"canon/HEAD.json",*spec["frozen_git_blobs"]}
+        for e in model["entities"].values():
+            for row in e["metrics"].values():
+                if row["value"] is not None:
+                    eid=row["evidence"]["episode"]
+                    paths.update((f"canon/episodes/{eid}.json",f"episodes/{eid}/draft/narrativa_integral.md"))
+        for rule in model["rules"]:
+            eid=rule["evidence"]["episode"]
+            paths.update((f"canon/episodes/{eid}.json",f"episodes/{eid}/draft/narrativa_integral.md"))
+        paths.add("canon/episodes/"+head["episode_id"]+".json")
+        for name in paths:
+            dst=scratch/name;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(root/name,dst)
+        closure=dict(episode_id=target["episode_id"],sequence=target["sequence"],metadata=meta,
+                     story_sha256=target["source_sha256"],audit_only=True)
+        synthetic=dict(proposed,closure_sha256=w.digest(closure))
+        prepared=w.prepare_close(scratch,head,synthetic,closure)
+        assert prepared["bootstrap"]
+        (scratch/"canon/episodes"/(target["episode_id"]+".json")).write_bytes(w.canonical(closure))
+        assert w.persist(prepared)=="ACTIVATED_AT_CLOSURE_NO_RETROACTIVE_EVENTS"
+        (scratch/"canon/HEAD.json").write_bytes(w.canonical(synthetic))
+        cfg,snap=w.replay(scratch,synthetic)
+        assert snap["clock"]==w.clock(synthetic) and w.census(scratch,"tres-arcos")["population"] is None
+        assert not (scratch/w.BASE/"journal").exists()
+        assert all(r["runs"]==0 for r in snap["rules"].values())
+        assert w.digest(cfg)==snap["config_sha256"]
+    assert sum(x.get("deliverable") is not None for x in events)>=12
+
     manifest,sources=read_verified_sources(root)
     legacy=[]
     for src,raw in sources:
@@ -55,7 +87,7 @@ def run(root):
         "canonical_packages_verified":count,"canonical_sequences":sorted(seq),
         "staged_entities":len(model["entities"]),"staged_rules":len(model["rules"]),
         "frozen_artifacts":len(spec["frozen_git_blobs"]),
-        "preview_days":7,"preview_events":len(events),
+        "preview_days":7,"preview_events":len(events),"preview_deliverables":sum(x.get("deliverable") is not None for x in events),"disposable_bootstrap_replay":"PASS",
         "preview_work_blocks":{e:{m:v for m,v in row.items() if m.endswith("_work")} for e,row in next_state["metrics"].items()},
         "population_unknown":True,"population_candidate_counts":{"legacy":len(legacy),"canon":len(canonical)},
         "canonical_population_candidate_locations":canonical[:100],
