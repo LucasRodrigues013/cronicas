@@ -129,10 +129,10 @@ def initial(c):
         for e,x in c["entities"].items()},rules={r["id"]:dict(next_due=r["first_due"],runs=0,blocked=0) for r in c["rules"]},
         **guards.initial_rates(c,clock(c["baseline"])),**transport.initialize(c),
         population_baselines=population_baselines(c),retired_rules=[])
-def apply(c,s,r):
+def apply(c,s,r,*,exceptional_death=False):
     if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])) or any(
             s["rules"][d]["runs"]<n for d,n in r.get("requires_runs",{}).items()): return "DEPENDENCY_PENDING"
-    limited=guards.budget(c,s,r)
+    limited=None if exceptional_death else guards.budget(c,s,r)
     if limited: return limited
     candidate=copy.deepcopy(s["metrics"])
     touched=set()
@@ -149,7 +149,7 @@ def apply(c,s,r):
                 if cap is None:
                     if v>s["metrics"][e][m]: return "UNKNOWN_CAPACITY"
                 elif v>cap: return "CAPACITY_EXCEEDED"
-    guards.budget(c,s,r,consume=True)
+    if not exceptional_death:guards.budget(c,s,r,consume=True)
     s["metrics"]=candidate
     return "APPLIED"
 def advance(c,prior,target,interventions=()):
@@ -170,9 +170,14 @@ def advance(c,prior,target,interventions=()):
         need(len(events)<200000,"Event budget exceeded; no partial state")
         if intervention is not None and (next_rule is None or intervention["minute"]<=next_rule[0]) and (arrival is None or intervention["minute"]<=arrival[0]):
             r=intervention; t=r["minute"]; ix+=1
-            need(start<=t<=end and r["kind"] in ("activity","milestone") and
-                 all(x["metric"]!="population" for x in r["changes"]),"Invalid source intervention")
-            guards.accrue(c,s,t); result=apply(c,s,r)
+            need(start<=t<=end and r["kind"] in ("activity","milestone","birth","death"),"Invalid source intervention")
+            if r["kind"] in ("birth","death"):
+                need(r.get("population_event_review")=="SOURCE_ONLY_NOT_ALREADY_MODELED" and
+                    len(r["changes"])==1 and r["changes"][0]["metric"]=="population" and
+                    (r["changes"][0]["delta"]>0)==(r["kind"]=="birth"),"Invalid sourced vital event")
+            else:need(all(x["metric"]!="population" for x in r["changes"]),"Invalid population assignment")
+            guards.accrue(c,s,t)
+            result=apply(c,s,r,exceptional_death=r["kind"]=="death" and r.get("exceptional_death") is True)
             need(result=="APPLIED","Unreconciled source intervention: "+result)
             events.append(dict(id=target["episode_id"]+":"+r["id"],minute=t,rule=None,actor=r["actor"],
                 kind=r["kind"],cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]),
@@ -252,7 +257,7 @@ def source_interventions(c,prior,target,review,lines):
     for r in ext:
         rid=r.get("id")
         need(ident(rid) and rid not in seen and ident(r.get("actor")) and
-             r.get("kind") in ("activity","milestone") and r.get("review_status")=="SOURCE_BOUND_CAUSAL_CHANGE",
+             r.get("kind") in ("activity","milestone","birth","death") and r.get("review_status")=="SOURCE_BOUND_CAUSAL_CHANGE",
              "Invalid or duplicate intervention")
         seen.add(rid)
         need(integer(r.get("minute")) and prior["clock"]<=r["minute"]<=clock(target) and
@@ -265,9 +270,19 @@ def source_interventions(c,prior,target,review,lines):
         keys=set()
         for x in changes:
             e,m,d=x.get("entity"),x.get("metric"),x.get("delta")
-            need(e in prior["metrics"] and m in prior["metrics"][e] and m!="population" and
-                 type(d) is int and d!=0 and (e,m) not in keys,"Unsupported intervention; population must use balanced flows")
+            need(e in prior["metrics"] and m in prior["metrics"][e] and
+                 type(d) is int and d!=0 and (e,m) not in keys,"Invalid intervention delta")
             keys.add((e,m))
+        if r["kind"] in ("birth","death"):
+            x=changes[0];d=x["delta"]
+            need(len(changes)==1 and x["metric"]=="population" and (d>0)==(r["kind"]=="birth") and
+                 r.get("population_event_review")=="SOURCE_ONLY_NOT_ALREADY_MODELED" and
+                 guards.quantity_present(source["anchor"],abs(d)) and
+                 re.search(r"nasc|birth" if r["kind"]=="birth" else r"mort|falec|death|morrer|casualt",source["anchor"]+" "+source["cause_anchor"],re.I),
+                 "Vital event requires distinct source-bound quantity and cause")
+            need(not r.get("exceptional_death") or (r["kind"]=="death" and
+                isinstance(r.get("exception_reason"),str) and r["exception_reason"].strip()),"Invalid exceptional vital event")
+        else:need(all(x["metric"]!="population" for x in changes),"Unsupported intervention; population must use vital flows or transport")
     return ext
 def validate_claims(c,prior,state,target,review,lines,events,revision=None):
     for x in review["claims"]:
