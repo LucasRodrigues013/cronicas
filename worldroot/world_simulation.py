@@ -57,6 +57,8 @@ def validate(c,root=None):
         for name,m in ms.items():
             v=m["value"]
             need(ident(name) and m["domain"] in DOMAINS and (v is None or integer(v)),"Invalid metric")
+            if m.get("kind")=="MODEL_COUNTER":
+                need(name!="population" and v==0 and isinstance(m.get("unit"),str) and m["unit"].strip(),"Invalid model-only counter origin")
             if v is not None:
                 need(isinstance(m.get("evidence"),dict),"Known baseline needs evidence")
                 if root is not None:
@@ -82,6 +84,9 @@ def validate(c,root=None):
              for k in ("cause","model_ref")),"Missing actor/cause/model")
         need(all(integer(r.get(k)) and r[k]>0 for k in ("period_minutes","first_due","max_runs"))
              and r["first_due"]>start,"Invalid schedule")
+        if c.get("require_bound_preparation"):
+            need(isinstance(r.get("evidence"),dict),"Production schedule requires source evidence")
+            if root is not None: proof(root,r["evidence"],h)
         changes=r["changes"]; need(isinstance(changes,list) and changes,"Empty changes")
         seen=set(); pops=[]
         for x in changes:
@@ -189,7 +194,9 @@ def replay(root,head):
     elif files: raise SimulationError("Missing snapshot")
     return c,s
 def load_review(root,target,closure):
-    p=root/BASE/"claims"/(target["episode_id"]+".json"); r=read(p)
+    config=read(root/BASE/"config.json")
+    p=(root/"episodes"/target["episode_id"]/"review/world_simulation.json") if config.get("require_bound_preparation") else (root/BASE/"claims"/(target["episode_id"]+".json"))
+    r=read(p)
     need(r.get("source_sha256")==closure["story_sha256"] and
          r.get("review_status")=="REVIEWED_ALL_QUANTITATIVE_WORLD_CLAIMS"
          and isinstance(r.get("claims"),list),"Missing quantitative review")
@@ -197,6 +204,9 @@ def load_review(root,target,closure):
     need(literal.is_file() and not literal.is_symlink(),"Missing draft")
     raw=literal.read_bytes(); lines=raw.decode().splitlines()
     need(hashlib.sha256(raw).hexdigest()==closure["story_sha256"],"Draft source changed")
+    if config.get("require_bound_preparation"):
+        prep=read(root/"preparations"/(target["episode_id"]+".json"))
+        need(r.get("snapshot_sha256")==prep.get("world_simulation",{}).get("snapshot_sha256"),"Review not bound to preparation")
     return r,lines
 def anchor_ok(lines,i,a):
     return integer(i) and 0<i<=len(lines) and isinstance(a,str) and bool(a.strip()) and a in lines[i-1]
@@ -244,7 +254,8 @@ def prepare_close(root,head,new_head,closure):
     d=root/BASE
     if not (d/"config.json").exists():
         need(not (d/"snapshot.json").exists() and not (d/"journal").exists(),"Config removed")
-        return None
+        from .world_simulation_lifecycle import prepare_bootstrap
+        return prepare_bootstrap(root,head,new_head,closure)
     c,s=replay(root,head); h=head_ref(new_head)
     packet,lines=load_review(root,h,closure)
     ext=source_interventions(c,s,h,packet,lines)
@@ -255,6 +266,9 @@ def prepare_close(root,head,new_head,closure):
     return p,entry,d/"snapshot.json",nxt
 def persist(prepared):
     if prepared is None: return "NOT_CONFIGURED"
+    if isinstance(prepared,dict) and prepared.get("bootstrap"):
+        from .world_simulation_lifecycle import persist_bootstrap
+        return persist_bootstrap(prepared)
     p,j,snap,s=prepared; p.parent.mkdir(parents=True,exist_ok=True)
     p.write_bytes(canonical(j)); snap.write_bytes(canonical(s))
     return "SIMULATED"
@@ -262,7 +276,9 @@ def query(root,entity=None):
     h=read(root/"canon/HEAD.json")
     if not (root/BASE/"config.json").exists():
         need(not (root/BASE/"snapshot.json").exists() and not (root/BASE/"journal").exists(),"Config removed")
-        return dict(status="NOT_CONFIGURED",head=head_ref(h),metrics=None)
+        from .world_simulation_lifecycle import pending_query
+        pending=pending_query(root,h,entity)
+        return pending if pending is not None else dict(status="NOT_CONFIGURED",head=head_ref(h),metrics=None)
     c,s=replay(root,h)
     need(entity is None or entity in s["metrics"],"Unknown entity")
     return dict(status="MODEL_PROJECTION",head=s["head"],clock=s["clock"],
@@ -271,7 +287,7 @@ def query(root,entity=None):
         model_sha256=s["config_sha256"],baseline_sources={e:{m:v.get("evidence") for m,v in x["metrics"].items()} for e,x in c["entities"].items() if entity is None or e==entity},note="Modeled state, not independently measured census; null is unknown.")
 def census(root,entity):
     q=query(root,entity)
-    if q["status"]=="NOT_CONFIGURED": return q
+    if q["status"]!="MODEL_PROJECTION": return q
     c,s=replay(root,read(root/"canon/HEAD.json"))
     need("population" in s["metrics"][entity],"Entity has no population metric")
     baseline=c["entities"][entity]["metrics"]["population"]["value"]
