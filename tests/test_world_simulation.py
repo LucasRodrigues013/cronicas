@@ -113,23 +113,29 @@ class WorldSimulationTests(unittest.TestCase):
                 sha=hashlib.sha256(p.read_bytes()).hexdigest()
                 r=dict(episode_id=e,sequence=seq,metadata=dict(day=1,hour=hour),story_sha256=sha)
                 return r,dict(episode_id=e,sequence=seq,day=1,hour=hour,closure_sha256=w.digest(r))
-            r,h=receipt("D1",1,"00h00","synthetic source\n")
+            r,h=receipt("D1",1,"00h00","Population 100; synthetic source\n")
             write(root/"canon/episodes/D1.json",r);write(root/"canon/HEAD.json",h)
             c["baseline"]=h
             for e in c["entities"].values():
-                for m in e["metrics"].values():
-                    m["evidence"]=dict(episode="D1",line=1,anchor="synthetic",sha256=r["story_sha256"])
+                for name,m in e["metrics"].items():
+                    m["evidence"]=dict(episode="D1",line=1,anchor="Population 100" if name=="population" else "synthetic",sha256=r["story_sha256"])
+                    if name=="population":m["evidence"].update(classification="RESIDENT_COUNT",as_of_sequence=1)
             d=root/w.BASE;write(d/"config.json",c)
-            r2,h2=receipt("D2",2,"01h00","Population 105\n")
+            r2,h2=receipt("D2",2,"01h00","Population 100\nThe team opened housing.\nHousing increased by 20.\nPopulation 105\n")
             review=dict(source_sha256=r2["story_sha256"],review_status="REVIEWED_ALL_QUANTITATIVE_WORLD_CLAIMS",
-                        claims=[dict(line=1,anchor="Population 105",entity="city",metric="population",value=10000000)])
+                        claims=[dict(line=1,anchor="Population 100",entity="city",metric="population",value=100,minute=1440),dict(line=4,anchor="Population 105",entity="city",metric="population",value=10000000)],
+                        interventions=[dict(id="housing",actor="team",kind="milestone",minute=1470,cause="construction",review_status="SOURCE_BOUND_CAUSAL_CHANGE",changes=[dict(entity="city",metric="housing",delta=20)],source=dict(sha256=r2["story_sha256"],line=3,anchor="Housing increased by 20.",cause_line=2,cause_anchor="The team opened housing."))])
             write(d/"claims/D2.json",review)
             with self.assertRaises(w.SimulationError): w.prepare_close(root,h,h2,r2)
             self.assertFalse((d/"snapshot.json").exists())
-            review["claims"][0]["value"]=105;write(d/"claims/D2.json",review)
+            review["claims"][1]["value"]=105;write(d/"claims/D2.json",review)
+            bad=copy.deepcopy(review);bad["interventions"][0]["changes"][0]["metric"]="population";write(d/"claims/D2.json",bad)
+            with self.assertRaises(w.SimulationError):w.prepare_close(root,h,h2,r2)
+            write(d/"claims/D2.json",review)
             prepared=w.prepare_close(root,h,h2,r2)
             write(root/"canon/episodes/D2.json",r2);w.persist(prepared);write(root/"canon/HEAD.json",h2)
             self.assertEqual(w.query(root,"city")["metrics"]["population"],105)
+            self.assertEqual(w.query(root,"city")["metrics"]["housing"],170)
             self.assertEqual(w.census(root,"city")["recorded_model_flows"]["immigration"],5)
             self.assertEqual(w.census(root,"origin")["recorded_model_flows"]["emigration"],5)
             snap=w.read(d/"snapshot.json");snap["metrics"]["city"]["population"]=10000000
