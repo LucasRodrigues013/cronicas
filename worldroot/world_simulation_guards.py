@@ -78,6 +78,28 @@ def parse_number(text):
         n=Decimal(raw)*scale
         return int(n) if n>=0 and n==n.to_integral_value() else None
     except InvalidOperation: return None
+SPELLED = {"um":1,"uma":1,"dois":2,"duas":2,"três":3,"tres":3,"quatro":4,"cinco":5,"seis":6,"sete":7,"oito":8,"nove":9,"dez":10,"onze":11,"doze":12,"treze":13,"catorze":14,"quatorze":14,"quinze":15,"dezesseis":16,"dezassete":17,"dezessete":17,"dezoito":18,"dezenove":19,"vinte":20,"trinta":30,"quarenta":40,"cinquenta":50,"sessenta":60,"setenta":70,"oitenta":80,"noventa":90,"cem":100,"cento":100,"duzentos":200,"duzentas":200,"trezentos":300,"trezentas":300,"quatrocentos":400,"quinhentos":500,"seiscentos":600,"setecentos":700,"oitocentos":800,"novecentos":900}
+SCALE_WORDS={"mil":1000,"milhão":1000000,"milhoes":1000000,"milhões":1000000,"milhao":1000000,"bilhão":1000000000,"bilhões":1000000000,"bilhao":1000000000,"bilhoes":1000000000}
+WORD_NUM=r"(?:(?:"+"|".join(SPELLED)+r"|e|"+ "|".join(SCALE_WORDS)+r")\b[ \t]*){1,16}"
+WORD_NEAR=re.compile(r"(?:"+TERMS+r"[^\n.!?;]{0,40}?\b(?P<after>"+WORD_NUM+r")|(?P<before>"+WORD_NUM+r")(?:(?:de|novos?|permanentes?)\s+){0,3}"+TERMS+r")",re.I)
+def spelled_number(value):
+    words=value.strip().lower().split()
+    # Restrict spelled-number recognition to actual population scales. Small
+    # conversational counts remain the ordinary editorial review's responsibility.
+    if not any(x in SCALE_WORDS for x in words):return None
+    total=0; group=0; last_scale=10**12
+    for x in words:
+        if x=="e":continue
+        if x in SPELLED:group+=SPELLED[x]
+        elif x in SCALE_WORDS:
+            scale=SCALE_WORDS[x]
+            if scale>=last_scale:return None
+            total+=(group or 1)*scale;group=0;last_scale=scale
+        else:return None
+    return total+group
+def quantity_present(anchor,value):
+    return any(parse_number(m.group(0))==value for m in re.finditer(NUMBER,anchor,re.I)) or any(
+        spelled_number(m.group(0))==value for m in re.finditer(r"\b"+WORD_NUM,anchor,re.I))
 def population_candidates(lines):
     out=[]
     for i,line in enumerate(lines,1):
@@ -85,6 +107,10 @@ def population_candidates(lines):
             number=m.group("after") or m.group("before")
             val=parse_number(number)
             if val is not None: out.append({"line":i,"value":val,"match":m.group(0)})
+        for m in WORD_NEAR.finditer(line):
+            val=spelled_number(m.group("after") or m.group("before"))
+            item={"line":i,"value":val,"match":m.group(0)}
+            if val is not None and not any(x["line"]==i and x["value"]==val for x in out):out.append(item)
     return out
 def check_population_review(lines,review,need):
     """Lexical coverage floor, not semantic completeness or autonomous fact extraction."""
