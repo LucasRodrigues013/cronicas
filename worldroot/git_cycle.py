@@ -655,6 +655,8 @@ def close(root: Path) -> dict:
         "drive_head_status": "NAO_SINCRONIZADO",
         "engine_mode": "GITHUB_PRIVADO_SEM_OIDC", "book_closed": draft.book_closed,
     }
+    from .world_simulation import prepare_close, persist
+    simulation = prepare_close(root, head, new_head, closure)
     with tempfile.TemporaryDirectory() as t:
         temporary = Path(t) / "updated.sqlite"
         with sqlite3.connect(f"file:{root / 'canon' / 'state.sqlite'}?mode=ro", uri=True) as source:
@@ -675,6 +677,7 @@ def close(root: Path) -> dict:
     # All three outputs must be committed in a single Git commit by the caller.
     # If the Git push fails, re-run from the previous Git tree, not the runner.
     closure_path.write_bytes(canonical(closure))
+    simulation_status = persist(simulation)
     (root / "canon" / "HEAD.json").write_bytes(canonical(new_head))
     verify_db(root, new_head)
     write_context(root, new_head)
@@ -682,7 +685,8 @@ def close(root: Path) -> dict:
     sync_codex(root)
     return {"result": "FECHADO_GITHUB", "episode_id": episode_id,
             "sequence": new_head["sequence"], "head_sha256": sha(canonical(new_head)),
-            "events": len(events), "knowledge": len(kn), "drive_changed": False}
+            "events": len(events), "knowledge": len(kn), "drive_changed": False,
+            "world_simulation": simulation_status}
 
 
 def _journal(root: Path):
