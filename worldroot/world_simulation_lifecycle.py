@@ -8,6 +8,9 @@ from . import world_simulation as w
 ACTIVATION=Path("ops/WORLD_SIMULATION_ACTIVATION.json")
 SCHEMA="worldroot-simulation-activation-v1"
 
+def git_blob_sha(raw):
+    return hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+
 def specification(root):
     path=root/ACTIVATION
     if not path.exists(): return None
@@ -25,10 +28,10 @@ def specification(root):
     w.need(literal.is_file() and not literal.is_symlink() and
            hashlib.sha256(literal.read_bytes()).hexdigest()==target["source_sha256"],
            "Frozen activation episode differs")
-    for name,hash_value in p["frozen_artifacts"].items():
+    for name,hash_value in p["frozen_git_blobs"].items():
         file=root/name
         w.need(file.is_file() and not file.is_symlink() and
-               hashlib.sha256(file.read_bytes()).hexdigest()==hash_value,
+               git_blob_sha(file.read_bytes())==hash_value,
                "Frozen artifact changed: "+name)
     return p
 
@@ -49,6 +52,8 @@ def model(root,spec,new_head):
             if v["value"] is not None:
                 w.proof(root,v["evidence"],spec["verified_head"])
                 w.need(m!="population","Activation has no recovered resident census")
+    for rule in c["rules"]:
+        w.proof(root,rule["evidence"],spec["verified_head"])
     return c
 
 def prepare_bootstrap(root,head,new_head,closure):
