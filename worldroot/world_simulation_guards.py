@@ -114,6 +114,24 @@ def population_candidates(lines):
             item={"line":i,"value":val,"match":m.group(0)}
             if val is not None and not any(x["line"]==i and x["value"]==val for x in out):out.append(item)
     return out
+def exclusion_supported(candidate,exclusion,lines):
+    kind=exclusion.get("classification")
+    i=candidate["line"]; context=lines[i-1]
+    extra=exclusion.get("context")
+    if isinstance(extra,dict):
+        line=extra.get("line");anchor=extra.get("anchor")
+        if type(line) is int and 1<=line<=len(lines) and abs(line-i)<=3 and isinstance(anchor,str) and anchor.strip() and anchor in lines[line-1]:
+            context+=" "+anchor
+    patterns={
+        "HISTORICAL":r"\b(?:dia\s+\d+|d\d{1,4}|anterior|antigamente|havia|passado|naquela época|históric)\b",
+        "HYPOTHETICAL":r"hip[oó]t|meta|futur|imagina|poderia|poss[ií]vel|proje[cç]|pretend|sonh|um dia|talvez|não tinha|não havia|não representa|não é",
+        "ESTIMATE":r"estim|aproximad|cerca de|talvez|entre|intervalo|proje[cç]",
+        "NOT_POPULATION":r"visitantes|passageiros|turistas|soldados|trabalhadores|viajantes|pacientes|estudantes|participantes|transport|grupo|equipe|delegação|caravana|público|feridos|refugiados|capacidade"
+    }
+    if kind not in patterns:return False
+    if kind=="NOT_POPULATION" and re.search(r"\b(?:popula[cç][aã]o|habitantes?|residentes?|moradores?)\b",context,re.I):
+        return False
+    return bool(re.search(patterns[kind],context,re.I))
 def check_population_review(lines,review,need):
     """Lexical coverage floor, not semantic completeness or autonomous fact extraction."""
     claims=review["claims"]; exclusions=review.get("population_non_state_mentions",[])
@@ -123,5 +141,5 @@ def check_population_review(lines,review,need):
                  and (c.get("metric")=="population" or c.get("claim_type")=="CAPACITY")]
         skip=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
               and c.get("match")==x["match"] and c.get("classification") in ("HISTORICAL","HYPOTHETICAL","ESTIMATE","NOT_POPULATION")
-              and isinstance(c.get("reason"),str) and c["reason"].strip()]
+              and isinstance(c.get("reason"),str) and c["reason"].strip() and exclusion_supported(x,c,lines)]
         need(bool(matches or skip),"Unreviewed numeric population mention at line "+str(x["line"]))
