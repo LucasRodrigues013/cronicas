@@ -97,6 +97,72 @@ class WorldSimulationTests(unittest.TestCase):
         with self.assertRaises(w.SimulationError):
             g.check_population_review(lines,{"claims":[]},w.need)
         g.check_population_review(lines,{"claims":[dict(line=i+1,value=v,metric="population") for i,v in enumerate([10000000,105,100000])]},w.need)
+    def test_transit_conserves_people_across_turns(self):
+        from worldroot.world_simulation_transport import balances
+        c=fixture();c["transport_mode"]="DEPARTURE_ARRIVAL"
+        c["migration_routes"]["route"]["travel_minutes"]=90
+        s=w.initial(c);a,events=w.advance(c,s,target(s,"01h00"))
+        self.assertEqual(a["metrics"]["origin"]["population"],95)
+        self.assertEqual(a["metrics"]["city"]["population"],100)
+        self.assertEqual(sum(x["people"] for x in a["transit"].values()),5)
+        self.assertEqual(balances(a),200)
+        self.assertEqual([x["kind"] for x in events if x["status"]=="APPLIED" and x["rule"]=="migration"],["migration_departure"])
+        b,events=w.advance(c,a,target(a,"02h30"))
+        self.assertEqual(b["metrics"]["city"]["population"],105)
+        self.assertEqual(balances(b),200)
+        self.assertTrue(any(x["kind"]=="migration_arrival" and x["status"]=="APPLIED" for x in events))
+        one,_=w.advance(c,s,target(s,"02h30"))
+        self.assertEqual(one["metrics"],b["metrics"]);self.assertEqual(one["transit"],b["transit"])
+    def test_transit_reserves_capacity(self):
+        c=fixture();c["transport_mode"]="DEPARTURE_ARRIVAL";c["migration_routes"]["route"]["travel_minutes"]=180
+        c["entities"]["city"]["metrics"]["housing"]["value"]=105
+        s=w.initial(c);n,events=w.advance(c,s,target(s,"02h00"))
+        self.assertEqual(n["metrics"]["origin"]["population"],95)
+        self.assertIn("CAPACITY_EXCEEDED",[x["status"] for x in events])
+    def test_spelled_population_claims(self):
+        from worldroot import world_simulation_guards as g
+        self.assertEqual([x["value"] for x in g.population_candidates(["Três Arcos tem dez milhões de pessoas."])],[10000000])
+        self.assertEqual([x["value"] for x in g.population_candidates(["Capacidade para cem mil habitantes."])],[100000])
+        self.assertEqual([x["value"] for x in g.population_candidates(["A cidade tem 100 mil moradores."])],[100000])
+    def test_first_observed_census_cannot_overwrite_or_use_capacity(self):
+        from worldroot.world_simulation_revisions import revise
+        c=fixture();c["entities"]["city"]["metrics"]["population"]["value"]=None
+        s=w.initial(c);h=target(s,"01h00");n,events=w.advance(c,s,h)
+        lines=["Censo concluído pelo cadastro.","Population 105"]
+        rev=dict(source_sha256="a"*64,claims=[dict(line=2,anchor=lines[1],entity="city",metric="population",value=105)],
+            first_observations=[dict(entity="city",metric="population",value=105,minute=w.clock(h),classification="RESIDENT_COUNT",scope="PERMANENT_RESIDENTS",
+            review_status="SOURCE_BOUND_MEASURED_OBSERVATION",source=dict(sha256="a"*64,line=2,anchor=lines[1],cause_line=1,cause_anchor=lines[0]))])
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);c2,n2,receipt=revise(root,c,n,h,rev,lines)
+            self.assertEqual(n2["metrics"]["city"]["population"],105)
+            self.assertEqual(n2["population_baselines"]["city"]["head"],h)
+            self.assertNotEqual(w.digest(c),w.digest(c2))
+            self.assertEqual(w.validate_claims(c2,s,n2,h,rev,lines,events,receipt),w.digest(rev))
+            with self.assertRaises(w.SimulationError):revise(root,c2,n2,h,rev,lines)
+            bad=copy.deepcopy(rev);bad["first_observations"][0]["value"]=10000000
+            with self.assertRaises(w.SimulationError):revise(root,c,n,h,bad,lines)
+            bad=copy.deepcopy(rev);bad["first_observations"][0]["source"]["anchor"]="Capacidade Population 105"
+            with self.assertRaises(w.SimulationError):revise(root,c,n,h,bad,[lines[0],"Capacidade Population 105"])
+    def test_model_revision_requires_exact_separate_approval(self):
+        from worldroot.world_simulation_revisions import revise
+        c=fixture();s=w.initial(c);h=target(s,"01h00");n,_=w.advance(c,s,h)
+        line="The team approved a shorter work schedule."
+        source=dict(sha256="a"*64,line=1,anchor=line,cause_line=1,cause_anchor=line)
+        change=dict(schema="worldroot-model-revision-v1",previous_config_sha256=w.digest(c),reason="new schedule",source=source,retire_rules=["forge"],
+                    new_rules=[dict(id="forge-v2",kind="activity",actor="team",cause="tested method",model_ref="author approved",period_minutes=30,first_after_minutes=30,max_runs=10,
+                                    evidence=source,changes=[dict(entity="city",metric="output",delta=2)])])
+        review=dict(source_sha256="a"*64,claims=[],model_revision=change)
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            with self.assertRaises(w.SimulationError):revise(root,c,n,h,review,[line])
+            p=root/"ops/world_simulation_approvals/D2.json";p.parent.mkdir(parents=True)
+            p.write_bytes(w.canonical(dict(author_source="USER_MESSAGE",episode_id="D2",proposal_sha256=w.digest(change),literal_user_approval="synthetic approval")))
+            c2,n2,receipt=revise(root,c,n,h,review,[line])
+            self.assertEqual(n2["metrics"],n["metrics"]);self.assertIn("forge",n2["retired_rules"])
+            self.assertNotEqual(w.digest(c2),w.digest(c))
+            end,_=w.advance(c2,n2,target(n2,"02h00"))
+            self.assertEqual(end["metrics"]["city"]["output"],n["metrics"]["city"]["output"]+4)
+            self.assertIsNotNone(receipt["model_change"])
     def test_unconfigured_is_inert(self):
         with tempfile.TemporaryDirectory() as t:
             root=Path(t)
