@@ -110,7 +110,10 @@ def validate(c,root=None):
         if kind=="milestone": need(r["max_runs"]==1,"Milestone repeats")
         deps=r.get("requires",[])
         need(isinstance(deps,list) and all(ident(d) for d in deps),"Invalid dependency")
-        graph[rid]=set(deps)
+        thresholds=r.get("requires_runs",{})
+        need(isinstance(thresholds,dict) and all(ident(k) and integer(v) and v>0 for k,v in thresholds.items()),
+             "Invalid work milestone dependencies")
+        graph[rid]=set(deps)|set(thresholds)
     need(all(v<=set(graph) for v in graph.values()),"Missing dependency")
     while graph:
         ready={k for k,v in graph.items() if not v}
@@ -127,7 +130,8 @@ def initial(c):
         **guards.initial_rates(c,clock(c["baseline"])),**transport.initialize(c),
         population_baselines=population_baselines(c),retired_rules=[])
 def apply(c,s,r):
-    if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])): return "DEPENDENCY_PENDING"
+    if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])) or any(
+            s["rules"][d]["runs"]<n for d,n in r.get("requires_runs",{}).items()): return "DEPENDENCY_PENDING"
     limited=guards.budget(c,s,r)
     if limited: return limited
     candidate=copy.deepcopy(s["metrics"])
@@ -195,6 +199,8 @@ def advance(c,prior,target,interventions=()):
                            cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]) if result=="APPLIED" else [],
                            origin="MODELED_SCHEDULE")
             v["runs" if result=="APPLIED" else "blocked"]+=1; v["next_due"]+=r["period_minutes"]
+            event["model_ref"]=r["model_ref"]
+            if result=="APPLIED" and r.get("deliverable"):event["deliverable"]=r["deliverable"]
             events.append(event)
     guards.accrue(c,s,end)
     s["clock"]=end; s["head"]=copy.deepcopy(target)
@@ -255,7 +261,7 @@ def source_interventions(c,prior,target,review,lines):
         need(source.get("sha256")==review["source_sha256"] and
              anchor_ok(lines,source.get("line"),source.get("anchor")) and
              anchor_ok(lines,source.get("cause_line"),source.get("cause_anchor")),"Intervention source/cause mismatch")
-        changes=r.get("changes"); need(isinstance(changes,list) and changes and not r.get("requires"),"Invalid intervention changes")
+        changes=r.get("changes"); need(isinstance(changes,list) and changes and not r.get("requires") and not r.get("requires_runs"),"Invalid intervention changes")
         keys=set()
         for x in changes:
             e,m,d=x.get("entity"),x.get("metric"),x.get("delta")
