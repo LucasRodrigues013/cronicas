@@ -36,7 +36,8 @@ def validate_rates(c,need):
             need(route.get("origin")==src["entity"] and route.get("destination")==dst["entity"]
                  and dst["delta"]<=route.get("max_group",0),"Migration exceeds route or cohort bound")
             from .world_simulation import clock
-            need(rule["first_due"]>=clock(c["baseline"])+route["travel_minutes"],"Migration completes before feasible travel time")
+            if c.get("transport_mode")!="DEPARTURE_ARRIVAL":
+                need(rule["first_due"]>=clock(c["baseline"])+route["travel_minutes"],"Migration completes before feasible travel time")
 def initial_rates(c,start):
     return {"rate_clock":start,
             "vital_credit":{e:{"birth":0,"death":0} for e in c.get("demography_policy",{})},
