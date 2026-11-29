@@ -158,6 +158,9 @@ def prepare_from_request(root,request):
         packet["component_review"]=review_requirement_components(root,request)
     context=scene_review_context(request,packet)
     if context is not None:packet["scene_review_context"]=context
+    from .world_simulation_lifecycle import brief
+    simulation=brief(Path(root),request["head"])
+    if simulation is not None:packet["world_simulation"]=simulation
     packet.pop("preparation_sha256")
     packet["request_sha256"]=digest(request)
     packet["preparation_sha256"]=digest(packet)
