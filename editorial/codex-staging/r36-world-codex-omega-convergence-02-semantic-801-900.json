@@ -1,0 +1,1533 @@
+{
+  "schema": "worldroot-r36-omega-grouped-semantic-adjudication-v2",
+  "base": "986b749193f4f6af9934df7d3cdd532beaf91a02",
+  "mode": "EDITORIAL_RULE_GROUPING_NOT_INDEPENDENT_CERTIFICATION",
+  "range": [
+    801,
+    900
+  ],
+  "next": 901,
+  "inventory_blob": "9818abc14108e2d7b8e98e6fb27765adbcb89e84",
+  "prior_literal_reference": "41a8106d52cf2cfd69ddf347d2c68f004add3271",
+  "rules": [
+    {
+      "classification": "METATEXTO_NAO_PROVA_EVENTO",
+      "ids": [
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820,
+        821,
+        822,
+        823,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900
+      ],
+      "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes."
+    },
+    {
+      "classification": "ERRO_CAMPO_GESTO",
+      "ids": [
+        804,
+        805,
+        827,
+        829,
+        830,
+        831,
+        832,
+        836,
+        837,
+        838,
+        840,
+        841,
+        842,
+        844,
+        848,
+        852,
+        853,
+        854,
+        864,
+        865,
+        869,
+        870,
+        873,
+        882,
+        889
+      ],
+      "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar."
+    },
+    {
+      "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+      "ids": [
+        806,
+        828,
+        833,
+        834,
+        835,
+        845,
+        846,
+        851,
+        857,
+        858,
+        860,
+        861,
+        863,
+        867,
+        868,
+        874,
+        875,
+        879,
+        880,
+        884,
+        885,
+        887,
+        891,
+        892,
+        893
+      ],
+      "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente."
+    },
+    {
+      "classification": "HOLD_LOCALIZACAO_INSUFICIENTE",
+      "ids": [
+        859,
+        866,
+        878
+      ],
+      "reason": "Âncora de gesto não localiza por si; não atualizar localização atual."
+    },
+    {
+      "classification": "REFERENCIA_SUMARIO",
+      "ids": [
+        803
+      ],
+      "reason": "ARGOS em pesquisa, sem aeronave operacional; resumo exige fonte primária."
+    },
+    {
+      "classification": "RELATO_ATRIBUIDO",
+      "ids": [
+        802
+      ],
+      "reason": "Relato de autorização e acompanhamento da comitiva; não aparência nem prova independente."
+    },
+    {
+      "classification": "ERRO_CAMPO_PODER",
+      "ids": [
+        855,
+        888
+      ],
+      "reason": "Força qualitativa ou alívio de responsabilidade não comprova habilidade nova ou escala de poder."
+    },
+    {
+      "classification": "FATO_NARRADO",
+      "ids": [
+        801,
+        807,
+        824,
+        825,
+        826,
+        839,
+        843,
+        847,
+        849,
+        850,
+        856,
+        862,
+        871,
+        872,
+        876,
+        877,
+        881,
+        883,
+        886,
+        890,
+        894
+      ],
+      "reason": "Fato episódico ou vínculo contextual; preservar temporalidade, não promover automaticamente."
+    }
+  ],
+  "metrics": {
+    "rows": 100,
+    "groups": 74,
+    "counts": {
+      "FATO_NARRADO": 21,
+      "RELATO_ATRIBUIDO": 1,
+      "REFERENCIA_SUMARIO": 1,
+      "ERRO_CAMPO_GESTO": 25,
+      "FATO_EPISODICO_CAMPO_INADEQUADO": 25,
+      "METATEXTO_NAO_PROVA_EVENTO": 22,
+      "ERRO_CAMPO_PODER": 2,
+      "HOLD_LOCALIZACAO_INSUFICIENTE": 3
+    },
+    "certified": 0,
+    "promoted": 0
+  },
+  "groups": [
+    {
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line": 281412,
+      "decisions": [
+        {
+          "id": 801,
+          "entity": "kairon",
+          "field": "capabilities",
+          "classification": "FATO_NARRADO",
+          "reason": "Sustentação durante substituição de componente, sem CREATION; não novo limite de força.",
+          "anchor_sha256_inventory": "8264602c0999a3e28c99923fd0c1069ff5b90bcccd5e3c8017bb6e2d290ef60b",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line": 282952,
+      "decisions": [
+        {
+          "id": 802,
+          "entity": "calderva",
+          "field": "appearance",
+          "classification": "RELATO_ATRIBUIDO",
+          "reason": "Relato de autorização e acompanhamento da comitiva; não aparência nem prova independente.",
+          "anchor_sha256_inventory": "91181a7b4d43b48d14922d1ca60a2c9db4e5f4337f360d0c8a4e25ac59b31c7f",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line": 284188,
+      "decisions": [
+        {
+          "id": 803,
+          "entity": "argos",
+          "field": "architecture",
+          "classification": "REFERENCIA_SUMARIO",
+          "reason": "ARGOS em pesquisa, sem aeronave operacional; resumo exige fonte primária.",
+          "anchor_sha256_inventory": "503b2661d1c78519f7427b74864804971a7282460e681f9a1ff7c2e8225dd116",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line": 284698,
+      "decisions": [
+        {
+          "id": 804,
+          "entity": "enna",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "2bc5e47ae065a094a4e58c6c8a48bbffe3d55601a2cd108b93a95b0be3212671",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line": 284776,
+      "decisions": [
+        {
+          "id": 805,
+          "entity": "calderva",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "34e1ad19d9193bb1b82b479c4719f9cd92c3dcd704536ab18083c8b817540a11",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line": 292158,
+      "decisions": [
+        {
+          "id": 806,
+          "entity": "aeldric",
+          "field": "population",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "c7bda7d0dd9eac1ae58dfdaafb71479be4999684ef6a8c6225c7fc25861d01bd",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line": 293094,
+      "decisions": [
+        {
+          "id": 807,
+          "entity": "cirn",
+          "field": "governance",
+          "classification": "FATO_NARRADO",
+          "reason": "Círan integrante de apoio subordinado à capitã, sem autoridade náutica; campo função episódica.",
+          "anchor_sha256_inventory": "71eccded305d305d6a62664aa06e6174576470297b03cef7f77c9dba267a9ecf",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 21,
+      "decisions": [
+        {
+          "id": 808,
+          "entity": "miren",
+          "field": "powers",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "f6e25efb7547fec06c7cb84c5c4f7dd8e5f2f8995efa88ca42a2be2a6b100fd6",
+          "semantic_certified": false
+        },
+        {
+          "id": 809,
+          "entity": "miren",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "f6e25efb7547fec06c7cb84c5c4f7dd8e5f2f8995efa88ca42a2be2a6b100fd6",
+          "semantic_certified": false
+        },
+        {
+          "id": 810,
+          "entity": "lucas",
+          "field": "powers",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "f6e25efb7547fec06c7cb84c5c4f7dd8e5f2f8995efa88ca42a2be2a6b100fd6",
+          "semantic_certified": false
+        },
+        {
+          "id": 811,
+          "entity": "lucas",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "f6e25efb7547fec06c7cb84c5c4f7dd8e5f2f8995efa88ca42a2be2a6b100fd6",
+          "semantic_certified": false
+        },
+        {
+          "id": 812,
+          "entity": "tres-arcos",
+          "field": "powers",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "f6e25efb7547fec06c7cb84c5c4f7dd8e5f2f8995efa88ca42a2be2a6b100fd6",
+          "semantic_certified": false
+        },
+        {
+          "id": 813,
+          "entity": "tres-arcos",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "f6e25efb7547fec06c7cb84c5c4f7dd8e5f2f8995efa88ca42a2be2a6b100fd6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 23,
+      "decisions": [
+        {
+          "id": 814,
+          "entity": "calderva",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "13e540979292c56a8948bf640ffdfbdd9b20d7abd77d48d872ba330571f1de39",
+          "semantic_certified": false
+        },
+        {
+          "id": 815,
+          "entity": "tres-arcos",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "13e540979292c56a8948bf640ffdfbdd9b20d7abd77d48d872ba330571f1de39",
+          "semantic_certified": false
+        },
+        {
+          "id": 816,
+          "entity": "lucas",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "13e540979292c56a8948bf640ffdfbdd9b20d7abd77d48d872ba330571f1de39",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 33,
+      "decisions": [
+        {
+          "id": 817,
+          "entity": "calderva",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "8ae00f829c069808a5ca3af590b4f73906a99c3f001e7e122a73db631d0fd192",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 45,
+      "decisions": [
+        {
+          "id": 818,
+          "entity": "miren",
+          "field": "architecture",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "b76663b12286eb5ee89ddbbfc622444e06c5287e72b0312b5f240ec8b3a31e64",
+          "semantic_certified": false
+        },
+        {
+          "id": 819,
+          "entity": "miren",
+          "field": "location",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "b76663b12286eb5ee89ddbbfc622444e06c5287e72b0312b5f240ec8b3a31e64",
+          "semantic_certified": false
+        },
+        {
+          "id": 820,
+          "entity": "lucas",
+          "field": "location",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "b76663b12286eb5ee89ddbbfc622444e06c5287e72b0312b5f240ec8b3a31e64",
+          "semantic_certified": false
+        },
+        {
+          "id": 821,
+          "entity": "tres-arcos",
+          "field": "location",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "b76663b12286eb5ee89ddbbfc622444e06c5287e72b0312b5f240ec8b3a31e64",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 49,
+      "decisions": [
+        {
+          "id": 822,
+          "entity": "legiao",
+          "field": "location",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "3578a4856a32f62cd962ea6fcf6d62ee2a35c70cac2f151cdb050b5c559b70d6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 55,
+      "decisions": [
+        {
+          "id": 823,
+          "entity": "calderva",
+          "field": "location",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "29aaf81ee5998d8f9b243ca61bcc5f1d477a4ecbfae5fb7c1e07b4c357632831",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 87,
+      "decisions": [
+        {
+          "id": 824,
+          "entity": "calderva",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Calderva cenário de recuperação, não nova localização.",
+          "anchor_sha256_inventory": "d4c6b00985a9d6c96c1fef654a23032cb49e4d377760b4ce7da58ca4614ef861",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 105,
+      "decisions": [
+        {
+          "id": 825,
+          "entity": "lucas",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Lucas na praça de Calderva, localização histórica.",
+          "anchor_sha256_inventory": "f8bbf0a073c80c3ef894454202983c07a7011d8821db9bfcc4e7ba4f8d293bf2",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 127,
+      "decisions": [
+        {
+          "id": 826,
+          "entity": "miren",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Miren junto de Lucas na cena, não localização vigente.",
+          "anchor_sha256_inventory": "47b0d77090ecac98247aa451f92e38f6875b801e1c13434b1ffc4f357e6bbfa6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 141,
+      "decisions": [
+        {
+          "id": 827,
+          "entity": "miren",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "8d7e72d046069c11cbc141b983eba10384367a6c719c608646e4749878c913da",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 149,
+      "decisions": [
+        {
+          "id": 828,
+          "entity": "lucas",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "8db81f0c8a13d3f752bd0c1dfdd5acee6fb157454d70aa8e5a4e35074acb652f",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 187,
+      "decisions": [
+        {
+          "id": 829,
+          "entity": "lucas",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "ebd2388a4d898b05c2cf1263c240e6d59fb5e2eefb7a96248ecc5eeb05cb27f4",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 235,
+      "decisions": [
+        {
+          "id": 830,
+          "entity": "lucas",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "3e1a4ef315e620ee96491bb7cc287f27cb9a00ab0819b04d8c90b605dc35ac14",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 247,
+      "decisions": [
+        {
+          "id": 831,
+          "entity": "maelis",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "108737d2ca1cdc0764b2425aac5059d56c0e4c9679209be83469978003c341a6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 271,
+      "decisions": [
+        {
+          "id": 832,
+          "entity": "varo",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "1f05ecec48ef6a7d11e1dd658420bd340e144b89c99d178350fbf96f94ef4a21",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 299,
+      "decisions": [
+        {
+          "id": 833,
+          "entity": "serenna",
+          "field": "architecture",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "4a60bd44ab84e0c82e97c5496c3e9fdfd458649aacc9988ed2b9a8dcd96194e6",
+          "semantic_certified": false
+        },
+        {
+          "id": 834,
+          "entity": "aeldric",
+          "field": "architecture",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "4a60bd44ab84e0c82e97c5496c3e9fdfd458649aacc9988ed2b9a8dcd96194e6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 301,
+      "decisions": [
+        {
+          "id": 835,
+          "entity": "lucas",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "52ee08dd766c36f61c3ce829a1c628193c6a288b2c7a665e4bdffc81231700c6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 311,
+      "decisions": [
+        {
+          "id": 836,
+          "entity": "lucas",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "ac2489e697d1fd04fac8f98302176ff95ff8e3f85ef25431e78adc5a925e70aa",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 321,
+      "decisions": [
+        {
+          "id": 837,
+          "entity": "miren",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "e69770170d06bcc65af79b6d0845dacfadd9cc89c20f1b2387667dad4797c713",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 337,
+      "decisions": [
+        {
+          "id": 838,
+          "entity": "aeldric",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "1ac37d4a4b2c5c50cedc092e27dd5cb4ebc3066b7034d08e7c391fb11d25e365",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 347,
+      "decisions": [
+        {
+          "id": 839,
+          "entity": "miren",
+          "field": "relationships",
+          "classification": "FATO_NARRADO",
+          "reason": "Companheirismo já estabelecido, gesto contextual.",
+          "anchor_sha256_inventory": "20dcb0b98e661f7a850599eed0ff53c51572578408a02c5e9af04b8984d0e76c",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 359,
+      "decisions": [
+        {
+          "id": 840,
+          "entity": "serenna",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "7c4119197f158fd12287b4822c97f96b463a9aba3f0ac456dfd52e100f0f5b48",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 385,
+      "decisions": [
+        {
+          "id": 841,
+          "entity": "serenna",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "128b3a830241351b7f012c07c5efde9af64a58d9a0bb6fff5ce4fc06b948f463",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 393,
+      "decisions": [
+        {
+          "id": 842,
+          "entity": "varo",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "48eb11fd678b7054f2b8185b90bfa61faeb95fd78622447ccc6553dbccb7bb5b",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 395,
+      "decisions": [
+        {
+          "id": 843,
+          "entity": "lucas",
+          "field": "relationships",
+          "classification": "FATO_NARRADO",
+          "reason": "Amigos mencionados coletivamente, sem criar vínculos individuais.",
+          "anchor_sha256_inventory": "72a77205299405ec0d0e1a9ea64d8094275bc95e08cab64cfd5072c0b74fe4ed",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 413,
+      "decisions": [
+        {
+          "id": 844,
+          "entity": "lucas",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "e20939746b096442d9484b7c039dd8c9a23c135ea6c41fb25d14a9629c74c054",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 415,
+      "decisions": [
+        {
+          "id": 845,
+          "entity": "miren",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "0941dbf45b87ebb3ca81a66aa1e45529de514ff396f75a16d65f1b0551f1c1b9",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 487,
+      "decisions": [
+        {
+          "id": 846,
+          "entity": "miren",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "7b0b08e274953a7b3fb7d20c27fe62c97ffe7c24aefbb48fa4e766a72ec4a85b",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 499,
+      "decisions": [
+        {
+          "id": 847,
+          "entity": "varo",
+          "field": "architecture",
+          "classification": "FATO_NARRADO",
+          "reason": "D384 retirada escalonada combinada por Varo com autoridades locais; acordo, não arquitetura nem retirada total concluída.",
+          "anchor_sha256_inventory": "9fc350e24ef92c998425b73dffddf590b74a3c0a9e9730ccfc1db8eec0e59d02",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 519,
+      "decisions": [
+        {
+          "id": 848,
+          "entity": "varo",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "fb30b448d4b159b7a3e1dfde7ffbf10af99c85859bf2a2b6590c9a5dae6f166c",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 619,
+      "decisions": [
+        {
+          "id": 849,
+          "entity": "cirn",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Círan permanece em Calderva, não embarca nesta coluna.",
+          "anchor_sha256_inventory": "8b80a81093d06e939588bd251959ff7e7a692f13703ebd9379b2669bf12fe2c7",
+          "semantic_certified": false
+        },
+        {
+          "id": 850,
+          "entity": "yra",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Yra permanece com equipes locais em Calderva.",
+          "anchor_sha256_inventory": "8b80a81093d06e939588bd251959ff7e7a692f13703ebd9379b2669bf12fe2c7",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 621,
+      "decisions": [
+        {
+          "id": 851,
+          "entity": "kairon",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "fee4c045e44fdd82ac1c6c4804ecc8eec8b37595449b8b9e29d955fce9c14740",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 625,
+      "decisions": [
+        {
+          "id": 852,
+          "entity": "kairon",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "5e78a3b0cb48f2027a83c0879c12d9c4f0fb74d5f3ee01ff323ef786657c2e28",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 657,
+      "decisions": [
+        {
+          "id": 853,
+          "entity": "maelis",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "be533c87440d83d265b991a487800a0812019647221978efcc9a30999fc4f306",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 659,
+      "decisions": [
+        {
+          "id": 854,
+          "entity": "miren",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "e69770170d06bcc65af79b6d0845dacfadd9cc89c20f1b2387667dad4797c713",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 665,
+      "decisions": [
+        {
+          "id": 855,
+          "entity": "kairon",
+          "field": "powers",
+          "classification": "ERRO_CAMPO_PODER",
+          "reason": "Força qualitativa ou alívio de responsabilidade não comprova habilidade nova ou escala de poder.",
+          "anchor_sha256_inventory": "ba2fe470becedbc205bf414a80cd31dca4656e91da7da92e894e1f64ff92b90e",
+          "semantic_certified": false
+        },
+        {
+          "id": 856,
+          "entity": "kairon",
+          "field": "behavior",
+          "classification": "FATO_NARRADO",
+          "reason": "Káiron aprende delicadeza em cena; não nova ficha permanente.",
+          "anchor_sha256_inventory": "ba2fe470becedbc205bf414a80cd31dca4656e91da7da92e894e1f64ff92b90e",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 669,
+      "decisions": [
+        {
+          "id": 857,
+          "entity": "calderva",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "15d0f6bbb033e05bd5b2541693aecb56c3c5b33c528ccbd887e45ef4f0d2524c",
+          "semantic_certified": false
+        },
+        {
+          "id": 858,
+          "entity": "legiao",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "15d0f6bbb033e05bd5b2541693aecb56c3c5b33c528ccbd887e45ef4f0d2524c",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 713,
+      "decisions": [
+        {
+          "id": 859,
+          "entity": "varo",
+          "field": "location",
+          "classification": "HOLD_LOCALIZACAO_INSUFICIENTE",
+          "reason": "Âncora de gesto não localiza por si; não atualizar localização atual.",
+          "anchor_sha256_inventory": "87c014da17497e6b3ae47f3adce240bd7faa150c33b90881f36542b23583b5eb",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 727,
+      "decisions": [
+        {
+          "id": 860,
+          "entity": "calderva",
+          "field": "relationships",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "057fe66c9740492b5de7974f5367b436a3cbf4a49604ec2275953b65669335d2",
+          "semantic_certified": false
+        },
+        {
+          "id": 861,
+          "entity": "legiao",
+          "field": "relationships",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "057fe66c9740492b5de7974f5367b436a3cbf4a49604ec2275953b65669335d2",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 767,
+      "decisions": [
+        {
+          "id": 862,
+          "entity": "kael",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "D386 16h38 Kael no edifício administrativo de Três Arcos.",
+          "anchor_sha256_inventory": "ce0097aebc255145d9fea5f02090b65401bbe52ac1c2624d6e0e374e37061451",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 773,
+      "decisions": [
+        {
+          "id": 863,
+          "entity": "kael",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "bb316b70144bb5c69d86cf488c8a3e281fdf0cf52e2b52fed62bec4df291d114",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 795,
+      "decisions": [
+        {
+          "id": 864,
+          "entity": "lysa",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "7bca139bf4289947962931be53ecb0cd377dd2e0856e21b60fa59f481faca9e4",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 809,
+      "decisions": [
+        {
+          "id": 865,
+          "entity": "kael",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "cd0f55d3a21a7fbc161f14f1b25bdb16b7435481cb3efb30359e562853fbad55",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 817,
+      "decisions": [
+        {
+          "id": 866,
+          "entity": "kael",
+          "field": "location",
+          "classification": "HOLD_LOCALIZACAO_INSUFICIENTE",
+          "reason": "Âncora de gesto não localiza por si; não atualizar localização atual.",
+          "anchor_sha256_inventory": "3365ed132b7c64e1645c731b9975e84e6debf7a79686078490f1cfedb5781ef6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 827,
+      "decisions": [
+        {
+          "id": 867,
+          "entity": "kael",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "28cc1b5fe7096dab6bd1349a6702fd3fc11d70c016ca329018db98c6b3611870",
+          "semantic_certified": false
+        },
+        {
+          "id": 868,
+          "entity": "lysa",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "28cc1b5fe7096dab6bd1349a6702fd3fc11d70c016ca329018db98c6b3611870",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 843,
+      "decisions": [
+        {
+          "id": 869,
+          "entity": "kael",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "0d508c09ce05e59c0f4d04f9f31a37c5df40ff299cd83bcdd26bbf9a7488c920",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 845,
+      "decisions": [
+        {
+          "id": 870,
+          "entity": "lysa",
+          "field": "voice",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "e3d1a819fd67b6f27aeb7dc658f15c2fe78002ed05813c3fa4c0bf718fa66989",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 853,
+      "decisions": [
+        {
+          "id": 871,
+          "entity": "forja-aurora",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Forja Aurora cenário de trabalho, não coordenada nova.",
+          "anchor_sha256_inventory": "90999513247309cc5bebe1a9cee6a670ec8044921c9482e9c7d4962661bdfb45",
+          "semantic_certified": false
+        },
+        {
+          "id": 872,
+          "entity": "brannik",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Brannik na Forja Aurora nessa cena.",
+          "anchor_sha256_inventory": "90999513247309cc5bebe1a9cee6a670ec8044921c9482e9c7d4962661bdfb45",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 869,
+      "decisions": [
+        {
+          "id": 873,
+          "entity": "naira",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "ccadee212462a8d831415151c91d5013d2b3a004cf9b19f0209630d3d1cb46c4",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 987,
+      "decisions": [
+        {
+          "id": 874,
+          "entity": "varo",
+          "field": "population",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "66138f9c147063ff772a29ab76dc8682c2a8a2463452839debbaca8a64558d6a",
+          "semantic_certified": false
+        },
+        {
+          "id": 875,
+          "entity": "varo",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "66138f9c147063ff772a29ab76dc8682c2a8a2463452839debbaca8a64558d6a",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1019,
+      "decisions": [
+        {
+          "id": 876,
+          "entity": "kael",
+          "field": "relationships",
+          "classification": "FATO_NARRADO",
+          "reason": "Kael trata Lucas como amigo, vínculo existente.",
+          "anchor_sha256_inventory": "03677d6711f729660677b2afb34e08fc45aa315864d93ee91cd26ba6af6a2dd6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1061,
+      "decisions": [
+        {
+          "id": 877,
+          "entity": "calderva",
+          "field": "relationships",
+          "classification": "FATO_NARRADO",
+          "reason": "Companheiros permanecem em Calderva; relação de presença temporária, não nova aliança.",
+          "anchor_sha256_inventory": "e3482d831051afbdea53dde01caab7701647154acff21651aeb8b33a120fe9ff",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1241,
+      "decisions": [
+        {
+          "id": 878,
+          "entity": "varo",
+          "field": "location",
+          "classification": "HOLD_LOCALIZACAO_INSUFICIENTE",
+          "reason": "Âncora de gesto não localiza por si; não atualizar localização atual.",
+          "anchor_sha256_inventory": "e030a7593d98408284cbd679c8422642ff3256a57f2cd3d84810c3c24354bd26",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1281,
+      "decisions": [
+        {
+          "id": 879,
+          "entity": "astra",
+          "field": "architecture",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "2b037ad189724aa302fc2ea80153cb85b586d15fab54fad15879c9051c508b3e",
+          "semantic_certified": false
+        },
+        {
+          "id": 880,
+          "entity": "astra",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "2b037ad189724aa302fc2ea80153cb85b586d15fab54fad15879c9051c508b3e",
+          "semantic_certified": false
+        },
+        {
+          "id": 881,
+          "entity": "astra",
+          "field": "location",
+          "classification": "FATO_NARRADO",
+          "reason": "Astra chega à praça; localização episódica.",
+          "anchor_sha256_inventory": "2b037ad189724aa302fc2ea80153cb85b586d15fab54fad15879c9051c508b3e",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1353,
+      "decisions": [
+        {
+          "id": 882,
+          "entity": "varo",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "229fc7d2b1cff2b014957c7513239e727c10be62012cb1d1ddf3afa71e0927f6",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1433,
+      "decisions": [
+        {
+          "id": 883,
+          "entity": "varo",
+          "field": "relationships",
+          "classification": "FATO_NARRADO",
+          "reason": "Varo observa amigo Lucas, vínculo existente.",
+          "anchor_sha256_inventory": "d9998a708de6b89751204c3ee1bf0d93ecb645af602eb1475bb1c8cec0c0943b",
+          "semantic_certified": false
+        },
+        {
+          "id": 884,
+          "entity": "varo",
+          "field": "behavior",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "d9998a708de6b89751204c3ee1bf0d93ecb645af602eb1475bb1c8cec0c0943b",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1579,
+      "decisions": [
+        {
+          "id": 885,
+          "entity": "lysa",
+          "field": "architecture",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "e54edf448ecd90c9e8553e32df59ef980886be074a22a09b4e45c418a5100e7d",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1631,
+      "decisions": [
+        {
+          "id": 886,
+          "entity": "lucas",
+          "field": "relationships",
+          "classification": "FATO_NARRADO",
+          "reason": "Miren referida como companheira de Lucas; vínculo existente.",
+          "anchor_sha256_inventory": "2667f9db040fcaa3adae3571c642640fe1ada978e5d212e45cb94aafa9368ca0",
+          "semantic_certified": false
+        },
+        {
+          "id": 887,
+          "entity": "varo",
+          "field": "relationships",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "2667f9db040fcaa3adae3571c642640fe1ada978e5d212e45cb94aafa9368ca0",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1822,
+      "decisions": [
+        {
+          "id": 888,
+          "entity": "lucas",
+          "field": "powers",
+          "classification": "ERRO_CAMPO_PODER",
+          "reason": "Força qualitativa ou alívio de responsabilidade não comprova habilidade nova ou escala de poder.",
+          "anchor_sha256_inventory": "bd3d982a7899cd04a9181e54fa99153a3180ec022500f321c9fd5bc17ab81010",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 1864,
+      "decisions": [
+        {
+          "id": 889,
+          "entity": "lysa",
+          "field": "appearance",
+          "classification": "ERRO_CAMPO_GESTO",
+          "reason": "Sorriso, olhar, expressão ou gesto não define voz/aparência permanente; não atribuir voz de agente ao lugar.",
+          "anchor_sha256_inventory": "5e2b928613e09b6c66678080c3124895390ba3e607934fff52d9c2dbab015fc0",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 2062,
+      "decisions": [
+        {
+          "id": 890,
+          "entity": "kairon",
+          "field": "voice",
+          "classification": "FATO_NARRADO",
+          "reason": "Criança elogia voz de Káiron, não especifica timbre.",
+          "anchor_sha256_inventory": "d9f3f0883e8874362776b7114304d8c725d1447800c0dc5374aadad1ff6ace58",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 2080,
+      "decisions": [
+        {
+          "id": 891,
+          "entity": "lucas",
+          "field": "role",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "84203beb3b7c12ae968ef3cb8d4c0aebfaeb171542bd95dcb6fae3de90bbbc7b",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 2108,
+      "decisions": [
+        {
+          "id": 892,
+          "entity": "kael",
+          "field": "architecture",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "fa632cfe60584935146c730078da81b3f4d6156c82712986c9ac8701fcd43eb1",
+          "semantic_certified": false
+        },
+        {
+          "id": 893,
+          "entity": "lysa",
+          "field": "architecture",
+          "classification": "FATO_EPISODICO_CAMPO_INADEQUADO",
+          "reason": "Interação ou cenário pontual não prova população, arquitetura, governança, vínculo novo ou traço permanente.",
+          "anchor_sha256_inventory": "fa632cfe60584935146c730078da81b3f4d6156c82712986c9ac8701fcd43eb1",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 2110,
+      "decisions": [
+        {
+          "id": 894,
+          "entity": "forja-aurora",
+          "field": "role",
+          "classification": "FATO_NARRADO",
+          "reason": "Correções aguardam engenheiros, trabalho pendente, não entregas realizadas.",
+          "anchor_sha256_inventory": "20d78f82fc8296c1dbe45061aa27264f501a0ef9acd8c0ae81c17f8bcd81425e",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 2169,
+      "decisions": [
+        {
+          "id": 895,
+          "entity": "astra",
+          "field": "voice",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "7853850219db6d2e5db26e9c5ae877b7f0d298b3e42c2b551999e051b34a7d67",
+          "semantic_certified": false
+        },
+        {
+          "id": 896,
+          "entity": "sistema",
+          "field": "voice",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "7853850219db6d2e5db26e9c5ae877b7f0d298b3e42c2b551999e051b34a7d67",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 2171,
+      "decisions": [
+        {
+          "id": 897,
+          "entity": "forja-aurora",
+          "field": "lifecycle",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "95ea49d142ccb9cef40cb884aeef5122d502757b28a6657509f1d851e594bbae",
+          "semantic_certified": false
+        },
+        {
+          "id": 898,
+          "entity": "argos",
+          "field": "lifecycle",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "95ea49d142ccb9cef40cb884aeef5122d502757b28a6657509f1d851e594bbae",
+          "semantic_certified": false
+        }
+      ]
+    },
+    {
+      "source": "history:02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line": 2195,
+      "decisions": [
+        {
+          "id": 899,
+          "entity": "calderva",
+          "field": "lifecycle",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "abc789764d9cbd35d345c40b25ad3553b6ee5851256c45827f9e90838b69b28e",
+          "semantic_certified": false
+        },
+        {
+          "id": 900,
+          "entity": "thalor",
+          "field": "lifecycle",
+          "classification": "METATEXTO_NAO_PROVA_EVENTO",
+          "reason": "Planejamento/comentário extradiegetico; não prova evento, identidade, estado, voz ou poderes.",
+          "anchor_sha256_inventory": "abc789764d9cbd35d345c40b25ad3553b6ee5851256c45827f9e90838b69b28e",
+          "semantic_certified": false
+        }
+      ]
+    }
+  ],
+  "guards": {
+    "no_new_facts_promoted": true,
+    "pending_d580_excluded": true,
+    "identity_merge": false,
+    "secret_export": false
+  },
+  "limitations": [
+    "All anchors reviewed; selected 30 contexts reread from original historical partitions. Others adjudicated conservatively on anchor and group, not full-scene semantic certification. No source hash recomputation or repeated bulk literal triage."
+  ]
+}
