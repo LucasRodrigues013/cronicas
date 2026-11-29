@@ -1,0 +1,200 @@
+{
+  "schema": "omega-semantic-context-adjudication-v1",
+  "base": "ba1940a91e0bb769d83416075b683c05d607eaf3",
+  "range": [
+    901,
+    920
+  ],
+  "next": 921,
+  "source_blob": "75906d2b8a2a780b530d8de07162f3d361e6886c",
+  "inventory_blob": "220b39f0b0cd562511c5d75a9edd08d947940024",
+  "mode": "EDITORIAL_STAGING_ONLY_SUPERSEDES_PROVISIONAL_ROUTING_FOR_RANGE",
+  "metrics": {
+    "records": 20,
+    "context_lines": 180,
+    "certified": 0,
+    "promoted": 0
+  },
+  "decisions": [
+    {
+      "id": 901,
+      "entity": "sistema",
+      "field": "behavior",
+      "line": 2253,
+      "classification": "FATO_NARRADO",
+      "reason": "SISTEMA observa manifestação artística espontânea; comentário situado, não nova regra permanente.",
+      "semantic_certified": false
+    },
+    {
+      "id": 902,
+      "entity": "varo",
+      "field": "role",
+      "line": 2293,
+      "classification": "FATO_NARRADO",
+      "reason": "VARO explicitamente comandante; avaliação jocosa do canto não muda função.",
+      "semantic_certified": false
+    },
+    {
+      "id": 903,
+      "entity": "lucas",
+      "field": "role",
+      "line": 2313,
+      "classification": "CAMPO_INADEQUADO",
+      "reason": "Olhar de Lucas para Varo não estabelece cargo.",
+      "semantic_certified": false
+    },
+    {
+      "id": 904,
+      "entity": "maelis",
+      "field": "location",
+      "line": 2341,
+      "classification": "CAMPO_INADEQUADO",
+      "reason": "Maelis apoia mão no ombro de Varo, presença contextual sem localização geográfica independente.",
+      "semantic_certified": false
+    },
+    {
+      "id": 905,
+      "entity": "miren",
+      "field": "voice",
+      "line": 2445,
+      "classification": "ERRO_CLASSIFICACAO",
+      "reason": "Sorriso não define voz.",
+      "semantic_certified": false
+    },
+    {
+      "id": 906,
+      "entity": "tres-arcos",
+      "field": "appearance",
+      "line": 2459,
+      "classification": "CAMPO_INADEQUADO",
+      "reason": "Descrição da escolha de Lucas, não aparência da cidade.",
+      "semantic_certified": false
+    },
+    {
+      "id": 907,
+      "entity": "tres-arcos",
+      "field": "powers",
+      "line": 2459,
+      "classification": "CAMPO_INADEQUADO",
+      "reason": "Lucas dispensa poderes na cena; não atribuir poderes à cidade.",
+      "semantic_certified": false
+    },
+    {
+      "id": 908,
+      "entity": "tres-arcos",
+      "field": "population",
+      "line": 2459,
+      "classification": "ERRO_CLASSIFICACAO",
+      "reason": "Menção a habitantes sem contagem; não população.",
+      "semantic_certified": false
+    },
+    {
+      "id": 909,
+      "entity": "casa-jardim-branco",
+      "field": "architecture",
+      "line": 2467,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "D386 22h04 Casa do Jardim Branco, local da cena, não arquitetura.",
+      "semantic_certified": false
+    },
+    {
+      "id": 910,
+      "entity": "miren",
+      "field": "relationships",
+      "line": 2549,
+      "classification": "FATO_NARRADO",
+      "reason": "Miren tem irmã; não nomear ou fundir identidade a partir desta âncora; preservar agência.",
+      "semantic_certified": false
+    },
+    {
+      "id": 911,
+      "entity": "casa-jardim-branco",
+      "field": "architecture",
+      "line": 2859,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "D387 07h18 Casa do Jardim Branco; local da cena, não arquitetura.",
+      "semantic_certified": false
+    },
+    {
+      "id": 912,
+      "entity": "kairon",
+      "field": "voice",
+      "line": 2901,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Voz audível na casa; sem timbre demonstrado.",
+      "semantic_certified": false
+    },
+    {
+      "id": 913,
+      "entity": "kairon",
+      "field": "location",
+      "line": 2901,
+      "classification": "FATO_NARRADO",
+      "reason": "Káiron ouvido na casa na manhã D387; não residência ou localização atual.",
+      "semantic_certified": false
+    },
+    {
+      "id": 914,
+      "entity": "sistema",
+      "field": "location",
+      "line": 3049,
+      "classification": "FALSO_POSITIVO",
+      "reason": "Sistema modular de produção, não entidade SISTEMA.",
+      "semantic_certified": false
+    },
+    {
+      "id": 915,
+      "entity": "maelis",
+      "field": "location",
+      "line": 3083,
+      "classification": "FATO_NARRADO",
+      "reason": "Maelis na entrada de área de assistência à saúde naquela cena.",
+      "semantic_certified": false
+    },
+    {
+      "id": 916,
+      "entity": "legiao",
+      "field": "architecture",
+      "line": 3243,
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "D387 pátio da Legião em uso diário, inclusive atividades civis supervisionadas; não dimensões arquitetônicas.",
+      "semantic_certified": false
+    },
+    {
+      "id": 917,
+      "entity": "lucas",
+      "field": "capabilities",
+      "line": 3327,
+      "classification": "FATO_NARRADO_QUALIFICADO",
+      "reason": "Lucas tem força superior quando utiliza recursos extraordinários; não novo nível ou limite.",
+      "semantic_certified": false
+    },
+    {
+      "id": 918,
+      "entity": "genese",
+      "field": "powers",
+      "line": 3329,
+      "classification": "FATO_NARRADO_QUALIFICADO",
+      "reason": "Evolução de GÊNESE permanece, armadura disponível; treino sem vantagens; não novo desbloqueio.",
+      "semantic_certified": false
+    },
+    {
+      "id": 919,
+      "entity": "lysa",
+      "field": "voice",
+      "line": 3775,
+      "classification": "ERRO_CLASSIFICACAO",
+      "reason": "Sorriso não define voz.",
+      "semantic_certified": false
+    },
+    {
+      "id": 920,
+      "entity": "maelis",
+      "field": "population",
+      "line": 3781,
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "reason": "Maelis propõe consulta a profissionais para projetos de saúde; não censo nem obra realizada.",
+      "semantic_certified": false
+    }
+  ]
+}
