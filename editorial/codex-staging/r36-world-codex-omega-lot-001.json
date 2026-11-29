@@ -1,0 +1,644 @@
+{
+  "schema": "worldroot-r36-world-codex-omega-editorial-lot-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "lot": "001",
+  "base_commit": "05f227546918967b51097c1f3c5dcb27a98919ad",
+  "status": "EDITORIAL_STAGING_ONLY",
+  "checkpoint": {
+    "day": 579,
+    "sequence": 50,
+    "engine_commit": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+    "archive_commit": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "preparation_blob": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+    "ratification_blob": "9a211acf0b47c6d33f5a9c81d0cfca12212ae533",
+    "canon_changed": false,
+    "engine_changed": false,
+    "narrative_started": false
+  },
+  "authority_order": [
+    "closed canon and literal sources with temporal scope",
+    "express author approvals within scope",
+    "legacy literal passages after semantic review",
+    "editorial proposals separate; no automatic promotion"
+  ],
+  "existing_registries": {
+    "character_v16": {
+      "path": "editorial/codex-staging/r36-character-consolidated-editorial-v16.json",
+      "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+      "status": "large_file_readback_blocked"
+    },
+    "reconciliation_v16_1": {
+      "path": "editorial/codex-staging/r36-character-field-reconciliation-v16.1.json",
+      "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+      "profile_resolution_records": 99
+    },
+    "evidence_index": {
+      "path": "editorial/codex-staging/r36-character-legacy-evidence-index-v1.json",
+      "blob": "4d89e6c338993424058fd6315314f51ced230d4e",
+      "metrics": {
+        "profiles": 99,
+        "profiles_with_hits": 56,
+        "total_lines": 296905,
+        "mentions": 38093
+      }
+    },
+    "approved_v15_v13": {
+      "commit": "1ee0ae1605740814f5c4c59d05e81a1cf87d5aaa",
+      "character_blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+      "world_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "scope": "Recuperações comprovadas V15/V13; não inclui propostas, deduções, segredos, ou promoção de D580."
+    },
+    "champion_recovery": {
+      "path": "editorial/codex-staging/r36-d579-author-approved-recovery-v1.json",
+      "blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "commit": "53ee77f2fb5544499940439080256270b8c0fe50",
+      "profiles": [
+        {
+          "id": "darius",
+          "history_count": 7
+        },
+        {
+          "id": "malrek",
+          "history_count": 6
+        },
+        {
+          "id": "toran",
+          "history_count": 8
+        }
+      ],
+      "link_count": 7,
+      "integrated": false
+    }
+  },
+  "observations": [
+    {
+      "id": "omega-001",
+      "entity": "varo",
+      "field": "autonomia_operacional",
+      "value": "D382: organizou resposta antes de Lucas chegar, sem aguardar sua ordem.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41902,
+        "anchor": "VARO havia organizado uma resposta antes mesmo de LUCAS chegar."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-002",
+      "entity": "rhem",
+      "field": "responsabilidade_observada",
+      "value": "D382: coordenou proteção das rotas de retirada.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41908,
+        "anchor": "RHEM coordenava a proteção das rotas de retirada."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-003",
+      "entity": "toran",
+      "field": "responsabilidade_observada",
+      "value": "D382: acompanhou socorristas.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41910,
+        "anchor": "TORAN acompanhava os socorristas."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-004",
+      "entity": "darius",
+      "field": "cooperação_operacional",
+      "value": "D382: verificava áreas vulneráveis com Seron.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41912,
+        "anchor": "SERON e DARIUS verificavam áreas vulneráveis."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-005",
+      "entity": "seron",
+      "field": "cooperação_operacional",
+      "value": "D382: verificava áreas vulneráveis com Darius.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41912,
+        "anchor": "SERON e DARIUS verificavam áreas vulneráveis."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-006",
+      "entity": "tavren",
+      "field": "responsabilidade_observada",
+      "value": "D382: mantinha os canais de comunicação disponíveis.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41914,
+        "anchor": "TAVREN mantinha os canais disponíveis de comunicação."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-007",
+      "entity": "maelis",
+      "field": "cooperação_civil",
+      "value": "D382: organizou pontos de atendimento com profissionais de Calderva.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41916,
+        "anchor": "MAELIS e os profissionais de Calderva haviam organizado pontos de atendimento."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-008",
+      "entity": "selda",
+      "field": "responsabilidade_observada",
+      "value": "D382: comandava a resposta civil.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-006",
+        "git_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+        "day": 382,
+        "line": 41918,
+        "anchor": "SELDA comandava a resposta civil."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-009",
+      "entity": "varo",
+      "field": "evolução_diplomática",
+      "value": "D574: apresentou finalidades gerais dos dezenove sistemas de defesa e propôs conhecimento técnico de Halvern antes de qualquer implantação.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PI-D574-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "4a55d1b5f78d2ccdfdad5695a72ab0c3c58dc43c",
+        "day": 574,
+        "line": 136,
+        "anchor": "Varo abriu a apresentação dos dezenove sistemas de defesa da Cidade Livre, mostrando suas finalidades gerais. O comandante propôs que representantes técnicos de Halvern conhecessem os meios de alerta, proteção e resgate antes de selecionar qualquer proposta de implantação."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-010",
+      "entity": "varo",
+      "field": "valores_expressos",
+      "value": "D574: defendeu autonomia dos vizinhos em sua própria proteção.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PI-D574-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "4a55d1b5f78d2ccdfdad5695a72ab0c3c58dc43c",
+        "day": 574,
+        "line": 140,
+        "anchor": "**VARO —** Prefiro um vizinho capaz de proteger seu povo a um vizinho que precise pedir minha autorização toda vez que ouve um barulho."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-011",
+      "entity": "varo",
+      "field": "missão_humanitária",
+      "value": "D575: orientou legionários a prestar auxílio sem exigir obediência.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PII-D575-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "37e5c8d6fd54bc422524ba66122e2e424e49d892",
+        "day": 575,
+        "line": 106,
+        "anchor": "**VARO —** Vocês vão levar auxílio, não exigir obediência. A segurança da equipe importa. A segurança de quem recebe também."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-012",
+      "entity": "varo",
+      "field": "presença_observada",
+      "value": "D576: acompanhou a partida em Campo Aurora com os responsáveis pela segurança.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PIII-D576-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "abb6693272c4478e83bb071f5de7b8b8004101b7",
+        "day": 576,
+        "line": 136,
+        "anchor": "O vento agitava as bandeiras do Campo Aurora. Varo assistiu à saída com os responsáveis pela segurança, sem transformar a missão em desfile."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-013",
+      "entity": "varo",
+      "field": "vestuário_projeto",
+      "value": "D578: Miren solicitou roupas elegantes não régias para sua representação da Legião; não prova entrega.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PV-D578-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f76077f699aa4fe231a0f78e80a9288c2e3c6106",
+        "day": 578,
+        "line": 271,
+        "anchor": "**MIREN —** Precisamos de roupas para a conferência. Kael, Lysa, Astra, eu, Lucas e Varo para as ocasiões em que representar a Legião. Queremos que sejam elegantes, mas não roupas de uma corte real."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-014",
+      "entity": "varo",
+      "field": "vestuário_projeto",
+      "value": "D579: modelos de Lysa e Varo aguardavam adaptação quando pudessem comparecer; custódia não demonstrada.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C09-PI-D579-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f4d525cba99dd7d275dc0cb2c45612df96a956b4",
+        "day": 579,
+        "line": 1105,
+        "anchor": "Quando ele saiu, levou consigo o traje básico ajustado para as próximas sessões e combinou as provas das peças restantes. Os modelos de Lysa e Varo seriam adaptados quando pudessem comparecer, e Lucas seria chamado em um horário que não interferisse nas atividades da Forja."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-015",
+      "entity": "item:argos-gravetos-d579",
+      "field": "custódia_observada",
+      "value": "D579 23h02: Lucas colocou miniatura em prateleira da Torre do Criador, perto da maquete da ponte.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C09-PI-D579-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f4d525cba99dd7d275dc0cb2c45612df96a956b4",
+        "day": 579,
+        "line": 2263,
+        "anchor": "Lucas colocou a pequena aeronave de gravetos sobre a prateleira, perto da maquete da ponte."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-016",
+      "entity": "item:argos-gravetos-d579",
+      "field": "origem_observada",
+      "value": "D579: criança construiu a miniatura num posto de Halvern, não é aeronave operacional.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C09-PI-D579-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f4d525cba99dd7d275dc0cb2c45612df96a956b4",
+        "day": 579,
+        "line": 2281,
+        "anchor": "O ARGOS de gravetos que uma criança havia construído num posto de Halvern."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-017",
+      "entity": "lucas",
+      "field": "manuseio_observado",
+      "value": "D579: Lucas levantou o pequeno ARGOS de gravetos durante conversa após a missão.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C09-PI-D579-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f4d525cba99dd7d275dc0cb2c45612df96a956b4",
+        "day": 579,
+        "line": 2021,
+        "anchor": "Lucas levantou o pequeno ARGOS de gravetos."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-018",
+      "entity": "lucas",
+      "field": "manifestação_observada",
+      "value": "D579: criou pequena quantidade de água para teste da cobertura e calhas com responsáveis locais.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C09-PI-D579-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f4d525cba99dd7d275dc0cb2c45612df96a956b4",
+        "day": 579,
+        "line": 801,
+        "anchor": "Ordan trouxe duas das caixas vazias. Dorek e os trabalhadores verificaram os encaixes, os apoios e a passagem. Lucas criou água numa pequena quantidade para que os responsáveis observassem o percurso pela cobertura e pelas calhas."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-019",
+      "entity": "lucas",
+      "field": "manifestação_observada",
+      "value": "D578: manifestou ponte sobre a corrente, sem atribuir técnica nova.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PV-D578-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f76077f699aa4fe231a0f78e80a9288c2e3c6106",
+        "day": 578,
+        "line": 211,
+        "anchor": "Uma ponte inteira ergueu-se sobre a corrente."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-020",
+      "entity": "lucas",
+      "field": "manifestação_observada",
+      "value": "D578: 23,6 km de nova guia tomaram forma respeitando caminhos existentes.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PV-D578-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f76077f699aa4fe231a0f78e80a9288c2e3c6106",
+        "day": 578,
+        "line": 223,
+        "anchor": "Vinte e três quilômetros e seiscentos metros de nova guia tomaram forma em uma sucessão grandiosa de arcos, plataformas e trechos elevados. As estruturas acompanharam o terreno, atravessaram os caminhos demarcados e deixaram livres os pontos de circulação existentes."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-021",
+      "entity": "ferrovia:ligação-d578",
+      "field": "estado_operacional",
+      "value": "D578: ligação fisicamente conectada, 31,6 km; não implica serviço comercial.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PV-D578-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f76077f699aa4fe231a0f78e80a9288c2e3c6106",
+        "day": 578,
+        "line": 243,
+        "anchor": "**ADELA —** Trinta e um quilômetros e seiscentos metros. A linha está fisicamente conectada."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    },
+    {
+      "id": "omega-022",
+      "entity": "ferrovia:ligação-d578",
+      "field": "teste",
+      "value": "D578: primeira composição percorreu ligação integral sem passageiros em ensaio acompanhado.",
+      "status": "RECUPERADO",
+      "scope": "HISTORICAL_OBSERVATION_NOT_CURRENT_STATE",
+      "source": {
+        "path": "episodes/LVI-C08-PV-D578-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f76077f699aa4fe231a0f78e80a9288c2e3c6106",
+        "day": 578,
+        "line": 245,
+        "anchor": "A Forja começou os ensaios de integração. A primeira composição percorreu a ligação completa sem passageiros, sob condução dos operadores e com acompanhamento das equipes posicionadas ao longo da rota."
+      },
+      "exact_readback": true,
+      "operation": "append_or_deduplicate_existing_observation_never_overwrite"
+    }
+  ],
+  "champion_identity_guard": {
+    "original_roster_from_prior_sidecar": [
+      "varo",
+      "cirn",
+      "seron",
+      "rhem",
+      "tavren",
+      "darius",
+      "malrek",
+      "edric",
+      "toran",
+      "sael"
+    ],
+    "source": {
+      "path": "history/sources/01_DIA_001_A_383_FONTE_LITERAL.txt.part-002",
+      "git_blob": "3449845d3854daa62af01333e4efd1a2c615b6a4",
+      "day": 136,
+      "authority": "LEGACY_LITERAL_READBACK",
+      "evidence": [
+        {
+          "line": 27934,
+          "anchor": "VARO. CÍRAN. SERON. RHEM. TAVREN. DARIUS. MALREK. EDRIC. TORAN. SAEL."
+        },
+        {
+          "line": 27936,
+          "anchor": "— Nós dez somos parte dos trezentos originais — explicou. — Cada um possui uma especialidade que pode complementar as outras."
+        }
+      ]
+    },
+    "independent_roster_readback": "blocked on >1MB source part-002; prior source-bound record retained",
+    "new_native_id_assignment": false,
+    "known_late_dates_are_not_current_location": true
+  },
+  "link_correction": {
+    "from": "item:argos-gravetos-d579",
+    "to": "torre-criador",
+    "relation": "ARMAZENADO_D579",
+    "status": "RECUPERADO",
+    "previous_evidence": "V13 cited D541 tower dimensions; preserve original link and prior source in history",
+    "replacement_evidence_id": "omega-015",
+    "additional_origin_evidence_id": "omega-016",
+    "activation": false
+  },
+  "compatibility_holds": [
+    {
+      "id": "d580-label",
+      "old": "UNRATIFIED_DRAFT_ONLY",
+      "correct_interpretation": "AUTHOR_APPROVED_AWAITING_ATOMIC_CANON_CLOSURE",
+      "action": "interpretation-only; no changes to D580 or V13"
+    },
+    {
+      "id": "elyrien-type",
+      "old": "V15 magic_repertoire changed array of spell_id to string",
+      "action": "no activation until typed repertoire consumer validated; preserve original typed array and stage observation separately"
+    }
+  ],
+  "coverage": {
+    "literal_sources": 6,
+    "literal_chunks": 4626,
+    "nominal_days": "D001-D528 (labels, not proof of each day)",
+    "closed_episode_records": 50,
+    "closed_scope": "D529-D579 including overlap and chronological exceptions",
+    "semantic_reviewed_days": [
+      382,
+      574,
+      575,
+      576,
+      578,
+      579
+    ],
+    "complete": false,
+    "unreadable_large_registries": [
+      "V15",
+      "V13",
+      "V16"
+    ],
+    "binary_sqlite_not_replayed": true
+  },
+  "domain_queue": [
+    [
+      "Character Codex",
+      "partial",
+      "finish native ID mapping and historical recoveries, then visual/prospective review"
+    ],
+    [
+      "Bestiary Codex",
+      "pending",
+      "legacy fauna semantic review"
+    ],
+    [
+      "Flora & Ecology Codex",
+      "pending",
+      "habitats and ecological interactions"
+    ],
+    [
+      "World Atlas",
+      "pending",
+      "existing atlas, geographic and temporal routes"
+    ],
+    [
+      "Dungeon Codex",
+      "pending",
+      "historical exploration and prospective separation"
+    ],
+    [
+      "Arcane Grimoire",
+      "blocked",
+      "typed compatibility and learned vs demonstrated"
+    ],
+    [
+      "Education & Schools Codex",
+      "pending",
+      "AERÚN and regional schools"
+    ],
+    [
+      "City Codex",
+      "partial",
+      "verify existing structure and local infrastructure"
+    ],
+    [
+      "Technology Codex",
+      "partial",
+      "D578 railway evidence; recover all versions"
+    ],
+    [
+      "Arsenal & Artifact Codex",
+      "partial",
+      "D579 miniature evidence"
+    ],
+    [
+      "Civilization Codex",
+      "pending",
+      "regional autonomy and politics"
+    ],
+    [
+      "Economy & Culture Codex",
+      "pending",
+      "trade, crafts and festivals"
+    ],
+    [
+      "Historical Timeline",
+      "partial",
+      "dated observations above"
+    ],
+    [
+      "Mystery Registry",
+      "pending",
+      "preserve hypotheses and knowledge scope"
+    ],
+    [
+      "Universal Knowledge Graph",
+      "partial",
+      "D579 correction staged only"
+    ],
+    [
+      "Author Secrets Registry",
+      "restricted",
+      "do not expose or copy into general retrieval"
+    ],
+    [
+      "Evidence Registry",
+      "partial",
+      "reuse historical index and exact anchors"
+    ],
+    [
+      "Manifesto de integração",
+      "partial",
+      "this checkpoint; no production activation"
+    ],
+    [
+      "Relatório de auditoria",
+      "partial",
+      "structural anchor checks only"
+    ],
+    [
+      "Fila de pendências",
+      "partial",
+      "resume below"
+    ]
+  ],
+  "audit": {
+    "exact_checks": 22,
+    "passed": 22,
+    "failed": [],
+    "native_ci_executed": false,
+    "independent_audit": false,
+    "benchmark_168_completed": false,
+    "global_score": null
+  },
+  "resume": {
+    "next": "Read large legacy files through source parts or Drive exact sources; map 99 V16 IDs and verify all ten champion identities; continue D538–D573 primary prose scanning, then fauna/ecology and D448 attachment reconciliation.",
+    "production_hold": true,
+    "no_full_merge": true
+  }
+}
