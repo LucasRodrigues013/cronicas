@@ -1,0 +1,6254 @@
+{
+  "schema": "worldroot-r36-omega-reconciliation-index-v1",
+  "lot": "005A",
+  "checkpoint": {
+    "day": 579,
+    "sequence": 50
+  },
+  "base_checkpoint": "bf070dfc7d26a7772902d60aedf0fe4be28de1ac",
+  "status": "EDITORIAL_COMPOSITE_INDEX_NOT_NATIVE_OVERLAY",
+  "source_integrity": {
+    "v13char": {
+      "expected": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+      "computed": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+      "bytes": 3414099,
+      "pass": true
+    },
+    "v15": {
+      "expected": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+      "computed": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+      "bytes": 3592114,
+      "pass": true
+    },
+    "v13world": {
+      "expected": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "computed": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "bytes": 1515433,
+      "pass": true
+    },
+    "v16": {
+      "expected": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+      "computed": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+      "bytes": 1201161,
+      "pass": true
+    },
+    "v161": {
+      "expected": "86e6674c03917e51c40bce1a012686a75c69ceef",
+      "computed": "86e6674c03917e51c40bce1a012686a75c69ceef",
+      "bytes": 145488,
+      "pass": true
+    },
+    "approved": {
+      "expected": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "computed": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "bytes": 47602,
+      "pass": true
+    },
+    "base": {
+      "expected": "3f004e6209a46b42a35291bb40fee8386bc7d6ca",
+      "computed": "3f004e6209a46b42a35291bb40fee8386bc7d6ca",
+      "bytes": 1209480,
+      "pass": true
+    },
+    "manifest": {
+      "expected": "557ea2df03d7dafd93b09f8b4a8b600c3d11cb15",
+      "computed": "557ea2df03d7dafd93b09f8b4a8b600c3d11cb15",
+      "bytes": 6884,
+      "pass": true
+    }
+  },
+  "authority": {
+    "approved_commit": "1ee0ae1605740814f5c4c59d05e81a1cf87d5aaa",
+    "approved_scope": "Recuperações comprovadas V15/V13; não inclui propostas, deduções, segredos, ou promoção de D580.",
+    "manifest_ref": "557ea2df03d7dafd93b09f8b4a8b600c3d11cb15",
+    "no_auto_promotion": true
+  },
+  "metrics": {
+    "v13char_fields": 3858,
+    "v15_fields": 3858,
+    "v13world_fields": 2065,
+    "v16_fields": 3978,
+    "v15_status": {
+      "RECUPERADO": 408,
+      "COMPLETADO": 1459,
+      "PENDENTE_FONTE": 1920,
+      "CANONICO": 22,
+      "SEGREDO": 29,
+      "NAO_APLICAVEL": 18,
+      "DEDUZIDO": 2
+    },
+    "v13world_status": {
+      "RECUPERADO": 580,
+      "PENDENTE_FONTE": 1417,
+      "COMPLETADO": 57,
+      "CANONICO": 7,
+      "SEGREDO": 4
+    },
+    "v16_status": {
+      "RECUPERADO": 434,
+      "COMPLETADO": 1459,
+      "PENDENTE_FONTE": 2014,
+      "CANONICO": 22,
+      "SEGREDO": 29,
+      "NAO_APLICAVEL": 18,
+      "DEDUZIDO": 2
+    },
+    "v13_to_v15_changes": 61,
+    "projection": {
+      "equal": 3829,
+      "redacted_secret": 29,
+      "other": [],
+      "missing": [],
+      "extra_fields": []
+    },
+    "character_ids": 99,
+    "world_ids": 96,
+    "combined_unique": 195,
+    "duplicates": {
+      "v15": 0,
+      "v16": 0,
+      "world": 0,
+      "cross": []
+    },
+    "base_missing": [],
+    "missing_required": [],
+    "structural_field_issues": [],
+    "link_count": 32,
+    "orphan_links": [],
+    "alias_issues": [],
+    "native_runtime_executed": false
+  },
+  "field_changes": [
+    {
+      "id": "lucas",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "lucas",
+      "field": "magic_repertoire",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "lucas",
+      "field": "equipment",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "lucas",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "miren",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "varo",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "varo",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "kael",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "lysa",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "nox",
+      "field": "skills",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "nox",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "rumo",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "kairon",
+      "field": "origin",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "kairon",
+      "field": "equipment",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "kairon",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "REMAIN_PENDING"
+    },
+    {
+      "id": "caedren",
+      "field": "equipment",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "caedren",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "astra",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "brannik",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "naira",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "naira",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "REMAIN_PENDING"
+    },
+    {
+      "id": "sael",
+      "field": "equipment",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "sael",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "dorek",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "maelis",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "maelis",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "seron",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "edric",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "edric",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "nixa",
+      "field": "relationships",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "nixa",
+      "field": "skills",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "nixa",
+      "field": "values",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "COMPLETADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "COMPLETADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "PROSPECTIVE_ONLY"
+    },
+    {
+      "id": "nixa",
+      "field": "origin",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "REMAIN_PENDING"
+    },
+    {
+      "id": "nixa",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "REMAIN_PENDING"
+    },
+    {
+      "id": "tavren",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "tavren",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "rhem",
+      "field": "skills",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "rhem",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "rhem",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "cirn",
+      "field": "inventory",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "thaeron",
+      "field": "magic_repertoire",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "tharvek",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "tharvek",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "bressa",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "bressa",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "elyrien",
+      "field": "magic_repertoire",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "RECUPERADO",
+        "type": "array"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "TYPED_HISTORY_ADAPTER_REQUIRED"
+    },
+    {
+      "id": "ira",
+      "field": "values",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "COMPLETADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "COMPLETADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "PROSPECTIVE_ONLY"
+    },
+    {
+      "id": "ira",
+      "field": "skills",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "COMPLETADO",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "COMPLETADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "PROSPECTIVE_ONLY"
+    },
+    {
+      "id": "ira",
+      "field": "origin",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "REMAIN_PENDING"
+    },
+    {
+      "id": "ira",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": false,
+      "route": "REMAIN_PENDING"
+    },
+    {
+      "id": "adela",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "ilva",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "ivena",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "ivena",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "ordan",
+      "field": "relationships",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "ordan",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "ordan",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "edrik",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "edrik",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "sella",
+      "field": "location",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    },
+    {
+      "id": "sella",
+      "field": "history",
+      "prior": {
+        "blob": "c88d6d794ec09738eb53e25facb2f0a615fad9b0",
+        "status": "PENDENTE_FONTE",
+        "type": "string"
+      },
+      "current": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "status": "RECUPERADO",
+        "type": "string"
+      },
+      "value_changed": true,
+      "scope_changed": true,
+      "route": "APPROVED_RECOVERY_SCOPE_RETAIN_PROVENANCE"
+    }
+  ],
+  "character_index": [
+    {
+      "id": "lucas",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "lucas"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "lucas"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          9,
+          10
+        ]
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 11,
+        "COMPLETADO": 19,
+        "PENDENTE_FONTE": 10
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "miren",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "miren"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "miren"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          0
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 12,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 13
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "varo",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "varo"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "varo"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          11
+        ]
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 11,
+        "COMPLETADO": 17,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 11,
+        "SEGREDO": 1
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "kael",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "kael"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "kael"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "COMPLETADO": 19,
+        "PENDENTE_FONTE": 13,
+        "SEGREDO": 1
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "lysa",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "lysa"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "lysa"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          1
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 18,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 14
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "nox",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "nox"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "nox"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 13,
+        "PENDENTE_FONTE": 15,
+        "NAO_APLICAVEL": 6
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "sistema",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "sistema"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "sistema"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 13,
+        "PENDENTE_FONTE": 14,
+        "NAO_APLICAVEL": 6
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "rumo",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "rumo"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "rumo"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 14,
+        "PENDENTE_FONTE": 14,
+        "NAO_APLICAVEL": 6
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "kairon",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "kairon"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "kairon"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          13
+        ]
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 12,
+        "COMPLETADO": 15,
+        "PENDENTE_FONTE": 13,
+        "SEGREDO": 1
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "caedren",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "caedren"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "caedren"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 20,
+        "PENDENTE_FONTE": 13
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "astra",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "astra"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "astra"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          2
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 17,
+        "COMPLETADO": 1,
+        "PENDENTE_FONTE": 22,
+        "CANONICO": 1
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "brannik",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "brannik"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "brannik"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 9,
+        "COMPLETADO": 19,
+        "PENDENTE_FONTE": 13,
+        "SEGREDO": 1
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "naira",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "naira"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "naira"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          3
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 19,
+        "PENDENTE_FONTE": 16
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "sael",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "sael"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "sael"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "CANONICO": 1,
+        "COMPLETADO": 21,
+        "PENDENTE_FONTE": 14
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "dorek",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "dorek"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "dorek"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 20,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 16
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "maelis",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "maelis"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "maelis"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          4
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 15
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "reva",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "reva"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "reva"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          5
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 19,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "ysol",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "ysol"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "ysol"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          0
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "seron",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "seron"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "seron"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          1
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 17
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "luren",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "luren"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "luren"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          2
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "CANONICO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 22
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "edric",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "edric"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "edric"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          3
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "COMPLETADO": 14,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "nixa",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "nixa"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "nixa"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          4
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 13,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "tavren",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "tavren"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "tavren"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          5
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "COMPLETADO": 17,
+        "DEDUZIDO": 1,
+        "PENDENTE_FONTE": 16,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "rhem",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "rhem"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "rhem"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          6
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 15,
+        "DEDUZIDO": 1,
+        "PENDENTE_FONTE": 17
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "cirn",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "cirn"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "cirn"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          12
+        ]
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          7
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 9,
+        "COMPLETADO": 14,
+        "PENDENTE_FONTE": 17
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "thalor-althea",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "thalor-althea"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "thalor-althea"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          6
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 18,
+        "PENDENTE_FONTE": 16
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "thaeron",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "thaeron"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "thaeron"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 21,
+        "PENDENTE_FONTE": 14
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "iriel",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "iriel"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "iriel"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          8
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 19
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "talis",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "talis"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "talis"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 16,
+        "SEGREDO": 6,
+        "PENDENTE_FONTE": 13
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "tharvek",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "tharvek"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "tharvek"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 21,
+        "PENDENTE_FONTE": 13
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "bressa",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "bressa"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "bressa"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          7
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "COMPLETADO": 21,
+        "PENDENTE_FONTE": 16
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "elyrien",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "elyrien"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "elyrien"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "COMPLETADO": 18,
+        "PENDENTE_FONTE": 15
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "virandor",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "virandor"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "virandor"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          9
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 23
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "elen",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "elen"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "elen"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          10
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 21,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "neris",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "neris"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "neris"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          11
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 13,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "velkar",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "velkar"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "velkar"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          12
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 15,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "serakh",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "serakh"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "serakh"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          13
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "varkhess",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "varkhess"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "varkhess"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "CANONICO": 1,
+        "COMPLETADO": 18,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "orelia",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "orelia"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "orelia"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          8
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 20,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "rhazek",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "rhazek"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "rhazek"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          14
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "lethira",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "lethira"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "lethira"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          15
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "serina",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "serina"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "serina"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          9
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 20,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "morvek",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "morvek"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "morvek"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          16
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "avelna",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "avelna"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "avelna"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 19,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 19
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "ithran",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "ithran"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "ithran"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          17
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "vesra",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "vesra"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "vesra"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          18
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 21,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "nelo",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "nelo"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "nelo"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          19
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 23
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "maia",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "maia"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "maia"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          20
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 21,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "ira",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "ira"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "ira"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          21
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "CANONICO": 1,
+        "COMPLETADO": 15,
+        "PENDENTE_FONTE": 23
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "adela",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "adela"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "adela"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          10
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 20,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 17
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "edran",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "edran"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "edran"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          22
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 14,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "enna",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "enna"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "enna"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 19,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "veskan",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "veskan"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "veskan"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          23
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 22
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "lyra",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "lyra"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "lyra"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          11
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 22,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "aeldric",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "aeldric"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "aeldric"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          24
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "ilva",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "ilva"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "ilva"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          12
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 16
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "serenna",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "serenna"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "serenna"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          13
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 21,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "yra",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "yra"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "yra"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          14
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "COMPLETADO": 18,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "seris",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "seris"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "seris"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          15
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "ivena",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "ivena"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "ivena"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          16
+        ]
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 20,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 16
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "ordan",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "ordan"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "ordan"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          25
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "edrik",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "edrik"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "edrik"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          26
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 19
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "sella",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "sella"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "sella"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          27
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "CANONICO": 1,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 19
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "merovan",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "merovan"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "merovan"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          28
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 21,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "vessa",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "vessa"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "vessa"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          29
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "aurel",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "aurel"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "aurel"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          30
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 18,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "seyra",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "seyra"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "seyra"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          31
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 21,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "rael",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "rael"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "rael"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          32
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "eren",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "eren"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "eren"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          33
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 18,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "hedra",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "hedra"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "hedra"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          34
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 21,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "orven",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "orven"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "orven"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          35
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "nemi",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "nemi"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "nemi"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          36
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 18,
+        "SEGREDO": 3
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:tessa-maren",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:tessa-maren"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:tessa-maren"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          37
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:beren-tol",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:beren-tol"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:beren-tol"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          38
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 2,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:sarela",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:sarela"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:sarela"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 15,
+        "PENDENTE_FONTE": 22
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:nemia",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:nemia"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:nemia"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 21,
+        "SEGREDO": 2
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:aida",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:aida"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:aida"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          39
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 1,
+        "COMPLETADO": 18,
+        "PENDENTE_FONTE": 21
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:teria",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:teria"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:teria"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          40
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:aliria",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:aliria"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:aliria"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          41
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 16,
+        "PENDENTE_FONTE": 18
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:darien",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:darien"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:darien"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          42
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "candidate:severo",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "candidate:severo"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "candidate:severo"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          43
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "COMPLETADO": 17,
+        "PENDENTE_FONTE": 20
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-tessa-arin",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-tessa-arin"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-tessa-arin"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          44
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "PENDENTE_FONTE": 31,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-tessa-morven",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-tessa-morven"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-tessa-morven"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          45
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 27,
+        "COMPLETADO": 8
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-tessa-municipal",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-tessa-municipal"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-tessa-municipal"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          46
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "PENDENTE_FONTE": 28,
+        "COMPLETADO": 8
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-marek-solen",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-marek-solen"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-marek-solen"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          47
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "PENDENTE_FONTE": 28,
+        "COMPLETADO": 8
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-ferran-dosk",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-ferran-dosk"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-ferran-dosk"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          48
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 27,
+        "COMPLETADO": 8
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-loris-marinheiro",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-loris-marinheiro"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-loris-marinheiro"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          49
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 30,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-veskan-rohl",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-veskan-rohl"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-veskan-rohl"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          50
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "PENDENTE_FONTE": 31,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-durghan-uzgor",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-durghan-uzgor"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-durghan-uzgor"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          51
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 6,
+        "PENDENTE_FONTE": 29
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-grazha-uzgor",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-grazha-uzgor"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-grazha-uzgor"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          52
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 6,
+        "PENDENTE_FONTE": 27
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-korr-uzgor",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-korr-uzgor"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-korr-uzgor"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          53
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 5,
+        "PENDENTE_FONTE": 29
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-elyan-legiao",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-elyan-legiao"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-elyan-legiao"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          54
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 32,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-oren-legiao",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-oren-legiao"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-oren-legiao"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          55
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "PENDENTE_FONTE": 31,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-elion-genese",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-elion-genese"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-elion-genese"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          56
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 32,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-fen-registro",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-fen-registro"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-fen-registro"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          57
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 32,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "chr-halden-cozinheiro",
+      "base_field_ref": {
+        "blob": "af5460c70f5effeba851ad04b25d73ac4945fd76",
+        "collection": "characters",
+        "id": "chr-halden-cozinheiro"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "chr-halden-cozinheiro"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          58
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "PENDENTE_FONTE": 31,
+        "COMPLETADO": 5
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "darius",
+      "base_field_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "collection": "profiles",
+        "id": "darius"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "darius"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          59
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 9,
+        "PENDENTE_FONTE": 31
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "malrek",
+      "base_field_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "collection": "profiles",
+        "id": "malrek"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "malrek"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          60
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "PENDENTE_FONTE": 32
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    },
+    {
+      "id": "toran",
+      "base_field_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "collection": "profiles",
+        "id": "toran"
+      },
+      "projection_ref": {
+        "blob": "0e8148b2a95997417a9891d0739740a94dd3c98b",
+        "id": "toran"
+      },
+      "historical_additions_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "design_proposal_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": [
+          61
+        ]
+      },
+      "design_age_ref": {
+        "blob": "86e6674c03917e51c40bce1a012686a75c69ceef",
+        "indices": []
+      },
+      "status_counts": {
+        "RECUPERADO": 9,
+        "PENDENTE_FONTE": 31
+      },
+      "activation": "HOLD_NATIVE_AND_SEMANTIC_VALIDATION"
+    }
+  ],
+  "world_index": [
+    {
+      "id": "egide-dupla",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "egide-dupla"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "muralha-viva",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "muralha-viva"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "tridente-runico",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "tridente-runico"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "sol-feerico",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "sol-feerico"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "anel-cronos",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "anel-cronos"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "raizes-pedra",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "raizes-pedra"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "ancoras-limiar",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "ancoras-limiar"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "coracoes-reserva",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "coracoes-reserva"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "oraculo-aurora",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "oraculo-aurora"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "malha-dissipacao",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "malha-dissipacao"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "veu-ruptura",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "veu-ruptura"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "veu-mil-horizontes",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "veu-mil-horizontes"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "canto-vigilia",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "canto-vigilia"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "sentinelas-ebano",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "sentinelas-ebano"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "vaga-lumes-horizonte",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "vaga-lumes-horizonte"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "portoes-verdade",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "portoes-verdade"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "circulos-socorro",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "circulos-socorro"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "ceu-respirante",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "ceu-respirante"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "casa-abraca",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "casa-abraca"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "ultimo-horizonte",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "ultimo-horizonte"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "base-aurora",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "base-aurora"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 19
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "torre-criador",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "torre-criador"
+      },
+      "status_counts": {
+        "RECUPERADO": 14,
+        "CANONICO": 4,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 11
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "horizonte-aberto",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "horizonte-aberto"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 19
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "malha-aurora",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "malha-aurora"
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 15
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "argos",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "argos"
+      },
+      "status_counts": {
+        "RECUPERADO": 16,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 8
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "asa-livre",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "asa-livre"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "sete-caminhos-cedro",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "sete-caminhos-cedro"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 19
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "ponte-retorno",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "ponte-retorno"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 19
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "ferro-horizonte",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "ferro-horizonte"
+      },
+      "status_counts": {
+        "RECUPERADO": 9,
+        "PENDENTE_FONTE": 13
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "coracao-aerun",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "coracao-aerun"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "niraven",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "niraven"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "aerun-instituto",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "aerun-instituto"
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "CANONICO": 1,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "aerun-guardiao",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "aerun-guardiao"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 19
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "tres-arcos",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "tres-arcos"
+      },
+      "status_counts": {
+        "RECUPERADO": 12,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 7
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "arvendell",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "arvendell"
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "PENDENTE_FONTE": 12
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "thalor",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "thalor"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "halvern-region",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "halvern-region"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "calderva",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "calderva"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "renshar",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "renshar"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "CANONICO": 1,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "serevan",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "serevan"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "seral",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "seral"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "veyra",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "veyra"
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "PENDENTE_FONTE": 12
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "vale-oficios",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "vale-oficios"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "pedras-claras",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "pedras-claras"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "golfo-exterior",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "golfo-exterior"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "casa-tres-poderes",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "casa-tres-poderes"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 22
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "casa-jardim-branco",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "casa-jardim-branco"
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 19
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "forja-aurora",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "forja-aurora"
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "PENDENTE_FONTE": 19
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "observatorio-criador",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "observatorio-criador"
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 20
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "academia-tres-arcos",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "academia-tres-arcos"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 12
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "academia-horizonte",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "academia-horizonte"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 12
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "hz-1",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "hz-1"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 21
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "campo-aurora",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "campo-aurora"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 22
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "legiao",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "legiao"
+      },
+      "status_counts": {
+        "RECUPERADO": 10,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 7
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "dominato",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "dominato"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 12
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "bandeira-cinzenta",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "bandeira-cinzenta"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 11
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "genese",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "genese"
+      },
+      "status_counts": {
+        "RECUPERADO": 10,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 8
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "canal-soberano",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "canal-soberano"
+      },
+      "status_counts": {
+        "RECUPERADO": 10,
+        "PENDENTE_FONTE": 8
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "circulacao-retorno",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "circulacao-retorno"
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "convergencia-voluntaria",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "convergencia-voluntaria"
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "PENDENTE_FONTE": 11
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "matriz-germinal",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "matriz-germinal"
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:halvern",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:halvern"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:velkar",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:velkar"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:seis-marcas",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:seis-marcas"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:talis",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:talis"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 2,
+        "SEGREDO": 4,
+        "PENDENTE_FONTE": 6
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:nira",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:nira"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:ithran",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:ithran"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:ferro",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:ferro"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:conferencia",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:conferencia"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:asa",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:asa"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:mar",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:mar"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "plot:coracao",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "plot:coracao"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 10
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:velarios",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:velarios"
+      },
+      "status_counts": {
+        "RECUPERADO": 8,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:cafe-egua",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:cafe-egua"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:segunda-feira-egua",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:segunda-feira-egua"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:casa-horizontes",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:casa-horizontes"
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 21
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "candidate:observatorio-dimensional",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:observatorio-dimensional"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 22
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "candidate:varandas-altas",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:varandas-altas"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:varzea-fornos-baixos",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:varzea-fornos-baixos"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:cabelos-de-luz",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:cabelos-de-luz"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 18
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:passos-criador",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:passos-criador"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "PENDENTE_FONTE": 21
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "candidate:pedras-assobiam",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:pedras-assobiam"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 17
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "candidate:academia-projeto-pessoas",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:academia-projeto-pessoas"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 9
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:ceramica-fornos-baixos",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:ceramica-fornos-baixos"
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 13
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:lema-nenhum-fica-para-tras",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:lema-nenhum-fica-para-tras"
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 13
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "candidate:caderno-historias-vivendo",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "candidate:caderno-historias-vivendo"
+      },
+      "status_counts": {
+        "RECUPERADO": 4,
+        "COMPLETADO": 2,
+        "PENDENTE_FONTE": 13
+      },
+      "domain_count": 1
+    },
+    {
+      "id": "item:lira-caderno-d305",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "item:lira-caderno-d305"
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "item:vareth-placa-d253",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "item:vareth-placa-d253"
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "item:iana-placa-d240",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "item:iana-placa-d240"
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "item:desenho-calderva-d366",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "item:desenho-calderva-d366"
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "item:caedren-bone-d393",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "item:caedren-bone-d393"
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "item:caedren-espada-observada",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "item:caedren-espada-observada"
+      },
+      "status_counts": {
+        "RECUPERADO": 3,
+        "PENDENTE_FONTE": 16
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "item:argos-gravetos-d579",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "item:argos-gravetos-d579"
+      },
+      "status_counts": {
+        "RECUPERADO": 6,
+        "CANONICO": 1,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "org-uzgor",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "org-uzgor"
+      },
+      "status_counts": {
+        "RECUPERADO": 7,
+        "PENDENTE_FONTE": 11,
+        "COMPLETADO": 1
+      },
+      "domain_count": 2
+    },
+    {
+      "id": "place-pedreira-oriental-arvendell",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "place-pedreira-oriental-arvendell"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 3
+    },
+    {
+      "id": "place-camara-origem",
+      "source": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "collection": "records",
+        "id": "place-camara-origem"
+      },
+      "status_counts": {
+        "RECUPERADO": 5,
+        "PENDENTE_FONTE": 14
+      },
+      "domain_count": 3
+    }
+  ],
+  "links": [
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 0,
+      "from": "argos",
+      "to": "campo-aurora",
+      "relation": "OPERA_EM",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 1,
+      "from": "campo-aurora",
+      "to": "base-aurora",
+      "relation": "COMPLEXO_RELACIONADO_NAO_ALIAS",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 2,
+      "from": "argos",
+      "to": "naira",
+      "relation": "COMANDO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 3,
+      "from": "torre-criador",
+      "to": "lucas",
+      "relation": "RESIDENCIA_PRIVADA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 4,
+      "from": "torre-criador",
+      "to": "nox",
+      "relation": "INTEGRACAO_VOLUNTARIA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 5,
+      "from": "item:argos-gravetos-d579",
+      "to": "torre-criador",
+      "relation": "ARMAZENADO_D579",
+      "status": "CANONICO",
+      "endpoint_check": true,
+      "route": "PRESERVE_LINK_ADD_CORRECTED_PROVENANCE"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 6,
+      "from": "miren",
+      "to": "lucas",
+      "relation": "CASAMENTO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 7,
+      "from": "miren",
+      "to": "talis",
+      "relation": "IRMANDADE",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 8,
+      "from": "astra",
+      "to": "aerun-instituto",
+      "relation": "VICE_DIRECAO_D579",
+      "status": "CANONICO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 9,
+      "from": "hz-1",
+      "to": "candidate:pedras-assobiam",
+      "relation": "OBSERVACAO_ASSOCIADA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 10,
+      "from": "candidate:velarios",
+      "to": "candidate:cabelos-de-luz",
+      "relation": "IDENTIDADE_NAO_CONFIRMADA",
+      "status": "PENDENTE_FONTE",
+      "endpoint_check": true,
+      "route": "UNRESOLVED_NOT_IDENTITY_MERGE"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 11,
+      "from": "genese",
+      "to": "lucas",
+      "relation": "AUTORIDADE_SINGULAR",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 12,
+      "from": "plot:talis",
+      "to": "talis",
+      "relation": "TRAMA_REFERENCIA_PESSOA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 13,
+      "from": "plot:asa",
+      "to": "asa-livre",
+      "relation": "TRAMA_REFERENCIA_PROJETO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 14,
+      "from": "plot:ferro",
+      "to": "ferro-horizonte",
+      "relation": "TRAMA_REFERENCIA_TECNOLOGIA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 15,
+      "from": "plot:coracao",
+      "to": "coracao-aerun",
+      "relation": "TRAMA_REFERENCIA_TECNOLOGIA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 16,
+      "from": "plot:velkar",
+      "to": "velkar",
+      "relation": "TRAMA_REFERENCIA_PESSOA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 17,
+      "from": "chr-durghan-uzgor",
+      "to": "org-uzgor",
+      "relation": "CHEFE_DE_GUERRA_OBSERVADO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 18,
+      "from": "chr-grazha-uzgor",
+      "to": "org-uzgor",
+      "relation": "EMISSARIA_OBSERVADA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 19,
+      "from": "chr-korr-uzgor",
+      "to": "org-uzgor",
+      "relation": "EMISSARIO_OBSERVADO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 20,
+      "from": "chr-elyan-legiao",
+      "to": "place-pedreira-oriental-arvendell",
+      "relation": "RESGATE_HISTORICO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 21,
+      "from": "place-pedreira-oriental-arvendell",
+      "to": "arvendell",
+      "relation": "REGIAO_HISTORICA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 22,
+      "from": "place-camara-origem",
+      "to": "tres-arcos",
+      "relation": "LOCAL_REGISTRADO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 23,
+      "from": "chr-elion-genese",
+      "to": "place-camara-origem",
+      "relation": "NASCIMENTO_REGISTRADO",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+      "index": 24,
+      "from": "chr-fen-registro",
+      "to": "tres-arcos",
+      "relation": "ATIVIDADE_DOCUMENTAL_HISTORICA",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "index": 0,
+      "from": "darius",
+      "to": "legiao",
+      "relation": "INTEGRANTE_DOS_DEZ_CAMPEOES_D136",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "index": 1,
+      "from": "malrek",
+      "to": "legiao",
+      "relation": "INTEGRANTE_DOS_DEZ_CAMPEOES_D136",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "index": 2,
+      "from": "toran",
+      "to": "legiao",
+      "relation": "INTEGRANTE_DOS_DEZ_CAMPEOES_D136",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "index": 3,
+      "from": "darius",
+      "to": "seron",
+      "relation": "RECONHECIMENTO_CONJUNTO_D379",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "index": 4,
+      "from": "malrek",
+      "to": "varo",
+      "relation": "ORDEM_OPERACIONAL_D129",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "index": 5,
+      "from": "toran",
+      "to": "maelis",
+      "relation": "PROCEDIMENTOS_DE_RESGATE_D135",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    },
+    {
+      "source_blob": "95e2061ba481f5daf4d51cf30833aa77a18dd9a5",
+      "index": 6,
+      "from": "toran",
+      "to": "chr-elyan-legiao",
+      "relation": "RESGATE_D129",
+      "status": "RECUPERADO",
+      "endpoint_check": true,
+      "route": "STAGED_RELATION_ONLY"
+    }
+  ],
+  "alias_review": [
+    {
+      "alias": "campo aurora",
+      "ids": [
+        "base-aurora",
+        "campo-aurora"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "asa livre",
+      "ids": [
+        "asa-livre",
+        "plot:asa"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "horizonte de ferro arcano",
+      "ids": [
+        "ferro-horizonte",
+        "plot:ferro"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "coracao de convergencia",
+      "ids": [
+        "coracao-aerun",
+        "plot:coracao"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "coracao de aerun",
+      "ids": [
+        "coracao-aerun",
+        "plot:coracao"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "seron",
+      "ids": [
+        "seron",
+        "plot:ithran"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "talis",
+      "ids": [
+        "talis",
+        "plot:talis"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "tharvek",
+      "ids": [
+        "tharvek",
+        "plot:seis-marcas"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "bressa",
+      "ids": [
+        "bressa",
+        "plot:seis-marcas"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "niraven",
+      "ids": [
+        "niraven",
+        "plot:nira"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "virandor",
+      "ids": [
+        "virandor",
+        "plot:nira"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "velkar",
+      "ids": [
+        "velkar",
+        "plot:velkar"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "varkhess",
+      "ids": [
+        "varkhess",
+        "plot:mar"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "ithran",
+      "ids": [
+        "ithran",
+        "plot:ithran"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "nelo",
+      "ids": [
+        "nelo",
+        "plot:ithran"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "aerun",
+      "ids": [
+        "aerun-instituto",
+        "aerun-guardiao"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "halvern",
+      "ids": [
+        "halvern-region",
+        "plot:halvern",
+        "plot:conferencia"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "renshar",
+      "ids": [
+        "renshar",
+        "plot:velkar"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "serevan",
+      "ids": [
+        "serevan",
+        "plot:mar"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "ordan",
+      "ids": [
+        "ordan",
+        "plot:halvern"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "tessa",
+      "ids": [
+        "candidate:tessa-maren",
+        "chr-tessa-arin",
+        "chr-tessa-morven",
+        "chr-tessa-municipal"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    },
+    {
+      "alias": "veskan",
+      "ids": [
+        "veskan",
+        "chr-veskan-rohl"
+      ],
+      "decision": "SEPARAR",
+      "valid": true
+    }
+  ],
+  "typed_reconciliation": {
+    "elyrien": {
+      "status": "EVIDENCE_VERIFIED_ADAPTER_STAGED",
+      "preserve_legacy_typed_value": [
+        {
+          "spell_id": "R26-SILVAMANCIA-08",
+          "episode": "LVI-C06-PI-D564-AUTHOR-SOURCE",
+          "day": 564,
+          "source_sha256": "4348b6b4687febfdee27621ead2ca4b081df708e8dbe9d021ad37aa21716667a"
+        }
+      ],
+      "historical_description": "D564: Cântico do Equinócio, arte ensinada pela avó (nome desconhecido). Abóbada de Naeryn: seiva e raízes responderam em camadas, nem todas as árvores acompanharam; não forçou as demais. Uso demonstrado, sem novo domínio ou nível.",
+      "source": {
+        "path": "episodes/LVI-C06-PI-D564-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "a09bac330bee3c2ee2552d66d637f5a3e613376c",
+        "day": 564,
+        "authority": "CLOSED_NARRATIVE_PROSE",
+        "evidence": [
+          {
+            "line": 653,
+            "anchor": "**ELYRIEN —** Minha avó me ensinou um canto para quando os bosques precisavam encontrar um novo equilíbrio entre seiva e vento. Nunca o usei nesta abóbada. Não sabia se os vínculos das árvores se estendiam tão fundo."
+          },
+          {
+            "line": 675,
+            "anchor": "**ELYRIEN —** Vou entoar o Cântico do Equinócio. É uma arte que aprendi com minha avó, mas só a usei antes junto de árvores que conheço. Quero oferecer o ritmo a estas raízes; não sei quais irão acompanhá-lo."
+          },
+          {
+            "line": 689,
+            "anchor": "E começou."
+          },
+          {
+            "line": 697,
+            "anchor": "Onde havia vínculos vivos, a seiva começou a responder em pequenas faixas de luz âmbar. As folhas mais próximas abriram-se. Uma raiz enrolada em torno de uma coluna estendeu seus filamentos lentamente, encontrando outra que crescera a partir do teto. Entre elas, o vento ganhou uma passagem nova."
+          },
+          {
+            "line": 705,
+            "anchor": "Algumas árvores acompanharam o canto."
+          },
+          {
+            "line": 707,
+            "anchor": "Outras não."
+          },
+          {
+            "line": 711,
+            "anchor": "Elyrien não a forçou."
+          },
+          {
+            "line": 737,
+            "anchor": "A última nota do Cântico do Equinócio desapareceu."
+          }
+        ]
+      },
+      "exact_readback": true,
+      "spell_catalog": {
+        "id": "R26-SILVAMANCIA-08",
+        "name": "Cântico do Equinócio",
+        "status": "R26_PROPOSTO_NAO_CANONICO",
+        "source_blob": "3f004e6209a46b42a35291bb40fee8386bc7d6ca"
+      },
+      "rule": "Keep spell ID and historical demonstration separately; catalog status remains unchanged; do not infer actual circle mastery, new spell acquisition or upgrade. Native consumer replay required."
+    },
+    "argos_miniature": {
+      "original_link_ref": {
+        "blob": "e7f5305cff9cd9918db9ebf97474d995ed5bdbc8",
+        "index": 5
+      },
+      "correction": {
+        "from": "item:argos-gravetos-d579",
+        "to": "torre-criador",
+        "relation": "ARMAZENADO_D579",
+        "preserve_prior_source": true,
+        "new_evidence": {
+          "path": "episodes/LVI-C09-PI-D579-AUTHOR-SOURCE/draft/narrativa_integral.md",
+          "git_blob": "f4d525cba99dd7d275dc0cb2c45612df96a956b4",
+          "evidence": [
+            {
+              "line": 2263,
+              "anchor": "Lucas colocou a pequena aeronave de gravetos sobre a prateleira, perto da maquete da ponte."
+            }
+          ]
+        }
+      },
+      "exact_readback": true,
+      "rule": "Correct provenance additively; do not replace link or classify D541 dimensions as miniature evidence."
+    },
+    "d580": "Outdated pending_D580 label retained as original; ratification is separate, no promotion or rewrite.",
+    "sael": "HOLD; preserve candidate and original distinct references.",
+    "edric_edrik": "Distinct stable IDs, no merge.",
+    "private": "29 V15 secrets redacted in V16; original source retained under author-only scope; no values copied.",
+    "native": "Static main natural_codex.py lines 31-45 and 83-104: requires value, origin, justification, native schemas and valid links. V16 is a projection, not native overlay. Use V15 original refs, not direct V16 activation."
+  },
+  "guard": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "production_activated": false
+  }
+}
