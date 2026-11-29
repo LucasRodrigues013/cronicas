@@ -19,6 +19,8 @@ def fixture():
     base=dict(episode_id="D1",sequence=1,day=1,hour="00h00",closure_sha256="a"*64)
     return dict(schema=w.VERSION,model_status="AUTHOR_APPROVED",approval_ref="fixture",
                 baseline=base,entities={"city":city(100,150),"origin":city(100,200)},
+                demography_policy={e:dict(model_ref="synthetic",birth=dict(per_million_per_day=10000,max_burst=5),death=dict(per_million_per_day=10000,max_burst=5)) for e in ("city","origin")},
+                migration_routes={"route":dict(origin="origin",destination="city",travel_minutes=60,max_group=5,max_people_per_day=120,model_ref="synthetic")},
                 rules=[rule("migration","migration",[("origin","population",-5),("city","population",5)],route_ref="route"),
                        rule("forge","activity",[("city","materials",-2),("city","output",10)])])
 def target(s,hour,seq=None):
@@ -73,6 +75,28 @@ class WorldSimulationTests(unittest.TestCase):
     def test_dependency_cycle(self):
         c=fixture();c["rules"][0]["requires"]=["forge"];c["rules"][1]["requires"]=["migration"]
         with self.assertRaises(w.SimulationError): w.validate(c)
+    def test_birth_rate_is_not_instant(self):
+        c=fixture(); c["rules"]=[dict(id="birth",kind="birth",actor="team",cause="fixture",model_ref="synthetic",period_minutes=60,first_due=1500,max_runs=2,changes=[dict(entity="city",metric="population",delta=1)])]
+        s=w.initial(c); n,events=w.advance(c,s,target(s,"02h00"))
+        self.assertEqual(n["metrics"]["city"]["population"],100)
+        self.assertEqual([x["status"] for x in events],["VITAL_RATE_LIMIT","VITAL_RATE_LIMIT"])
+    def test_migration_requires_time_and_calibrated_route(self):
+        c=fixture();c["migration_routes"]["route"]["travel_minutes"]=61
+        with self.assertRaises(w.SimulationError): w.initial(c)
+        c=fixture();c["rules"][0]["changes"][0]["delta"]=-6;c["rules"][0]["changes"][1]["delta"]=6
+        with self.assertRaises(w.SimulationError): w.initial(c)
+    def test_shared_route_credit(self):
+        c=fixture(); x=copy.deepcopy(c["rules"][0]); x["id"]="migration2";c["rules"].append(x)
+        s=w.initial(c); n,events=w.advance(c,s,target(s,"01h00"))
+        self.assertEqual(n["metrics"]["city"]["population"],105)
+        self.assertIn("ROUTE_RATE_LIMIT",[e["status"] for e in events])
+    def test_population_lexical_guard(self):
+        from worldroot import world_simulation_guards as g
+        lines=["Três Arcos tem 10 milhões de pessoas.","Population 105","A cidade tem 100.000 habitantes."]
+        self.assertEqual([x["value"] for x in g.population_candidates(lines)],[10000000,105,100000])
+        with self.assertRaises(w.SimulationError):
+            g.check_population_review(lines,{"claims":[]},w.need)
+        g.check_population_review(lines,{"claims":[dict(line=i+1,value=v,metric="population") for i,v in enumerate([10000000,105,100000])]},w.need)
     def test_unconfigured_is_inert(self):
         with tempfile.TemporaryDirectory() as t:
             root=Path(t)
@@ -106,6 +130,8 @@ class WorldSimulationTests(unittest.TestCase):
             prepared=w.prepare_close(root,h,h2,r2)
             write(root/"canon/episodes/D2.json",r2);w.persist(prepared);write(root/"canon/HEAD.json",h2)
             self.assertEqual(w.query(root,"city")["metrics"]["population"],105)
+            self.assertEqual(w.census(root,"city")["recorded_model_flows"]["immigration"],5)
+            self.assertEqual(w.census(root,"origin")["recorded_model_flows"]["emigration"],5)
             snap=w.read(d/"snapshot.json");snap["metrics"]["city"]["population"]=10000000
             write(d/"snapshot.json",snap)
             with self.assertRaises(w.SimulationError): w.query(root,"city")
