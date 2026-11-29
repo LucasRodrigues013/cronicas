@@ -1,0 +1,991 @@
+{
+  "schema": "worldroot-r36-omega-grouped-semantic-adjudication-v1",
+  "base": "8deb8119d1b4ebf0d1e772d572a828f145744b9f",
+  "mode": "EDITORIAL_STAGING_NOT_INDEPENDENT_CERTIFICATION",
+  "range": [
+    745,
+    800
+  ],
+  "next": 801,
+  "inventory_blob": "65323f7c64eaf84f98212848ff50b4d2e3e1458f",
+  "metrics": {
+    "rows": 56,
+    "context_lines": 494,
+    "groups": 44,
+    "counts": {
+      "FATO_NARRADO_CAMPO_INADEQUADO": 9,
+      "ERRO_DE_CLASSIFICACAO": 17,
+      "FATO_NARRADO": 11,
+      "METATEXTO_NAO_PROVA_EVENTO": 15,
+      "OPCAO_NAO_EXECUTADA": 1,
+      "REFERENCIA_SUMARIO": 1,
+      "PLANEJAMENTO_NAO_EXECUTADO": 2
+    },
+    "semantic_certified": 0,
+    "promoted": 0
+  },
+  "decisions": [
+    {
+      "ids": [
+        745
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Contemplação pontual de Thaeron, não perfil estável.",
+      "refs": [
+        {
+          "id": 745,
+          "entity": "thaeron",
+          "field": "behavior",
+          "line": 243599,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "83d661c9a58b34c376cf696e345dae84aa24eda2f653eaf012d31b6f713eed9b"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        746
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Reserva de Gênese não descreve aparência.",
+      "refs": [
+        {
+          "id": 746,
+          "entity": "genese",
+          "field": "appearance",
+          "line": 243822,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "f1453239350a9c8f406ed9f7fc11ec33b6ebf0438b7e58545e8103197bb2cfed"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        747
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Círan apresenta Yra a amigos; interação, sem inferir vínculo romântico novo.",
+      "refs": [
+        {
+          "id": 747,
+          "entity": "yra",
+          "field": "relationships",
+          "line": 244748,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "7305c62a1f3e32bfdf4da70e608f56562cb28074dca2df9a21bc5ee060ee45c4"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        748
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Apoio histórico de Aeldric não demonstra poder mágico.",
+      "refs": [
+        {
+          "id": 748,
+          "entity": "aeldric",
+          "field": "powers",
+          "line": 246272,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "08e4ee4df3ce68749e50d7627a0b95d26d1148f66000da0ac8aa9802437ae44a"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        749
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Alenne representa comerciantes de Veyra; origem comercial, não localização da cidade.",
+      "refs": [
+        {
+          "id": 749,
+          "entity": "veyra",
+          "field": "location",
+          "line": 246566,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "89848a5cded314ba6a633804c62c5a67b0d9c7c309a092c6baca0c8b66fc08dd"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        750
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Erguer olhos não caracteriza aparência.",
+      "refs": [
+        {
+          "id": 750,
+          "entity": "thaeron",
+          "field": "appearance",
+          "line": 246868,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "1416bcb5cc776ac8db9a22f5b71f1e908ff22f60948c0660c5ae17e8310351a6"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        751
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Cena na Forja Aurora, pavilhão de pesquisa; não nova coordenada geográfica.",
+      "refs": [
+        {
+          "id": 751,
+          "entity": "forja-aurora",
+          "field": "location",
+          "line": 247426,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "09cfa5e06e6de931e986f741c3041b94dea64cf8538957abd7c4d19b6ff4430f"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        752
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Sorriso não caracteriza voz.",
+      "refs": [
+        {
+          "id": 752,
+          "entity": "thaeron",
+          "field": "voice",
+          "line": 249740,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "9d9738d89dfbdbe8f7d177df1689b6c2f78acf9087c8e982fef4ca45073f67ec"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        753
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Presença histórica de Thaeron em Três Arcos, não posição atual.",
+      "refs": [
+        {
+          "id": 753,
+          "entity": "thaeron",
+          "field": "location",
+          "line": 249764,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "8c90c1a4340cb9424fbb097d79587250af4f0030fe628f2ae67ae52e7f7cbed4"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        754
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Casa do Jardim Branco utilizada por Miren em D281; função residencial contextual.",
+      "refs": [
+        {
+          "id": 754,
+          "entity": "casa-jardim-branco",
+          "field": "role",
+          "line": 251194,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "eeb7800cddec747d617ecbf279eed75c15cd41d6a0b1e58d88d990a727bfe473"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        755
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Menção a Miren e casa não identifica Ira nem sua arquitetura.",
+      "refs": [
+        {
+          "id": 755,
+          "entity": "ira",
+          "field": "architecture",
+          "line": 251194,
+          "source_blob": "0e9c025f5d9167321d2dc9a512b655a438d197d8",
+          "offset": 196030,
+          "anchor_sha256_inventory": "eeb7800cddec747d617ecbf279eed75c15cd41d6a0b1e58d88d990a727bfe473"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        756
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Sorriso não caracteriza voz.",
+      "refs": [
+        {
+          "id": 756,
+          "entity": "thaeron",
+          "field": "voice",
+          "line": 252918,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "9d9738d89dfbdbe8f7d177df1689b6c2f78acf9087c8e982fef4ca45073f67ec"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        757
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Serís examina desenho e expressa preocupação comercial; não traço permanente.",
+      "refs": [
+        {
+          "id": 757,
+          "entity": "seris",
+          "field": "behavior",
+          "line": 255264,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "7ac8f14dde3c212eb6f3af77f6b9fe75b596602961f4403bc24bcc391f1fd6e6"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        758
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Sorriso não caracteriza voz.",
+      "refs": [
+        {
+          "id": 758,
+          "entity": "seris",
+          "field": "voice",
+          "line": 255286,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "8cca1784c9803dea2ea07020c9caf7ccc8076bb1537e9eb1ec0c995c8817acdf"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        759
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Luzes de Veyra são cenário, não comportamento coletivo.",
+      "refs": [
+        {
+          "id": 759,
+          "entity": "veyra",
+          "field": "behavior",
+          "line": 255290,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "491f1a36e002d2d2ae8e8629f2ea51eaf82c0b84d67051a8889cfc4a12349687"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        760
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Sorriso não caracteriza voz; intenção comercial é separada de resultado.",
+      "refs": [
+        {
+          "id": 760,
+          "entity": "seris",
+          "field": "voice",
+          "line": 255340,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "da8a22999656ab87385b21e10d8a6d6f90099fc6e951ac5c603b50d486d5ca74"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        761
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Exame de mapa e intenção de negociação, não resultado comercial.",
+      "refs": [
+        {
+          "id": 761,
+          "entity": "seris",
+          "field": "behavior",
+          "line": 255388,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "04e20f4637fe1c3ffe4fc06b9a77b17627ff26e94a802043f4c91a66ceb86626"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        762,
+        763,
+        764,
+        765,
+        766
+      ],
+      "classification": "METATEXTO_NAO_PROVA_EVENTO",
+      "reason": "Preparação editorial não comprova poder, população ou arquitetura.",
+      "refs": [
+        {
+          "id": 762,
+          "entity": "thaeron",
+          "field": "powers",
+          "line": 256988,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "bbd8d4fadb31c38f0282925cbb0b7c0d0c970219c2fb6ac1c0d362a5aeb381f7"
+        },
+        {
+          "id": 763,
+          "entity": "thaeron",
+          "field": "population",
+          "line": 256988,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "bbd8d4fadb31c38f0282925cbb0b7c0d0c970219c2fb6ac1c0d362a5aeb381f7"
+        },
+        {
+          "id": 764,
+          "entity": "seris",
+          "field": "powers",
+          "line": 256988,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "bbd8d4fadb31c38f0282925cbb0b7c0d0c970219c2fb6ac1c0d362a5aeb381f7"
+        },
+        {
+          "id": 765,
+          "entity": "seris",
+          "field": "architecture",
+          "line": 256988,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "bbd8d4fadb31c38f0282925cbb0b7c0d0c970219c2fb6ac1c0d362a5aeb381f7"
+        },
+        {
+          "id": 766,
+          "entity": "seris",
+          "field": "population",
+          "line": 256988,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "bbd8d4fadb31c38f0282925cbb0b7c0d0c970219c2fb6ac1c0d362a5aeb381f7"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        767
+      ],
+      "classification": "METATEXTO_NAO_PROVA_EVENTO",
+      "reason": "Plano de trama não comprova governança.",
+      "refs": [
+        {
+          "id": 767,
+          "entity": "seris",
+          "field": "governance",
+          "line": 257012,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "c503c05113e0dfa20fe333bf77a1047a192c72d401a4dcb563d0e7c1d8dc1331"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        768
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Expressão momentânea não define aparência.",
+      "refs": [
+        {
+          "id": 768,
+          "entity": "thaeron",
+          "field": "appearance",
+          "line": 257278,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "8ccb38ad0081fd4d009a84368af153fc112214509d6ecce2978c9736625538e9"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        769
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Sorriso não caracteriza voz; referência a Enna Dorse não autoriza fusão.",
+      "refs": [
+        {
+          "id": 769,
+          "entity": "enna",
+          "field": "voice",
+          "line": 257756,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "5705cab6ee7aa3c19c5e4186d16ae4fe74579969335efeb54a403b2ee110ddde"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        770
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Serís observa praça; não autoria arquitetônica.",
+      "refs": [
+        {
+          "id": 770,
+          "entity": "seris",
+          "field": "architecture",
+          "line": 258666,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "71e7b5fd19702d7ca7f8ce2be05fb9bd9de177ab27771ed94463c60f0709e4bb"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        771
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Ação de observar autômato não caracteriza aparência.",
+      "refs": [
+        {
+          "id": 771,
+          "entity": "seris",
+          "field": "appearance",
+          "line": 258680,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "63fe732e7fe754439201b9b4bca1d3effca21c0779a99f59094cd6b427693a75"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        772
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Serís visita Ilva em Três Arcos; presença histórica.",
+      "refs": [
+        {
+          "id": 772,
+          "entity": "seris",
+          "field": "location",
+          "line": 258712,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "3b16b5d2da8fc31af7c64a335582f8ebfad746632ea791a6b3d8b6f3672f092d"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        773
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Erguer olhos não caracteriza aparência.",
+      "refs": [
+        {
+          "id": 773,
+          "entity": "seris",
+          "field": "appearance",
+          "line": 258732,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "f40f1d73e93659a3eed14a44b852ccd16ae796d2b3a62709f929e653bdc53a6a"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        774
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Notícia de chegada de Serís a Três Arcos, não presença na sala de Lysa.",
+      "refs": [
+        {
+          "id": 774,
+          "entity": "seris",
+          "field": "location",
+          "line": 258792,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "64f8d6c3f621e06d5420c0a9ab048291205a8942d054323e7bbbc6e1b5db5e09"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        775
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Não houve amizade estabelecida nem conclusão das negociações; preservar negação.",
+      "refs": [
+        {
+          "id": 775,
+          "entity": "seris",
+          "field": "relationships",
+          "line": 260746,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "156dca9fdd8599d6f526180f211a02153bdc4795e2f6ddae47c23374288eea44"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        776
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Thaeron está no Observatório do Criador, evidência de uso episódico.",
+      "refs": [
+        {
+          "id": 776,
+          "entity": "observatorio-criador",
+          "field": "location",
+          "line": 261136,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "46ad6b0592b87a6016d2e7c4abfba1f53a995eb650ee6e968d06bf4a86af83f5"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        777,
+        778,
+        779,
+        780
+      ],
+      "classification": "METATEXTO_NAO_PROVA_EVENTO",
+      "reason": "Planejamento não comprova mudanças de poder ou ciclo de vida.",
+      "refs": [
+        {
+          "id": 777,
+          "entity": "seris",
+          "field": "powers",
+          "line": 261222,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "e56a9fc87ccbdba1c1ceb3eb0632e2580b38aea185393ff8477cbdd61ad79034"
+        },
+        {
+          "id": 778,
+          "entity": "seris",
+          "field": "lifecycle",
+          "line": 261222,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "e56a9fc87ccbdba1c1ceb3eb0632e2580b38aea185393ff8477cbdd61ad79034"
+        },
+        {
+          "id": 779,
+          "entity": "rumo",
+          "field": "lifecycle",
+          "line": 261222,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "e56a9fc87ccbdba1c1ceb3eb0632e2580b38aea185393ff8477cbdd61ad79034"
+        },
+        {
+          "id": 780,
+          "entity": "seris",
+          "field": "lifecycle",
+          "line": 261230,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "e3a15591151d6abec350cd6389cb0798936413e62e08cad4be34f9297dbfc5bf"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        781
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Maelis acompanha conversa no jardim; não arquitetura.",
+      "refs": [
+        {
+          "id": 781,
+          "entity": "maelis",
+          "field": "architecture",
+          "line": 261640,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "742decfb4a8ff0b62af5e2042c5f0f0501856b5cfa875516b6dba9db875d0ac5"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        782
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Ilva prepara bordados para vestido de Miren; atividade artesanal contextual.",
+      "refs": [
+        {
+          "id": 782,
+          "entity": "ilva",
+          "field": "role",
+          "line": 264634,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "c6f1a95d648a2cbaa5620a06471a28a7335077d6aca32f14ac070a5786ab5271"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        783
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Maelis participa voluntariamente do encontro D365 no Observatório; não novo vínculo permanente.",
+      "refs": [
+        {
+          "id": 783,
+          "entity": "maelis",
+          "field": "relationships",
+          "line": 266658,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "c954481e49885d756299f74f3723721b543d4303c661a2e9594467701d902839"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        784
+      ],
+      "classification": "OPCAO_NAO_EXECUTADA",
+      "reason": "Opção narrativa não prova atuação ou vínculo executado.",
+      "refs": [
+        {
+          "id": 784,
+          "entity": "seris",
+          "field": "relationships",
+          "line": 268666,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "5f9701e3d61f89c6ac165180250d547f33b91375c9044b940bdbac1c727b6fa2"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        785
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Tavren aponta torre e relata continuidade da pesquisa; não autoria exclusiva.",
+      "refs": [
+        {
+          "id": 785,
+          "entity": "tavren",
+          "field": "architecture",
+          "line": 270510,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "72531454e2b949ecf33ce55c4cf7c1e6adef8a0fc2a6adadee7bc7bffa531698"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        786,
+        787
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Rumo é direção de navegação, não autômato Rumo.",
+      "refs": [
+        {
+          "id": 786,
+          "entity": "rumo",
+          "field": "role",
+          "line": 272634,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "8493b34c7424cbd2d71e688b76840f1ad8216c8abb688d4089af3ed655b82fcf"
+        },
+        {
+          "id": 787,
+          "entity": "rumo",
+          "field": "location",
+          "line": 272634,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "8493b34c7424cbd2d71e688b76840f1ad8216c8abb688d4089af3ed655b82fcf"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        788
+      ],
+      "classification": "FATO_NARRADO_CAMPO_INADEQUADO",
+      "reason": "Cabeçalho e cenário do Observatório não descrevem arquitetura nova.",
+      "refs": [
+        {
+          "id": 788,
+          "entity": "observatorio-criador",
+          "field": "architecture",
+          "line": 272788,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "fb235d337a388bf56e669a82df71135242a443b182fce4813b0cf67d27d55c12"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        789
+      ],
+      "classification": "REFERENCIA_SUMARIO",
+      "reason": "ARGOS em conceito e avaliação, sem plataforma operacional; exige prosa primária.",
+      "refs": [
+        {
+          "id": 789,
+          "entity": "argos",
+          "field": "lifecycle",
+          "line": 272964,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "f67f91c59370ed7833ada1d24358d2451979302ee06c5fd408aaa432b30c3b8a"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        790,
+        791,
+        792,
+        793,
+        794
+      ],
+      "classification": "METATEXTO_NAO_PROVA_EVENTO",
+      "reason": "Preparação editorial de censo e ARGOS não comprova população, governança, localização ou construção; valor histórico precisa de prosa fechada.",
+      "refs": [
+        {
+          "id": 790,
+          "entity": "argos",
+          "field": "governance",
+          "line": 273066,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "7ea4c8c7675db7c84edc65ca183b0d2a6194e220cc7431107c693d7de967f840"
+        },
+        {
+          "id": 791,
+          "entity": "argos",
+          "field": "lifecycle",
+          "line": 273066,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "7ea4c8c7675db7c84edc65ca183b0d2a6194e220cc7431107c693d7de967f840"
+        },
+        {
+          "id": 792,
+          "entity": "argos",
+          "field": "architecture",
+          "line": 273082,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "90e334209a651f154de40126bf88dc011652eaebb0bd3e88ed188ca21256bb92"
+        },
+        {
+          "id": 793,
+          "entity": "argos",
+          "field": "population",
+          "line": 273082,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "90e334209a651f154de40126bf88dc011652eaebb0bd3e88ed188ca21256bb92"
+        },
+        {
+          "id": 794,
+          "entity": "argos",
+          "field": "location",
+          "line": 273082,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "90e334209a651f154de40126bf88dc011652eaebb0bd3e88ed188ca21256bb92"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        795
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Presença de Tavren com especialistas não prova poder.",
+      "refs": [
+        {
+          "id": 795,
+          "entity": "tavren",
+          "field": "powers",
+          "line": 274796,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "52309d84c573fee6e949efc0c81a6bfe5bcf0af2ae555419f58b684001571c32"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        796
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "reason": "Proposta de plataforma regional, sem capacidade operacional demonstrada.",
+      "refs": [
+        {
+          "id": 796,
+          "entity": "argos",
+          "field": "powers",
+          "line": 274926,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "7b9e6e4cdb7091dfda5f8c1604e50a441cf34c059309e67dc065b2b3ddd04d30"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        797
+      ],
+      "classification": "PLANEJAMENTO_NAO_EXECUTADO",
+      "reason": "Pesquisa em curso, não função operacional.",
+      "refs": [
+        {
+          "id": 797,
+          "entity": "argos",
+          "field": "role",
+          "line": 276402,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "e8ecbefe4ba0c262792b2dfcac9750a38283fd7408e2fd2e713b57c8e6f84ab6"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        798
+      ],
+      "classification": "FATO_NARRADO",
+      "reason": "Maquete/projeto ARGOS sobre mesa, não aeronave operacional ou localização atual.",
+      "refs": [
+        {
+          "id": 798,
+          "entity": "argos",
+          "field": "location",
+          "line": 276402,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "e8ecbefe4ba0c262792b2dfcac9750a38283fd7408e2fd2e713b57c8e6f84ab6"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        799
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Rumo em sentido figurado de direção, não autômato.",
+      "refs": [
+        {
+          "id": 799,
+          "entity": "rumo",
+          "field": "behavior",
+          "line": 278406,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "e2d0ea12ef79be805cac2f5050bca1fa8b09f04d8856d47240929f11961803ac"
+        }
+      ],
+      "semantic_certified": false
+    },
+    {
+      "ids": [
+        800
+      ],
+      "classification": "ERRO_DE_CLASSIFICACAO",
+      "reason": "Alegação jocosa de Círan não demonstra poder de Yra.",
+      "refs": [
+        {
+          "id": 800,
+          "entity": "yra",
+          "field": "powers",
+          "line": 278424,
+          "source_blob": "7c01d3a2bebc056d3a6e41fb212f49128374b8dc",
+          "offset": 252886,
+          "anchor_sha256_inventory": "806574f5fb27565c616a3826ed7fe8da48193340bc84a4d5b04b22e5a3f12e16"
+        }
+      ],
+      "semantic_certified": false
+    }
+  ],
+  "guards": {
+    "pending_d580_excluded": true,
+    "identity_merge": false,
+    "secret_export": false,
+    "engine_change": false
+  }
+}
