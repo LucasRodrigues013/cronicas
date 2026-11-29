@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse, copy, hashlib, json, re
 from pathlib import Path
 from . import world_simulation_guards as guards
+from . import world_simulation_transport as transport
 
 VERSION="worldroot-world-simulation-v1"
 BASE=Path("canon/world_simulation")
@@ -47,6 +48,7 @@ def validate(c,root=None):
     h=c["baseline"]; start=clock(h)
     need(integer(h.get("sequence")) and ident(h.get("episode_id")) and
          re.fullmatch(r"[a-f0-9]{64}",h.get("closure_sha256","")),"Invalid baseline")
+    need(c.get("transport_mode") in (None,"DEPARTURE_ARRIVAL"),"Invalid transport mode")
     entities=c["entities"]; rules=c["rules"]
     need(isinstance(entities,dict) and entities and isinstance(rules,list),"Invalid model")
     if root is not None: closure_check(root,h)
@@ -119,7 +121,7 @@ def initial(c):
     return dict(schema=VERSION,config_sha256=digest(c),head=copy.deepcopy(c["baseline"]),
         clock=clock(c["baseline"]),metrics={e:{m:v["value"] for m,v in x["metrics"].items()}
         for e,x in c["entities"].items()},rules={r["id"]:dict(next_due=r["first_due"],runs=0,blocked=0) for r in c["rules"]},
-        **guards.initial_rates(c,clock(c["baseline"])))
+        **guards.initial_rates(c,clock(c["baseline"])),**transport.initialize(c))
 def apply(c,s,r):
     if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])): return "DEPENDENCY_PENDING"
     limited=guards.budget(c,s,r)
@@ -153,10 +155,12 @@ def advance(c,prior,target,interventions=()):
         due=[(v["next_due"],k) for k,v in s["rules"].items()
              if v["runs"]<rules[k]["max_runs"] and v["next_due"]<=end]
         next_rule=min(due) if due else None
+        arrival=transport.due(s)
+        if arrival is not None and arrival[0]>end: arrival=None
         intervention=external[ix] if ix<len(external) else None
-        if next_rule is None and intervention is None: break
+        if next_rule is None and intervention is None and arrival is None: break
         need(len(events)<200000,"Event budget exceeded; no partial state")
-        if intervention is not None and (next_rule is None or intervention["minute"]<=next_rule[0]):
+        if intervention is not None and (next_rule is None or intervention["minute"]<=next_rule[0]) and (arrival is None or intervention["minute"]<=arrival[0]):
             r=intervention; t=r["minute"]; ix+=1
             need(start<=t<=end and r["kind"] in ("activity","milestone") and
                  all(x["metric"]!="population" for x in r["changes"]),"Invalid source intervention")
@@ -165,14 +169,29 @@ def advance(c,prior,target,interventions=()):
             events.append(dict(id=target["episode_id"]+":"+r["id"],minute=t,rule=None,actor=r["actor"],
                 kind=r["kind"],cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]),
                 source=r["source"],origin="SOURCE_BOUND_INTERVENTION"))
+        elif arrival is not None and (next_rule is None or arrival[0]<=next_rule[0]):
+            t,cid=arrival; need(t>start,"Invalid arrival schedule")
+            guards.accrue(c,s,t)
+            before=transport.balances(s); event=transport.arrive(c,s,cid,t,apply)
+            need(transport.balances(s)==before,"Migration arrival conservation failed")
+            events.append(event)
         else:
             t,k=next_rule; need(t>start,"Invalid pending schedule")
             guards.accrue(c,s,t)
-            r=rules[k]; v=s["rules"][k]; result=apply(c,s,r)
+            r=rules[k]; v=s["rules"][k]
+            if r["kind"]=="migration" and transport.enabled(c):
+                before=transport.balances(s)
+                result,changes,cohort=transport.depart(c,s,r,t,apply)
+                need(transport.balances(s)==before,"Migration departure conservation failed")
+                event=dict(id=k+":"+str(t),minute=t,rule=k,actor=r["actor"],kind="migration_departure",
+                           cause=r["cause"],status=result,changes=changes,cohort=cohort,origin="MODELED_TRANSPORT")
+            else:
+                result=apply(c,s,r)
+                event=dict(id=k+":"+str(t),minute=t,rule=k,actor=r["actor"],kind=r["kind"],
+                           cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]) if result=="APPLIED" else [],
+                           origin="MODELED_SCHEDULE")
             v["runs" if result=="APPLIED" else "blocked"]+=1; v["next_due"]+=r["period_minutes"]
-            events.append(dict(id=k+":"+str(t),minute=t,rule=k,actor=r["actor"],kind=r["kind"],
-                               cause=r["cause"],status=result,changes=copy.deepcopy(r["changes"]) if result=="APPLIED" else [],
-                               origin="MODELED_SCHEDULE"))
+            events.append(event)
     guards.accrue(c,s,end)
     s["clock"]=end; s["head"]=copy.deepcopy(target)
     return s,events
@@ -284,7 +303,7 @@ def query(root,entity=None):
     return dict(status="MODEL_PROJECTION",head=s["head"],clock=s["clock"],
         metrics=s["metrics"] if entity is None else s["metrics"][entity],
         coverage={e:x["coverage"] for e,x in c["entities"].items() if entity is None or e==entity},
-        model_sha256=s["config_sha256"],baseline_sources={e:{m:v.get("evidence") for m,v in x["metrics"].items()} for e,x in c["entities"].items() if entity is None or e==entity},note="Modeled state, not independently measured census; null is unknown.")
+        in_transit=s.get("transit",{}),model_sha256=s["config_sha256"],baseline_sources={e:{m:v.get("evidence") for m,v in x["metrics"].items()} for e,x in c["entities"].items() if entity is None or e==entity},note="Modeled state, not independently measured census; null is unknown.")
 def census(root,entity):
     q=query(root,entity)
     if q["status"]!="MODEL_PROJECTION": return q
@@ -307,6 +326,8 @@ def census(root,entity):
     return dict(status="UNKNOWN_BASELINE" if baseline is None else "MODEL_PROJECTION",
         entity=entity,head=s["head"],baseline_head=c["baseline"],baseline_population=baseline,
         population=current,recorded_model_flows=flows if baseline is not None else None,
+        incoming_in_transit=sum(r["people"] for r in s.get("transit",{}).values() if r["destination"]==entity),
+        outgoing_in_transit=sum(r["people"] for r in s.get("transit",{}).values() if r["origin"]==entity),
         capacity={k:s["metrics"][entity][k] for k in limits},model_sha256=s["config_sha256"],
         baseline_evidence=c["entities"][entity]["metrics"]["population"].get("evidence"),
         note="Model flows since baseline, not independently measured vital statistics.")
