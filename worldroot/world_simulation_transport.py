@@ -17,7 +17,7 @@ def check_destination(c,s,dest,people):
         if pop+reserved(s,dest)+people>cap:return "CAPACITY_EXCEEDED"
     return None
 def depart(c,s,r,t,apply):
-    if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])):return "DEPENDENCY_PENDING",[],None
+    if any(s["rules"][d]["runs"]==0 for d in r.get("requires",[])) or any(s["rules"][d]["runs"]<n for d,n in r.get("requires_runs",{}).items()):return "DEPENDENCY_PENDING",[],None
     src=next(x for x in r["changes"] if x["delta"]<0)
     dst=next(x for x in r["changes"] if x["delta"]>0)
     route=c["migration_routes"][r["route_ref"]]
