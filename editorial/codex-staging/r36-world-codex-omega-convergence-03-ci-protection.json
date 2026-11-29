@@ -1,0 +1,150 @@
+{
+  "schema": "omega-convergence-03-ci-and-protection-v1",
+  "base": "ba1940a91e0bb769d83416075b683c05d607eaf3",
+  "main": "3fd09258c449275e667c38b909bad24a1021f022",
+  "candidate": "7bab52e4e5d694dc0a5af1b3f2e886e955c0795b",
+  "archive": "03807bc4a36a147a2f206355d29b4e89e86f6620",
+  "policy_blob": "f4e4f19007243444c45a5a2bb40b85ec0e3d34cd",
+  "operational_pin": "3fd09258c449275e667c38b909bad24a1021f022",
+  "comparison": {
+    "bidirectional_compare_files": 0,
+    "commit_graph": "diverged",
+    "selected_blobs": [
+      {
+        "path": "worldroot/world_simulation.py",
+        "candidate": "462b64451553be53743e0098f8807004e4830288",
+        "main": "462b64451553be53743e0098f8807004e4830288",
+        "match": true
+      },
+      {
+        "path": "worldroot/world_simulation_guards.py",
+        "candidate": "350a933ed2b6a6980e01df1c8510265a9333cc2d",
+        "main": "350a933ed2b6a6980e01df1c8510265a9333cc2d",
+        "match": true
+      },
+      {
+        "path": "worldroot/git_cycle.py",
+        "candidate": "8d427738a65a08c8e72041ef7e80b7a165571591",
+        "main": "8d427738a65a08c8e72041ef7e80b7a165571591",
+        "match": true
+      },
+      {
+        "path": "tests/test_world_simulation.py",
+        "candidate": "9f94611fcbd54f7e73b0d9c1ce8bb4b343c5b23e",
+        "main": "9f94611fcbd54f7e73b0d9c1ce8bb4b343c5b23e",
+        "match": true
+      }
+    ],
+    "tree_hash_not_exposed": true,
+    "conclusion": "No file differences reported in both directions; four key files identical by Git blob. Full tree SHA not independently retrieved."
+  },
+  "ci": {
+    "regression": {
+      "run": 46266919043,
+      "job": 141358840684,
+      "tests": 882,
+      "conclusion": "success"
+    },
+    "stress": {
+      "run": 46266919054,
+      "job": 141358912708,
+      "tests": 882,
+      "conclusion": "success",
+      "archive": "497260b"
+    },
+    "activation": {
+      "run": 46266919071,
+      "job": 141358840609,
+      "archive": "5403e1da9627c80dbda813f44bc6de0281c6a6d7",
+      "status": "ARCHIVE_PREACTIVATION_PASS",
+      "bootstrap_replay": "PASS",
+      "packages": 50,
+      "frozen_artifacts": 9,
+      "days": 7,
+      "events": 264,
+      "deliverables": 12,
+      "entities": 10,
+      "rules": 25,
+      "population_unknown": true
+    },
+    "executed_by_this_session": false
+  },
+  "protection": {
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "day": 579,
+    "sequence": 50,
+    "frozen": [
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/checkpoint_candidato.json",
+        "expected": "3746ca89477c103b23765f78cb288820f664e990",
+        "actual": "3746ca89477c103b23765f78cb288820f664e990",
+        "match": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/episode_draft.json",
+        "expected": "54b8b5a8bfc58eb71e5afec9abdb915142e55f5d",
+        "actual": "54b8b5a8bfc58eb71e5afec9abdb915142e55f5d",
+        "match": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/eventos_e_consequencias.json",
+        "expected": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+        "actual": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+        "match": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/manifesto_imutavel.json",
+        "expected": "21fbfcbc948cf187bd714641d83491bb196f598c",
+        "actual": "21fbfcbc948cf187bd714641d83491bb196f598c",
+        "match": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "expected": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+        "actual": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+        "match": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/opcoes.json",
+        "expected": "bf864c0bcedd4c4e205b30aee64591b53e4abe22",
+        "actual": "bf864c0bcedd4c4e205b30aee64591b53e4abe22",
+        "match": true
+      },
+      {
+        "path": "episodes/LVI-C09-PII-D580-AUTHOR-SOURCE/draft/source_proof.json",
+        "expected": "5737f7b5fe6e817a63f2b68c6251f75fe77b07f1",
+        "actual": "5737f7b5fe6e817a63f2b68c6251f75fe77b07f1",
+        "match": true
+      },
+      {
+        "path": "preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+        "expected": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+        "actual": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+        "match": true
+      },
+      {
+        "path": "requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json",
+        "expected": "2546330ab482c507ec4d0bafee3d4f42a0a9333c",
+        "actual": "2546330ab482c507ec4d0bafee3d4f42a0a9333c",
+        "match": true
+      }
+    ],
+    "config": {
+      "present": false,
+      "error": "404"
+    }
+  },
+  "independent_benchmark": {
+    "executed": 0,
+    "total": 168,
+    "prior_internal": 12,
+    "score": null,
+    "reason": "No isolated evaluator available; prior exposure to benchmark context."
+  },
+  "guards": {
+    "pin_changed": false,
+    "production_activation": false,
+    "canon_changed": false,
+    "narrative_started": false
+  }
+}
