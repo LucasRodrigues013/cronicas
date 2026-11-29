@@ -1,0 +1,170 @@
+{
+  "schema": "worldroot-r36-world-codex-omega-checkpoint-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "date": "2026-11-28",
+  "status": "OMEGA_003_COMPLETED_AS_BOUNDED_EDITORIAL_LOT_PRODUCTION_HOLD",
+  "baseline": {
+    "day": 579,
+    "sequence": 50,
+    "refs": {
+      "main": {
+        "commit": "e1b27dac71275f6b4b76456b8ca8af87eeecb0cd",
+        "tree": "bf31aaf8523ed874d155f8d379cd6d6d8849fbc4"
+      },
+      "story-archive": {
+        "commit": "483874e40caac533ffc33e7e4024d0f31fcfdd10",
+        "tree": "d1061fb018e67e0ff475679c95235145d0ff64fe"
+      },
+      "review/r36-codex-editorial-d579": {
+        "commit": "05f227546918967b51097c1f3c5dcb27a98919ad",
+        "tree": "6d15c31898ea0add02bbf602860554cdc0d16057"
+      },
+      "review/r36-world-codex-omega-d579": {
+        "commit": "6441bde45022220a81e3e00b4cfb281390c71362",
+        "tree": "ccc9439b1eb7ab3304e439e7333c38f57e281653"
+      }
+    }
+  },
+  "protected": {
+    "existing_blobs": 1394,
+    "protected_files": 669,
+    "existing_blobs_changed": 0,
+    "head_blob": "9b4e09682fc3148511d59e73ec56fdcda4e396e5",
+    "state_sqlite_blob": "0b139b087502f72d51029293adf081c182cb75c2",
+    "d580_preparation_blob": "19a1c9520c1f133c18621bd13a25de29af043ba9",
+    "d580_literal_blob": "f32396c47cf59b501d5dbe76d14dd4083473ad43",
+    "existing_blobs_before_lot003": 1398,
+    "verified_against_previous_checkpoint": true
+  },
+  "artifacts": [
+    {
+      "lot": "001",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-001.json",
+      "commit": "971b1a38d76a2491254b0f39d548ad0577919041",
+      "blob": "332171b08311a9f24b806cbc37b5a92e64e2ba77",
+      "observations": 22,
+      "verified": 22
+    },
+    {
+      "lot": "002",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-002.json",
+      "commit": "da632eaf4a5c2ca5a9824cc7978ff28ed86bd32d",
+      "blob": "1fc3a8b318421c21f16c318de8c924592594f620",
+      "observations": 20,
+      "verified": 20,
+      "identity_candidate": 1,
+      "prospective": 2
+    },
+    {
+      "lot": "benchmark",
+      "path": "editorial/codex-staging/r36-world-codex-omega-benchmark-168-v1.json",
+      "commit": "a48b55f7fab730dd2fc4d72b5ce651756aba133d",
+      "blob": "35d9aee54972f4224dfb127ad38a02765bb854f6",
+      "questions": 168,
+      "domains": 14,
+      "executed": 0
+    },
+    {
+      "lot": "003A",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-003a.json",
+      "commit": "0ea15fdf61849c7d6db0460cd703ab5a397e94af",
+      "blob": "79f1be258dd35ba2ca6b229ba0e4bdd48f3355ec",
+      "observations": 60,
+      "verified": 60
+    },
+    {
+      "lot": "003B",
+      "path": "editorial/codex-staging/r36-world-codex-omega-lot-003b.json",
+      "commit": "6441bde45022220a81e3e00b4cfb281390c71362",
+      "blob": "de4014558c2d6812117b17483143306c909f66f1",
+      "observations": 16,
+      "verified": 16
+    }
+  ],
+  "evaluation": {
+    "literal_anchor_readbacks": "118/118 observations (not unique new facts), plus separate Sael candidate in lot002",
+    "identity_index_matches": "11/11 single match; not semantic certification",
+    "artifact_readback": "5/5 plus previous checkpoint, latest checkpoint readback separately",
+    "native_runtime_replay": false,
+    "native_ci": false,
+    "independent_semantic_test": false,
+    "blind_benchmark_executed": false,
+    "global_grade": null,
+    "homologation": false,
+    "lot003": {
+      "episode_files_scanned": 25,
+      "source_lines": 51575,
+      "observations": 76,
+      "exact_records": 76,
+      "anchor_count": 96,
+      "entity_counts": {
+        "varo": 14,
+        "cirn": 6,
+        "seron": 14,
+        "rhem": 9,
+        "tavren": 4,
+        "darius": 4,
+        "malrek": 5,
+        "edric": 8,
+        "toran": 5,
+        "candidate:sael-engenheira-d534": 9,
+        "lucas": 18
+      },
+      "semantic_scope": "Selected source-context evidence; not exhaustive semantic review of all 25 episodes",
+      "native_ci": false,
+      "independent": false
+    }
+  },
+  "queue": [
+    {
+      "id": "OMEGA-003",
+      "scope": "Resume champion named-mention scan at LVI-C03-PI-D549-AUTHOR-SOURCE through D573; later D574-D579 inspected; continue context-based semantic extraction, including Lucas, not only names.",
+      "status": "BOUNDED_LOT_COMPLETE",
+      "residual": "Full semantic extraction for all 25 episodes, including unselected magic and contextual details, remains in OMEGA-006; later recovery and native integration pending."
+    },
+    {
+      "id": "OMEGA-004",
+      "scope": "Resolve exact historical corpus read access for files >1MB; use exact Drive source or supported range mechanism; restart existing Book II Stage B at ID 438 only after reconciling manifest. Validate identity Sael and original ten roster; do not merge Edric/Edrik.; D554 explicitly describes the Sael occurrence as a woman, retain distinct candidate until identity evidence resolves.",
+      "status": "NEXT"
+    },
+    {
+      "id": "OMEGA-005",
+      "scope": "Read full V15/V13/V16 or verified partitioned representations. Reconcile field schema and links, including Elyrien; do not rewrite prior data."
+    },
+    {
+      "id": "OMEGA-006",
+      "scope": "Continue ecology, fauna, geography, dungeons, schools, city, technology, item/custody, politics/economy/culture, timeline and mystery recovery. Confirm project excerpts against archive. Expand proposals only separately."
+    },
+    {
+      "id": "OMEGA-007",
+      "scope": "Complete graph integration and knowledge-scope checks; private author secrets access gated; no disclosure."
+    },
+    {
+      "id": "OMEGA-008",
+      "scope": "Run blind benchmark and native R36 compatibility, temporal, regression and independent review; score only domains with evidence; no activation if critical failure."
+    }
+  ],
+  "limitations": [
+    "Large files yielded incomplete JSON or empty text ranges; no full V15/V13/V16 readback.",
+    "SQLite binary cannot be decoded by text connector; Git blob identity compared only.",
+    "Some older anchors are prior sidecar references, not independently re-read.",
+    "Benchmark prepared and structurally checked, not executed; uneven historical distribution.",
+    "No full D001-D579 traversal, no all-domain certification, no native runtime integration.",
+    "OMEGA 003 did not scan all narrative semantics; keyword scan and selected context only. Three end summaries in 003A complemented with primary prose in 003B. Candidate IDs not native integration. No medical discharge inferred."
+  ],
+  "guards": {
+    "engine_changed": false,
+    "canon_changed": false,
+    "d580_changed": false,
+    "narrative_started": false,
+    "production_activation": false,
+    "merge": false,
+    "secret_export": false
+  },
+  "previous_checkpoint": {
+    "commit": "4c510356b9074a31807c8408426fe8e509635f6e",
+    "path": "editorial/codex-staging/r36-world-codex-omega-checkpoint-v1.json",
+    "blob": "425402081780ab729b5ad096b955d2dd1a2941d7"
+  },
+  "next_lot": "OMEGA-004"
+}
