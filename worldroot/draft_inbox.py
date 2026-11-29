@@ -303,6 +303,19 @@ def archive_inbox(root: Path, inbox: Path) -> dict:
             if r35_input_sha is not None:rr["r35_input_sha256"]=r35_input_sha
             rr["source_sha256"]=sha(payload["full_text"].encode("utf-8"))
         review_files["preparation_r33.json"]=_bytes(rr)
+    # Only newly prepared episodes after the activation boundary require this
+    # source-bound review. Frozen historical packages are never rewritten.
+    from .world_simulation import BASE as SIM_BASE
+    from .world_simulation_lifecycle import preflight as simulation_preflight
+    simulation_review_path=root/"episodes"/episode_id/"review/world_simulation.json"
+    if existing_manifest.is_file():
+        if simulation_review_path.exists():
+            review_files["world_simulation.json"]=_bytes(payload.get("world_simulation_review"))
+    elif (root/SIM_BASE/"config.json").exists():
+        try:
+            review_files["world_simulation.json"]=_bytes(simulation_preflight(root,head,payload))
+        except (ValueError,KeyError,TypeError,OSError) as exc:
+            raise GateError("World simulation preflight blocked: "+str(exc)[:250]) from None
     if existing_manifest.is_file():
         for name, body in files.items():
             existing = root / "episodes" / episode_id / "draft" / name
