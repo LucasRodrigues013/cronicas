@@ -261,6 +261,12 @@
       "domain": "relationship",
       "critical": true,
       "query": "Miren e Lucas falam de Talis, sem notícia nova nem promessa de data."
+    },
+    {
+      "id": "varo-voice",
+      "domain": "identity",
+      "critical": true,
+      "query": "Varo fala como comandante independente, preserva missões, recusa ostentação e coordena defesa de civis."
     }
   ],
   "reviewed": {
@@ -575,12 +581,20 @@
       "claim": "Miren e Lucas falam de Talis, sem notícia nova nem promessa de data.",
       "status": "REVIEWED_SUPPORTED",
       "anchor_sha": "0197080a2cd52e6dd5d11df896909a039c6bacb9710b436d9dc263c37e6ef11d"
+    },
+    "varo-voice": {
+      "source": "LVI-C03-PV-D553-AUTHOR-SOURCE",
+      "line_start": 392,
+      "line_end": 454,
+      "claim": "Varo fala como comandante independente, preserva missões, recusa ostentação e coordena defesa de civis.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "9fc25eb1398683659d71d9698e64972b448ffbe58775871fe85ee789e93c5143"
     }
   },
   "domain_review": {
     "identity": {
       "applicable": true,
-      "reason": "Requisitos materiais recuperados: cadence, mirenlook, kael, lysaaction, astra, localvoices, d581nox, aerunleadership, adultpair, system-identity, system-nox-distinction"
+      "reason": "Requisitos materiais recuperados: cadence, mirenlook, kael, lysaaction, astra, localvoices, d581nox, aerunleadership, adultpair, system-identity, system-nox-distinction; varo-voice"
     },
     "relationship": {
       "applicable": true,
@@ -657,7 +671,8 @@
         "wonder",
         "rhythm",
         "legion-duty",
-        "plenary-agenda"
+        "plenary-agenda",
+        "varo-voice"
       ]
     },
     {
@@ -1024,8 +1039,7 @@
             "reason": "Preservar identidade e comportamento evidenciado pela fonte histórica.",
             "requirement_ids": [
               "system-identity",
-              "system-nox-distinction",
-              "founders-memory"
+              "system-nox-distinction"
             ]
           },
           "relationship": {
@@ -1052,7 +1066,7 @@
             "status": "sourced",
             "reason": "Preservar identidade e comportamento evidenciado pela fonte histórica.",
             "requirement_ids": [
-              "legion-duty"
+              "varo-voice"
             ]
           },
           "relationship": {
