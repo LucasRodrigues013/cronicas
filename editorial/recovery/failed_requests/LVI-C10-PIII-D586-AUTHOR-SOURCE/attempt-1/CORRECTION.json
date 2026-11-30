@@ -1,0 +1,41 @@
+{
+  "schema": "worldroot-unprepared-request-correction-v1",
+  "episode_id": "LVI-C10-PIII-D586-AUTHOR-SOURCE",
+  "previous_request_blob": "fd7ea8b725d33b8b64e2186b1d91a056124ed76b",
+  "source_commit": "68f05e17112d713b39e09275504c7dde5535f76d",
+  "failed_workflow": 46438397929,
+  "failed_job": 141916858930,
+  "reason": "R34 missing policy requirement in planned scenes; R35 missing already reviewed voice axis reference in comparison set. Repair only references to existing evidence.",
+  "corrections": [
+    {
+      "dimension": "appearance",
+      "scene": 5,
+      "requirement": "appearance"
+    },
+    {
+      "dimension": "cast",
+      "scene": 3,
+      "requirement": "cast"
+    },
+    {
+      "dimension": "cast",
+      "scene": 5,
+      "requirement": "cast"
+    },
+    {
+      "dimension": "rhythm",
+      "scene": 4,
+      "requirement": "rhythm"
+    },
+    {
+      "axis": "voice_identity",
+      "reference": "kael"
+    }
+  ],
+  "scope": "UNPREPARED_REQUEST_ONLY",
+  "choice_unchanged": true,
+  "head_unchanged": true,
+  "source_evidence_unchanged": true,
+  "policy_unchanged": true,
+  "engine_unchanged": true
+}
