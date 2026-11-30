@@ -1,0 +1,1591 @@
+{
+  "schema": "worldroot-r33-request-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "delivery_id": "LVI-C11-PI-D589-AUTHOR-SOURCE",
+  "head": {
+    "book": "Livro VI",
+    "book_closed": false,
+    "chapter": 10,
+    "closure_sha256": "3d10044bcc4fae7ee9fc876db938ea1c44c0eaf59300bdad76b36edab5fedc57",
+    "day": 588,
+    "drive_head_status": "NAO_SINCRONIZADO",
+    "engine_mode": "GITHUB_PRIVADO_SEM_OIDC",
+    "episode_id": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+    "hour": "22h08",
+    "location": "Torre do Criador; Três Arcos; Instituto AERÚN; Estúdio dos Horizontes",
+    "part": "V",
+    "previous_head_sha256": "dacaabb3a6e79feefbf50f838020bdc8453845c6b82ded6e38490e55e205df1e",
+    "schema": "worldroot-git-canon-v1",
+    "sequence": 59,
+    "source_sha256": "eff86bbfc187be08d917d905947dfb06be917fdc4eeb23eb95d3db22921689c5"
+  },
+  "choice_sha256": "ff44b53466bec4f65abcd5e739d29fe1c0c7fe0599d09780e8bf5a65673069a4",
+  "requirements": [
+    {
+      "id": "cadence",
+      "domain": "identity",
+      "critical": true,
+      "query": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente."
+    },
+    {
+      "id": "mirenlook",
+      "domain": "identity",
+      "critical": true,
+      "query": "Miren cabelos escuros e humor doméstico com Lucas."
+    },
+    {
+      "id": "couple",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre."
+    },
+    {
+      "id": "friend",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia."
+    },
+    {
+      "id": "citizen",
+      "domain": "event",
+      "critical": true,
+      "query": "Referência de escuta real a moradores, Kael e Lucas, pomar e viagem."
+    },
+    {
+      "id": "rail",
+      "domain": "world",
+      "critical": true,
+      "query": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado."
+    },
+    {
+      "id": "kael",
+      "domain": "identity",
+      "critical": true,
+      "query": "Kael assina pela Cidade Livre, Lysa preserva mandatos."
+    },
+    {
+      "id": "lysaaction",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração."
+    },
+    {
+      "id": "astra",
+      "domain": "identity",
+      "critical": true,
+      "query": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido."
+    },
+    {
+      "id": "lived",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vida vivida e lazer sem quotas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "appearance",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Aparência concreta contextual sem traços não comprovados.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "relationships",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vínculos autônomos, afeto e não presumir pares.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "cast",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Recuperar elenco e localização por fontes.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "wonder",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Maravilhamento, culturas e GÊNESE plena.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "rhythm",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Ritmo, consequências e cinco escolhas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "design",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Design narrativo e escolhas versionadas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "genese",
+      "domain": "power",
+      "critical": true,
+      "query": "GÊNESE plena e criação material de ponte e corredor, energia independente."
+    },
+    {
+      "id": "letterpromise",
+      "domain": "promise",
+      "critical": true,
+      "query": "Ordan autorizou envio civil condicionado à segurança da irmã."
+    },
+    {
+      "id": "term",
+      "domain": "promise",
+      "critical": true,
+      "query": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada."
+    },
+    {
+      "id": "sea",
+      "domain": "event",
+      "critical": true,
+      "query": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados."
+    },
+    {
+      "id": "cargo582",
+      "domain": "event",
+      "critical": true,
+      "query": "Partida confirmada, não recebimento; Naira em missão."
+    },
+    {
+      "id": "unknowns",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução."
+    },
+    {
+      "id": "localvoices",
+      "domain": "identity",
+      "critical": true,
+      "query": "Pessoa atendida prefere interlocutor humano; atendente confirma, Lucas sente ternura."
+    },
+    {
+      "id": "d581nox",
+      "domain": "identity",
+      "critical": true,
+      "query": "NÓX conversa com Lucas como companheiro, sem submissão."
+    },
+    {
+      "id": "aerunleadership",
+      "domain": "identity",
+      "critical": true,
+      "query": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação."
+    },
+    {
+      "id": "adultpair",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas."
+    },
+    {
+      "id": "d583-open-fronts",
+      "domain": "world",
+      "critical": true,
+      "query": "Halvern, Ordan, seis marcas, Talis e busca marítima pendentes; Calderva após conferência."
+    },
+    {
+      "id": "d584-lamp",
+      "domain": "inventory",
+      "critical": true,
+      "query": "Luminária de folhas comprada e presenteada a Miren permanece na Torre."
+    },
+    {
+      "id": "d584-talis",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Miren e Lucas falam de Talis, sem notícia nova nem promessa de data."
+    },
+    {
+      "id": "d587-alert",
+      "domain": "event",
+      "critical": true,
+      "query": "Kael e Mereth confirmam por escrito avisos de dificuldades de viagem e orientação pública dentro do intercâmbio civil vigente; primeiras informações trocadas, sem mobilização territorial automática."
+    },
+    {
+      "id": "d585-varo",
+      "domain": "identity",
+      "critical": true,
+      "query": "Varo comanda a Legião na recepção de honra e distingue segurança e cerimonial; presença D585 não prova presença atual."
+    },
+    {
+      "id": "d583-guitar",
+      "domain": "inventory",
+      "critical": true,
+      "query": "Guitarra elétrica original preta, detalhes azul-escuros e estrela prateada, equipamentos existentes no Estúdio."
+    },
+    {
+      "id": "d583-music",
+      "domain": "event",
+      "critical": true,
+      "query": "Lucas toca guitarra, baixo e bateria e grava esboço privado Asas sobre o Horizonte, não composição pública terminada."
+    },
+    {
+      "id": "d583-custody",
+      "domain": "inventory",
+      "critical": true,
+      "query": "Guitarra original devolvida à guarda no Estúdio; sem retirada presumida."
+    },
+    {
+      "id": "d588-close",
+      "domain": "event",
+      "critical": true,
+      "query": "Kael declarou encerrada a etapa da plenária ampliada; compromissos civis permanecem."
+    },
+    {
+      "id": "d588-friends",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Varo e amigos conversam sobre responsabilidades que permanecerão se Lucas viajar; nenhuma data fixada."
+    },
+    {
+      "id": "d588-aerun",
+      "domain": "identity",
+      "critical": true,
+      "query": "Astra pretende conferir organização das descrições; Miren quer rever anotações."
+    },
+    {
+      "id": "d588-home",
+      "domain": "location",
+      "critical": true,
+      "query": "Lucas, Miren e NÓX estão na Torre no fim do D588."
+    },
+    {
+      "id": "d588-fronts",
+      "domain": "world",
+      "critical": true,
+      "query": "Halvern sem confirmação ao casal; Ordan, Talis, seis marcas e busca marítima em aberto."
+    },
+    {
+      "id": "d588-calderva",
+      "domain": "promise",
+      "critical": true,
+      "query": "Casal quer Calderva; ainda não iniciou preparativos nem fixou viagem."
+    },
+    {
+      "id": "d588-system",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Pergunta não classificada segue sem origem confirmada, GÊNESE plena e NÓX livre."
+    },
+    {
+      "id": "d557-argos",
+      "domain": "world",
+      "critical": true,
+      "query": "ARGOS ASCENDENTE transformado do original, dois decks, VTOL, envergadura demonstrada."
+    },
+    {
+      "id": "d557-envelope",
+      "domain": "world",
+      "critical": true,
+      "query": "Naira certifica voo local com cem ocupantes, longa travessia requer avaliação própria."
+    },
+    {
+      "id": "d558-maelis",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Varo e Maelis têm afeto recíproco e deveres independentes; ambos escolhem sua disponibilidade."
+    },
+    {
+      "id": "d558-ciran",
+      "domain": "location",
+      "critical": true,
+      "query": "Círan inspecionou a muralha no D558; isso não determina a localização no D589 nem resolve a intenção de contato em Calderva."
+    },
+    {
+      "id": "d579-ilva",
+      "domain": "identity",
+      "critical": true,
+      "query": "Ilva tem ateliê existente em Três Arcos, voz direta e humor seco, Miren e Astra frequentam."
+    },
+    {
+      "id": "d579-ilva-agency",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Ilva, Astra e Miren conversam com humor e preservam autonomia de escolhas de roupas, lazer e vínculos."
+    },
+    {
+      "id": "d579-maelis",
+      "domain": "identity",
+      "critical": true,
+      "query": "Maelis respeita proteção dos pacientes e autonomia de Ivena; papel de saúde."
+    },
+    {
+      "id": "d579-return",
+      "domain": "event",
+      "critical": true,
+      "query": "ARGOS regressou de Halvern ao Campo Aurora em missão anterior; operação demonstrada."
+    },
+    {
+      "id": "d581-flight",
+      "domain": "event",
+      "critical": true,
+      "query": "Naira e ARGOS partiram para Halvern com suplementar conferido; não presumir recebimento anterior nem retorno."
+    },
+    {
+      "id": "d581-local-link",
+      "domain": "world",
+      "critical": true,
+      "query": "Enlace de dados civil liga Campo Aurora e Três Arcos, não rede estrangeira nem controle remoto da aeronave."
+    },
+    {
+      "id": "d581-halvern",
+      "domain": "event",
+      "critical": true,
+      "query": "Ivena e Edrik preparam recepção do suplementar em Halvern; chegada dependia de aeronave."
+    },
+    {
+      "id": "d580-sella",
+      "domain": "identity",
+      "critical": true,
+      "query": "Sella acompanha documentação e recepção de correspondência e passageiros, Naira responsável pela operação."
+    }
+  ],
+  "reviewed": {
+    "cadence": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 44,
+      "line_end": 204,
+      "claim": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5829a036738211ca7ff56231e714d1a8554dd35a3ba67eb4b8e98130ce87c1e8"
+    },
+    "mirenlook": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 31,
+      "line_end": 65,
+      "claim": "Miren cabelos escuros e humor doméstico com Lucas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "af1f67663685ef97e641eb3ac9bff33c8c9c8cfd188a6a492df9cc3c67439b29"
+    },
+    "couple": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 679,
+      "line_end": 710,
+      "claim": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "575285fa22f34dfd1b889370e1fd5a8130f38e92215a87f93a898893f0a86af9"
+    },
+    "friend": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 1060,
+      "line_end": 1110,
+      "claim": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c3530c8f1ef286e42473488ad5ad3f1fcc389c8cd29e40c1a466fdd07dc836d5"
+    },
+    "citizen": {
+      "source": "LVI-C07-PIII-D571-AUTHOR-SOURCE",
+      "line_start": 215,
+      "line_end": 277,
+      "claim": "Referência de escuta real a moradores, Kael e Lucas, pomar e viagem.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c8663ae6a4c89303adba94d859d3d121cf335cb86871559fa79feb140234d473"
+    },
+    "rail": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 171,
+      "line_end": 255,
+      "claim": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "e48b406a5974583effc92b526a8e17e667ab1b8cce4a830f2ae842f3fcd16080"
+    },
+    "kael": {
+      "source": "LVI-C08-PI-D574-AUTHOR-SOURCE",
+      "line_start": 132,
+      "line_end": 164,
+      "claim": "Kael assina pela Cidade Livre, Lysa preserva mandatos.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "1f28de07246efa03a45c840e34aede5e41264f8ceb4fb478171f38ca814ff982"
+    },
+    "lysaaction": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 2005,
+      "line_end": 2041,
+      "claim": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "cbfeaf17b27bee25bc66f3e29242952b6f4d3ccdead8b13ac2297193e08518e4"
+    },
+    "astra": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 343,
+      "line_end": 385,
+      "claim": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5c6b457c378fbb80721106a3af73b74318ee8dbd4c1aaef80a484777cb55812e"
+    },
+    "lived": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2171,
+      "line_end": 2173,
+      "claim": "Vida vivida e lazer sem quotas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "83e26d8188c306aef1c43332729303fce8e11cedc6fecd251e63701a5bc0a3c3"
+    },
+    "appearance": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2189,
+      "line_end": 2191,
+      "claim": "Aparência concreta contextual sem traços não comprovados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6d93fef05f2c43c3b78f6f4db38d09f30af31ed8e8910639055fca19f6b8ff9b"
+    },
+    "relationships": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2209,
+      "line_end": 2211,
+      "claim": "Vínculos autônomos, afeto e não presumir pares.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "fea75d43f2e62d114cd69d4f308cba8ad21b24454c88d4eecd17727bf121a71a"
+    },
+    "cast": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2229,
+      "line_end": 2231,
+      "claim": "Recuperar elenco e localização por fontes.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "55df5f7e06584baf518a039d8f02c186975a18afd73f4e3d51a58898095b991d"
+    },
+    "wonder": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2247,
+      "line_end": 2249,
+      "claim": "Maravilhamento, culturas e GÊNESE plena.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0c9cc23c8d8d988108073e78516f727755d10245b652533b29991d80220728ba"
+    },
+    "rhythm": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2265,
+      "line_end": 2267,
+      "claim": "Ritmo, consequências e cinco escolhas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "455798275a816e8f9b605df38ce5f0dfa0d8813cc0d467c990c8c5385893873f"
+    },
+    "design": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2337,
+      "line_end": 2339,
+      "claim": "Design narrativo e escolhas versionadas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "695484c8c65b85c2a9856cb73a48056efb23a164b48236b970c797fd82601bde"
+    },
+    "genese": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 201,
+      "line_end": 249,
+      "claim": "GÊNESE plena e criação material de ponte e corredor, energia independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "378db5104dade1d40538bd265f68db60c6a705d255f58dc8287f44bfd9f378f0"
+    },
+    "letterpromise": {
+      "source": "LVI-C08-PIII-D576-AUTHOR-SOURCE",
+      "line_start": 70,
+      "line_end": 96,
+      "claim": "Ordan autorizou envio civil condicionado à segurança da irmã.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "105855b937635b0d9855c0f435624d141068732cff67e88fa89ad7060ef9b03c"
+    },
+    "term": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1403,
+      "line_end": 1449,
+      "claim": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "901a5bd23bae745d2479e418ca663f198b5dc56e225190a536417fe20816024e"
+    },
+    "sea": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1633,
+      "line_end": 1666,
+      "claim": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "13bfc583aa6d13127a0aa1eb7c6423a85596e4eee55c5db5a1eeeb3dcce5d387"
+    },
+    "cargo582": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 783,
+      "line_end": 809,
+      "claim": "Partida confirmada, não recebimento; Naira em missão.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "03ca011f0f4d5272d66c89560606ed59faff0c0a10332e17d0e8135de95b70e4"
+    },
+    "unknowns": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1475,
+      "line_end": 1479,
+      "claim": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0b829952e5fee5ecc8b98ec9b87bbe51ac4c350b348ea14280d26e48cedf8204"
+    },
+    "localvoices": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 655,
+      "line_end": 673,
+      "claim": "Pessoa atendida prefere interlocutor humano; atendente confirma, Lucas sente ternura.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "560cf9c21f2d1e2ec2e97525fcf3be40c5d03eb434b8189f0f2588845468cc57"
+    },
+    "d581nox": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1447,
+      "line_end": 1461,
+      "claim": "NÓX conversa com Lucas como companheiro, sem submissão.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "407a19d1b5d774ea8dd104eb7f6ecef3b14c0bac22dff15d63eefccb26b6dff2"
+    },
+    "aerunleadership": {
+      "source": "LV-C15-PII-D529-AUTHOR-SOURCE",
+      "line_start": 1601,
+      "line_end": 1629,
+      "claim": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "9cd0f71fe7173e2765d5466f5599342340c447049a9821e472ab5d0af3e087a1"
+    },
+    "adultpair": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 694,
+      "line_end": 707,
+      "claim": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "99cc3ef57e772c88525a0656e2691befd72eca1cfee618115118ab2c122ecc9b"
+    },
+    "d583-open-fronts": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 2346,
+      "line_end": 2351,
+      "claim": "Halvern, Ordan, seis marcas, Talis e busca marítima pendentes; Calderva após conferência.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c8e4e43891dd40f619f03755c83ec9bd315aa368855620687e14d1e1d635a91f"
+    },
+    "d584-lamp": {
+      "source": "LVI-C10-PI-D584-AUTHOR-SOURCE",
+      "line_start": 1607,
+      "line_end": 1625,
+      "claim": "Luminária de folhas comprada e presenteada a Miren permanece na Torre.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "a4e357eb5c928277e077ae60dcb713f6d0edb9357935fc93e253734f3252d13e"
+    },
+    "d584-talis": {
+      "source": "LVI-C10-PI-D584-AUTHOR-SOURCE",
+      "line_start": 1587,
+      "line_end": 1603,
+      "claim": "Miren e Lucas falam de Talis, sem notícia nova nem promessa de data.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0197080a2cd52e6dd5d11df896909a039c6bacb9710b436d9dc263c37e6ef11d"
+    },
+    "d587-alert": {
+      "source": "LVI-C10-PIV-D587-AUTHOR-SOURCE",
+      "line_start": 1603,
+      "line_end": 1637,
+      "claim": "Kael e Mereth confirmam por escrito avisos de dificuldades de viagem e orientação pública dentro do intercâmbio civil vigente; primeiras informações trocadas, sem mobilização territorial automática.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "38a4817cd3721ef20e36f3fb1fd0e3eb4c90950c3d5b30ccc100784138878756"
+    },
+    "d585-varo": {
+      "source": "LVI-C10-PII-D585-AUTHOR-SOURCE",
+      "line_start": 335,
+      "line_end": 375,
+      "claim": "Varo comanda a Legião na recepção de honra e distingue segurança e cerimonial; presença D585 não prova presença atual.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6eac85a6482a05a96166cff5629b6f3b0e11fd61192bc4b68d203abd403e1edd"
+    },
+    "d583-guitar": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 1319,
+      "line_end": 1363,
+      "claim": "Guitarra elétrica original preta, detalhes azul-escuros e estrela prateada, equipamentos existentes no Estúdio.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "ab797438c38e0ee6eb89a4ce4bab7a018a8e45607a0fa7e82492d008ffafd914"
+    },
+    "d583-music": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 1443,
+      "line_end": 1479,
+      "claim": "Lucas toca guitarra, baixo e bateria e grava esboço privado Asas sobre o Horizonte, não composição pública terminada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "faf0ff27437929e4bfaf41aeba3b06e1333e628096e0286321805156fb3206e6"
+    },
+    "d583-custody": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 1783,
+      "line_end": 1797,
+      "claim": "Guitarra original devolvida à guarda no Estúdio; sem retirada presumida.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "371d4dfb21d193dd0c9f0ce649f48fb9b1f5f4bb4dea6fc4b7d33445864aadd9"
+    },
+    "d588-close": {
+      "source": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+      "line_start": 789,
+      "line_end": 821,
+      "claim": "Kael declarou encerrada a etapa da plenária ampliada; compromissos civis permanecem.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "ecfc9fe17f0bf59a07320981da2e37be418eb05f2e3be377146f0ff2aeb03f44"
+    },
+    "d588-friends": {
+      "source": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+      "line_start": 2083,
+      "line_end": 2121,
+      "claim": "Varo e amigos conversam sobre responsabilidades que permanecerão se Lucas viajar; nenhuma data fixada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "7d39f7ceaceed7b3790ae869724547d1ed09b5765860e9afe2b537fc5cbd2b9f"
+    },
+    "d588-aerun": {
+      "source": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+      "line_start": 2143,
+      "line_end": 2163,
+      "claim": "Astra pretende conferir organização das descrições; Miren quer rever anotações.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "04a586e7a784170e8d26603620a73d8f2e438f339053332932ccc4f2d6d9d3de"
+    },
+    "d588-home": {
+      "source": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+      "line_start": 2249,
+      "line_end": 2279,
+      "claim": "Lucas, Miren e NÓX estão na Torre no fim do D588.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5895007fd0e10c0b736d0ca823579b077c4bca49630443ee0e8d640f7aa02f0a"
+    },
+    "d588-fronts": {
+      "source": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+      "line_start": 2297,
+      "line_end": 2323,
+      "claim": "Halvern sem confirmação ao casal; Ordan, Talis, seis marcas e busca marítima em aberto.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "d9d39ba916622cb79f25b9d94b26726144e4e87a2c59b379b24ef970efc520b6"
+    },
+    "d588-calderva": {
+      "source": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+      "line_start": 2327,
+      "line_end": 2365,
+      "claim": "Casal quer Calderva; ainda não iniciou preparativos nem fixou viagem.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "f9add1801e7037f29dd766507c1e2853bc52afc722fa8e68e55d70c363a5ec9c"
+    },
+    "d588-system": {
+      "source": "LVI-C10-PV-D588-AUTHOR-SOURCE",
+      "line_start": 2367,
+      "line_end": 2383,
+      "claim": "Pergunta não classificada segue sem origem confirmada, GÊNESE plena e NÓX livre.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "217fbb4476ecc068c13271ffb5c0e4a0c7e2b3d770d9179e86dd3a872526d7f2"
+    },
+    "d557-argos": {
+      "source": "LVI-C04-PIV-D557-AUTHOR-SOURCE",
+      "line_start": 265,
+      "line_end": 277,
+      "claim": "ARGOS ASCENDENTE transformado do original, dois decks, VTOL, envergadura demonstrada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "e3f70122e56b81904abc7e75ff6e6e62d135be00f95ee6c92204ce8065d19599"
+    },
+    "d557-envelope": {
+      "source": "LVI-C04-PIV-D557-AUTHOR-SOURCE",
+      "line_start": 1137,
+      "line_end": 1143,
+      "claim": "Naira certifica voo local com cem ocupantes, longa travessia requer avaliação própria.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "f4bdc5286e6271cc21412a7e380e540aa6bd2ec31003bd8df05248b09244486d"
+    },
+    "d558-maelis": {
+      "source": "LVI-C04-PV-D558-AUTHOR-SOURCE",
+      "line_start": 48,
+      "line_end": 88,
+      "claim": "Varo e Maelis têm afeto recíproco e deveres independentes; ambos escolhem sua disponibilidade.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6edfef15ea22559ffcbd248f8fadeb7eb610f17f053120ee1120ef7f8677f847"
+    },
+    "d558-ciran": {
+      "source": "LVI-C04-PV-D558-AUTHOR-SOURCE",
+      "line_start": 174,
+      "line_end": 180,
+      "claim": "Círan inspecionou a muralha no D558; isso não determina a localização no D589 nem resolve a intenção de contato em Calderva.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "39a418cc2adc3148c4ee80b94eb2135397e5cecc24e615a30f2de02cf4bace91"
+    },
+    "d579-ilva": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 1008,
+      "line_end": 1049,
+      "claim": "Ilva tem ateliê existente em Três Arcos, voz direta e humor seco, Miren e Astra frequentam.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "77642f510e832a6f6fd84daf2f7cca8b18f274931f9b73bef009ace4ba7ef954"
+    },
+    "d579-ilva-agency": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 1110,
+      "line_end": 1175,
+      "claim": "Ilva, Astra e Miren conversam com humor e preservam autonomia de escolhas de roupas, lazer e vínculos.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "a5c5e1cc6b202b218269cf4cfbb86136338b17c494ec47be70fd5b6221c44d1b"
+    },
+    "d579-maelis": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 1845,
+      "line_end": 1859,
+      "claim": "Maelis respeita proteção dos pacientes e autonomia de Ivena; papel de saúde.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "952dd208494a2d1e3ece5b526764751e6b4496f903120996e6ab7b08807bacfd"
+    },
+    "d579-return": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 1999,
+      "line_end": 2013,
+      "claim": "ARGOS regressou de Halvern ao Campo Aurora em missão anterior; operação demonstrada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "8f15a2ee5484177ccfc34136cfeb6e5d55974274116d8ef5ba4fc6668ccb76ba"
+    },
+    "d581-flight": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 767,
+      "line_end": 807,
+      "claim": "Naira e ARGOS partiram para Halvern com suplementar conferido; não presumir recebimento anterior nem retorno.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "474386e4ccafc2a8f3debba48cd31a1637029e5f7045e059a1daea8dc5de2ebd"
+    },
+    "d581-local-link": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 715,
+      "line_end": 751,
+      "claim": "Enlace de dados civil liga Campo Aurora e Três Arcos, não rede estrangeira nem controle remoto da aeronave.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "29bcc5820dabccbf5596ed1a3c2c658a483ea5f9d37df8da6c13d84ac8f06331"
+    },
+    "d581-halvern": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 813,
+      "line_end": 831,
+      "claim": "Ivena e Edrik preparam recepção do suplementar em Halvern; chegada dependia de aeronave.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "aef10f556bf9cc9e33ee11cd7872da412e821c53500b51b8a8905da434b35988"
+    },
+    "d580-sella": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 965,
+      "line_end": 981,
+      "claim": "Sella acompanha documentação e recepção de correspondência e passageiros, Naira responsável pela operação.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "63b7bf07a2db58efc8b2053a670ef52affa7ecd36bd11ce81de1cebc53a08844"
+    }
+  },
+  "domain_review": {
+    "identity": {
+      "applicable": true,
+      "reason": "Requisitos materiais: cadence, mirenlook, kael, lysaaction, astra, localvoices, d581nox, aerunleadership, adultpair, d585-varo, d588-aerun, d579-ilva, d579-maelis, d580-sella"
+    },
+    "relationship": {
+      "applicable": true,
+      "reason": "Requisitos materiais: couple, friend, d584-talis, d588-friends, d558-maelis, d579-ilva-agency"
+    },
+    "location": {
+      "applicable": true,
+      "reason": "Requisitos materiais: d588-home, d558-ciran"
+    },
+    "knowledge": {
+      "applicable": true,
+      "reason": "Requisitos materiais: unknowns, d588-system"
+    },
+    "inventory": {
+      "applicable": true,
+      "reason": "Requisitos materiais: d584-lamp, d583-guitar, d583-custody"
+    },
+    "power": {
+      "applicable": true,
+      "reason": "Requisitos materiais: genese"
+    },
+    "world": {
+      "applicable": true,
+      "reason": "Requisitos materiais: rail, d583-open-fronts, d588-fronts, d557-argos, d557-envelope, d581-local-link"
+    },
+    "event": {
+      "applicable": true,
+      "reason": "Requisitos materiais: citizen, sea, cargo582, d587-alert, d583-music, d588-close, d579-return, d581-flight, d581-halvern"
+    },
+    "promise": {
+      "applicable": true,
+      "reason": "Requisitos materiais: letterpromise, term, d588-calderva"
+    },
+    "author_rule": {
+      "applicable": true,
+      "reason": "Requisitos materiais: lived, appearance, relationships, cast, wonder, rhythm, design"
+    }
+  },
+  "scene_plan": [
+    {
+      "scene": 1,
+      "purpose": "Manhã livre na Torre; Lucas e Miren decidem concretamente iniciar férias em Calderva; carinho, brincadeiras, curiosidade e convites espontâneos. Miren passa pelo Instituto para combinar continuidade com Astra, que toma iniciativa de organizar preparativos femininos com Ilva, sem impor convidados.",
+      "ids": [
+        "cadence",
+        "mirenlook",
+        "couple",
+        "lived",
+        "appearance",
+        "relationships",
+        "adultpair",
+        "d584-lamp",
+        "d581nox",
+        "d588-home",
+        "d588-close",
+        "d588-friends",
+        "d588-aerun",
+        "d588-calderva",
+        "d588-system",
+        "astra",
+        "aerunleadership",
+        "d579-ilva",
+        "d579-ilva-agency"
+      ]
+    },
+    {
+      "scene": 2,
+      "purpose": "Lucas e Kael conferem responsabilidades reais e notícia de operação em Campo Aurora; viagem civil ao Campo. A missão suplementar iniciada no D581 pode avançar por recebimento documentado ou retorno físico narrado, com Naira e tripulação responsáveis; não declarar chegada antes de prova. Avaliar disponibilidade do ARGOS e iniciar consulta concreta de rota e recepção em Calderva, sem prometer voo. Lucas envia convite/consulta a Círan e Lira pelos meios realmente disponíveis, com endereço e estado a confirmar; não inventar telecomunicação estrangeira nem presumir resposta. Varo, Lysa e Maelis definem suas próprias possibilidades de descanso e coberturas.",
+      "ids": [
+        "kael",
+        "lysaaction",
+        "term",
+        "rail",
+        "friend",
+        "citizen",
+        "localvoices",
+        "d587-alert",
+        "d588-close",
+        "d588-friends",
+        "d588-fronts",
+        "letterpromise",
+        "sea",
+        "unknowns",
+        "cargo582",
+        "d583-open-fronts",
+        "d557-argos",
+        "d557-envelope",
+        "d558-ciran",
+        "d558-maelis",
+        "d579-maelis",
+        "d579-return",
+        "d581-flight",
+        "d581-local-link",
+        "d581-halvern",
+        "d580-sella",
+        "cast",
+        "rhythm"
+      ]
+    },
+    {
+      "scene": 3,
+      "purpose": "Ateliê de Ilva: reunião exclusiva das mulheres conduzida por Astra e Ilva após convite em cena. Miren, Lysa, Maelis somente após chegada e disponibilidade demonstradas; roupa funcional de praia, tecidos, cores, modelos e amizade; confecções novas apenas quando solicitadas, ninguém obrigado. Preservar segredo da surpresa e autonomia, não expor menores nem supor idades ou medidas. Contato com Lira, Serenna e Yra encaminhado quando meio e disponibilidade reais, sem presumir presença ou resposta.",
+      "ids": [
+        "d579-ilva",
+        "d579-ilva-agency",
+        "d558-maelis",
+        "d579-maelis",
+        "astra",
+        "aerunleadership",
+        "mirenlook",
+        "appearance",
+        "relationships",
+        "lived",
+        "cast",
+        "rhythm",
+        "wonder",
+        "d588-aerun",
+        "d588-calderva"
+      ]
+    },
+    {
+      "scene": 4,
+      "purpose": "Somente depois da reunião feminina, Lucas e amigos disponíveis se encontram em espaço de preparação próprio; humor, equipamentos de praia e lazer, música e esportes, planejamento de bagagem e uma criação GÊNESE útil solicitada e experimentada, sem espionagem. Varo e Kael decidem por si e não desguarnecem serviços; demais nomes consultados conforme localização e sem teleporte.",
+      "ids": [
+        "friend",
+        "citizen",
+        "kael",
+        "d585-varo",
+        "d588-friends",
+        "d558-maelis",
+        "d558-ciran",
+        "genese",
+        "wonder",
+        "cast",
+        "lived",
+        "rhythm",
+        "d583-guitar",
+        "d583-custody",
+        "d583-music",
+        "d557-envelope",
+        "d581nox",
+        "relationships"
+      ]
+    },
+    {
+      "scene": 5,
+      "purpose": "Fecho noturno na Torre: Miren e Lucas reencontram-se sem revelar surpresa do ateliê; avanço concreto de preparativos e situação de contatos, próximos passos condicionados a resposta e rota/serviço do ARGOS; frentes abertas e ausência de Talis permanecem sem falsas promessas. Cinco opções reais para D590, sem antecipar embarque.",
+      "ids": [
+        "couple",
+        "relationships",
+        "lived",
+        "appearance",
+        "adultpair",
+        "d588-home",
+        "d588-fronts",
+        "d588-calderva",
+        "d588-system",
+        "d584-talis",
+        "d581nox",
+        "d588-friends",
+        "design",
+        "rhythm",
+        "cast",
+        "d557-envelope",
+        "d581-flight",
+        "unknowns",
+        "letterpromise",
+        "sea",
+        "d583-open-fronts"
+      ]
+    }
+  ],
+  "r34_intent": {
+    "schema": "worldroot-r34-intent-v1",
+    "dimensions": {
+      "daily_life": {
+        "rule": "P110",
+        "requirement_id": "lived",
+        "status": "planned",
+        "reason": "Manhã livre na Torre; Lucas e Miren decidem concretamente iniciar férias em Calderva; carinho, brincadeiras, curiosidade e convites espontâneos. Miren passa pelo Instituto para combinar continuidade com Astra, que toma iniciativa de organizar preparativos femininos com Ilva, sem impor convidados.",
+        "scenes": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "appearance": {
+        "rule": "P111",
+        "requirement_id": "appearance",
+        "status": "planned",
+        "reason": "Manhã livre na Torre; Lucas e Miren decidem concretamente iniciar férias em Calderva; carinho, brincadeiras, curiosidade e convites espontâneos. Miren passa pelo Instituto para combinar continuidade com Astra, que toma iniciativa de organizar preparativos femininos com Ilva, sem impor convidados.",
+        "scenes": [
+          1,
+          3
+        ]
+      },
+      "relationships": {
+        "rule": "P112",
+        "requirement_id": "relationships",
+        "status": "planned",
+        "reason": "Manhã livre na Torre; Lucas e Miren decidem concretamente iniciar férias em Calderva; carinho, brincadeiras, curiosidade e convites espontâneos. Miren passa pelo Instituto para combinar continuidade com Astra, que toma iniciativa de organizar preparativos femininos com Ilva, sem impor convidados.",
+        "scenes": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "cast": {
+        "rule": "P113",
+        "requirement_id": "cast",
+        "status": "planned",
+        "reason": "Lucas e Kael conferem responsabilidades reais e notícia de operação em Campo Aurora; viagem civil ao Campo. A missão suplementar iniciada no D581 pode avançar por recebimento documentado ou retorno físico narrado, com Naira e tripulação responsáveis; não declarar chegada antes de prova. Avaliar disponibilidade do ARGOS e iniciar consulta concreta de rota e recepção em Calderva, sem prometer voo. Lucas envia convite/consulta a Círan e Lira pelos meios realmente disponíveis, com endereço e estado a confirmar; não inventar telecomunicação estrangeira nem presumir resposta. Varo, Lysa e Maelis definem suas próprias possibilidades de descanso e coberturas.",
+        "scenes": [
+          2,
+          3,
+          4
+        ]
+      },
+      "wonder": {
+        "rule": "P114",
+        "requirement_id": "wonder",
+        "status": "planned",
+        "reason": "Ateliê de Ilva: reunião exclusiva das mulheres conduzida por Astra e Ilva após convite em cena. Miren, Lysa, Maelis somente após chegada e disponibilidade demonstradas; roupa funcional de praia, tecidos, cores, modelos e amizade; confecções novas apenas quando solicitadas, ninguém obrigado. Preservar segredo da surpresa e autonomia, não expor menores nem supor idades ou medidas. Contato com Lira, Serenna e Yra encaminhado quando meio e disponibilidade reais, sem presumir presença ou resposta.",
+        "scenes": [
+          3,
+          4
+        ]
+      },
+      "rhythm": {
+        "rule": "P115",
+        "requirement_id": "rhythm",
+        "status": "planned",
+        "reason": "Lucas e Kael conferem responsabilidades reais e notícia de operação em Campo Aurora; viagem civil ao Campo. A missão suplementar iniciada no D581 pode avançar por recebimento documentado ou retorno físico narrado, com Naira e tripulação responsáveis; não declarar chegada antes de prova. Avaliar disponibilidade do ARGOS e iniciar consulta concreta de rota e recepção em Calderva, sem prometer voo. Lucas envia convite/consulta a Círan e Lira pelos meios realmente disponíveis, com endereço e estado a confirmar; não inventar telecomunicação estrangeira nem presumir resposta. Varo, Lysa e Maelis definem suas próprias possibilidades de descanso e coberturas.",
+        "scenes": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "design": {
+        "rule": "P119",
+        "requirement_id": "design",
+        "status": "planned",
+        "reason": "Fecho noturno na Torre: Miren e Lucas reencontram-se sem revelar surpresa do ateliê; avanço concreto de preparativos e situação de contatos, próximos passos condicionados a resposta e rota/serviço do ARGOS; frentes abertas e ausência de Talis permanecem sem falsas promessas. Cinco opções reais para D590, sem antecipar embarque.",
+        "scenes": [
+          5
+        ]
+      }
+    },
+    "characters": [
+      {
+        "name": "Lucas",
+        "scenes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar CODEX e fonte literal antes de atribuir traço."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Consultar CODEX e fonte literal antes de atribuir traço."
+          },
+          "age": {
+            "status": "sourced",
+            "reason": "D578 confirma ambos adultos; idade numérica de Lucas não inferida.",
+            "requirement_ids": [
+              "adultpair"
+            ]
+          }
+        }
+      },
+      {
+        "name": "Miren",
+        "scenes": [
+          1,
+          3,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "sourced",
+            "reason": "Cabelos escuros confirmados na fonte narrativa recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "relationship": {
+            "status": "sourced",
+            "reason": "Afeto e vínculos demonstrados na narrativa histórica.",
+            "requirement_ids": [
+              "couple"
+            ]
+          },
+          "age": {
+            "status": "sourced",
+            "reason": "D578 confirma ambos adultos; idade numérica de Lucas não inferida.",
+            "requirement_ids": [
+              "adultpair"
+            ]
+          }
+        }
+      },
+      {
+        "name": "Astra",
+        "scenes": [
+          1,
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "astra"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Kael",
+        "scenes": [
+          2,
+          4
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Lysa",
+        "scenes": [
+          2,
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "NÓX",
+        "scenes": [
+          1,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Varo",
+        "scenes": [
+          2,
+          4
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Comando e autonomia evidenciados na recepção histórica do D585.",
+            "requirement_ids": [
+              "d585-varo"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhum novo vínculo afetivo ou romântico presumido neste episódio."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Idade narrativa numérica não inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Ilva",
+        "scenes": [
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d579-ilva"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Maelis",
+        "scenes": [
+          2,
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d579-maelis"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Naira",
+        "scenes": [
+          2
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d581-flight"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Sella",
+        "scenes": [
+          2
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d580-sella"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "requirement_id": "d588-calderva",
+      "reason": "Novo capítulo transforma possibilidade de descanso em contatos e preparação efetiva com humor e amizades."
+    }
+  },
+  "r35_plan": {
+    "schema": "worldroot-r35-plan-v1",
+    "part": "I",
+    "profile": "regular",
+    "scene_cards": [
+      {
+        "scene": 1,
+        "word_budget": 1600,
+        "experience": "Manhã livre na Torre; Lucas e Miren decidem concretamente iniciar férias em Calderva; carinho, brincadeiras, curiosidade e convites espontâneos. Miren passa pelo Instituto para combinar continuidade com Astra, que toma iniciativa de organizar preparativos femininos com Ilva, sem impor convidados.",
+        "reaction": "Casal encontra alegria e iniciativa depois de uma conferência exigente.",
+        "payoff": "Convite e plano passam de intenção a ação pessoal e institucional.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships"
+        ]
+      },
+      {
+        "scene": 2,
+        "word_budget": 2500,
+        "experience": "Lucas e Kael conferem responsabilidades reais e notícia de operação em Campo Aurora; viagem civil ao Campo. A missão suplementar iniciada no D581 pode avançar por recebimento documentado ou retorno físico narrado, com Naira e tripulação responsáveis; não declarar chegada antes de prova. Avaliar disponibilidade do ARGOS e iniciar consulta concreta de rota e recepção em Calderva, sem prometer voo. Lucas envia convite/consulta a Círan e Lira pelos meios realmente disponíveis, com endereço e estado a confirmar; não inventar telecomunicação estrangeira nem presumir resposta. Varo, Lysa e Maelis definem suas próprias possibilidades de descanso e coberturas.",
+        "reaction": "Amigos e equipes respondem às necessidades reais e ao horizonte de viagem.",
+        "payoff": "Comunicações e consulta de viagem realmente encaminhadas, responsabilidade preservada.",
+        "focus": [
+          "cast",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 3,
+        "word_budget": 2500,
+        "experience": "Ateliê de Ilva: reunião exclusiva das mulheres conduzida por Astra e Ilva após convite em cena. Miren, Lysa, Maelis somente após chegada e disponibilidade demonstradas; roupa funcional de praia, tecidos, cores, modelos e amizade; confecções novas apenas quando solicitadas, ninguém obrigado. Preservar segredo da surpresa e autonomia, não expor menores nem supor idades ou medidas. Contato com Lira, Serenna e Yra encaminhado quando meio e disponibilidade reais, sem presumir presença ou resposta.",
+        "reaction": "Mulheres escolhem peças e compartilham risadas, conforto e amizade.",
+        "payoff": "Preparação feminina ganha forma concreta sem revelar surpresa.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 4,
+        "word_budget": 2300,
+        "experience": "Somente depois da reunião feminina, Lucas e amigos disponíveis se encontram em espaço de preparação próprio; humor, equipamentos de praia e lazer, música e esportes, planejamento de bagagem e uma criação GÊNESE útil solicitada e experimentada, sem espionagem. Varo e Kael decidem por si e não desguarnecem serviços; demais nomes consultados conforme localização e sem teleporte.",
+        "reaction": "Homens experimentam equipamentos e redescobrem convivência sem obrigações cerimoniais.",
+        "payoff": "Preparação masculina começa com criação e equipamentos concretos sem embarque antecipado.",
+        "focus": [
+          "daily_life",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 5,
+        "word_budget": 1500,
+        "experience": "Fecho noturno na Torre: Miren e Lucas reencontram-se sem revelar surpresa do ateliê; avanço concreto de preparativos e situação de contatos, próximos passos condicionados a resposta e rota/serviço do ARGOS; frentes abertas e ausência de Talis permanecem sem falsas promessas. Cinco opções reais para D590, sem antecipar embarque.",
+        "reaction": "Casal encontra expectativa de aventura e preserva mistérios e responsabilidades.",
+        "payoff": "Próxima escolha abre caminho para a viagem condicionada às confirmações necessárias.",
+        "focus": [
+          "daily_life",
+          "relationships",
+          "rhythm"
+        ]
+      }
+    ],
+    "references": [
+      "cadence",
+      "d588-calderva",
+      "d588-friends",
+      "d579-ilva",
+      "d579-ilva-agency",
+      "d558-maelis",
+      "d557-envelope",
+      "d581-flight",
+      "couple",
+      "genese"
+    ],
+    "cadence_intent": "Opção 1 real D588: O verão dos Trezentos. Iniciar contatos e preparativos reais de Calderva com diversão, amizade e autonomia.",
+    "adult_opportunity": "Afeto recíproco de Lucas e Miren, conversa de amigas sobre roupas e lazer com autonomia, sem exposição corporal forçada.",
+    "epic_payoff": "A viagem deixa de ser desejo abstrato: contatos encaminhados, amigos se preparam, responsabilidades permanecem e a cultura ganha forma.",
+    "adult_focus": {
+      "body_identity": {
+        "status": "held",
+        "reason": "Descrição contextual de roupa e conforto sem necessidade de exposição corporal específica.",
+        "characters": [],
+        "scenes": []
+      },
+      "adult_conversation": {
+        "status": "planned",
+        "reason": "Diálogos adultos recíprocos de Lucas e Miren sobre desejos, descanso e expectativas.",
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "scenes": [
+          1,
+          5
+        ],
+        "adulthood_reviewed": true
+      },
+      "reciprocal_attraction": {
+        "status": "planned",
+        "reason": "Afeto espontâneo dos cônjuges adultos antes e após preparativos.",
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "scenes": [
+          1,
+          5
+        ],
+        "adulthood_reviewed": true
+      }
+    },
+    "refinement": {
+      "schema": "worldroot-r35-refinement-v1",
+      "axes": {
+        "cadence": {
+          "aim": "Iniciar férias efetivamente por atos e encontros, sem repetir a conferência ou prolongar preparação burocrática.",
+          "reference_id": "d588-calderva",
+          "scenes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "voice_identity": {
+          "aim": "Amigos escolhem descanso e responsabilidades, Astra e Ilva dirigem sua reunião, Naira mantém autonomia operacional.",
+          "reference_id": "d579-ilva-agency",
+          "scenes": [
+            2,
+            3,
+            4
+          ]
+        },
+        "emotion_adult": {
+          "aim": "Cumplicidade dos cônjuges e amizade franca, sem exposição artificial nem pares impostos.",
+          "reference_id": "couple",
+          "scenes": [
+            1,
+            3,
+            5
+          ]
+        },
+        "wonder_payoff": {
+          "aim": "Recuperar ARGOS, tecido e criação útil para lazer, cultura e amizade vividas.",
+          "reference_id": "d557-argos",
+          "scenes": [
+            2,
+            3,
+            4
+          ]
+        },
+        "exposition": {
+          "aim": "Notícia de Halvern e consulta de rota aparecem por ação e diálogo, não ata administrativa.",
+          "reference_id": "d581-flight",
+          "scenes": [
+            2,
+            4,
+            5
+          ]
+        }
+      },
+      "identity_recovery": [
+        {
+          "character": "Lucas",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Miren",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Astra",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Kael",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Lysa",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "NÓX",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Varo",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Ilva",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Maelis",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Naira",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        },
+        {
+          "character": "Sella",
+          "source_review": "Fonte literal e CODEX vinculados; reconfirmar presença, identidade, função e voz em cena.",
+          "voice_direction": "Preservar a personalidade historicamente evidenciada e a liberdade de decisão.",
+          "trait_gaps": "Localização, idade numérica, traços físicos ou vínculos não comprovados permanecem explícitos."
+        }
+      ]
+    }
+  },
+  "r36_editorial_feedback": {
+    "mode": "APPROVED_POLICY_ONLY",
+    "policy_sha256": "1db3fde0f18fade1fc1414dbc99867c8a2e9649b75fc0da721816797140adb7f"
+  }
+}

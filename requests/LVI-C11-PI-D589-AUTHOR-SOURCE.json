@@ -345,6 +345,12 @@
       "domain": "identity",
       "critical": true,
       "query": "Sella acompanha documentação e recepção de correspondência e passageiros, Naira responsável pela operação."
+    },
+    {
+      "id": "d581-naira",
+      "domain": "identity",
+      "critical": true,
+      "query": "Naira é responsável pela autorização operacional e pelo embarque do ARGOS; diálogo direto e pragmático evidenciado no D581."
     }
   ],
   "reviewed": {
@@ -771,12 +777,20 @@
       "claim": "Sella acompanha documentação e recepção de correspondência e passageiros, Naira responsável pela operação.",
       "status": "REVIEWED_SUPPORTED",
       "anchor_sha": "63b7bf07a2db58efc8b2053a670ef52affa7ecd36bd11ce81de1cebc53a08844"
+    },
+    "d581-naira": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 767,
+      "line_end": 807,
+      "claim": "Naira é responsável pela autorização operacional e pelo embarque do ARGOS; diálogo direto e pragmático evidenciado no D581.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "474386e4ccafc2a8f3debba48cd31a1637029e5f7045e059a1daea8dc5de2ebd"
     }
   },
   "domain_review": {
     "identity": {
       "applicable": true,
-      "reason": "Requisitos materiais: cadence, mirenlook, kael, lysaaction, astra, localvoices, d581nox, aerunleadership, adultpair, d585-varo, d588-aerun, d579-ilva, d579-maelis, d580-sella"
+      "reason": "Requisitos materiais: cadence, mirenlook, kael, lysaaction, astra, localvoices, d581nox, aerunleadership, adultpair, d585-varo, d588-aerun, d579-ilva, d579-maelis, d580-sella, d581-naira"
     },
     "relationship": {
       "applicable": true,
@@ -872,7 +886,8 @@
         "d581-halvern",
         "d580-sella",
         "cast",
-        "rhythm"
+        "rhythm",
+        "d581-naira"
       ]
     },
     {
@@ -1298,7 +1313,7 @@
             "status": "sourced",
             "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
             "requirement_ids": [
-              "d581-flight"
+              "d581-naira"
             ]
           },
           "relationship": {
