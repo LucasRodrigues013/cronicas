@@ -1,0 +1,1172 @@
+{
+  "schema": "worldroot-r33-request-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "delivery_id": "LVI-C10-PI-D584-AUTHOR-SOURCE",
+  "head": {
+    "book": "Livro VI",
+    "book_closed": false,
+    "chapter": 9,
+    "closure_sha256": "b71ecbc0c38f8f4448d920c964402bc25193604bf13b87c65a4e12c24dc3adff",
+    "day": 583,
+    "drive_head_status": "NAO_SINCRONIZADO",
+    "engine_mode": "GITHUB_PRIVADO_SEM_OIDC",
+    "episode_id": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+    "hour": "22h48",
+    "location": "Torre do Criador; Instituto AERÚN; Eixo Aurora; Estúdio dos Horizontes; Três Arcos",
+    "part": "V",
+    "previous_head_sha256": "218b9168ce7f118fb5a9fa3d3decc0e33104bb18b38905f905816ad49779eeb8",
+    "schema": "worldroot-git-canon-v1",
+    "sequence": 54,
+    "source_sha256": "5aea059ba16971e4cb4c48726d6f3709cbcdfb1d0f5b3784ce91e6abbaf7ea70"
+  },
+  "choice_sha256": "4095de8d708162b0ad91a0b675de7d6a8a8cf46896c6287eeb75cdfc1241d2fe",
+  "requirements": [
+    {
+      "id": "cadence",
+      "domain": "identity",
+      "critical": true,
+      "query": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente."
+    },
+    {
+      "id": "mirenlook",
+      "domain": "identity",
+      "critical": true,
+      "query": "Miren cabelos escuros e humor doméstico com Lucas."
+    },
+    {
+      "id": "couple",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre."
+    },
+    {
+      "id": "friend",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia."
+    },
+    {
+      "id": "citizen",
+      "domain": "event",
+      "critical": true,
+      "query": "Referência de escuta real a moradores, Kael e Lucas, pomar e viagem."
+    },
+    {
+      "id": "rail",
+      "domain": "world",
+      "critical": true,
+      "query": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado."
+    },
+    {
+      "id": "kael",
+      "domain": "identity",
+      "critical": true,
+      "query": "Kael assina pela Cidade Livre, Lysa preserva mandatos."
+    },
+    {
+      "id": "lysaaction",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração."
+    },
+    {
+      "id": "astra",
+      "domain": "identity",
+      "critical": true,
+      "query": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido."
+    },
+    {
+      "id": "lived",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vida vivida e lazer sem quotas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "appearance",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Aparência concreta contextual sem traços não comprovados.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "relationships",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vínculos autônomos, afeto e não presumir pares.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "cast",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Recuperar elenco e localização por fontes.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "wonder",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Maravilhamento, culturas e GÊNESE plena.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "rhythm",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Ritmo, consequências e cinco escolhas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "design",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Design narrativo e escolhas versionadas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "genese",
+      "domain": "power",
+      "critical": true,
+      "query": "GÊNESE plena e criação material de ponte e corredor, energia independente."
+    },
+    {
+      "id": "letterpromise",
+      "domain": "promise",
+      "critical": true,
+      "query": "Ordan autorizou envio civil condicionado à segurança da irmã."
+    },
+    {
+      "id": "table",
+      "domain": "world",
+      "critical": true,
+      "query": "Mesa dos Horizontes reúne camadas autorizadas, origem e versões, com colaboração dos visitantes."
+    },
+    {
+      "id": "term",
+      "domain": "promise",
+      "critical": true,
+      "query": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada."
+    },
+    {
+      "id": "sea",
+      "domain": "event",
+      "critical": true,
+      "query": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados."
+    },
+    {
+      "id": "cargo582",
+      "domain": "event",
+      "critical": true,
+      "query": "Partida confirmada, não recebimento; Naira em missão."
+    },
+    {
+      "id": "unknowns",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução."
+    },
+    {
+      "id": "localvoices",
+      "domain": "identity",
+      "critical": true,
+      "query": "Pessoa atendida prefere interlocutor humano; atendente confirma, Lucas sente ternura."
+    },
+    {
+      "id": "d581nox",
+      "domain": "identity",
+      "critical": true,
+      "query": "NÓX conversa com Lucas como companheiro, sem submissão."
+    },
+    {
+      "id": "aerunleadership",
+      "domain": "identity",
+      "critical": true,
+      "query": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação."
+    },
+    {
+      "id": "adultpair",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas."
+    },
+    {
+      "id": "lucas-professional-musician",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lucas estudou e tocou profissionalmente por anos; criou o Violão dos Três Horizontes a partir de domínio técnico prévio. Não é iniciante."
+    },
+    {
+      "id": "studio-custody-d493",
+      "domain": "inventory",
+      "critical": true,
+      "query": "D493: por escolha de Lucas, a guitarra elétrica permanece em seu espaço de guarda no estúdio."
+    },
+    {
+      "id": "studio-location-d493",
+      "domain": "location",
+      "critical": true,
+      "query": "D493 09h14: Estúdio dos Horizontes na Rua dos Artesãos, aberto e em uso por músicos; não confundir com Torre residencial."
+    },
+    {
+      "id": "conference-date",
+      "domain": "event",
+      "critical": true,
+      "query": "Kael confirma D585; preparação encerrada e recepção pelos responsáveis de quem chegar."
+    },
+    {
+      "id": "mereth-experience",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Mereth pretende relatar experiência do resgate e Lucas quer ouvir histórias de outros povos."
+    },
+    {
+      "id": "d583-research",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Miren comunicou diferenças nos registros e pesquisa de Astra, sem explicação concluída."
+    },
+    {
+      "id": "d583-night",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Lucas e Miren encerram D583 juntos na Torre em afeto recíproco."
+    },
+    {
+      "id": "d583-custody",
+      "domain": "inventory",
+      "critical": true,
+      "query": "Guitarra original no Estúdio e embarcação sob cuidados dos responsáveis."
+    },
+    {
+      "id": "d583-open-fronts",
+      "domain": "world",
+      "critical": true,
+      "query": "Halvern, Ordan, seis marcas, Talis e busca marítima pendentes; Calderva após conferência."
+    }
+  ],
+  "reviewed": {
+    "cadence": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 44,
+      "line_end": 204,
+      "claim": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5829a036738211ca7ff56231e714d1a8554dd35a3ba67eb4b8e98130ce87c1e8"
+    },
+    "mirenlook": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 31,
+      "line_end": 65,
+      "claim": "Miren cabelos escuros e humor doméstico com Lucas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "af1f67663685ef97e641eb3ac9bff33c8c9c8cfd188a6a492df9cc3c67439b29"
+    },
+    "couple": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 679,
+      "line_end": 710,
+      "claim": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "575285fa22f34dfd1b889370e1fd5a8130f38e92215a87f93a898893f0a86af9"
+    },
+    "friend": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 1060,
+      "line_end": 1110,
+      "claim": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c3530c8f1ef286e42473488ad5ad3f1fcc389c8cd29e40c1a466fdd07dc836d5"
+    },
+    "citizen": {
+      "source": "LVI-C07-PIII-D571-AUTHOR-SOURCE",
+      "line_start": 215,
+      "line_end": 277,
+      "claim": "Referência de escuta real a moradores, Kael e Lucas, pomar e viagem.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c8663ae6a4c89303adba94d859d3d121cf335cb86871559fa79feb140234d473"
+    },
+    "kael": {
+      "source": "LVI-C08-PI-D574-AUTHOR-SOURCE",
+      "line_start": 132,
+      "line_end": 164,
+      "claim": "Kael assina pela Cidade Livre, Lysa preserva mandatos.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "1f28de07246efa03a45c840e34aede5e41264f8ceb4fb478171f38ca814ff982"
+    },
+    "lysaaction": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 2005,
+      "line_end": 2041,
+      "claim": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "cbfeaf17b27bee25bc66f3e29242952b6f4d3ccdead8b13ac2297193e08518e4"
+    },
+    "astra": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 343,
+      "line_end": 385,
+      "claim": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5c6b457c378fbb80721106a3af73b74318ee8dbd4c1aaef80a484777cb55812e"
+    },
+    "lived": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2171,
+      "line_end": 2173,
+      "claim": "Vida vivida e lazer sem quotas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "83e26d8188c306aef1c43332729303fce8e11cedc6fecd251e63701a5bc0a3c3"
+    },
+    "appearance": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2189,
+      "line_end": 2191,
+      "claim": "Aparência concreta contextual sem traços não comprovados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6d93fef05f2c43c3b78f6f4db38d09f30af31ed8e8910639055fca19f6b8ff9b"
+    },
+    "relationships": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2209,
+      "line_end": 2211,
+      "claim": "Vínculos autônomos, afeto e não presumir pares.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "fea75d43f2e62d114cd69d4f308cba8ad21b24454c88d4eecd17727bf121a71a"
+    },
+    "cast": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2229,
+      "line_end": 2231,
+      "claim": "Recuperar elenco e localização por fontes.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "55df5f7e06584baf518a039d8f02c186975a18afd73f4e3d51a58898095b991d"
+    },
+    "wonder": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2247,
+      "line_end": 2249,
+      "claim": "Maravilhamento, culturas e GÊNESE plena.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0c9cc23c8d8d988108073e78516f727755d10245b652533b29991d80220728ba"
+    },
+    "rhythm": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2265,
+      "line_end": 2267,
+      "claim": "Ritmo, consequências e cinco escolhas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "455798275a816e8f9b605df38ce5f0dfa0d8813cc0d467c990c8c5385893873f"
+    },
+    "design": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2337,
+      "line_end": 2339,
+      "claim": "Design narrativo e escolhas versionadas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "695484c8c65b85c2a9856cb73a48056efb23a164b48236b970c797fd82601bde"
+    },
+    "genese": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 201,
+      "line_end": 249,
+      "claim": "GÊNESE plena e criação material de ponte e corredor, energia independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "378db5104dade1d40538bd265f68db60c6a705d255f58dc8287f44bfd9f378f0"
+    },
+    "aerunleadership": {
+      "source": "LV-C15-PII-D529-AUTHOR-SOURCE",
+      "line_start": 1601,
+      "line_end": 1629,
+      "claim": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "9cd0f71fe7173e2765d5466f5599342340c447049a9821e472ab5d0af3e087a1"
+    },
+    "adultpair": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 694,
+      "line_end": 707,
+      "claim": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "99cc3ef57e772c88525a0656e2691befd72eca1cfee618115118ab2c122ecc9b"
+    },
+    "d581nox": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1447,
+      "line_end": 1461,
+      "claim": "NÓX conversa com Lucas como companheiro, sem submissão.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "407a19d1b5d774ea8dd104eb7f6ecef3b14c0bac22dff15d63eefccb26b6dff2"
+    },
+    "localvoices": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 655,
+      "line_end": 673,
+      "claim": "Pessoa atendida prefere interlocutor humano; atendente confirma, Lucas sente ternura.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "560cf9c21f2d1e2ec2e97525fcf3be40c5d03eb434b8189f0f2588845468cc57"
+    },
+    "table": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1287,
+      "line_end": 1349,
+      "claim": "Mesa dos Horizontes reúne camadas autorizadas, origem e versões, com colaboração dos visitantes.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "a443047f717aeda88245c6edb7fa866e5a593afdc64ceb26d3150fd0034c4d79"
+    },
+    "term": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1403,
+      "line_end": 1449,
+      "claim": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "901a5bd23bae745d2479e418ca663f198b5dc56e225190a536417fe20816024e"
+    },
+    "unknowns": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1475,
+      "line_end": 1479,
+      "claim": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0b829952e5fee5ecc8b98ec9b87bbe51ac4c350b348ea14280d26e48cedf8204"
+    },
+    "cargo582": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 783,
+      "line_end": 809,
+      "claim": "Partida confirmada, não recebimento; Naira em missão.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "03ca011f0f4d5272d66c89560606ed59faff0c0a10332e17d0e8135de95b70e4"
+    },
+    "letterpromise": {
+      "source": "LVI-C08-PIII-D576-AUTHOR-SOURCE",
+      "line_start": 70,
+      "line_end": 96,
+      "claim": "Ordan autorizou envio civil condicionado à segurança da irmã.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "105855b937635b0d9855c0f435624d141068732cff67e88fa89ad7060ef9b03c"
+    },
+    "sea": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1633,
+      "line_end": 1666,
+      "claim": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "13bfc583aa6d13127a0aa1eb7c6423a85596e4eee55c5db5a1eeeb3dcce5d387"
+    },
+    "studio-custody-d493": {
+      "source": "05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "line_start": 24895,
+      "line_end": 24899,
+      "anchor_sha": "e73000d312dcd9bf3075c22818dd1d3aceae27cf3b59a93aa448e2e9c31ed00b",
+      "claim": "D493: por escolha de Lucas, a guitarra elétrica permanece em seu espaço de guarda no estúdio.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "studio-location-d493": {
+      "source": "05_DIA_469_A_496_FONTE_LITERAL.txt",
+      "line_start": 24411,
+      "line_end": 24435,
+      "anchor_sha": "14b87c2e335f6ab32fd03931aa04d633040cb0391e8a44527816a45575e4c6fe",
+      "claim": "D493 09h14: Estúdio dos Horizontes na Rua dos Artesãos, aberto e em uso por músicos; não confundir com Torre residencial.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "lucas-professional-musician": {
+      "source": "02_DIA_383_A_431_FONTE_LITERAL.txt",
+      "line_start": 1163,
+      "line_end": 1195,
+      "anchor_sha": "55b809d6cd986f0a684438bfd25696fb2371616dae96b354ff24ad86b69fe46d",
+      "claim": "Lucas estudou e tocou profissionalmente por anos; criou o Violão dos Três Horizontes a partir de domínio técnico prévio. Não é iniciante.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "rail": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 171,
+      "line_end": 255,
+      "claim": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "e48b406a5974583effc92b526a8e17e667ab1b8cce4a830f2ae842f3fcd16080"
+    },
+    "conference-date": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 395,
+      "line_end": 451,
+      "claim": "Kael confirma D585; preparação encerrada e recepção pelos responsáveis de quem chegar.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "53e6c2b56099cbcc8df40660bbbc78abac6ba6b245de52f6b132cd7a17fa329e"
+    },
+    "mereth-experience": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 1047,
+      "line_end": 1083,
+      "claim": "Mereth pretende relatar experiência do resgate e Lucas quer ouvir histórias de outros povos.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "a3a6d4964ae918d8af4ca35a66315f4e8287c236da98c5f2151039932016e6dc"
+    },
+    "d583-research": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 1553,
+      "line_end": 1579,
+      "claim": "Miren comunicou diferenças nos registros e pesquisa de Astra, sem explicação concluída.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "039f247a992052a5c7e6ae0bec15efe52d3724525b499e69bfcb1e5e6b18c83f"
+    },
+    "d583-night": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 2301,
+      "line_end": 2329,
+      "claim": "Lucas e Miren encerram D583 juntos na Torre em afeto recíproco.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "9a5327f0143a36ba2b4cf271363b913c049717badec602d993fa33a80b477f40"
+    },
+    "d583-custody": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 2321,
+      "line_end": 2325,
+      "claim": "Guitarra original no Estúdio e embarcação sob cuidados dos responsáveis.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "27d20ce1c55aee0f859ba7eea54911a04cf03392745aafa6f2408e8f355197db"
+    },
+    "d583-open-fronts": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 2346,
+      "line_end": 2351,
+      "claim": "Halvern, Ordan, seis marcas, Talis e busca marítima pendentes; Calderva após conferência.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c8e4e43891dd40f619f03755c83ec9bd315aa368855620687e14d1e1d635a91f"
+    }
+  },
+  "domain_review": {
+    "identity": {
+      "applicable": true,
+      "reason": "Requisitos materiais: cadence, mirenlook, kael, lysaaction, astra, localvoices, d581nox, aerunleadership, adultpair, lucas-professional-musician"
+    },
+    "relationship": {
+      "applicable": true,
+      "reason": "Requisitos materiais: couple, friend, mereth-experience, d583-night"
+    },
+    "location": {
+      "applicable": true,
+      "reason": "Requisitos materiais: studio-location-d493"
+    },
+    "knowledge": {
+      "applicable": true,
+      "reason": "Requisitos materiais: unknowns, d583-research"
+    },
+    "inventory": {
+      "applicable": true,
+      "reason": "Requisitos materiais: studio-custody-d493, d583-custody"
+    },
+    "power": {
+      "applicable": true,
+      "reason": "Requisitos materiais: genese"
+    },
+    "world": {
+      "applicable": true,
+      "reason": "Requisitos materiais: rail, table, d583-open-fronts"
+    },
+    "event": {
+      "applicable": true,
+      "reason": "Requisitos materiais: citizen, sea, cargo582, conference-date"
+    },
+    "promise": {
+      "applicable": true,
+      "reason": "Requisitos materiais: letterpromise, term"
+    },
+    "author_rule": {
+      "applicable": true,
+      "reason": "Requisitos materiais: lived, appearance, relationships, cast, wonder, rhythm, design"
+    }
+  },
+  "scene_plan": [
+    {
+      "scene": 1,
+      "purpose": "Amanhecer D584 na Torre: Lucas e Miren vivem rotina, humor, afeto e agendas independentes. A conferência é amanhã; nada de nova preparação.",
+      "ids": [
+        "cadence",
+        "mirenlook",
+        "couple",
+        "lived",
+        "appearance",
+        "relationships",
+        "adultpair",
+        "d581nox",
+        "d583-night",
+        "conference-date",
+        "aerunleadership",
+        "astra"
+      ]
+    },
+    {
+      "scene": 2,
+      "purpose": "Três Arcos em movimento: chegadas efetivamente narradas, rotas plausíveis, acolhimento por responsáveis. Kael e Lysa preservam mandatos; Lucas encontra pessoas sem pressupor nomes ou deslocamentos.",
+      "ids": [
+        "friend",
+        "citizen",
+        "kael",
+        "lysaaction",
+        "cast",
+        "rail",
+        "localvoices",
+        "conference-date",
+        "term",
+        "table",
+        "unknowns",
+        "wonder",
+        "rhythm"
+      ]
+    },
+    {
+      "scene": 3,
+      "purpose": "Encontros culturais em espaços existentes: línguas, comida, artes e histórias, diferenças e humor. Mereth se presença confirmada. Nada de duplicar estúdio ou instrumentos.",
+      "ids": [
+        "mereth-experience",
+        "friend",
+        "citizen",
+        "wonder",
+        "rhythm",
+        "cast",
+        "appearance",
+        "lived",
+        "relationships",
+        "lucas-professional-musician",
+        "studio-custody-d493",
+        "studio-location-d493",
+        "d583-custody"
+      ]
+    },
+    {
+      "scene": 4,
+      "purpose": "Miren e Astra seguem agendas próprias. Lucas vive consequências reais do contato dos povos e apenas notícias efetivamente comunicadas; frentes abertas não resolvidas por presunção.",
+      "ids": [
+        "aerunleadership",
+        "astra",
+        "d583-research",
+        "genese",
+        "d583-open-fronts",
+        "cargo582",
+        "letterpromise",
+        "sea",
+        "unknowns",
+        "wonder",
+        "cast",
+        "rhythm"
+      ]
+    },
+    {
+      "scene": 5,
+      "purpose": "Encerrar D584 com convivência, emoção e experiências compartilhadas, abertura D585 mantida. Cinco escolhas reais, distintas e funcionais.",
+      "ids": [
+        "d583-night",
+        "couple",
+        "adultpair",
+        "lived",
+        "relationships",
+        "appearance",
+        "cadence",
+        "conference-date",
+        "mereth-experience",
+        "rhythm",
+        "design",
+        "d583-open-fronts"
+      ]
+    }
+  ],
+  "r34_intent": {
+    "schema": "worldroot-r34-intent-v1",
+    "dimensions": {
+      "daily_life": {
+        "rule": "P110",
+        "requirement_id": "lived",
+        "status": "planned",
+        "reason": "Aplicar à vivência orgânica: Amanhecer D584 na Torre: Lucas e Miren vivem rotina, humor, afeto e agendas independentes. A conferência é amanhã; nada de nova preparação.",
+        "scenes": [
+          1,
+          3,
+          5
+        ]
+      },
+      "appearance": {
+        "rule": "P111",
+        "requirement_id": "appearance",
+        "status": "planned",
+        "reason": "Aplicar à vivência orgânica: Amanhecer D584 na Torre: Lucas e Miren vivem rotina, humor, afeto e agendas independentes. A conferência é amanhã; nada de nova preparação.",
+        "scenes": [
+          1,
+          3,
+          5
+        ]
+      },
+      "relationships": {
+        "rule": "P112",
+        "requirement_id": "relationships",
+        "status": "planned",
+        "reason": "Aplicar à vivência orgânica: Amanhecer D584 na Torre: Lucas e Miren vivem rotina, humor, afeto e agendas independentes. A conferência é amanhã; nada de nova preparação.",
+        "scenes": [
+          1,
+          3,
+          5
+        ]
+      },
+      "cast": {
+        "rule": "P113",
+        "requirement_id": "cast",
+        "status": "planned",
+        "reason": "Aplicar à vivência orgânica: Três Arcos em movimento: chegadas efetivamente narradas, rotas plausíveis, acolhimento por responsáveis. Kael e Lysa preservam mandatos; Lucas encontra pessoas sem pressupor nomes ou deslocamentos.",
+        "scenes": [
+          2,
+          3,
+          4
+        ]
+      },
+      "wonder": {
+        "rule": "P114",
+        "requirement_id": "wonder",
+        "status": "planned",
+        "reason": "Aplicar à vivência orgânica: Três Arcos em movimento: chegadas efetivamente narradas, rotas plausíveis, acolhimento por responsáveis. Kael e Lysa preservam mandatos; Lucas encontra pessoas sem pressupor nomes ou deslocamentos.",
+        "scenes": [
+          2,
+          3,
+          4
+        ]
+      },
+      "rhythm": {
+        "rule": "P115",
+        "requirement_id": "rhythm",
+        "status": "planned",
+        "reason": "Aplicar à vivência orgânica: Três Arcos em movimento: chegadas efetivamente narradas, rotas plausíveis, acolhimento por responsáveis. Kael e Lysa preservam mandatos; Lucas encontra pessoas sem pressupor nomes ou deslocamentos.",
+        "scenes": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "design": {
+        "rule": "P119",
+        "requirement_id": "design",
+        "status": "planned",
+        "reason": "Aplicar à vivência orgânica: Encerrar D584 com convivência, emoção e experiências compartilhadas, abertura D585 mantida. Cinco escolhas reais, distintas e funcionais.",
+        "scenes": [
+          5
+        ]
+      }
+    },
+    "characters": [
+      {
+        "name": "Lucas",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Carisma, humor, foco e competência musical historicamente narrados.",
+            "requirement_ids": [
+              "cadence",
+              "lucas-professional-musician"
+            ]
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Consultar CODEX e fonte literal antes de atribuir traço."
+          },
+          "age": {
+            "status": "sourced",
+            "reason": "D578 confirma ambos adultos; idade numérica de Lucas não inferida.",
+            "requirement_ids": [
+              "adultpair"
+            ]
+          }
+        }
+      },
+      {
+        "name": "Miren",
+        "scenes": [
+          1,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "sourced",
+            "reason": "Cabelos escuros confirmados na fonte narrativa recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "relationship": {
+            "status": "sourced",
+            "reason": "Afeto e vínculos demonstrados na narrativa histórica.",
+            "requirement_ids": [
+              "couple"
+            ]
+          },
+          "age": {
+            "status": "sourced",
+            "reason": "D578 confirma ambos adultos; idade numérica de Lucas não inferida.",
+            "requirement_ids": [
+              "adultpair"
+            ]
+          }
+        }
+      },
+      {
+        "name": "Astra",
+        "scenes": [
+          4
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "astra"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Kael",
+        "scenes": [
+          2
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Lysa",
+        "scenes": [
+          2
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "NÓX",
+        "scenes": [
+          1
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Mereth Vallen",
+        "scenes": [
+          3
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "requirement_id": "cadence",
+      "reason": "Comparar cadência e vozes históricas com a vivência do D584, sem nova preparação."
+    }
+  },
+  "r35_plan": {
+    "schema": "worldroot-r35-plan-v1",
+    "part": "I",
+    "profile": "regular",
+    "scene_cards": [
+      {
+        "scene": 1,
+        "word_budget": 1750,
+        "experience": "Amanhecer D584 na Torre: Lucas e Miren vivem rotina, humor, afeto e agendas independentes. A conferência é amanhã; nada de nova preparação.",
+        "reaction": "Afeto e curiosidade genuína.",
+        "payoff": "Dia vivido, autonomia preservada.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships"
+        ]
+      },
+      {
+        "scene": 2,
+        "word_budget": 2500,
+        "experience": "Três Arcos em movimento: chegadas efetivamente narradas, rotas plausíveis, acolhimento por responsáveis. Kael e Lysa preservam mandatos; Lucas encontra pessoas sem pressupor nomes ou deslocamentos.",
+        "reaction": "Chegadas significativas para moradores e visitantes.",
+        "payoff": "Chegadas narradas sem autoridade presumida.",
+        "focus": [
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 3,
+        "word_budget": 2700,
+        "experience": "Encontros culturais em espaços existentes: línguas, comida, artes e histórias, diferenças e humor. Mereth se presença confirmada. Nada de duplicar estúdio ou instrumentos.",
+        "reaction": "Lucas aprende e vivencia a cultura.",
+        "payoff": "Encontro cultural memorável.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 4,
+        "word_budget": 1900,
+        "experience": "Miren e Astra seguem agendas próprias. Lucas vive consequências reais do contato dos povos e apenas notícias efetivamente comunicadas; frentes abertas não resolvidas por presunção.",
+        "reaction": "Novidades limitadas a fatos causais.",
+        "payoff": "Frentes avançam por evidência.",
+        "focus": [
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 5,
+        "word_budget": 1800,
+        "experience": "Encerrar D584 com convivência, emoção e experiências compartilhadas, abertura D585 mantida. Cinco escolhas reais, distintas e funcionais.",
+        "reaction": "Expectativa real e liberdade autoral.",
+        "payoff": "Capítulo X progride, D585 preservado.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "rhythm"
+        ]
+      }
+    ],
+    "references": [
+      "cadence",
+      "citizen",
+      "mereth-experience",
+      "d583-night",
+      "conference-date",
+      "d583-research",
+      "friend",
+      "aerunleadership"
+    ],
+    "cadence_intent": "Cumprir opção 1 sem nova rodada de preparação, sem relatório ou salto temporal.",
+    "adult_opportunity": "Afeto e conversa recíproca do casal adulto, sem descrição explícita.",
+    "epic_payoff": "Os povos ganham rosto, história e presença vivida, com consequências do encontro.",
+    "adult_focus": {
+      "body_identity": {
+        "status": "held",
+        "reason": "Sem exposição específica necessária.",
+        "characters": [],
+        "scenes": []
+      },
+      "adult_conversation": {
+        "status": "planned",
+        "reason": "Humor e intimidade recíproca de cônjuges adultos.",
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "scenes": [
+          1,
+          5
+        ],
+        "adulthood_reviewed": true
+      },
+      "reciprocal_attraction": {
+        "status": "planned",
+        "reason": "Afeto e atração recíproca no cotidiano.",
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "scenes": [
+          1,
+          5
+        ],
+        "adulthood_reviewed": true
+      }
+    },
+    "refinement": {
+      "schema": "worldroot-r35-refinement-v1",
+      "axes": {
+        "cadence": {
+          "aim": "Substituir espera e relatórios por chegadas vividas e diálogo.",
+          "reference_id": "conference-date",
+          "scenes": [
+            2,
+            3,
+            5
+          ]
+        },
+        "voice_identity": {
+          "aim": "Preservar identidade, humor e autonomia de Lucas e dos demais.",
+          "reference_id": "cadence",
+          "scenes": [
+            1,
+            2,
+            4
+          ]
+        },
+        "emotion_adult": {
+          "aim": "Afeto recíproco e intimidade sem presumir relações de visitantes.",
+          "reference_id": "d583-night",
+          "scenes": [
+            1,
+            5
+          ]
+        },
+        "wonder_payoff": {
+          "aim": "Diferenças culturais e consequências concretas do encontro.",
+          "reference_id": "mereth-experience",
+          "scenes": [
+            2,
+            3,
+            4
+          ]
+        },
+        "exposition": {
+          "aim": "Contexto pela experiência e perguntas dos povos, sem burocracia repetida.",
+          "reference_id": "citizen",
+          "scenes": [
+            2,
+            3,
+            5
+          ]
+        }
+      },
+      "identity_recovery": [
+        {
+          "character": "Lucas",
+          "source_review": "Fonte literal e CODEX vinculados; verificar presença, voz, identidade e localização antes da cena.",
+          "voice_direction": "Preservar voz e autonomia historicamente evidenciadas.",
+          "trait_gaps": "Traços, idades, localizações e relações sem prova não serão presumidos."
+        },
+        {
+          "character": "Miren",
+          "source_review": "Fonte literal e CODEX vinculados; verificar presença, voz, identidade e localização antes da cena.",
+          "voice_direction": "Preservar voz e autonomia historicamente evidenciadas.",
+          "trait_gaps": "Traços, idades, localizações e relações sem prova não serão presumidos."
+        },
+        {
+          "character": "Astra",
+          "source_review": "Fonte literal e CODEX vinculados; verificar presença, voz, identidade e localização antes da cena.",
+          "voice_direction": "Preservar voz e autonomia historicamente evidenciadas.",
+          "trait_gaps": "Traços, idades, localizações e relações sem prova não serão presumidos."
+        },
+        {
+          "character": "Kael",
+          "source_review": "Fonte literal e CODEX vinculados; verificar presença, voz, identidade e localização antes da cena.",
+          "voice_direction": "Preservar voz e autonomia historicamente evidenciadas.",
+          "trait_gaps": "Traços, idades, localizações e relações sem prova não serão presumidos."
+        },
+        {
+          "character": "Lysa",
+          "source_review": "Fonte literal e CODEX vinculados; verificar presença, voz, identidade e localização antes da cena.",
+          "voice_direction": "Preservar voz e autonomia historicamente evidenciadas.",
+          "trait_gaps": "Traços, idades, localizações e relações sem prova não serão presumidos."
+        },
+        {
+          "character": "NÓX",
+          "source_review": "Fonte literal e CODEX vinculados; verificar presença, voz, identidade e localização antes da cena.",
+          "voice_direction": "Preservar voz e autonomia historicamente evidenciadas.",
+          "trait_gaps": "Traços, idades, localizações e relações sem prova não serão presumidos."
+        },
+        {
+          "character": "Mereth Vallen",
+          "source_review": "Fonte literal e CODEX vinculados; verificar presença, voz, identidade e localização antes da cena.",
+          "voice_direction": "Preservar voz e autonomia historicamente evidenciadas.",
+          "trait_gaps": "Traços, idades, localizações e relações sem prova não serão presumidos."
+        }
+      ]
+    }
+  },
+  "r36_editorial_feedback": {
+    "mode": "APPROVED_POLICY_ONLY",
+    "policy_sha256": "1db3fde0f18fade1fc1414dbc99867c8a2e9649b75fc0da721816797140adb7f"
+  }
+}
