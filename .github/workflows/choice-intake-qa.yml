@@ -21,7 +21,7 @@ jobs:
       - name: Checkout reviewed control plane from main
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          ref: main
+          ref: 874fffad0fca97f59eb95511ea3f58f6ff1a34c7
           path: engine
           persist-credentials: false
       - name: Checkout immutable private archive at triggering commit
