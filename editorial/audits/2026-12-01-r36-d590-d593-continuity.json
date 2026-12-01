@@ -1,0 +1,75 @@
+{
+  "schema": "worldroot-editorial-continuity-audit-v1",
+  "date": "2026-12-01",
+  "status": "BLOCKED_D591_R2_LITERAL_RECOVERY",
+  "scope": "READBACK_AND_EDITORIAL_AUDIT_ONLY_NO_CANON_OR_ENGINE_CHANGE",
+  "authority": {
+    "branch": "story-archive",
+    "head_day": 590,
+    "sequence": 61,
+    "episode_id": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+    "head_blob": "5f86b8e9edbc995cb10f1a33067b06e7046f2ddf",
+    "resume_blob": "de2f086b588dab509a16ec3ca21dd97967a1af50",
+    "closure_blob": "dcae63c4332669ae4fa78eff0e2249ae0d0345b8",
+    "reader_receipt_blob": "8dfd567d20c9ceb43b1400a63545ed4f5bae2e64",
+    "manifest_blob": "a7de5392c41d3a82a9702dc7e8277138086c5830",
+    "source_sha256": "4742450454a245e52c642d598303049b4ab90e56099e71cf9a97f06d3b3f74cc",
+    "choice_blob": "104d8821e663bf494ed0c1f58f216ca43b3cb31c",
+    "choice": 1
+  },
+  "engine": {
+    "revision": "R36",
+    "operational_pin": "3fd09258c449275e667c38b909bad24a1021f022",
+    "policy_blob": "f4e4f19007243444c45a5a2bb40b85ec0e3d34cd",
+    "codex_blob": "4635881e0401e50f3e239f6933230809661a493e",
+    "codex_sqlite_native_validation": "NOT_RUN_BINARY_CONTENT_NOT_RETURNED_BY_CONNECTOR",
+    "independent_certification": false
+  },
+  "editorial": {
+    "d591_r1": {
+      "blob": "b60ada2c831ab1c176c8f630696fa8a132a03423",
+      "status": "REJECTED_DO_NOT_PROMOTE"
+    },
+    "d591_r2": {
+      "plan_blob": "de4312f8e7a0efae1cefe17d4c5c80032f059e94",
+      "approval_blob": "7cba1d450aaafacaee820279eb04ded7e9fd1f99",
+      "status": "LITERAL_NOT_RECOVERED_IN_CHECKED_PATHS_OR_CONTEXT",
+      "preparation": "NOT_FOUND_AT_CHECKED_IDS",
+      "reader_receipt": "NOT_FOUND_AT_CHECKED_ID"
+    },
+    "d592": {
+      "narrative_blob": "318cc5c81418ff7df3a505d9572949875dfa17c2",
+      "manifest_blob": "bfacd77c009d9060c814c0762125e5278227d31d",
+      "direction_blob": "9195a6480f91835e1b345d7646910bf61567ed85",
+      "status": "EDITORIAL_ONLY_FORMAL_GATE_NOT_RUN",
+      "previous_choice_intent": 4
+    },
+    "d593": {
+      "intent_blob": "f4bde9d6b2c851044c501d0c4462945b5eaeed18",
+      "option": 4,
+      "status": "AUTHOR_INTENT_ONLY_NARRATIVE_NOT_FOUND_AT_CHECKED_PATH"
+    }
+  },
+  "findings": [
+    "HEAD and RESUME agree; D590 source hash fields agree with closure, manifest and receipt; existing option 1 confirmed as USER_MESSAGE; closure contains 23 events and 76 knowledge records.",
+    "Historical D589 blockers in editorial plans are stale for D590 closure only; do not edit original plans.",
+    "No formal D591 pending draft is projected in RESUME; editorial material is not a formal inbox or preparation.",
+    "Repository metadata returned visibility public despite archive policy referring to private; do not add raw corpus or secrets; owner should verify intended visibility."
+  ],
+  "handoff": [
+    "Recover exact D591 R2 from original author-visible conversation/export or verified Git blob; preserve original bytes and provenance; do not substitute rejected R1 or D592.",
+    "Run pinned R36 native closure/SQLite/Codex and world simulation consistency checks at D590 before formal preparation; retain immutable D580 and old receipts.",
+    "Use existing real D590 option 1, no duplicate choice; follow native preparation and archival or authorized recovery procedure; validate exact text, source anchors, review, segments and reader receipt.",
+    "Validate D591 actual author option 4 provenance and formal gate before promoting; then validate D592 existing exact narrative and option 4 intent before formal promotion; update HEAD and Codex only through approved engine flow.",
+    "D593 remains blocked until sequential handoffs pass; no narrative creation authorized by this audit."
+  ],
+  "mutations": {
+    "head": false,
+    "resume": false,
+    "codex_sqlite": false,
+    "engine": false,
+    "choices": false,
+    "narrative": false
+  },
+  "notes": "Metadata-only record. No independent execution of native R36 tests or SHA256 recomputation in this audit. 404 at checked path is not proof of global absence."
+}
