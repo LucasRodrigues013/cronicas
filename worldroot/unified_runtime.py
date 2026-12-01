@@ -186,7 +186,13 @@ def archive(root, episode, expected_id, expected_sequence, engine_commit):
     need(check.get("ready") is True, "R27_HANDOFF_BLOCKED")
     need(g.load(root/"canon/HEAD.json") == state["head"],
          "ARCHIVE_CHANGED_HEAD")
+    metadata = g.load(root/"episodes"/episode/"draft/checkpoint_candidato.json")
+    chapter_package = None
+    if metadata.get("part") == "V":
+        from github_chapter_publisher import publish
+        chapter_package = publish(root, metadata["book"], metadata["chapter"])
     return {"status": "ARCHIVED_LOCAL", "episode": episode,
+            "chapter_package": chapter_package,
             "source_sha256": receipt["story_sha256"],
             "remote_readback": False, "native_result": result["status"]}
 
@@ -202,6 +208,11 @@ def close(root, episode, expected_id, expected_sequence, engine_commit):
         root/"canon/episodes"/(c["episode_id"]+".json")).exists()]
     need(len(pending) == 1 and pending[0]["episode_id"] == episode,
          "EXACTLY_ONE_REAL_AUTHOR_CHOICE_REQUIRED")
+    _legacy_tools(root)
+    from worldroot_canon_selection_guard import verify_prior
+    prior = verify_prior(root)
+    need(prior.get("status") == "PRIOR_EPISODE_ELIGIBLE_FOR_ENGINE_CLOSURE" and
+         prior.get("previous_episode") == episode, "CANON_SELECTION_GUARD_BLOCKED")
     result = g.close(root)
     head = g.load(root/"canon/HEAD.json")
     need(head["episode_id"] == episode and
