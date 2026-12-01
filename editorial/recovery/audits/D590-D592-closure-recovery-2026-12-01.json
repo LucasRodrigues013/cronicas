@@ -1,0 +1,50 @@
+{
+  "schema": "worldroot-editorial-closure-recovery-audit-v1",
+  "date": "2026-12-01",
+  "status": "PARTIAL_RECOVERY_D590_CLOSED_D591_SOURCE_REQUIRED_D592_HELD",
+  "author_request": "faça os fechamentos do dia D590 R2, D591 R2, D592; verifiquei que todos os drafts estão no github de acordo, porque nao foram salvos seguindo as regras?",
+  "head_before": {
+    "day": 589,
+    "sequence": 60
+  },
+  "head_verified": {
+    "day": 590,
+    "sequence": 61,
+    "episode_id": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+    "closure_sha256": "6a21903bd4bf0dee57d85e20bc712b0f9f3145ee181145bbf58ab4d9ad2cb49d"
+  },
+  "root_causes": [
+    "D590 R1 rejected by R26, left pending in inbox; official workflow permits only one pending submission.",
+    "D590 R2 had preserved editorial prose and immutable preparation but no official inbox submission.",
+    "D591 R1 is stored; approved R2 writing plan exists, but no literal R2 manuscript was found in official branch, path commit history, accessible project files or retrieved conversation context.",
+    "D592 editorial manuscript exists and hashes match manifest, but immutable preparation and formal submission were not performed; previous handoff blocked."
+  ],
+  "executed": {
+    "rejected_R1_preserved_commit": "da35e21331be865d392495bbb662aeb375bddbff",
+    "D590_inbox_commit": "38c8c4ab7bc29b31fbaf527483ce519c17d6d50a",
+    "D590_archive_run": 46674909634,
+    "D590_choice_commit": "fcdc81b6b61ddce4fd9a933fd0ee03b521a897fe",
+    "D590_reconciliation_commit": "9d2ee79543e3d1ce2e1a30adb2eb24cb626b7923",
+    "D590_closure_run": 46675542993,
+    "D590_closure_status": "SUCCESS_VERIFIED_HEAD_AND_CLOSURE",
+    "D590_reviewed_events": 23,
+    "D590_reviewed_knowledge": 76,
+    "D590_unknown_identity_refs": "Retained as unknown; not assigned new IDs or relationships.",
+    "D592_verified_blobs": 6,
+    "D592_editorial_manifest": "editorial/continuations/LVI-C11-PIV-D592-AUTHOR-SOURCE/manifesto_editorial.json"
+  },
+  "pending": [
+    {
+      "episode": "D591 R2",
+      "requires": "Recover actual approved full original five-scene narrative; preserve R1 rejection; retrospective preparation explicitly labeled; official inbox, receipt and actual option 4 closure."
+    },
+    {
+      "episode": "D592",
+      "requires": "D591 canonical closure; prepare from verified HEAD; review preserved text and actual option 4 under official gates; archive and close."
+    }
+  ],
+  "operating_rule": "Never present editorial recording as homologation. Verify canonical HEAD, reader receipt, literal text readback, actual author choice and successful closure before reporting a day closed. No new day is to be generated while previous closure is blocked. This audit records existing safeguards and does not modify engine code.",
+  "engine_changed": false,
+  "manual_head_edit": false,
+  "drive_sync": false
+}
