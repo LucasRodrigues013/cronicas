@@ -1,0 +1,46 @@
+{
+  "schema": "worldroot-author-identity-correction-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "id": "caedren",
+  "name": "Caedren",
+  "title": "Herói das Sete Estradas",
+  "authority": "EXPLICIT_AUTHOR_CORRECTION",
+  "author_source": "USER_MESSAGE_2026-12-01",
+  "author_quote": "Vou de escolha 1, mas preciso que corrija algo... CAEDREN NÃO FAZ PARTE DA LEGIÃO E UM HEROI E ESTA MUITO TEMPO FORA DA CENA..... CORRIJA ISSO NA FICHA DE UMA VEZ... SUBSTITUA O NOME DELE NESSE DIA POR OUTRO DA LEGIÃO....",
+  "affiliation": {
+    "legion": false,
+    "founder_300": false,
+    "subordinate_to_varo": false,
+    "legion_command": false,
+    "independent_hero": true
+  },
+  "relationships": "Preservar amizade livre com Lucas e Thaeron e todos os vínculos históricos documentados, incluindo Althea. Não inferir novos vínculos.",
+  "presence": {
+    "D594": "ABSENT_FROM_REVISED_EPISODE",
+    "current_location": "UNKNOWN_NOT_INFERRED",
+    "last_verified_scene_in_this_review": "D561; não afirmar que é a última ocorrência em todo o acervo",
+    "return_rule": "Somente mediante continuidade causal, disponibilidade e localização fundamentadas; não utilizar como substituto genérico de legionário."
+  },
+  "evidence": [
+    {
+      "day": 492,
+      "path": "editorial/continuity/LVI-D539-CAEDREN-LOCATION-AFFILIATION-HOLD.json",
+      "claim": "Herói das Sete Estradas; nenhuma obrigação militar decorrente de amizade."
+    },
+    {
+      "day": 561,
+      "path": "episodes/LVI-C05-PIII-D561-AUTHOR-SOURCE/draft/narrativa_integral.md",
+      "blob": "30e800e3c2dceddaad27fac2591216fd0ab242a5",
+      "lines": [
+        647,
+        683
+      ],
+      "claim": "Caedren viaja por conta própria, sem uniforme da Legião, insígnia de Três Arcos ou ordem de Varo."
+    }
+  ],
+  "supersedes_conflicting_affiliation_claims": true,
+  "does_not_rewrite_ratified_D539": true,
+  "revision_path": "editorial/revisions/LVI-C12-PI-D594-AUTHOR-SOURCE/R2/narrativa_integral.md",
+  "native_codex_sync": "PENDING_NATIVE_MATERIALIZATION_AND_REGRESSION",
+  "canon_head_changed": false
+}

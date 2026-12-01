@@ -48,10 +48,10 @@
   ],
   "verified_as_of": "Historical physical location cannot be projected to D539 without a narrated journey; absence from last nine episode texts also cannot prove he is still in Thalor.",
   "flags": {
-    "affiliation_with_legion": "NOT_ESTABLISHED",
-    "subordinate_to_varo": "NOT_ESTABLISHED",
+    "affiliation_with_legion": "FALSE_AUTHOR_EXPLICIT_D594",
+    "subordinate_to_varo": "FALSE_AUTHOR_EXPLICIT_D594",
     "physically_present_tres_arcos_D539": "NARRATED_IN_RATIFIED_LITERAL",
-    "allowed_to_replace_varo_legion_command": "NOT_ESTABLISHED",
+    "allowed_to_replace_varo_legion_command": "FALSE_AUTHOR_EXPLICIT_D594",
     "hero_of_seven_roads": "HISTORICALLY_CONFIRMED_AS_KNOWN_BY_LUCAS_BY_D492",
     "relationship_to_althea": "HISTORICAL_RECORD_THALOR_AS_OF_EARLIER_PERIOD"
   },
@@ -69,5 +69,14 @@
   "previous_status": "ANOMALIA_LVI_C01_PIII_D539_NAO_CANONIZAR_SEM_RECONCILIAR",
   "resolution_file": "editorial/recovery/reconciliations/LVI-C01-PIII-D539-AUTHOR-SOURCE.json",
   "canon_commit": "feefa5fa2c1513d0cab918f59f86325b6fbbe949",
-  "note": "This ratification accepts the historical literal scene without retroactive prose edit, but does not establish any offscreen travel itinerary or service obligation."
+  "note": "This ratification accepts the historical literal scene without retroactive prose edit, but does not establish any offscreen travel itinerary or service obligation.",
+  "d594_author_correction": {
+    "profile_path": "editorial/registries/caedren-author-identity-d594.json",
+    "revised_narrative": "editorial/revisions/LVI-C12-PI-D594-AUTHOR-SOURCE/R2/narrativa_integral.md",
+    "replacement": "Tavren",
+    "status": "AUTHOR_AUTHORIZED_EDITORIAL_CORRECTION",
+    "current_location": "UNKNOWN",
+    "preserve_D539_ratified_literal": true,
+    "do_not_promote_original_D594": true
+  }
 }
