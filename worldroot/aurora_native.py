@@ -132,10 +132,20 @@ def materialize(db,records,binding,receipt,delta,sequence,source_sha,*,fail_afte
             need(existing==expected,"Changed or duplicate closed Aurora cohort")
             actual=db.execute("SELECT person_id,cohort,ordinal,source_path,chunk_sha,row_sha,profile_sha,actual_name FROM aurora_genesis_person WHERE cohort=? ORDER BY ordinal",(cohort,)).fetchall()
             need(actual==expected_people,"Aurora persisted individual manifest changed")
-            need(db.execute("SELECT count(*) FROM codex_event_entities WHERE event_id=? AND role='MANIFESTED_PERSON'",(eid,)).fetchone()[0]==a.TOTAL,
-                 "Aurora reverse identity links missing")
-            for ident, in db.execute("SELECT p.person_id FROM aurora_genesis_person p LEFT JOIN records r ON r.id=p.person_id WHERE p.cohort=? AND r.id IS NULL",(cohort,)):
-                raise ValueError("Missing native Aurora identity: "+ident)
+            actual_links={x[0] for x in db.execute("SELECT entity_id FROM codex_event_entities WHERE event_id=? AND role='MANIFESTED_PERSON'",(eid,))}
+            need(actual_links=={i[0] for i in items},"Aurora reverse identity links missing or changed")
+            stored_event=db.execute("SELECT episode,sequence,ordinal,day,clock,entity_id,kind,source_sha,line,anchor FROM codex_events WHERE event_id=?",(eid,)).fetchone()
+            need(stored_event==(a.EPISODE,sequence,-1,review["day"],review["clock"],"lucas",
+                 "GENESIS_MANIFESTATION",source_sha,review["result"]["line"],review["result"]["anchor"]),
+                 "Aurora native origin event changed")
+            rows=db.execute("SELECT p.person_id,r.body FROM aurora_genesis_person p JOIN records r ON r.id=p.person_id WHERE p.cohort=? ORDER BY p.ordinal",(cohort,)).fetchall()
+            need(len(rows)==a.TOTAL,"Missing native Aurora identities")
+            for (ident,raw),item in zip(rows,items):
+                body=json.loads(raw); origin=body.get("genesis_origin",{});ref=body.get("aurora_design_ref",{})
+                need(ident==item[0] and body["name"]==item[1] and origin.get("event_id")==eid
+                     and origin.get("source_sha256")==source_sha and origin.get("day")==review["day"]
+                     and ref.get("row_sha256")==item[6] and ref.get("profile_sha256")==item[7],
+                     "Native Aurora identity provenance changed")
             return {"status":"IDEMPOTENT","persons":a.TOTAL,"resident_delta":0,"membership_delta":0}
         rows=c.graph_rows(db,public=False)
         by_id={r["id"]:r for r in rows}
