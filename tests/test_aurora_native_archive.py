@@ -38,10 +38,18 @@ class AuroraR2ArchiveTests(unittest.TestCase):
         self.assertIn("Base Aurora",draft.prose)
     def test_real_roster_native_projection_in_memory(self):
         before=p.file_sha(self.root/"canon/codex.sqlite")
-        binding={"schema":a.SCHEMA,"status":"PROSPECTIVE_BOUND_NOT_MANIFESTED",
-            "episode":a.EPISODE,"cohort":"aurora-g2","creator_id":"lucas","power_id":"genese",
-            "planned_count":10000,"head":self.head,"roster_record_digest":self.receipt["record_digest"],
-            "sources":self.receipt["sources"]}
+        # Bind the actual persisted author approval and closed historical location.
+        source_id="LVI-C04-PII-D555-AUTHOR-SOURCE"
+        source,manifest=g.verify_episode(self.root,source_id)
+        anchor="A Base Aurora estava de pé."
+        line=source.prose.splitlines().index(anchor)+1
+        request={"delivery_id":a.EPISODE,"head":self.head,
+                 "aurora_manifestation":{"schema":a.SCHEMA,"cohort":"aurora-g2",
+                 "planned_count":10000,"location_evidence":{"episode":source_id,"line":line,
+                 "anchor":anchor,"source_sha256":manifest["original_readback_sha256"]}}}
+        binding=a.bind_request(self.root,request)
+        self.assertEqual(binding["roster_record_digest"],self.receipt["record_digest"])
+        self.assertEqual(binding["head"],self.head)
         # Deliberately synthetic test prose, never persisted or delivered.
         lines=["GÊNESE TEST FIXTURE.","Dez mil novas vidas despertaram. TEST FIXTURE."]
         named=[]
