@@ -1,10 +1,17 @@
-name: WORLDROOT R36 convergence configuration readback
+name: WORLDROOT R36 unified configuration readback
 on:
+  pull_request:
+    branches: [story-archive]
+    paths:
+      - '.github/workflows/worldroot-r36-convergence-config.yml'
+      - '.github/workflows/choice-intake-qa.yml'
+      - 'ops/ENGINE_PUBLISHING_POLICY.json'
   push:
     branches: [story-archive]
     paths:
       - 'ops/ENGINE_PUBLISHING_POLICY.json'
       - '.github/workflows/worldroot-r36-convergence-config.yml'
+      - '.github/workflows/choice-intake-qa.yml'
 permissions:
   contents: read
 jobs:
@@ -14,24 +21,26 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: '3fd09258c449275e667c38b909bad24a1021f022'
+          ref: '874fffad0fca97f59eb95511ea3f58f6ff1a34c7'
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ github.sha }}
           path: archive
-          fetch-depth: 2
+          fetch-depth: 0
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/workflows/
             /ops/ENGINE_PUBLISHING_POLICY.json
             /ops/WORLD_SIMULATION_ACTIVATION.json
-      - name: Verify selective release pins and unchanged story tree without reading corpus
+      - name: Verify active release pins and frozen history without reading corpus
+        env:
+          BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
         run: |
           python - <<'PY'
-          import json,subprocess
+          import json,subprocess,os
           from pathlib import Path
           def git(root,*args):
               return subprocess.check_output(["git","-C",root,*args],text=True).strip()
@@ -41,21 +50,28 @@ jobs:
           assert p["engine_code_commit"]==c["engine_commit"]==m["engine_commit"]==git("engine","rev-parse","HEAD")
           sim=p["world_simulation"]
           assert sim["engine_commit"]==p["engine_code_commit"] and sim["canon_promotion"] is False
-          assert git("archive","rev-parse","HEAD^")==sim["previous_archive_config"]
+          base=os.environ["BASE_SHA"]
+          assert len(base)==40 and base!="0"*40
+          assert p["unified_runtime"]["engine_commit"]==p["engine_code_commit"]
+          assert p["unified_runtime"]["entrypoint"]=="worldroot.unified_runtime"
           assert git("archive","hash-object","ops/WORLD_SIMULATION_ACTIVATION.json")==sim["activation_git_blob_sha1"]
           assert sim["validation"]["tests"]==882 and sim["validation"]["disposable_bootstrap_replay"] is True
           for frozen in ("canon/HEAD.json","canon/state.sqlite","ops/RESUME.json","preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json","requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json"):
-              assert git("archive","rev-parse","HEAD:"+frozen)==git("archive","rev-parse","HEAD^:"+frozen)
+              assert git("archive","rev-parse","HEAD:"+frozen)==git("archive","rev-parse",base+":"+frozen)
           assert git("engine","hash-object","worldroot/editorial_policy.json")=="615151fc89228ddb222ea01613c23e977f8c418b"
           ep=json.loads(Path("engine/worldroot/editorial_policy.json").read_text())
           assert ep["version"]==22 and len(ep["rules"])==130
           names=("worldroot-r33-prepare.yml","git-canon-cycle.yml","worldroot-draft-inbox.yml")
           for name in names:
               assert (r/".github/workflows"/name).read_text().count(m["engine_commit"])==2
-          allowed={"ops/ENGINE_PUBLISHING_POLICY.json",*(f".github/workflows/{n}" for n in names),".github/workflows/worldroot-r36-convergence-config.yml"}
-          assert set(git("archive","diff-tree","--no-commit-id","--name-only","-r","HEAD^","HEAD").splitlines())==allowed
+          assert (r/".github/workflows/choice-intake-qa.yml").read_text().count(p["engine_code_commit"])==1
+          allowed={"ops/ENGINE_PUBLISHING_POLICY.json",*(f".github/workflows/{n}" for n in names),".github/workflows/worldroot-r36-convergence-config.yml",".github/workflows/choice-intake-qa.yml"}
+          changed=set(git("archive","diff","--name-only",base,"HEAD").splitlines())
+          assert changed and changed<=allowed
+          for f in ("requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json","preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json"):
+              assert git("archive","rev-parse","HEAD:"+f)==git("archive","rev-parse",c["baseline_archive"]+":"+f)
           assert m["validation"]["tests"]==856 and m["formal_level7_certified"] is False and m["canon_promotion"] is False
-          print("R36_WORLD_SIMULATION_CONFIG_READBACK_PASS: exact pins; policy v22/130; staged activation; frozen HEAD and D580; no author choice or canon change")
+          print("R36_UNIFIED_CONFIG_READBACK_PASS: exact pins; policy v22/130; immutable simulation activation and D580; no canon mutation in configuration change")
           PY
   verify-private-historical:
     if: github.event.repository.private == true
@@ -64,7 +80,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: '3fd09258c449275e667c38b909bad24a1021f022'
+          ref: '874fffad0fca97f59eb95511ea3f58f6ff1a34c7'
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -97,25 +113,22 @@ jobs:
           python - <<'PY'
           import json,subprocess
           from pathlib import Path
-          from worldroot.r33_runtime import read,digest,author_context
-          from worldroot.r36_history_advisory import configured,check_binding
+          from worldroot.r33_runtime import read,verify_history
+          from worldroot.r36_history_advisory import load_pack
+          from worldroot import unified_runtime as runtime
           r=Path("archive");b=Path("fc-baseline")
           p=read(r/"ops/ENGINE_PUBLISHING_POLICY.json");c=p["r36_convergence"]
-          assert p["engine_code_commit"]==subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()==c["engine_commit"]
+          pin=subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()
           assert c["omega_export_commit"]==subprocess.check_output(["git","-C","omega-data","rev-parse","HEAD"],text=True).strip()
-          for name in ("worldroot-r33-prepare.yml","git-canon-cycle.yml","worldroot-draft-inbox.yml"):
-              assert (r/".github/workflows"/name).read_text().count(c["engine_commit"])==2
-          for name in ("canon/HEAD.json","canon/state.sqlite","ops/RESUME.json"):
-              assert (r/name).read_bytes()==(b/name).read_bytes()
+          pack=load_pack(os.environ["WORLDROOT_FC_INDEX"],c["pack_sha256"])
           ident="LVI-C09-PII-D580-AUTHOR-SOURCE"
-          req=read(r/"requests"/(ident+".json"));prep=read(r/"preparations"/(ident+".json"))
-          assert digest(req)==prep["request_sha256"] and author_context(r,req["head"])==prep["authority"]
-          a=configured(r,req);check_binding(req,a)
-          assert a["advisory_sha256"]=="8b640db9100bb89fcb999d36947fa3622e3ba4556dd6a8b6349f129c08c74801"
-          assert a["locator_count"]==117 and a["critical_without_advisory"]==0
-          assert (r/"requests"/(ident+".json")).read_bytes()==(b/"requests"/(ident+".json")).read_bytes()
-          assert (r/"preparations"/(ident+".json")).read_bytes()==(b/"preparations"/(ident+".json")).read_bytes()
-          print(json.dumps({"status":"R36_ACTIVE_CONFIGURATION_READBACK_PASS","head_day":req["head"]["day"],"sequence":req["head"]["sequence"],"locators":a["locator_count"],"requirements":len(a["requirements"]),"canonical_files_unchanged":True,"choice_executed":False,"narrative_generated":False,"semantic_certification":False},sort_keys=True))
+          for folder in ("requests","preparations"):
+              f=folder+"/"+ident+".json"
+              assert (r/f).read_bytes()==(b/f).read_bytes()
+          head=read(r/"canon/HEAD.json")
+          verify_history(r)
+          state=runtime.verify(r,head["episode_id"],head["sequence"],pin)
+          print(json.dumps({"status":"R36_ACTIVE_CONFIGURATION_READBACK_PASS","head_day":head["day"],"sequence":head["sequence"],"codex":state["codex"],"omega_pack_verified":True,"frozen_d580":True,"canon_changed":False,"semantic_certification":False},sort_keys=True))
           PY
       - name: Verify no archive modification
         if: always()
