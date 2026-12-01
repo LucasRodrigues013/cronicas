@@ -1,0 +1,126 @@
+name: WORLDROOT R36 - scoped Caedren identity repair
+on:
+  push:
+    branches: [story-archive]
+    paths: ['editorial/native-repairs/caedren-d594.json']
+concurrency:
+  group: worldroot-story-write
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  repair:
+    if: github.actor == 'LucasRodrigues013'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '874fffad0fca97f59eb95511ea3f58f6ff1a34c7'
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: story-archive
+          path: archive
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Native regression suite
+        env:
+          PYTHONPATH: engine
+        run: timeout 90s python -m unittest discover -s engine/tests -q
+      - name: Rebuild and validate only the derived Codex projection
+        env:
+          PYTHONPATH: engine
+        run: |
+          python - <<'PY'
+          import copy, hashlib, json, sqlite3, subprocess
+          from pathlib import Path
+          from worldroot import unified_runtime as rt
+          from worldroot.live_codex import sync, load_registry
+          from worldroot.natural_codex import git_blob
+          from worldroot.r33_runtime import verify_history
+          root=Path("archive")
+          def read(p): return json.loads((root/p).read_text(encoding="utf-8"))
+          def write(p,o): (root/p).write_text(json.dumps(o,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          def blob(p): return git_blob((root/p).read_bytes())
+          req=read("editorial/native-repairs/caedren-d594.json"); h=read("canon/HEAD.json"); pin="874fffad0fca97f59eb95511ea3f58f6ff1a34c7"
+          assert req["schema"]=="worldroot-scoped-native-codex-repair-v1" and req["head"]==h and h["sequence"]==65 and h["episode_id"]=="LVI-C12-PI-D594-R2-AUTHOR-SOURCE"
+          assert req["engine_pin"]==pin and subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()==pin
+          assert read("ops/RESUME.json")["latest_unclosed_draft"] is None
+          assert blob(req["author_correction"]["path"])==req["author_correction"]["blob"]
+          corr=read(req["author_correction"]["path"])
+          assert corr["id"]=="caedren" and corr["affiliation"]["legion"] is False and corr["affiliation"]["independent_hero"] is True
+          rt.verify(root,h["episode_id"],h["sequence"],pin)
+          verify_history(root)
+          mp=req["manifest"]["path"]; assert blob(mp)==req["manifest"]["blob"]
+          m=read(mp); assert m["character_overlay"]==req["old_overlay"] and m["naming_review"]==req["old_naming"]
+          oldp=m["character_overlay"]["path"]; oldn=m["naming_review"]["path"]; assert blob(oldp)==m["character_overlay"]["git_blob"] and blob(oldn)==m["naming_review"]["git_blob"]
+          doc=read(oldp); prior=copy.deepcopy(doc); rows=[x for x in doc["characters"] if x["id"]=="caedren"]; assert len(rows)==1
+          card=rows[0]; f=card["fields"]
+          assert "não legionário automático" in f["occupation"]["value"]
+          for field,value in {
+              "occupation":"Herói das Sete Estradas; herói independente. Não pertence à Legião, não integra os 300 fundadores, não é subordinado a Varo e não exerce comando na Legião.",
+              "roles":"Herói viajante independente, com liberdade de escolher seus próprios caminhos; amizade ou cooperação com Lucas, Thaeron, Althea e Três Arcos não implica filiação militar."
+          }.items():
+              previous=copy.deepcopy(f[field])
+              f[field]={"value":value,"status":"RECUPERADO","origin":{"authority":"EXPLICIT_AUTHOR_CORRECTION","path":req["author_correction"]["path"],"git_blob":req["author_correction"]["blob"],"day":594},"justification":"Correção explícita do autor; não cria evento, mudança de local, novo vínculo ou fato retroativo. Preservar os vínculos históricos e o D539 literal.","scope":"EDITORIAL","valid_at":{"day":594,"chapter":12,"part":"I"},"previous":previous}
+          # Only the two fields above may change in the original character registry.
+          check=copy.deepcopy(doc); target=next(x for x in check["characters"] if x["id"]=="caedren"); old=next(x for x in prior["characters"] if x["id"]=="caedren")
+          for field in ("occupation","roles"): target["fields"][field]=old["fields"][field]
+          assert check==prior
+          newp="editorial/registries/r35-natural-completion-d579-v14-caedren-d594-v1.json"
+          newn="editorial/registries/r35-legacy-name-reconciliation-v10-caedren-d594-v1.json"
+          write(newp,doc); names=read(oldn); before_names=copy.deepcopy(names)
+          names["source_overlay_blob"]=blob(newp); write(newn,names)
+          assert {k:v for k,v in names.items() if k!="source_overlay_blob"}=={k:v for k,v in before_names.items() if k!="source_overlay_blob"}
+          m["character_overlay"]={"path":newp,"git_blob":blob(newp)}
+          m["naming_review"]={**m["naming_review"],"path":newn,"git_blob":blob(newn)}
+          m["caedren_author_correction"]={"path":req["author_correction"]["path"],"blob":req["author_correction"]["blob"],"head":h["episode_id"],"scope":"EDITORIAL_IDENTITY_ONLY"}
+          m["notes"].append("D594 R2: correção explícita da identidade de Caedren; apenas occupation e roles alterados; preservação de todos os outros perfis e aliases; sem nova presença ou retcon.")
+          def snapshot():
+              with sqlite3.connect(root/"canon/codex.sqlite") as db:
+                  return {t:db.execute("SELECT * FROM "+t+" ORDER BY 1").fetchall() for t in ("codex_events","codex_episode","codex_event_entities")}
+          before=snapshot()
+          protected=[root/"canon/HEAD.json",root/"canon/state.sqlite",root/"ops/RESUME.json"]
+          for folder in ("canon/episodes","episodes","choices","requests","preparations","inbox","delivery/reader_receipts"):
+              protected.extend(p for p in (root/folder).rglob("*") if p.is_file())
+          hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in protected}
+          write(mp,m)
+          result=sync(root)
+          assert snapshot()==before
+          assert all(hashlib.sha256(Path(p).read_bytes()).hexdigest()==sha for p,sha in hashes.items())
+          with sqlite3.connect(root/"canon/codex.sqlite") as db:
+              body=json.loads(db.execute("SELECT body FROM records WHERE id='caedren'").fetchone()[0])
+              assert body["natural_profile"]["fields"]["occupation"]["value"]==f["occupation"]["value"]
+              assert db.execute("SELECT count(*) FROM codex_events WHERE episode=? AND entity_id='caedren'",(h["episode_id"],)).fetchone()[0]==0
+              assert db.execute("SELECT count(*) FROM codex_events WHERE episode=? AND entity_id='tavren'",(h["episode_id"],)).fetchone()[0]>=1
+              assert db.execute("PRAGMA integrity_check").fetchone()[0]=="ok" and not db.execute("PRAGMA foreign_key_check").fetchall()
+          rt.verify(root,h["episode_id"],h["sequence"],pin); hist=verify_history(root)
+          corr["native_codex_sync"]="VERIFIED_SOURCE_BOUND_REBUILD"
+          corr["native_sync_receipt"]={"head":h["episode_id"],"sequence":65,"registry_sha":result["registry_sha"],"overlay_blob":blob(newp),"naming_blob":blob(newn),"protected_files":len(hashes),"historical_receipts":hist["verified_r33_receipts"],"events_preserved":len(before["codex_events"]),"scope":"AUTHOR_IDENTITY_CORRECTION_ONLY","canonical_events_changed":False}
+          write(req["author_correction"]["path"],corr)
+          print(json.dumps({"status":"CAEDREN_NATIVE_SYNC_VERIFIED","head":h["episode_id"],"records":result["records"],"events":result["events"],"protected_files":len(hashes),"historical_receipts":hist["verified_r33_receipts"]}))
+          
+          PY
+      - name: Atomic publication and remote verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git -C archive config user.name "github-actions[bot]"
+          git -C archive config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C archive add -- canon/codex.sqlite editorial/registries/r35-living-overlay-manifest.json editorial/registries/r35-natural-completion-d579-v14-caedren-d594-v1.json editorial/registries/r35-legacy-name-reconciliation-v10-caedren-d594-v1.json editorial/registries/caedren-author-identity-d594.json
+          git -C archive commit -m "codex(worldroot): scoped author identity correction and source-bound graph rebuild"
+          expected_sha="$(git -C archive rev-parse HEAD)"
+          auth_header="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth_header" push origin HEAD:refs/heads/story-archive
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth_header" fetch -q origin refs/heads/story-archive:refs/remotes/origin/story-archive
+          unset auth_header
+          test "$(git -C archive rev-parse refs/remotes/origin/story-archive)" = "$expected_sha"
+          echo "CAEDREN_NATIVE_REMOTE_READBACK_VERIFIED: $expected_sha"
