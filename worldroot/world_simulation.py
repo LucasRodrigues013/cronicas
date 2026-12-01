@@ -221,6 +221,8 @@ def replay(root,head,*,verify_snapshot=True):
         if c.get("require_bound_preparation"):need(review.get("snapshot_sha256")==digest(prior),"Review snapshot differs from replay")
         ext=source_interventions(c,prior,h,review,lines)
         s,events=advance(c,prior,h,ext)
+        from .aurora_simulation import append_event
+        events=append_event(prior,h,review,lines,events)
         from .world_simulation_revisions import revise
         c,s,revision=revise(root,c,s,h,review,lines)
         need(j.get("revision")==revision and j["events"]==events and j["state_sha256"]==digest(s),"Replay divergence")
@@ -249,6 +251,8 @@ def load_review(root,target,closure):
         need(seal==digest(copy_prep) and prep.get("delivery_id")==target["episode_id"] and
              manifest.get("world_simulation_review_sha256")==digest(r) and
              r.get("snapshot_sha256")==prep.get("world_simulation",{}).get("snapshot_sha256"),"Review not sealed and bound to preparation")
+    from .aurora_simulation import closed_binding
+    closed_binding(root,target,closure,r)
     return r,lines
 def anchor_ok(lines,i,a):
     return integer(i) and 0<i<=len(lines) and isinstance(a,str) and bool(a.strip()) and a in lines[i-1]
@@ -318,6 +322,8 @@ def prepare_close(root,head,new_head,closure):
     if c.get("require_bound_preparation"):need(packet.get("snapshot_sha256")==digest(s),"Review snapshot differs from current state")
     ext=source_interventions(c,s,h,packet,lines)
     nxt,events=advance(c,s,h,ext)
+    from .aurora_simulation import append_event
+    events=append_event(s,h,packet,lines,events)
     from .world_simulation_revisions import revise
     c,nxt,revision=revise(root,c,nxt,h,packet,lines)
     review=validate_claims(c,s,nxt,h,packet,lines,events,revision)

@@ -142,4 +142,9 @@ def check_population_review(lines,review,need):
         skip=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
               and c.get("match")==x["match"] and c.get("classification") in ("HISTORICAL","HYPOTHETICAL","ESTIMATE","NOT_POPULATION")
               and isinstance(c.get("reason"),str) and c["reason"].strip() and exclusion_supported(x,c,lines)]
-        need(bool(matches or skip),"Unreviewed numeric population mention at line "+str(x["line"]))
+        from .aurora_simulation import origin_exclusion
+        origins=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
+                 and c.get("match")==x["match"] and c.get("classification")=="GENESIS_ORIGIN"
+                 and isinstance(c.get("reason"),str) and c["reason"].strip()
+                 and origin_exclusion(x,c,lines,review)]
+        need(bool(matches or skip or origins),"Unreviewed numeric population mention at line "+str(x["line"]))
