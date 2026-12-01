@@ -1,4 +1,4 @@
-name: WORLDROOT r8 - Immutable ChatGPT draft inbox + authorial quality gate
+name: WORLDROOT R36 unified runtime - archive and authorial quality gate
 
 on:
   push:
@@ -25,7 +25,7 @@ jobs:
       - name: Checkout audited engine at immutable version, with C02 PV scoped exception
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          ref: 3fd09258c449275e667c38b909bad24a1021f022
+          ref: 874fffad0fca97f59eb95511ea3f58f6ff1a34c7
           path: engine
           persist-credentials: false
       - name: Python 3.12
@@ -50,7 +50,7 @@ jobs:
       - name: Checkout trusted main code (pinned)
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          ref: 3fd09258c449275e667c38b909bad24a1021f022
+          ref: 874fffad0fca97f59eb95511ea3f58f6ff1a34c7
           path: engine
           persist-credentials: false
       - name: Checkout private story archive data only
@@ -71,128 +71,23 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          import os
-          from worldroot.draft_inbox import archive_inbox
-          from worldroot.delivery_gate import audit_release
+          import os,subprocess
+          from worldroot import unified_runtime as runtime
           from worldroot.ledger import GateError
           root=Path("archive")
-          pending=sorted(
-              p for p in (root/"inbox").glob("*.json")
-              if not (root/"episodes"/p.stem/"draft"/"manifesto_imutavel.json").exists()
-          )
+          head=runtime.g.load(root/"canon/HEAD.json")
+          pin=subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()
+          runtime.verify(root,head["episode_id"],head["sequence"],pin)
+          pending=sorted(p for p in (root/"inbox").glob("*.json") if not (root/"episodes"/p.stem/"draft/manifesto_imutavel.json").exists())
           if len(pending)>1:
               raise GateError("Multiple incomplete drafts detected; fail closed")
           if not pending:
               print("Idempotent inbox run: no unarchived episode.")
-              # R27 smoke-check the most recently saved Part even on no-op runs.
-              from worldroot.turn_continuity import audit_turn_handoff
-              import json
-              resume_file=root/"ops"/"RESUME.json"
-              if resume_file.is_file():
-                  status=json.loads(resume_file.read_text(encoding="utf-8"))
-                  latest=status.get("latest_unclosed_draft") or status.get("canon_head")
-                  check=audit_turn_handoff(root,latest["episode_id"],
-                      expected_head_id=status["canon_head"]["episode_id"])
-                  if not check["ready"]:
-                      raise GateError("R27 persisted source missing: "+"; ".join(check["errors"])[:240])
-                  print("R27_LAST_COMPLETE_ARCHIVE_VERIFIED:", check["story_sha256"])
           else:
-              import json
-              submitted=json.loads(pending[0].read_text(encoding="utf-8"))
-              if submitted.get("metadata",{}).get("worldroot_revision") != 35:
-                  raise GateError("R35 declaration required for new inbox; archived episodes remain unchanged")
-              request=json.loads((root/"requests"/pending[0].name).read_text(encoding="utf-8"))
-              if "refinement" not in request.get("r35_plan",{}) or "refinement" not in submitted.get("r35_review",{}):
-                  raise GateError("R35 literary refinement required for new inbox")
-              receipt=archive_inbox(root,pending[0])
-              if pending[0].stem.startswith("LVI-"):
-                  import sys
-                  sys.path.insert(0, str((root/"tools").resolve()))
-                  from lvi_predelivery import prepare_lvi
-                  source_proof = prepare_lvi(root, pending[0].stem)
-                  print("LVI_PREDELIVERY_PROOF:", source_proof["episode_id"],
-                        source_proof["sha256"], source_proof["ui_parity"])
-              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-                  output.write("new_episode=" + pending[0].stem + "\n")
-              gate=audit_release(root,pending[0].stem)
-              if not gate["release_allowed"]:
-                raise GateError("Reader delivery blocked: " + "; ".join(gate["errors"])[:300])
-              print("READER_DELIVERY_GATE_OK:",gate["episode_id"],gate["story_sha256"],
-                    "narrative words:",gate["prose_words_approx"])
-              # The chat must later re-fetch the exact GitHub source and verify this SHA.
-              import json
-              reader_dir = root/"delivery"/"reader_receipts"
-              reader_dir.mkdir(parents=True, exist_ok=True)
-              reader_file = reader_dir/(pending[0].stem+".json")
-              reader_receipt = {
-                  "schema": "worldroot-reader-release-receipt-v1",
-                  "episode_id": pending[0].stem,
-                  "status": "ARCHIVED_DRAFT_VERIFIED_FOR_READER",
-                  "story_sha256": gate["story_sha256"],
-                  "source_path": "episodes/"+pending[0].stem+"/draft/narrativa_integral.md",
-                  "canon_promoted": False,
-                  "chat_delivery": "CHAT_MUST_FETCH_AND_CHECK_SHA_BEFORE_DISPLAY"
-              }
-              receipt_bytes = (json.dumps(reader_receipt, ensure_ascii=False, sort_keys=True, separators=(",", ":"))+"\n").encode("utf-8")
-              if reader_file.exists() and reader_file.read_bytes() != receipt_bytes:
-                  raise GateError("Reader release receipt is immutable and differs")
-              reader_file.write_bytes(receipt_bytes)
-              import sys
-              sys.path.insert(0,str((root/"tools").resolve()))
-              from worldroot_memory_delta import draft_delta,resume
-              from worldroot_voice_audit import review as review_voice
-              incremental=draft_delta(root,pending[0].stem,write=True)
-              voice=review_voice(root,pending[0].stem,write=True)
-              state=resume(root,write=True)
-              # A previous episode cannot be called complete without literal
-              # story, immutable SHA, reader receipt and adjacent live HEAD.
-              from worldroot.turn_continuity import audit_turn_handoff
-              r27=audit_turn_handoff(root,pending[0].stem,
-                  expected_head_id=state["canon_head"]["episode_id"])
-              if not r27["ready"]:
-                  raise GateError("R27 full episode handoff blocked: "+"; ".join(r27["errors"])[:300])
-              print("R27_FULL_EPISODE_HANDOFF_OK:",r27["story_sha256"])
-              print("SOURCE_ANCHORED_MEMORY:",incremental["episode_id"],incremental["events"])
-              print("LUCAS_VOICE_ADVISORY:",voice["status"],voice["current"]["lucas_dialogue_lines"])
-              print("RESUME_STATE_SNAPSHOT:",state["canon_head"]["episode_id"])
-              print("Immutable draft archived and verified. Events:",receipt["events"],
-                    "knowledge:",receipt["knowledge"],"Drive changed:",receipt["drive_changed"])
-              # The literary assessment is ADVISORY, not a bureaucratic block.
-              focus=receipt.get("story_focus_advisory",{})
-              print("Narrative depth advisory:",{
-                  "scenes":focus.get("scenes"),
-                  "median_scene_words_approx":focus.get("median_scene_words_approx"),
-                  "lucas_dialogue_scene_share":focus.get("lucas_dialogue_scene_share"),
-                  "notices":focus.get("advisories",[]),
-              })
-              life=receipt.get("lived_narrative_advisory",{})
-              print("Lived narrative editorial review:",{
-                  "status":life.get("status"),
-                  "days_touched":life.get("days_touched"),
-                  "scene_count":life.get("scene_count"),
-                  "short_scene_share":life.get("short_scene_share"),
-                  "procedural_hits_per_1000_words":life.get("procedural_hits_per_1000_words"),
-                  "advisories":life.get("advisories",[]),
-              })
-              depth=receipt.get("longform_depth",{})
-              stage=receipt.get("longform_stage",{})
-              print("Narrative only length:",{
-                  "prose_words_approx":depth.get("prose_words_approx"),
-                  "target_words":depth.get("target_words"),
-                  "status":depth.get("status"),
-                  "short_scenes":depth.get("very_short_scenes",[]),
-              })
-              print("Longform continuity receipt:",{
-                  "status":stage.get("status"),"stages":stage.get("parts"),
-                  "verified":stage.get("verified"),
-              })
-              days=receipt.get("day_arc_advisory",{})
-              print("Lived-day advisory:",{
-                  "first":days.get("first"),
-                  "last":days.get("last"),
-                  "elapsed_minutes":days.get("elapsed_minutes"),
-                  "notices":days.get("advisories",[]),
-              })
+              result=runtime.archive(root,pending[0].stem,head["episode_id"],head["sequence"],pin)
+              with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as out:
+                  out.write("new_episode="+pending[0].stem+"\n")
+              print(result)
           PY
       - name: Atomically commit all eight private archive sidecars
         shell: bash
@@ -203,6 +98,8 @@ jobs:
           git -C archive config user.name "github-actions[bot]"
           git -C archive config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C archive add -A -- episodes/ delivery/reader_receipts/ editorial/recovery/originals/ memory/ editorial/audits/ ops/RESUME.json
+          if test -d archive/chapters; then git -C archive add -A -- chapters/; fi
+          if test -d archive/delivery/github_chapters; then git -C archive add -A -- delivery/github_chapters/; fi
           if git -C archive diff --cached --quiet; then
             echo 'No new archive bytes; idempotent recovery.'
             exit 0
