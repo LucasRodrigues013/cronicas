@@ -1,0 +1,83 @@
+{
+  "schema": "worldroot-aurora-technical-gate-readback-v1",
+  "status": "PROSPECTIVE_PERSISTENCE_TESTED_MANIFESTATION_BLOCKED",
+  "issue": 82,
+  "prior_pr": 83,
+  "candidate_pr": 87,
+  "candidate_commit": "ee43f32dc9e7bda25ae2e63671981150dc315b1a",
+  "canonical_archive": "6bcf3d7cb650f29fc0c4de55003013041947cc6f",
+  "engine_pin": "874fffad0fca97f59eb95511ea3f58f6ff1a34c7",
+  "source_head": {
+    "episode_id": "LVI-C12-PII-D595-AUTHOR-SOURCE",
+    "sequence": 66,
+    "day": 595
+  },
+  "author_direction": "editorial/author-directions/LVI-C12-PIII-D596-2026-12-01.json",
+  "workflow": {
+    "run_id": 46735802120,
+    "job_id": 142959193990,
+    "conclusion": "success",
+    "dedicated_tests": 7,
+    "dedicated_passed": 7,
+    "regression_total": 898,
+    "regression_skipped": 7
+  },
+  "receipt": {
+    "active_runtime_integrated": false,
+    "canon_writes": 0,
+    "manifested": 0,
+    "membership_delta": 0,
+    "named_concepts": 11,
+    "native_alias_keys_checked": 2526,
+    "native_codex_sha256": "dd22a613e8a62232539034052f3a282b638b08990292c91c2af72c6d1268e7a0",
+    "native_collisions": 0,
+    "native_field_count": 40,
+    "native_meta_sha256": "3d7e32087152a7b9aaeb74d731743bc0d2ced6ad6e12643bdf68cd610528191e",
+    "native_records_checked": 1294,
+    "profiles": 10000,
+    "record_digest": "19deec543be0db7933849da64662a9b2ea40c0b4ebf45d2b94bf8ebf346f2c3a",
+    "resident_delta": 0,
+    "schema": "worldroot-aurora-prospective-persistence-v1",
+    "source_head": "LVI-C12-PII-D595-AUTHOR-SOURCE",
+    "source_head_sha256": "c06cb67e3a3ad198786b2c31cc648d21fac17595012d90383678adf72caa63e3",
+    "sources": {
+      "editorial/codex-staging/aurora-v3/index.json": "a4c4849b089f2b0b5c2424be914c0fef785d86629ba85c6aac67b3829514371d",
+      "editorial/codex-staging/aurora-v3/named-concepts.json": "ed09e20f6e0e00ac766b34cb19e744fe248e859930ddcd5b1032ff10c2bad355",
+      "editorial/codex-staging/aurora-v3/profiles-01.json": "8a183afc2f78c68637e134c91720860cfde267efc3cff48a259cb861b6a9faa2",
+      "editorial/codex-staging/aurora-v3/profiles-02.json": "2cddf7cfeb5f1a3639d69349b84cf02b5d832915e88e5678f2c5962b85630b02",
+      "editorial/codex-staging/aurora-v3/profiles-03.json": "c136bb09b55bfc54da330de39f23e0c898816d186750b4c3ad7f55f40dccb2ec",
+      "editorial/codex-staging/aurora-v3/profiles-04.json": "c4ceeac1e03e9eddd8d4b5350a7aed3e8778b22a24011d43559409e36b19e89e",
+      "editorial/codex-staging/aurora-v3/profiles-05.json": "4da9f0844a71ff4b564c50983a6e179e6a870183881a6db97a94066afbe28fc2",
+      "editorial/codex-staging/aurora-v3/profiles-06.json": "11ebef773aef34297a14aaecef935ea87608be4fb7fca8db203aa55baf47c164",
+      "editorial/codex-staging/aurora-v3/profiles-07.json": "9ac07322889004e8aa4f71b216116f6bf0f963abf308a247d8939561309915fe",
+      "editorial/codex-staging/aurora-v3/profiles-08.json": "28d50c73a6fb37948d7ce51dd04547454882b2807c12164ce2876ac311234742",
+      "editorial/codex-staging/aurora-v3/profiles-09.json": "8cc003dbd7bde71dadaebf291538917537e667d27e25fcca36774b405225f3d3",
+      "editorial/codex-staging/aurora-v3/profiles-10.json": "8e676c96627a7c3cce500b10b59c3e3aede5237396bb27754e9d39af4d42afdd",
+      "editorial/registries/genese-lineage-d579-v1.json": "a05514ec0b66d3bf1bec76ff5ddd2f35729c364d6ea228a7a4047a077b543b82",
+      "planning/book-vi/projeto-aurora-segunda-genese-legiao-v2.json": "2ac7584aac32b1cdb7ba8ed4e39d83ffc43b6949fa3835d7ffed95c8e8de378b",
+      "planning/book-vi/projeto-aurora-segunda-genese-legiao-v3-delta.json": "8115f4d69eb3ced8b87ef99799606026e8fe59d294ca4f5140172b5db7abd19e"
+    },
+    "status": "PROSPECTIVE_PERSISTENCE_TEST_ONLY"
+  },
+  "open_acceptance": [
+    "AUR-02 actual source-bound manifestation event, scale evidence and validation",
+    "AUR-03 actual per-person canonical promotion and source/time",
+    "AUR-04 residence and census ledger and no double count",
+    "AUR-05 operational capacity evidence",
+    "AUR-06 voluntary membership and effective source/transfer",
+    "AUR-07 legitimate Varo judicial reconciliation and unique command",
+    "AUR-08 actual attributes, power and history only when earned",
+    "AUR-09 full immutable preparation, draft, closure, journal, replay and restore",
+    "AUR-10 controlled active release and regression against full archive"
+  ],
+  "historical_preservation": {
+    "comparison_base": "0b070eb7b22e40cefb0717bc78be0f10e5f4ba2c",
+    "comparison_head": "6bcf3d7cb650f29fc0c4de55003013041947cc6f",
+    "changed_prior_episode_packages": 0,
+    "d580_unchanged_in_diff": true,
+    "main_unchanged": true
+  },
+  "manifestation_authorized": false,
+  "narrative_d596_started": false,
+  "no_canon_change_from_aurora": true
+}
