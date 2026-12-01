@@ -1,4 +1,4 @@
-name: WORLDROOT r8 - GitHub-only durable canon cycle (no OIDC)
+name: WORLDROOT R36 unified runtime - durable canon cycle
 
 on:
   push:
@@ -27,7 +27,7 @@ jobs:
       - name: Checkout audited SHA-bound r14 chronology exception engine at immutable commit
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          ref: 3fd09258c449275e667c38b909bad24a1021f022
+          ref: 874fffad0fca97f59eb95511ea3f58f6ff1a34c7
           path: engine
           persist-credentials: false
       - name: Setup Python
@@ -52,7 +52,7 @@ jobs:
       - name: Checkout audited SHA-bound r14 chronology exception engine (never execute archive code)
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          ref: 3fd09258c449275e667c38b909bad24a1021f022
+          ref: 874fffad0fca97f59eb95511ea3f58f6ff1a34c7
           path: engine
           persist-credentials: false
       - name: Checkout latest private data branch
@@ -80,7 +80,25 @@ jobs:
           # Genuine pending author choice (validated above) closes its immediately
           # preceding episode, exactly once, without modifying the new draft.
           if test -f archive/canon/HEAD.json; then
-            python -m worldroot.git_cycle close --archive-root archive
+            python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          from worldroot import unified_runtime as runtime
+          root=Path("archive")
+          head=runtime.g.load(root/"canon/HEAD.json")
+          pin=subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()
+          runtime.check_pin(root,pin)
+          pending=[c for c in runtime.g.verify_choices(root) if not (root/"canon/episodes"/(c["episode_id"]+".json")).exists()]
+          runtime.need(len(pending)<=1,"Multiple pending choices")
+          if pending and pending[0]["episode_id"].startswith("LVI-"):
+              print(runtime.close(root,pending[0]["episode_id"],head["episode_id"],head["sequence"],pin))
+          elif pending:
+              # Preserve explicit legacy book contracts; no independent production pin.
+              print(runtime.g.close(root))
+          else:
+              runtime.verify(root,head["episode_id"],head["sequence"],pin)
+              print("Idempotent canon cycle")
+          PY
           else
             python -m worldroot.git_cycle bootstrap --archive-root archive
           fi
