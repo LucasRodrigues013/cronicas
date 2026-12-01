@@ -117,6 +117,12 @@ def prepare(root, episode, expected_id, expected_sequence, engine_commit):
     state = verify(root, expected_id, expected_sequence, engine_commit)
     root = Path(root).resolve()
     g.check_id(episode)
+    if state["resume"].get("latest_unclosed_draft"):
+        from .rejected_draft import validate, reconcile
+        if validate(root, state["head"], state["resume"], episode) is not None:
+            _legacy_tools(root)
+            from worldroot_memory_delta import resume as regenerate_resume
+            state["resume"] = reconcile(root, state["head"], state["resume"], episode, regenerate_resume)
     need(state["resume"].get("latest_unclosed_draft") is None,
          "UNRESOLVED_PREVIOUS_DRAFT")
     need(not (root / "editorial/rejections" / (episode+".json")).exists(),
