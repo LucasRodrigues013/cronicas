@@ -10,8 +10,8 @@
   },
   "base_registry_blob": "3f004e6209a46b42a35291bb40fee8386bc7d6ca",
   "character_overlay": {
-    "path": "editorial/registries/r35-natural-completion-d579-v14.json",
-    "git_blob": "db6190d652c35e87ad8c6f670de077e3b13b816e"
+    "path": "editorial/registries/r35-natural-completion-d579-v14-caedren-d594-v1.json",
+    "git_blob": "d753fc50165cc1b3ad6381d4d48c3afecdabdd67"
   },
   "world_overlay": {
     "path": "editorial/registries/r35-world-completion-d579-v12.json",
@@ -40,11 +40,12 @@
     "Livro II lote 002: 27 campos de 9 fichas existentes atualizados; três observações dos Arquitetos preservadas no lote de revisão; sem promoção canônica.",
     "Livro II, lote 003: D115–137. Revisão editorial de 69 registros em 52 grupos completos, com 35 campos de 23 fichas existentes atualizados.",
     "Livro II, lote 004: 15 registros, seis grupos, 18 campos; validacao nativa em copia isolada, sem promocao canonica.",
-    "Livro II, lote 005: 11 registros, oito grupos, 29 campos; Sete Auroras e transicao autoral, sem promocao canonica."
+    "Livro II, lote 005: 11 registros, oito grupos, 29 campos; Sete Auroras e transicao autoral, sem promocao canonica.",
+    "D594 R2: correção explícita da identidade de Caedren; apenas occupation e roles alterados; preservação de todos os outros perfis e aliases; sem nova presença ou retcon."
   ],
   "naming_review": {
-    "path": "editorial/registries/r35-legacy-name-reconciliation-v10.json",
-    "git_blob": "baffe1ae35556394a8cbdc788197e741b88e269f",
+    "path": "editorial/registries/r35-legacy-name-reconciliation-v10-caedren-d594-v1.json",
+    "git_blob": "1c134a0f7386648c527be1750a49d74a8cf2314e",
     "scope": "EDITORIAL_PROPOSALS_ONLY"
   },
   "author_recovery": {
@@ -129,5 +130,11 @@
     "base_checkpoint": "a84c799f43088e82e0af033aa1b387d82c9934fc",
     "delta_sha256": "01e251abb4c1f4cebfd0904bac7dc2eea87f2fae5592bda0e35f2117b4442c03",
     "production_hold": true
+  },
+  "caedren_author_correction": {
+    "path": "editorial/registries/caedren-author-identity-d594.json",
+    "blob": "aa7d86b21c5a67d9d6e78a0a4af61977be3131b3",
+    "head": "LVI-C12-PI-D594-R2-AUTHOR-SOURCE",
+    "scope": "EDITORIAL_IDENTITY_ONLY"
   }
 }
