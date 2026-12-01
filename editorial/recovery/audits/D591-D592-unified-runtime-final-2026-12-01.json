@@ -1,0 +1,85 @@
+{
+  "schema": "worldroot-editorial-handoff-audit-v1",
+  "date": "2026-12-01",
+  "status": "READY_FOR_D593_PROSE",
+  "engine_pin": "874fffad0fca97f59eb95511ea3f58f6ff1a34c7",
+  "head": {
+    "book": "Livro VI",
+    "book_closed": false,
+    "chapter": 11,
+    "closure_sha256": "7e349ae22391cae0fba2d530cdc1289222d1e01bad9b9938ae24b7407f30a1f7",
+    "day": 592,
+    "drive_head_status": "NAO_SINCRONIZADO",
+    "engine_mode": "GITHUB_PRIVADO_SEM_OIDC",
+    "episode_id": "LVI-C11-PIV-D592-AUTHOR-SOURCE",
+    "hour": "22h35",
+    "location": "Calderva; hospedagem próxima à Casa da Maré; desenhos conceituais guardados pela família Vareth",
+    "part": "IV",
+    "previous_head_sha256": "934e4fca2fce9dfea636ddc12d550dd7ce274045af155cab28f24380104415c1",
+    "schema": "worldroot-git-canon-v1",
+    "sequence": 63,
+    "source_sha256": "9643150e5985ca3b22830c0dcc9f8e67c07b0e5a00b2df5ec03d20e2c07b04be"
+  },
+  "verified_remote_blobs": {
+    "head": "4cdf9ce71a09a9bbc617b9372f0e4741d3ed9c70",
+    "resume": "79232c794b20accd093971604df041e4416431c1",
+    "world_simulation": "ead03bfcbcf080bedb39245f441d8127da97d62f",
+    "preparation": "3869ff8805b4caba0ac01575565b47211f335bca"
+  },
+  "closures": [
+    {
+      "episode": "LVI-C11-PIII-D591-R2-AUTHOR-SOURCE",
+      "sequence": 62,
+      "author_option": 4,
+      "run": 46690295627,
+      "remote_commit": "f069a3e6741b238b4d8c4f2dea64742454fd2816"
+    },
+    {
+      "episode": "LVI-C11-PIV-D592-AUTHOR-SOURCE",
+      "sequence": 63,
+      "author_option": 4,
+      "run": 46691863014,
+      "remote_commit": "f2a5f1c824673eb5e809505a98c6166df6c0bb4c"
+    }
+  ],
+  "preparation": {
+    "delivery_id": "LVI-C11-PV-D593-AUTHOR-SOURCE",
+    "choice": 4,
+    "preparation_sha256": "729915428a9f37adeeafb62dd328aded2e5ecca229ea46a931e50408a13fa17d",
+    "request_sha256": "a2b7dcbeba124eee06cc423a0e8be42acd3a279e9bfd9660a8bcbbecbfad9273",
+    "workflow_run": 46692594169,
+    "remote_commit": "fb89d530e84f4c246dfd15988eadedd21f8803ba",
+    "requirements": 80,
+    "verified": 80,
+    "critical_missing": [],
+    "source_count": 108,
+    "omega_locators": 195,
+    "plan": {
+      "floor": 11000,
+      "planned_words": 12500,
+      "profile": "finale",
+      "scene_count": 5,
+      "semantic_certification": false,
+      "target": [
+        12000,
+        15000
+      ]
+    }
+  },
+  "regression": {
+    "tests_passed": 891,
+    "sqlite_episodes": 63,
+    "simulation_status": "VERIFIED_REPLAY",
+    "simulation_snapshot_sha256": "a476fba1a19d66f059ed6e118f2da55894db550fded7793c748e7ffc57667a40"
+  },
+  "pending_drafts": 0,
+  "narrative_started": false,
+  "semantic_certification": false,
+  "limitations": [
+    "Retrospective native archival review is not independent semantic certification.",
+    "Local identity and organism classification ambiguities remain explicit in RESUME; no new canonical identity inferred.",
+    "Two D592 SVG diagrams remain in original source, omitted only from native presentation under existing image rule.",
+    "Drive legacy synchronization not performed.",
+    "Repository visibility previously reported public despite private archive policy; no visibility change authorized or performed."
+  ]
+}
