@@ -161,6 +161,9 @@ def prepare_from_request(root,request):
     from .world_simulation_lifecycle import brief
     simulation=brief(Path(root),request["head"])
     if simulation is not None:packet["world_simulation"]=simulation
+    from .aurora_manifestation import bind_request as bind_aurora
+    aurora=bind_aurora(root,request)
+    if aurora is not None:packet["aurora_manifestation"]=aurora
     packet.pop("preparation_sha256")
     packet["request_sha256"]=digest(request)
     packet["preparation_sha256"]=digest(packet)
@@ -209,6 +212,9 @@ def verify_submission(root,head,payload):
     design=verify_binding(root,request,packet)
     r=release_review(root,head,payload)
     extra={}
+    from .aurora_manifestation import verify_submission as verify_aurora
+    aurora=verify_aurora(root,request,packet,payload)
+    if aurora is not None:extra["aurora_manifestation"]=aurora
     if feedback_sha is not None:extra["editorial_feedback_sha256"]=feedback_sha
     if component_sha is not None:extra["component_review_sha256"]=component_sha
     from .live_codex import validate_submission as validate_codex_submission
