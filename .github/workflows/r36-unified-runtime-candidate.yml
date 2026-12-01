@@ -1,0 +1,86 @@
+name: WORLDROOT R36 unified runtime candidate
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'worldroot/unified_runtime.py'
+      - 'tests/test_unified_runtime.py'
+      - '.github/workflows/r36-unified-runtime-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  unified-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Run new and existing native tests
+        run: python -m unittest discover -s tests -q
+  archive-recovery-rehearsal:
+    needs: unified-regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '3ffeda8422e23b25ad9d66aebc1b91cd3583c1e4'
+          path: archive
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9f7ef4adc1b73c576e8d5394de1c19772cb592e7'
+          path: omega-data
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9dd632fb0bcd84dfce5b631013fdc67d7492ac5d'
+          path: fc-baseline
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Reconstruct source locator pack in isolated runner
+        run: |
+          cd omega-data
+          python -m worldroot.omega_operational_export --archive-root ../fc-baseline --output "$RUNNER_TEMP/fc-index.json"
+      - name: Verify live-derived projections and rehearse actual recovery request
+        env:
+          WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
+          PYTHONPATH: .
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          from worldroot import unified_runtime as u
+          from worldroot.r33_runtime import verify_history
+          root=Path("archive")
+          original=(root/"canon/HEAD.json").read_bytes()
+          resume=(root/"ops/RESUME.json").read_bytes()
+          pin="3fd09258c449275e667c38b909bad24a1021f022"
+          head="LVI-C11-PII-D590-R2-AUTHOR-SOURCE"
+          target="LVI-C11-PIII-D591-R2-AUTHOR-SOURCE"
+          print("CANDIDATE_REHEARSAL_ONLY; policy remains on previous production pin")
+          verify_history(root)
+          try:
+              state=u.verify(root,head,61,pin)
+              print(json.dumps({"stage":"verify","head":state["head"]["day"],"codex":state["codex"]}))
+              result=u.prepare(root,target,head,61,pin)
+              print(json.dumps(result))
+              assert (root/"canon/HEAD.json").read_bytes()==original
+              assert (root/"ops/RESUME.json").read_bytes()==resume
+              print("REHEARSAL_PREPARATION_VERIFIED_NO_CANON_CHANGE")
+          except Exception as e:
+              # No source excerpts or raw narrative in public logs.
+              message=str(e)
+              allowed=("STALE_", "CODEX_", "ENGINE_", "OMEGA_", "SIMULATION_", "HANDOFF_", "REQUEST_", "PREPARATION_", "REQUIRED_", "Memory threshold", "R34 ", "R35 ", "Editorial ", "FC ")
+              print("REHEARSAL_BLOCKED:",type(e).__name__,next((p for p in allowed if message.startswith(p)),"NATIVE_VALIDATOR_REJECTED"))
+              raise SystemExit(1) from None
+          PY
