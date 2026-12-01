@@ -1,0 +1,213 @@
+{
+  "schema": "worldroot-editorial-continuity-recovery-v1",
+  "date": "2026-12-01",
+  "supersedes_status_only": "editorial/audits/2026-12-01-r36-d590-d593-continuity.json",
+  "status": "LITERAL_RECOVERY_VERIFIED_NATIVE_PREPARATION_SUBMITTED_NOT_HOMOLOGATED",
+  "authority": {
+    "head_day": 590,
+    "sequence": 61,
+    "head_blob": "5f86b8e9edbc995cb10f1a33067b06e7046f2ddf",
+    "engine_pin": "3fd09258c449275e667c38b909bad24a1021f022",
+    "author_choice_d590": 1,
+    "author_choice_d591": 4,
+    "author_choice_d592": 4,
+    "source_export_sha256": "3b9a2eade24ac70c65cc64603216c7fece34f7a9466b35c310a530ba5a9a78b9",
+    "source_export_lines": 12974,
+    "source_export_publication": "NOT_UPLOADED_FULL_CONVERSATION"
+  },
+  "recovered": {
+    "d591_r2": {
+      "source_path": "editorial/continuations/LVI-C11-PIII-D591-AUTHOR-SOURCE/R2/source_export_literal.txt",
+      "source_lines": [
+        5654,
+        9875
+      ],
+      "narrative_lines": [
+        5690,
+        9787
+      ],
+      "choices_lines": [
+        9817,
+        9875
+      ],
+      "source_sha256": "278d977ee070bc00972b8f095680cb363d3bfac59db529a20306d42741375f2c",
+      "git_blob": "d52300fa2d6f6f62777af8ebc18882fd10d71a28",
+      "commit": "24c77ef7d93681d26695730bde4d4fcff3897599",
+      "bytes": 98819,
+      "readback_verified": true,
+      "scenes": [
+        [
+          5690,
+          6439
+        ],
+        [
+          6440,
+          7002
+        ],
+        [
+          7003,
+          7680
+        ],
+        [
+          7681,
+          8714
+        ],
+        [
+          8715,
+          9787
+        ]
+      ],
+      "status": "SOURCE_RECOVERED_NOT_CANONICAL"
+    },
+    "d592": {
+      "source_path": "editorial/continuations/LVI-C11-PIV-D592-AUTHOR-SOURCE/source_export_literal.txt",
+      "source_lines": [
+        9924,
+        12620
+      ],
+      "source_sha256": "8d78a04ebc6a7a8a96f8a4afe90e94edda89742550cc9dd418d1c8f420b85758",
+      "git_blob": "31bbed4d8b42e6576068d502c166dc6f57984dc4",
+      "commit": "d5ba261832d22535ea939d704c5d9a9a50ab3c5e",
+      "bytes": 77907,
+      "readback_verified": true,
+      "existing_narrative_blob": "318cc5c81418ff7df3a505d9572949875dfa17c2",
+      "existing_manifest_files_verified": "6/6",
+      "original_menu_preserved_separately": true,
+      "parity": "EXACT_BYTE_PARITY_NOT_CLAIMED; markup and choice descriptions differ; review before official publication",
+      "status": "SOURCE_AND_EXISTING_EDITORIAL_DRAFT_PRESERVED_NOT_CANONICAL"
+    }
+  },
+  "structural_measurement": {
+    "scope": "R35 volume/duplication algorithm reproduced from pinned worldroot/r35_longform.py against literal TXT scenes, not native complete release gate",
+    "d590_r1": {
+      "words": 9643,
+      "floor": 8800,
+      "duplicate_word_share": 0.0003,
+      "status": "VOLUME_OK_SEMANTICALLY_REJECTED"
+    },
+    "d590_r2": {
+      "words": 10872,
+      "floor": 8800,
+      "duplicate_word_share": 0,
+      "status": "VOLUME_OK"
+    },
+    "d591_r1": {
+      "words": 3387,
+      "floor": 8800,
+      "duplicate_word_share": 0,
+      "status": "REVISE_REJECTED"
+    },
+    "d591_r2": {
+      "words": 12999,
+      "floor": 8800,
+      "duplicate_word_share": 0.0018,
+      "scenes": 5,
+      "scene_words": [
+        2380,
+        2122,
+        2195,
+        2891,
+        3411
+      ],
+      "status": "VOLUME_OK_ONLY"
+    },
+    "d592": {
+      "words": 10240,
+      "floor": 9500,
+      "duplicate_word_share": 0.0008,
+      "scenes": 5,
+      "status": "VOLUME_OK_ONLY"
+    }
+  },
+  "request": {
+    "episode_id": "LVI-C11-PIII-D591-R2-AUTHOR-SOURCE",
+    "path": "requests/LVI-C11-PIII-D591-R2-AUTHOR-SOURCE.json",
+    "blob": "9f2697886713c587c3c4b3483814a81457450012",
+    "commit": "e2f2b656c2fcea13f659696b2a9701d9eee13c7b",
+    "requirements": 61,
+    "focal_cards": 27,
+    "scene_cards": 5,
+    "planned_words": 11000,
+    "verified_d590_full_sha256": true,
+    "verified_r36_policy_sha256": true,
+    "vessel_historical_global_offset": 252886,
+    "provenance": "RETROSPECTIVE_RECOVERY_OF_EXISTING_APPROVED_PLAN_NOT_PRIOR_NATIVE_PREPARATION",
+    "readback_verified": true,
+    "native_preparation": "NOT_YET_FOUND",
+    "workflow_runs": "NOT_VISIBLE_IN_CONNECTOR_STATUS_QUERY",
+    "native_release": "NOT_RUN"
+  },
+  "root_cause": [
+    {
+      "id": "INC-01",
+      "finding": "D590 R1 narrative passed volume but contradicted prior visits and relationships; earlier R26 rejected reaction evidence before action; rejected inbox blocked retry according to supplied export.",
+      "evidence_export_lines": [
+        2260,
+        2273
+      ]
+    },
+    {
+      "id": "INC-02",
+      "finding": "D591 R1 delivered despite explicit depth and handoff constraints; choice was real, draft was editorial only.",
+      "evidence_export_lines": [
+        4618,
+        4639
+      ]
+    },
+    {
+      "id": "INC-03",
+      "finding": "D591 R2 displayed without immutable preparation, full remote readback, inbox or reader receipt; user selected next route; later D592 repeated editorial-only bypass.",
+      "evidence_export_lines": [
+        9877,
+        9892
+      ]
+    },
+    {
+      "id": "INC-04",
+      "finding": "GitHub workflows validate submitted requests/inbox, not unsubmitted prose or ChatGPT output. User-visible completion must be externally gated. OMEGA and CODEX review are advisory/source-bound and not independent semantic certification."
+    }
+  ],
+  "preventive_operating_contract": {
+    "status": "RECORDED_FOR_EXECUTOR_NOT_AUTOMATIC_ENFORCEMENT",
+    "rule": "Never substitute an editorial plan or source recovery for formal release; no unauthorized short version; when native gate unavailable, show only an operational blocker, not a new narrative chapter or menu. A user may explicitly authorize a labeled editorial experiment, which cannot be treated as canon.",
+    "required_handoff": [
+      "Fetch HEAD, RESUME, actual choice and full previous narrative/manifest/receipt; verify equality and audit_turn_handoff.",
+      "Resolve relevant historical events and identities through OMEGA plus source-bound review; consult CODEX current state and distinguish aliases, presence, relationships and custody; explicitly retain unresolved fields.",
+      "Persist genuine R33 request, R34 intent, R35 plan/refinement; require native immutable preparation readback; record retrospective recovery honestly, never backdate.",
+      "Write exact 2–6 segments with scene, evidence and length check; regular 8800, special 9500, finale 11000; no unapproved shortening or padding.",
+      "Validate R26 action/reaction order, actual events and character knowledge, R33/R34/R35 review, OMEGA provenance, Codex delta and world simulation with literal anchors; block if any mandatory gate fails.",
+      "Submit inbox; confirm successful native workflow, manifest, exact narrative and reader receipt; only then display complete episode and its identical menu.",
+      "On genuine next author choice close exactly once, read back HEAD/journal/RESUME and CODEX temporal projection before next request."
+    ],
+    "regression_cases": [
+      "D590 R1 long but incorrect history must not pass semantic review.",
+      "D591 R1 below floor must fail regardless of design quality.",
+      "Rejected inbox must not block valid revision after audited removal from active queue; preserve rejection history.",
+      "Editorial-only manuscript must never masquerade as a formal release.",
+      "Original menu must remain bound to the exact rendered version.",
+      "No manual HEAD advance or source-less Codex changes."
+    ]
+  },
+  "remaining": [
+    "Confirm native D591 R2 preparation and its OMEGA/CODEX/simulation binding; inspect all critical evidence and unresolved identity aliases.",
+    "Build exact segments, source-anchored native inbox and all review fields without rephrasing literal prose; run full native gates and read receipt.",
+    "Close D591 by existing actual option 4, expected sequence 62.",
+    "Prepare, validate and close D592 by existing actual option 4, expected sequence 63; verify native CODEX and world simulation consistency.",
+    "Only after readback D592 sequence 63 prepare D593 finale, option 4, R35 minimum 11000 prose words."
+  ],
+  "privacy": {
+    "repo_visibility_reported": "public",
+    "policy_expected": "private",
+    "owner_action_required": "Verify and restore intended visibility if appropriate; no permissions altered. Only requested fictional manuscript excerpts and technical metadata added; complete export retained in user package."
+  },
+  "mutations": {
+    "source_recovered": true,
+    "request_submitted": true,
+    "canon_changed": false,
+    "engine_code_changed": false,
+    "policy_pin_changed": false,
+    "codex_sqlite_changed": false,
+    "choices_changed": false
+  },
+  "certification": "NOT_HOMOLOGATED; no native suite or independent Level 7 claim"
+}
