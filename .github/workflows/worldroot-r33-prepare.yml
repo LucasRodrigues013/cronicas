@@ -1,4 +1,4 @@
-name: WORLDROOT R35 - literary refinement and real corpus regression
+name: WORLDROOT R36 unified runtime - preparation and real corpus regression
 on:
   pull_request:
     branches: [story-archive]
@@ -11,6 +11,7 @@ on:
     branches: [story-archive]
     paths:
       - 'requests/*.json'
+      - 'ops/ENGINE_PUBLISHING_POLICY.json'
   workflow_dispatch:
 concurrency:
   group: worldroot-story-write
@@ -24,12 +25,12 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 3fd09258c449275e667c38b909bad24a1021f022
+          ref: 874fffad0fca97f59eb95511ea3f58f6ff1a34c7
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: story-archive
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || 'story-archive' }}
           path: archive
           persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -118,7 +119,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 3fd09258c449275e667c38b909bad24a1021f022
+          ref: 874fffad0fca97f59eb95511ea3f58f6ff1a34c7
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -151,19 +152,21 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          from worldroot.r33_runtime import prepare_from_request,read
+          import subprocess
+          from worldroot import unified_runtime as runtime
+          from worldroot.r33_runtime import read
           root=Path("archive")
+          head=read(root/"canon/HEAD.json")
+          pin=subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()
+          runtime.verify(root,head["episode_id"],head["sequence"],pin)
           pending=[p for p in sorted((root/"requests").glob("*.json")) if not (root/"preparations"/p.name).is_file()]
           if len(pending)>1:
               raise RuntimeError("Multiple unprepared requests; fail closed")
           if not pending:
               print("No new request; no write.")
           else:
-              request=read(pending[0])
-              if "r34_intent" not in request or "r35_plan" not in request or "refinement" not in request["r35_plan"]:
-                  raise RuntimeError("R35 requires independent intent, longform plan and literary refinement before preparation")
-              result=prepare_from_request(root,request)
-              print({k:v for k,v in result.items() if k not in ("editorial_feedback","component_review","scene_review_context")})
+              result=runtime.prepare(root,pending[0].stem,head["episode_id"],head["sequence"],pin)
+              print(result)
           PY
       - name: Publish preparations only and verify remote commit
         env:
