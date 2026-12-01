@@ -43,7 +43,7 @@ def bind_request(root, request):
          and approval.get("status") == "APPROVED_EDITORIAL_NOT_CANON"
          and approval.get("episode_id") == EPISODE
          and approval.get("head") == head["episode_id"]
-         and approval.get("plan_sha256") == persistence.sha(raw)
+         and approval.get("plan_git_blob") == intake.native.git_blob(raw)
          and approval.get("canon_promotion") is False,
          "Aurora author approval missing or mismatched")
     ev = decl["location_evidence"]
@@ -84,7 +84,7 @@ def seal_review(binding, payload):
          and payload["delivery_id"] == binding["episode"] == EPISODE
          and review["schema"] == SCHEMA
          and review["cohort"] == binding["cohort"]
-         and review["event_id"] == EPISODE+":aurora-g2"
+         and review["event_id"] == EPISODE+"-aurora-g2"
          and review["creator_id"] == binding["creator_id"] == "lucas"
          and review["power_id"] == binding["power_id"] == "genese"
          and type(review["count"]) is int and review["count"] == binding["planned_count"] == TOTAL
@@ -102,7 +102,7 @@ def seal_review(binding, payload):
          "Aurora narrative digest mismatch")
     for key in ("cause","result"):
         anchor = review[key]
-        need(isinstance(anchor,dict) and set(anchor)=={"line","anchor"},
+        need(isinstance(anchor,dict) and set(anchor)=={"line","anchor"} and isinstance(anchor["anchor"],str) and "\n" not in anchor["anchor"],
              "Exact manifestation source anchors required")
         check_anchor(prose,anchor["line"],anchor["anchor"])
     need(review["cause"]["line"] < review["result"]["line"],

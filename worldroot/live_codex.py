@@ -331,12 +331,20 @@ def _sync(root,db_path=None):
         verified_deltas=set()
         for c in closures:
             eid=c["episode_id"];receipt_path=root/"episodes"/eid/"review/preparation_r33.json"
-            if not receipt_path.is_file():continue
+            from .aurora_manifestation import EPISODE as AURORA_EPISODE
+            if not receipt_path.is_file():
+                if eid==AURORA_EPISODE:raise ValueError("Missing native Aurora closed receipt")
+                continue
             receipt=load(receipt_path);delta=receipt.get("codex_delta")
-            if delta is None:continue
+            if delta is None:
+                if eid==AURORA_EPISODE:raise ValueError("Missing native Aurora Codex delta")
+                continue
             draft,manifest=verify_episode(root,eid)
             if manifest["original_readback_sha256"]!=c["story_sha256"] or receipt.get("codex_delta_sha256")!=digest(delta) or receipt.get("prose_sha256")!=hashlib.sha256(draft.prose.encode()).hexdigest():raise ValueError("Codex source receipt mismatch")
             apply_delta(db,delta,draft.prose,c["sequence"],c["metadata"]["day"],c["story_sha256"],spells)
+            if eid==AURORA_EPISODE:
+                from .aurora_native import project_closed
+                project_closed(root,db,c,draft,delta)
             verified_deltas.add(eid)
         if any(row[0] not in verified_deltas for row in db.execute("SELECT episode FROM codex_episode")):raise ValueError("Codex receipt missing")
         from .r36_temporal import rebuild as rebuild_temporal
@@ -458,6 +466,8 @@ def validate_submission(root,request,packet,payload):
                 meta=dict(src.execute("SELECT key,value FROM meta"))
                 if json.loads(meta["head"])==request["head"] and meta["registry_sha"]==packet["universal_codex"]["registry_sha256"]:src.backup(test)
         apply_delta(test,delta,payload["prose"],request["head"]["sequence"]+1,payload["metadata"]["day"],hashlib.sha256(payload["full_text"].encode()).hexdigest(),spell_ids)
+        from .aurora_native import preview as preview_aurora
+        preview_aurora(root,packet,payload,test,delta,request["head"]["sequence"]+1)
     # Non-dialogue mentions are candidates for semantic review, not appearances.
     prose_norm=" "+norm(payload["prose"])+" "
     mentions=[]

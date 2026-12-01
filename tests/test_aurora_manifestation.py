@@ -11,7 +11,7 @@ class AuroraManifestationTests(unittest.TestCase):
             "head":{"day":595}}
         self.prose="GÊNESE foi utilizada.\nDez mil novas vidas despertaram."
         self.full=self.prose+"\nFim."
-        self.review={"schema":a.SCHEMA,"cohort":"aurora-g2","event_id":a.EPISODE+":aurora-g2",
+        self.review={"schema":a.SCHEMA,"cohort":"aurora-g2","event_id":a.EPISODE+"-aurora-g2",
             "creator_id":"lucas","power_id":"genese","count":10000,"day":596,
             "clock":"12h00","location":"Base Aurora","cause":{"line":1,"anchor":"GÊNESE foi utilizada."},
             "result":{"line":2,"anchor":"Dez mil novas vidas despertaram."},

@@ -557,6 +557,10 @@ def _closure(root, episode_id, head, choice, draft, events, kn):
         payload["continuation_pending_at_closure"] = True
     if draft.book_closed:
         payload["book_closed"] = True
+    from .aurora_manifestation import EPISODE as AURORA_EPISODE
+    if episode_id == AURORA_EPISODE:
+        from .aurora_native import closure_seal
+        payload["aurora_manifestation_sha256"]=closure_seal(root,episode_id,head,draft,events)
     return payload
 
 

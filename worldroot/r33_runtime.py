@@ -260,6 +260,10 @@ def verify_history(root):
         if "character_design" in prep and receipt.get("character_design_sha256")!=prep["character_design"]["sha256"]:raise ValueError("Historic character design binding mismatch")
         if "editorial_feedback" in prep and receipt.get("editorial_feedback_sha256")!=prep["editorial_feedback"]["brief_sha256"]:raise ValueError("Historic editorial brief binding mismatch")
         if "component_review" in prep and receipt.get("component_review_sha256")!=prep["component_review"]["component_review_sha256"]:raise ValueError("Historic component review binding mismatch")
+        if "aurora_manifestation" in prep:
+            from .aurora_native import verify_archive
+            events=read(root/"episodes"/ident/"review/eventos_revisados.json")["events"]
+            verify_archive(root,ident,prep["head"],draft,events)
         count+=1
     return {"verified_r33_receipts":count,"canon_changed":False}
 
