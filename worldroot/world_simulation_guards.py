@@ -100,14 +100,17 @@ def spelled_number(value):
 def quantity_present(anchor,value):
     return any(parse_number(m.group(0))==value for m in re.finditer(NUMBER,anchor,re.I)) or any(
         spelled_number(m.group(0))==value for m in re.finditer(r"\b"+WORD_NUM,anchor,re.I))
-def population_candidates(lines):
+def population_candidates(lines, *, aurora_grammar=False):
+    # New Aurora grammar is scoped to the new sealed review; replay of older
+    # immutable reviews retains its historical lexical coverage rules.
+    word_near=re.compile(WORD_NEAR.pattern.replace("novos?","nov[oa]s?"),re.I) if aurora_grammar else WORD_NEAR
     out=[]
     for i,line in enumerate(lines,1):
         for m in NEAR.finditer(line):
             number=m.group("after") or m.group("before")
             val=parse_number(number)
             if val is not None: out.append({"line":i,"value":val,"match":m.group(0)})
-        for m in WORD_NEAR.finditer(line):
+        for m in word_near.finditer(line):
             group="after" if m.group("after") is not None else "before"
             if re.search(r"\d[ \t]*$",line[:m.start(group)]):continue
             val=spelled_number(m.group(group))
@@ -136,7 +139,7 @@ def check_population_review(lines,review,need):
     """Lexical coverage floor, not semantic completeness or autonomous fact extraction."""
     claims=review["claims"]; exclusions=review.get("population_non_state_mentions",[])
     need(isinstance(exclusions,list),"Invalid non-state review")
-    for x in population_candidates(lines):
+    for x in population_candidates(lines,aurora_grammar="genesis_manifestation" in review):
         matches=[c for c in claims if c.get("line")==x["line"] and c.get("value")==x["value"]
                  and (c.get("metric")=="population" or c.get("claim_type")=="CAPACITY")]
         skip=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]

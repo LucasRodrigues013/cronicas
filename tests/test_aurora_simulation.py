@@ -34,14 +34,14 @@ class AuroraSimulationTests(unittest.TestCase):
         self.e["result"]["anchor"]="absent"
         with self.assertRaises(ValueError):self.append()
     def test_lexical_origin_not_residence(self):
-        matches=guards.population_candidates(self.lines)
+        matches=guards.population_candidates(self.lines,aurora_grammar=True)
         self.assertTrue(matches)
         x=matches[-1]
         self.review["population_non_state_mentions"]=[{**x,"event_id":self.e["event_id"],
                 "classification":"GENESIS_ORIGIN","reason":"Origins, not permanent residence"}]
         guards.check_population_review(self.lines,self.review,w.need)
         self.lines[1]="Dez mil novos moradores despertaram."
-        x=guards.population_candidates(self.lines)[-1]
+        x=guards.population_candidates(self.lines,aurora_grammar=True)[-1]
         self.review["population_non_state_mentions"]=[{**x,"event_id":self.e["event_id"],
                 "classification":"GENESIS_ORIGIN","reason":"Origins, not permanent residence"}]
         with self.assertRaises(ValueError):guards.check_population_review(self.lines,self.review,w.need)

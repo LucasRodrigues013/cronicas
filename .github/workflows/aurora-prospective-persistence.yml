@@ -33,6 +33,7 @@ jobs:
       - name: Rehearse rejected D596 and native 10k projection on disposable real D595 graph
         env:
           AURORA_R2_ARCHIVE_ROOT: archive
+          PYTHONDONTWRITEBYTECODE: "1"
         run: |
           python -m unittest discover -s tests -p test_aurora_native_archive.py -v
           git -C archive diff --exit-code
