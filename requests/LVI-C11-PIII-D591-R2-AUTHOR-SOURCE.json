@@ -1,0 +1,2426 @@
+{
+  "schema": "worldroot-r33-request-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "delivery_id": "LVI-C11-PIII-D591-R2-AUTHOR-SOURCE",
+  "head": {
+    "book": "Livro VI",
+    "book_closed": false,
+    "chapter": 11,
+    "closure_sha256": "6a21903bd4bf0dee57d85e20bc712b0f9f3145ee181145bbf58ab4d9ad2cb49d",
+    "day": 590,
+    "drive_head_status": "NAO_SINCRONIZADO",
+    "engine_mode": "GITHUB_PRIVADO_SEM_OIDC",
+    "episode_id": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+    "hour": "20h41",
+    "location": "Calderva; Praia das Conchas Brancas; hospedagem próxima à Casa da Maré; ARGOS na área de recepção",
+    "part": "II",
+    "previous_head_sha256": "954b9064b1cd776c6f9ad59a7d2c27df2bce8303af8c8e0205a8bf59935413aa",
+    "schema": "worldroot-git-canon-v1",
+    "sequence": 61,
+    "source_sha256": "4742450454a245e52c642d598303049b4ab90e56099e71cf9a97f06d3b3f74cc"
+  },
+  "choice_sha256": "dfc10010710e6bfc50f81155ff24d1b93369c39f7e5e69947cf837c4badcbcaf",
+  "requirements": [
+    {
+      "id": "cadence",
+      "domain": "identity",
+      "critical": true,
+      "query": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente."
+    },
+    {
+      "id": "mirenlook",
+      "domain": "identity",
+      "critical": true,
+      "query": "Miren cabelos escuros e humor doméstico com Lucas."
+    },
+    {
+      "id": "couple",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre."
+    },
+    {
+      "id": "friend",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia."
+    },
+    {
+      "id": "rail",
+      "domain": "world",
+      "critical": true,
+      "query": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado."
+    },
+    {
+      "id": "kael",
+      "domain": "identity",
+      "critical": true,
+      "query": "Kael assina pela Cidade Livre, Lysa preserva mandatos."
+    },
+    {
+      "id": "lysaaction",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração."
+    },
+    {
+      "id": "astra",
+      "domain": "identity",
+      "critical": true,
+      "query": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido."
+    },
+    {
+      "id": "lived",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vida vivida e lazer sem quotas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "appearance",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Aparência concreta contextual sem traços não comprovados.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "relationships",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Vínculos autônomos, afeto e não presumir pares.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "cast",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Recuperar elenco e localização por fontes.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "wonder",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Maravilhamento, culturas e GÊNESE plena.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "rhythm",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Ritmo, consequências e cinco escolhas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "design",
+      "domain": "author_rule",
+      "critical": true,
+      "query": "Design narrativo e escolhas versionadas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "id": "genese",
+      "domain": "power",
+      "critical": true,
+      "query": "GÊNESE plena e criação material de ponte e corredor, energia independente."
+    },
+    {
+      "id": "letterpromise",
+      "domain": "promise",
+      "critical": true,
+      "query": "Ordan autorizou envio civil condicionado à segurança da irmã."
+    },
+    {
+      "id": "term",
+      "domain": "promise",
+      "critical": true,
+      "query": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada."
+    },
+    {
+      "id": "sea",
+      "domain": "event",
+      "critical": true,
+      "query": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados."
+    },
+    {
+      "id": "unknowns",
+      "domain": "knowledge",
+      "critical": true,
+      "query": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução."
+    },
+    {
+      "id": "d581nox",
+      "domain": "identity",
+      "critical": true,
+      "query": "NÓX conversa com Lucas como companheiro, sem submissão."
+    },
+    {
+      "id": "aerunleadership",
+      "domain": "identity",
+      "critical": true,
+      "query": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação."
+    },
+    {
+      "id": "adultpair",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas."
+    },
+    {
+      "id": "d584-talis",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Miren e Lucas falam de Talis, sem notícia nova nem promessa de data."
+    },
+    {
+      "id": "d585-varo",
+      "domain": "identity",
+      "critical": true,
+      "query": "Varo comanda a Legião na recepção de honra e distingue segurança e cerimonial; presença D585 não prova presença atual."
+    },
+    {
+      "id": "d558-maelis",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Varo e Maelis têm afeto recíproco e deveres independentes; ambos escolhem sua disponibilidade."
+    },
+    {
+      "id": "d579-ilva",
+      "domain": "identity",
+      "critical": true,
+      "query": "Ilva tem ateliê existente em Três Arcos, voz direta e humor seco, Miren e Astra frequentam."
+    },
+    {
+      "id": "d579-ilva-agency",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Ilva, Astra e Miren conversam com humor e preservam autonomia de escolhas de roupas, lazer e vínculos."
+    },
+    {
+      "id": "d579-maelis",
+      "domain": "identity",
+      "critical": true,
+      "query": "Maelis respeita proteção dos pacientes e autonomia de Ivena; papel de saúde."
+    },
+    {
+      "id": "d580-sella",
+      "domain": "identity",
+      "critical": true,
+      "query": "Sella acompanha documentação e recepção de correspondência e passageiros, Naira responsável pela operação."
+    },
+    {
+      "id": "d581-naira",
+      "domain": "identity",
+      "critical": true,
+      "query": "Naira é responsável pela autorização operacional e pelo embarque do ARGOS; diálogo direto e pragmático evidenciado no D581."
+    },
+    {
+      "id": "d589-game",
+      "domain": "inventory",
+      "critical": true,
+      "query": "Conjunto portátil testado e guardado na Torre."
+    },
+    {
+      "id": "d589-open",
+      "domain": "world",
+      "critical": true,
+      "query": "Frentes Talis, Ordan, seis marcas e busca marítima ainda abertas; Sistema sem nova manifestação, GÊNESE plena."
+    },
+    {
+      "id": "calderva-first-rescue",
+      "domain": "event",
+      "critical": true,
+      "query": "D216: Enna Dorse resgatada, Ivo Narel ferido no ombro, Oren critica intervenção de Lucas e Miren acompanha; Selda, Dasha e Guarda atuam.",
+      "role": "Response"
+    },
+    {
+      "id": "vareth-identity",
+      "domain": "identity",
+      "critical": true,
+      "query": "Lira Selen Vareth, filha de Aeldric, Casa Vareth ligada à Concordata dos Faróis; não governa Calderva; Lucas valoriza a pessoa, não o sobrenome.",
+      "role": "Response"
+    },
+    {
+      "id": "aeldric-voice",
+      "domain": "identity",
+      "critical": true,
+      "query": "Aeldric de cabelo escuro e prata nas têmporas, barba curta, humor provocador: Esperava algo diferente; amizade com Lucas.",
+      "role": "Response"
+    },
+    {
+      "id": "calderva-return",
+      "domain": "location",
+      "critical": true,
+      "query": "D372: Lucas e Miren reconhecem Calderva, Nove Arcos, Farol da Coroa e Nona Maré; Miren diz Nossa Calderva.",
+      "role": "Response"
+    },
+    {
+      "id": "vareth-reunion",
+      "domain": "relationship",
+      "critical": true,
+      "query": "D373: recepção com navio cenográfico Horizonte Primeiro, Círan almirante, taxa de um abraço; Lira, Aeldric e Serenna acolhem Lucas e Miren como família.",
+      "role": "Response"
+    },
+    {
+      "id": "nona-mare",
+      "domain": "world",
+      "critical": true,
+      "query": "D373: Oren Falst, Iana e Aeldric mostram Escola de Ofícios Navais da Nona Maré; Leviatã ainda projeto.",
+      "role": "Response"
+    },
+    {
+      "id": "mare-clara",
+      "domain": "world",
+      "critical": true,
+      "query": "Fruta natural maré-clara, efervescente; Lira, Serenna, Aeldric, Káiron, Círan e Varo compartilham alegria.",
+      "role": "Response"
+    },
+    {
+      "id": "enna-vareth-family",
+      "domain": "relationship",
+      "critical": true,
+      "query": "D373 Casa da Maré: Lira prepara torta, família afetiva, Enna Dorse e Ivo Narel reencontram Lucas/Miren.",
+      "role": "Response"
+    },
+    {
+      "id": "ciran-yra",
+      "domain": "relationship",
+      "critical": true,
+      "query": "D374: Círan e Yra no cais, beijo, confiança e liberdade; brincadeira do almirante, presença de Miren e Névora.",
+      "role": "Response"
+    },
+    {
+      "id": "lanternas-fundo",
+      "domain": "world",
+      "critical": true,
+      "query": "D374: Miren e Névora observam lanternas de fundo, criaturas translúcidas azul-prateadas de formato de fitas.",
+      "role": "Response"
+    },
+    {
+      "id": "conchas-velaria",
+      "domain": "event",
+      "critical": true,
+      "query": "D376: Praia das Conchas Brancas; Lucas, Miren, Lira, Serenna, Aeldric, Velis Aur e Oren ajudam jovem vélaria de fundo; Lira recorda captura e recebe abraço.",
+      "role": "Response"
+    },
+    {
+      "id": "conchas-return",
+      "domain": "relationship",
+      "critical": true,
+      "query": "D383: Lucas, Miren e Lira caminham nas Conchas Brancas; concha azul-prateada de Lira; lanternas de fundo retornam; canto da Legião.",
+      "role": "Response"
+    },
+    {
+      "id": "argos-images",
+      "domain": "world",
+      "critical": true,
+      "query": "D524: Alíria confirma captação de imagens do ARGOS e registros de terreno para revisão cartográfica; Arquivo de Viagem.",
+      "role": "Response"
+    },
+    {
+      "id": "lira-yra-research",
+      "domain": "identity",
+      "critical": true,
+      "query": "D526: Lira e Yra pesquisam correntes, boias e ressonância no Farol da Coroa; Selda autoriza alerta de precaução.",
+      "role": "Response"
+    },
+    {
+      "id": "aeldric-doca",
+      "domain": "event",
+      "critical": true,
+      "query": "D526: Doca Ascendente funciona em ensaio inaugural; Aeldric orgulhoso da filha; sem pressupor capacidade universal.",
+      "role": "Response"
+    },
+    {
+      "id": "serenna-care",
+      "domain": "identity",
+      "critical": true,
+      "query": "D526: Serenna trabalha com profissionais em acolhimento e primeiros cuidados no antigo Armazém das Velas.",
+      "role": "Response"
+    },
+    {
+      "id": "narei-sharing",
+      "domain": "world",
+      "critical": true,
+      "query": "D526: Yra, Lira e Nárei discutem registro costeiro compartilhado, preservando autoria e informações reservadas.",
+      "role": "Response"
+    },
+    {
+      "id": "beach-condition",
+      "domain": "world",
+      "critical": true,
+      "query": "D526: Conchas Brancas ainda exigia observação e recuperação ambiental; não abrir por conveniência; nova condição deve ser verificada por moradores D590.",
+      "role": "Response"
+    },
+    {
+      "id": "d590-argos-landed",
+      "domain": "location",
+      "critical": true,
+      "query": "ARGOS pousou na área de recepção de Calderva; o Arquivo de Viagem conservou imagens de aproximação e pouso.",
+      "role": "Response"
+    },
+    {
+      "id": "d590-coastal-cast",
+      "domain": "location",
+      "critical": true,
+      "query": "Névora, Nárei, Yra, Nysara, Dasha e Taren reencontram o grupo em Calderva; não inferir presença no barco.",
+      "role": "Response"
+    },
+    {
+      "id": "d590-rail-open",
+      "domain": "promise",
+      "critical": true,
+      "query": "A ligação de trem-bala foi proposta; nenhum traçado, contrato ou obra decidido; material guardado por Astra e Miren.",
+      "role": "Response"
+    },
+    {
+      "id": "d590-velis",
+      "domain": "world",
+      "critical": true,
+      "query": "Velis distingue a zona de observação da fauna do trecho das Conchas Brancas disponível para banho.",
+      "role": "Response"
+    },
+    {
+      "id": "d590-friends",
+      "domain": "relationship",
+      "critical": true,
+      "query": "Naira, Astra, Nárei, Ilva, Kael, Lysa, Enna, Iana, Névora, Oren e Káiron tiveram iniciativas próprias na praia.",
+      "role": "Response"
+    },
+    {
+      "id": "d590-lanterns",
+      "domain": "world",
+      "critical": true,
+      "query": "Velis identifica lanternas de fundo; o grupo observa o fenômeno conhecido.",
+      "role": "Response"
+    },
+    {
+      "id": "d590-sleep",
+      "domain": "location",
+      "critical": true,
+      "query": "Hospedagem próxima à Casa da Maré; família Vareth e Lucas/Miren encerram o reencontro.",
+      "role": "Response"
+    },
+    {
+      "id": "vareth-vessel",
+      "domain": "world",
+      "critical": true,
+      "query": "Véu de Prata: veleiro elegante de dois mastros, casco escuro e acabamento prateado, navio civil da família Vareth com tripulação e experiência em viagens e comércio.",
+      "role": "Response"
+    },
+    {
+      "id": "astra-design-age",
+      "domain": "identity",
+      "critical": true,
+      "query": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia.",
+      "entity": "astra",
+      "role": "AuthorDesign",
+      "design_field": "age"
+    },
+    {
+      "id": "miren-design-age",
+      "domain": "identity",
+      "critical": true,
+      "query": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia.",
+      "entity": "miren",
+      "role": "AuthorDesign",
+      "design_field": "age"
+    }
+  ],
+  "reviewed": {
+    "cadence": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 44,
+      "line_end": 204,
+      "claim": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5829a036738211ca7ff56231e714d1a8554dd35a3ba67eb4b8e98130ce87c1e8"
+    },
+    "mirenlook": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 31,
+      "line_end": 65,
+      "claim": "Miren cabelos escuros e humor doméstico com Lucas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "af1f67663685ef97e641eb3ac9bff33c8c9c8cfd188a6a492df9cc3c67439b29"
+    },
+    "couple": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 679,
+      "line_end": 710,
+      "claim": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "575285fa22f34dfd1b889370e1fd5a8130f38e92215a87f93a898893f0a86af9"
+    },
+    "friend": {
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "line_start": 1060,
+      "line_end": 1110,
+      "claim": "Referência de Lucas ajudar outras pessoas a construir, respeitando autonomia.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "c3530c8f1ef286e42473488ad5ad3f1fcc389c8cd29e40c1a466fdd07dc836d5"
+    },
+    "rail": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 171,
+      "line_end": 255,
+      "claim": "31,6 km físicos, ponte e terminal civil; ensaio completo realizado.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "e48b406a5974583effc92b526a8e17e667ab1b8cce4a830f2ae842f3fcd16080"
+    },
+    "kael": {
+      "source": "LVI-C08-PI-D574-AUTHOR-SOURCE",
+      "line_start": 132,
+      "line_end": 164,
+      "claim": "Kael assina pela Cidade Livre, Lysa preserva mandatos.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "1f28de07246efa03a45c840e34aede5e41264f8ceb4fb478171f38ca814ff982"
+    },
+    "lysaaction": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 2005,
+      "line_end": 2041,
+      "claim": "Lysa e Kael tratam resultados de cooperação e Naira decide configuração.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "cbfeaf17b27bee25bc66f3e29242952b6f4d3ccdead8b13ac2297193e08518e4"
+    },
+    "astra": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 343,
+      "line_end": 385,
+      "claim": "Astra fala com humor e autonomia de expectativas afetivas, sem par definido.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5c6b457c378fbb80721106a3af73b74318ee8dbd4c1aaef80a484777cb55812e"
+    },
+    "lived": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2171,
+      "line_end": 2173,
+      "claim": "Vida vivida e lazer sem quotas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "83e26d8188c306aef1c43332729303fce8e11cedc6fecd251e63701a5bc0a3c3"
+    },
+    "appearance": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2189,
+      "line_end": 2191,
+      "claim": "Aparência concreta contextual sem traços não comprovados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6d93fef05f2c43c3b78f6f4db38d09f30af31ed8e8910639055fca19f6b8ff9b"
+    },
+    "relationships": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2209,
+      "line_end": 2211,
+      "claim": "Vínculos autônomos, afeto e não presumir pares.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "fea75d43f2e62d114cd69d4f308cba8ad21b24454c88d4eecd17727bf121a71a"
+    },
+    "cast": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2229,
+      "line_end": 2231,
+      "claim": "Recuperar elenco e localização por fontes.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "55df5f7e06584baf518a039d8f02c186975a18afd73f4e3d51a58898095b991d"
+    },
+    "wonder": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2247,
+      "line_end": 2249,
+      "claim": "Maravilhamento, culturas e GÊNESE plena.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0c9cc23c8d8d988108073e78516f727755d10245b652533b29991d80220728ba"
+    },
+    "rhythm": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2265,
+      "line_end": 2267,
+      "claim": "Ritmo, consequências e cinco escolhas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "455798275a816e8f9b605df38ce5f0dfa0d8813cc0d467c990c8c5385893873f"
+    },
+    "design": {
+      "source": "AUTHOR_POLICY",
+      "line_start": 2337,
+      "line_end": 2339,
+      "claim": "Design narrativo e escolhas versionadas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "695484c8c65b85c2a9856cb73a48056efb23a164b48236b970c797fd82601bde"
+    },
+    "genese": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 201,
+      "line_end": 249,
+      "claim": "GÊNESE plena e criação material de ponte e corredor, energia independente.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "378db5104dade1d40538bd265f68db60c6a705d255f58dc8287f44bfd9f378f0"
+    },
+    "letterpromise": {
+      "source": "LVI-C08-PIII-D576-AUTHOR-SOURCE",
+      "line_start": 70,
+      "line_end": 96,
+      "claim": "Ordan autorizou envio civil condicionado à segurança da irmã.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "105855b937635b0d9855c0f435624d141068732cff67e88fa89ad7060ef9b03c"
+    },
+    "term": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1403,
+      "line_end": 1449,
+      "claim": "Termo civil vigente; confirmação de viagens pelos dois lados e mapas públicos com autoria; carga suplementar separada.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "901a5bd23bae745d2479e418ca663f198b5dc56e225190a536417fe20816024e"
+    },
+    "sea": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 1633,
+      "line_end": 1666,
+      "claim": "Reconhecimento marítimo retornou, possível testemunha ainda a procurar, desaparecidos não localizados.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "13bfc583aa6d13127a0aa1eb7c6423a85596e4eee55c5db5a1eeeb3dcce5d387"
+    },
+    "unknowns": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1475,
+      "line_end": 1479,
+      "claim": "Lucas não conhece eventos distantes não comunicados; Talis, irmã de Ordan e desaparecidos sem solução.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0b829952e5fee5ecc8b98ec9b87bbe51ac4c350b348ea14280d26e48cedf8204"
+    },
+    "d581nox": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 1447,
+      "line_end": 1461,
+      "claim": "NÓX conversa com Lucas como companheiro, sem submissão.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "407a19d1b5d774ea8dd104eb7f6ecef3b14c0bac22dff15d63eefccb26b6dff2"
+    },
+    "aerunleadership": {
+      "source": "LV-C15-PII-D529-AUTHOR-SOURCE",
+      "line_start": 1601,
+      "line_end": 1629,
+      "claim": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "9cd0f71fe7173e2765d5466f5599342340c447049a9821e472ab5d0af3e087a1"
+    },
+    "adultpair": {
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "line_start": 694,
+      "line_end": 707,
+      "claim": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "99cc3ef57e772c88525a0656e2691befd72eca1cfee618115118ab2c122ecc9b"
+    },
+    "d584-talis": {
+      "source": "LVI-C10-PI-D584-AUTHOR-SOURCE",
+      "line_start": 1587,
+      "line_end": 1603,
+      "claim": "Miren e Lucas falam de Talis, sem notícia nova nem promessa de data.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "0197080a2cd52e6dd5d11df896909a039c6bacb9710b436d9dc263c37e6ef11d"
+    },
+    "d585-varo": {
+      "source": "LVI-C10-PII-D585-AUTHOR-SOURCE",
+      "line_start": 335,
+      "line_end": 375,
+      "claim": "Varo comanda a Legião na recepção de honra e distingue segurança e cerimonial; presença D585 não prova presença atual.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6eac85a6482a05a96166cff5629b6f3b0e11fd61192bc4b68d203abd403e1edd"
+    },
+    "d558-maelis": {
+      "source": "LVI-C04-PV-D558-AUTHOR-SOURCE",
+      "line_start": 48,
+      "line_end": 88,
+      "claim": "Varo e Maelis têm afeto recíproco e deveres independentes; ambos escolhem sua disponibilidade.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6edfef15ea22559ffcbd248f8fadeb7eb610f17f053120ee1120ef7f8677f847"
+    },
+    "d579-ilva": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 1008,
+      "line_end": 1049,
+      "claim": "Ilva tem ateliê existente em Três Arcos, voz direta e humor seco, Miren e Astra frequentam.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "77642f510e832a6f6fd84daf2f7cca8b18f274931f9b73bef009ace4ba7ef954"
+    },
+    "d579-ilva-agency": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 1110,
+      "line_end": 1175,
+      "claim": "Ilva, Astra e Miren conversam com humor e preservam autonomia de escolhas de roupas, lazer e vínculos.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "a5c5e1cc6b202b218269cf4cfbb86136338b17c494ec47be70fd5b6221c44d1b"
+    },
+    "d579-maelis": {
+      "source": "LVI-C09-PI-D579-AUTHOR-SOURCE",
+      "line_start": 1845,
+      "line_end": 1859,
+      "claim": "Maelis respeita proteção dos pacientes e autonomia de Ivena; papel de saúde.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "952dd208494a2d1e3ece5b526764751e6b4496f903120996e6ab7b08807bacfd"
+    },
+    "d580-sella": {
+      "source": "LVI-C09-PII-D580-AUTHOR-SOURCE",
+      "line_start": 965,
+      "line_end": 981,
+      "claim": "Sella acompanha documentação e recepção de correspondência e passageiros, Naira responsável pela operação.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "63b7bf07a2db58efc8b2053a670ef52affa7ecd36bd11ce81de1cebc53a08844"
+    },
+    "d581-naira": {
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "line_start": 767,
+      "line_end": 807,
+      "claim": "Naira é responsável pela autorização operacional e pelo embarque do ARGOS; diálogo direto e pragmático evidenciado no D581.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "474386e4ccafc2a8f3debba48cd31a1637029e5f7045e059a1daea8dc5de2ebd"
+    },
+    "d589-game": {
+      "source": "LVI-C11-PI-D589-AUTHOR-SOURCE",
+      "line_start": 1875,
+      "line_end": 1885,
+      "claim": "Conjunto portátil testado e guardado na Torre.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "5b506b4aeee5b10a00170c35fa3fb409a8fdfa2e464411710e96bc76a8130da8"
+    },
+    "d589-open": {
+      "source": "LVI-C11-PI-D589-AUTHOR-SOURCE",
+      "line_start": 2157,
+      "line_end": 2185,
+      "claim": "Frentes Talis, Ordan, seis marcas e busca marítima ainda abertas; Sistema sem nova manifestação, GÊNESE plena.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "f8c2ff5724fd1cf84ddc30759a3887699641eebaa31124afdf821da1fa85508d"
+    },
+    "calderva-first-rescue": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 190187,
+      "line_end": 190294,
+      "anchor_sha": "63b68f904726d276c317a3c789e4c8c90a3e68c0a1ee8f3ab3d48ae7710599fc",
+      "claim": "D216: Enna Dorse resgatada, Ivo Narel ferido no ombro, Oren critica intervenção de Lucas e Miren acompanha; Selda, Dasha e Guarda atuam.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "vareth-identity": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 209295,
+      "line_end": 209393,
+      "anchor_sha": "cfbd4b90d6bac2676398e9eb1fb25cd326f8940c4a23651d5c7c3ab05a31052d",
+      "claim": "Lira Selen Vareth, filha de Aeldric, Casa Vareth ligada à Concordata dos Faróis; não governa Calderva; Lucas valoriza a pessoa, não o sobrenome.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "aeldric-voice": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 228059,
+      "line_end": 228205,
+      "anchor_sha": "9a5684b0c5a9b45e7b4a55c62f99359ad898a089041b5fece2c4a98af439dd2e",
+      "claim": "Aeldric de cabelo escuro e prata nas têmporas, barba curta, humor provocador: Esperava algo diferente; amizade com Lucas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "calderva-return": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 282052,
+      "line_end": 282148,
+      "anchor_sha": "5a0d7b89dc121911a4e8c211e9192e5cbbc5694f9361cf527afb051c1425a160",
+      "claim": "D372: Lucas e Miren reconhecem Calderva, Nove Arcos, Farol da Coroa e Nona Maré; Miren diz Nossa Calderva.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "vareth-reunion": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 282441,
+      "line_end": 282651,
+      "anchor_sha": "be7b55b414cae99b14aa36ae29d20f63fb33cf724313f41afd6283726ac96ecf",
+      "claim": "D373: recepção com navio cenográfico Horizonte Primeiro, Círan almirante, taxa de um abraço; Lira, Aeldric e Serenna acolhem Lucas e Miren como família.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "nona-mare": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 283246,
+      "line_end": 283377,
+      "anchor_sha": "6bc1521a3a360c382af8d74befa22fb7a2b4a1e3f5170e92601755e6f2611074",
+      "claim": "D373: Oren Falst, Iana e Aeldric mostram Escola de Ofícios Navais da Nona Maré; Leviatã ainda projeto.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "mare-clara": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 283397,
+      "line_end": 283576,
+      "anchor_sha": "15d2cb35e74878a7f6a7aa7bcdb91e90e88eaf9b3d8d25c0880edefe63a0911b",
+      "claim": "Fruta natural maré-clara, efervescente; Lira, Serenna, Aeldric, Káiron, Círan e Varo compartilham alegria.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "enna-vareth-family": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 284531,
+      "line_end": 284777,
+      "anchor_sha": "021a35b3d2e4663c3fd2485ed8b3d16a6e28c9e38beb433409d5b7022f0fa629",
+      "claim": "D373 Casa da Maré: Lira prepara torta, família afetiva, Enna Dorse e Ivo Narel reencontram Lucas/Miren.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "ciran-yra": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 287440,
+      "line_end": 287502,
+      "anchor_sha": "9ab4a0dcc5e0230c23e01041be0e4117f3ea3648b05bcde2920ece5c83467228",
+      "claim": "D374: Círan e Yra no cais, beijo, confiança e liberdade; brincadeira do almirante, presença de Miren e Névora.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "lanternas-fundo": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 286419,
+      "line_end": 286501,
+      "anchor_sha": "425369334570ffcb0219f1d835ddd9dcbfd8f421450f65d4acb2ab9a28b2fa9a",
+      "claim": "D374: Miren e Névora observam lanternas de fundo, criaturas translúcidas azul-prateadas de formato de fitas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "conchas-velaria": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 292138,
+      "line_end": 292302,
+      "anchor_sha": "aadd8da27e3330b7aac8c232ac3f2fb7c407725dc0df148762c9d16fa636961e",
+      "claim": "D376: Praia das Conchas Brancas; Lucas, Miren, Lira, Serenna, Aeldric, Velis Aur e Oren ajudam jovem vélaria de fundo; Lira recorda captura e recebe abraço.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "conchas-return": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 296432,
+      "line_end": 296574,
+      "anchor_sha": "6ca5f41ceb16f101821ca65818990a7b9322800396c7343dffc1bb4bf5403c9c",
+      "claim": "D383: Lucas, Miren e Lira caminham nas Conchas Brancas; concha azul-prateada de Lira; lanternas de fundo retornam; canto da Legião.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "argos-images": {
+      "source": "06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "line_start": 86580,
+      "line_end": 86636,
+      "anchor_sha": "ca90024d39393191878c5d742b4cf771a457e51af168164d9e75b69dffde3a01",
+      "claim": "D524: Alíria confirma captação de imagens do ARGOS e registros de terreno para revisão cartográfica; Arquivo de Viagem.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "lira-yra-research": {
+      "source": "06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "line_start": 91315,
+      "line_end": 91485,
+      "anchor_sha": "fbd2a375c448c1419979e0d89a4c4a677eba1f10ca5b2f666be042d862e4e91e",
+      "claim": "D526: Lira e Yra pesquisam correntes, boias e ressonância no Farol da Coroa; Selda autoriza alerta de precaução.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "aeldric-doca": {
+      "source": "06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "line_start": 91970,
+      "line_end": 92082,
+      "anchor_sha": "77a5d7018ddf403f662cc132c9e7cdddd1a32b98b2b3e91f559a850c59eb48af",
+      "claim": "D526: Doca Ascendente funciona em ensaio inaugural; Aeldric orgulhoso da filha; sem pressupor capacidade universal.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "serenna-care": {
+      "source": "06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "line_start": 92090,
+      "line_end": 92140,
+      "anchor_sha": "337a4462c6e4e2ef653db13cb0e032b0227317608757cb2555cb0a84d98f9dee",
+      "claim": "D526: Serenna trabalha com profissionais em acolhimento e primeiros cuidados no antigo Armazém das Velas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "narei-sharing": {
+      "source": "06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "line_start": 92253,
+      "line_end": 92351,
+      "anchor_sha": "0f15abce5e3fa441d2bed0b8fa22508bd1ff16948be5c731018c041dc484d33f",
+      "claim": "D526: Yra, Lira e Nárei discutem registro costeiro compartilhado, preservando autoria e informações reservadas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "beach-condition": {
+      "source": "06_DIA_497_A_528_FONTE_LITERAL.txt",
+      "line_start": 92351,
+      "line_end": 92381,
+      "anchor_sha": "0bd651c06d020837263ea2a2bfe6b9802ef981b60d20972b737aa775df2b0cea",
+      "claim": "D526: Conchas Brancas ainda exigia observação e recuperação ambiental; não abrir por conveniência; nova condição deve ser verificada por moradores D590.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d590-argos-landed": {
+      "source": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+      "line_start": 1037,
+      "line_end": 1037,
+      "claim": "ARGOS pousou na área de recepção de Calderva; o Arquivo de Viagem conservou imagens de aproximação e pouso.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "8220f0bd08fa20869a51e7a5c06cd23c3aba808a13c13e4dc2c175ad285a3fd7"
+    },
+    "d590-coastal-cast": {
+      "source": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+      "line_start": 1457,
+      "line_end": 1463,
+      "claim": "Névora, Nárei, Yra, Nysara, Dasha e Taren reencontram o grupo em Calderva; não inferir presença no barco.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "43a7e7846f227465b596b4c1c02f040a0d83cbc3c415e3ba2460c1bd9a6278b6"
+    },
+    "d590-rail-open": {
+      "source": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+      "line_start": 1523,
+      "line_end": 1555,
+      "claim": "A ligação de trem-bala foi proposta; nenhum traçado, contrato ou obra decidido; material guardado por Astra e Miren.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "6f7c20e2b68f63dbe33a9272b67dc0a77313c1635965828146b61e5b2b5851e4"
+    },
+    "d590-velis": {
+      "source": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+      "line_start": 1669,
+      "line_end": 1679,
+      "claim": "Velis distingue a zona de observação da fauna do trecho das Conchas Brancas disponível para banho.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "1b848358fd01ad90f6e04ddecb25282e560576600a8e6583bbea1111be07d444"
+    },
+    "d590-friends": {
+      "source": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+      "line_start": 1875,
+      "line_end": 1883,
+      "claim": "Naira, Astra, Nárei, Ilva, Kael, Lysa, Enna, Iana, Névora, Oren e Káiron tiveram iniciativas próprias na praia.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "cdbc1d49763aab150533517d2cde9463643f611309ae8074553ad0a20d5857d7"
+    },
+    "d590-lanterns": {
+      "source": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+      "line_start": 2133,
+      "line_end": 2155,
+      "claim": "Velis identifica lanternas de fundo; o grupo observa o fenômeno conhecido.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "8ed67904c8b8342afe5d562c5679c921e9e37eea2658214dc48379d3d1029743"
+    },
+    "d590-sleep": {
+      "source": "LVI-C11-PII-D590-R2-AUTHOR-SOURCE",
+      "line_start": 2157,
+      "line_end": 2181,
+      "claim": "Hospedagem próxima à Casa da Maré; família Vareth e Lucas/Miren encerram o reencontro.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "8a8fbd73e5cc372621ec82ec68631d48eeb4c6242d063317f49f1b4610b83252"
+    },
+    "vareth-vessel": {
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "line_start": 275080,
+      "line_end": 275088,
+      "claim": "Véu de Prata: veleiro elegante de dois mastros, casco escuro e acabamento prateado, navio civil da família Vareth com tripulação e experiência em viagens e comércio.",
+      "status": "REVIEWED_SUPPORTED",
+      "anchor_sha": "041310269af8d3e0c7307b4e77f842a4c7db5abea83ffdefb64f4d9796b52ce6"
+    },
+    "astra-design-age": {
+      "source": "AUTHOR_DESIGN:astra:age",
+      "line_start": 1,
+      "line_end": 5,
+      "anchor_sha": "cca14c3cce9d9b8093f500b50193bc9719608f3125296fab0aee2fff4fa0bcb9",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia."
+    },
+    "miren-design-age": {
+      "source": "AUTHOR_DESIGN:miren:age",
+      "line_start": 1,
+      "line_end": 5,
+      "anchor_sha": "dbc195d3434f6a504809b8cb8051919c9b5a562983fcfec688f1df7929a909c5",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia."
+    }
+  },
+  "domain_review": {
+    "identity": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: cadence, mirenlook, kael, lysaaction, astra, d581nox, aerunleadership, adultpair, d585-varo, d579-ilva, d579-maelis, d580-sella, d581-naira, vareth-identity, aeldric-voice, lira-yra-research, serenna-care, astra-design-age, miren-design-age"
+    },
+    "relationship": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: couple, friend, d584-talis, d558-maelis, d579-ilva-agency, vareth-reunion, enna-vareth-family, ciran-yra, conchas-return, d590-friends"
+    },
+    "world": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: rail, d589-open, nona-mare, mare-clara, lanternas-fundo, argos-images, narei-sharing, beach-condition, d590-velis, d590-lanterns, vareth-vessel"
+    },
+    "author_rule": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: lived, appearance, relationships, cast, wonder, rhythm, design"
+    },
+    "power": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: genese"
+    },
+    "promise": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: letterpromise, term, d590-rail-open"
+    },
+    "event": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: sea, calderva-first-rescue, conchas-velaria, aeldric-doca"
+    },
+    "knowledge": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: unknowns"
+    },
+    "location": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: calderva-return, d590-argos-landed, d590-coastal-cast, d590-sleep"
+    },
+    "inventory": {
+      "applicable": true,
+      "reason": "Revisão de fontes materiais: d589-game"
+    }
+  },
+  "scene_plan": [
+    {
+      "scene": 1,
+      "purpose": "O café, o complô e o vestido que não precisava de parecer técnico: Lucas and Miren plan affectionate breakfast prank, original serenade; Astra reciprocates; private Miren/Astra dressing room conversation with adult double entendres and emotional friendship, respects boundaries; Lira and Vareth announce excursion; others prepare distinct contributions; Oren and Círan banter; breakfast and market purchases, local food and packing; transition toward Nona Maré",
+      "ids": [
+        "cadence",
+        "mirenlook",
+        "couple",
+        "lysaaction",
+        "astra",
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "rhythm",
+        "d581nox",
+        "aerunleadership",
+        "adultpair",
+        "d558-maelis",
+        "d579-ilva",
+        "d579-ilva-agency",
+        "d579-maelis",
+        "d580-sella",
+        "d581-naira",
+        "calderva-first-rescue",
+        "vareth-identity",
+        "aeldric-voice",
+        "vareth-reunion",
+        "mare-clara",
+        "enna-vareth-family",
+        "ciran-yra",
+        "serenna-care",
+        "d590-coastal-cast",
+        "d590-friends",
+        "d590-sleep",
+        "astra-design-age",
+        "miren-design-age"
+      ]
+    },
+    {
+      "scene": 2,
+      "purpose": "O Véu de Prata e o almirante sem patente: Recover vessel two-mast dark hull silver details and service history; Aeldric introduces crew and shows familiar ship; captain retains nautical command; Yra and Lira guide group; Naira and Iana compare sail and ARGOS for pleasure; Káiron participates as free friend; Original sea songs with guitar, chorus, playful competition, first island reveal",
+      "ids": [
+        "cadence",
+        "friend",
+        "kael",
+        "astra",
+        "lived",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "genese",
+        "d581nox",
+        "aerunleadership",
+        "d585-varo",
+        "d579-ilva",
+        "d580-sella",
+        "d581-naira",
+        "vareth-identity",
+        "aeldric-voice",
+        "calderva-return",
+        "vareth-reunion",
+        "nona-mare",
+        "ciran-yra",
+        "argos-images",
+        "lira-yra-research",
+        "aeldric-doca",
+        "narei-sharing",
+        "d590-argos-landed",
+        "d590-coastal-cast",
+        "d590-rail-open",
+        "d590-friends",
+        "vareth-vessel"
+      ]
+    },
+    {
+      "scene": 3,
+      "purpose": "O mar de vidro: Slow entry into sheltered beach; all characters choose swim or shore activity; Underwater fish shoals and fantastic flora; historically documented lanternas de fundo and vélaria only if environment and condition support; no invented identification; Lira and Yra lead known navigation and share prior memories; Velis and Nárei contribute from proven expertise; Group swimming, harmless competitions, playful adult couples and friendships, Astra agency; discoveries lead to second leg",
+      "ids": [
+        "mirenlook",
+        "couple",
+        "astra",
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "aerunleadership",
+        "adultpair",
+        "d558-maelis",
+        "d579-ilva-agency",
+        "d579-maelis",
+        "d589-game",
+        "calderva-first-rescue",
+        "vareth-identity",
+        "aeldric-voice",
+        "vareth-reunion",
+        "ciran-yra",
+        "lanternas-fundo",
+        "conchas-velaria",
+        "conchas-return",
+        "lira-yra-research",
+        "narei-sharing",
+        "beach-condition",
+        "d590-coastal-cast",
+        "d590-velis",
+        "d590-friends",
+        "d590-lanterns",
+        "vareth-vessel"
+      ]
+    },
+    {
+      "scene": 4,
+      "purpose": "O churrasco dos dois mundos: Barbecue aboard at suitable approved existing cooking area or portable safe adaptation, no permanent modification or unverified equipment; Lucas draws from Earth food traditions, local ingredients and Vareth hospitality; each friend contributes; Aeldric, Oren, Kael, Varo, Círan and Káiron comic rivalry; women actively determine games and stories; Food, maré-clara, music, sea breeze, affectionate private Miren/Astra callback; no repetitive gags; Second island exploration as light shifts, observe geographic landmarks without committing rail alignment",
+      "ids": [
+        "cadence",
+        "friend",
+        "kael",
+        "lysaaction",
+        "astra",
+        "lived",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "genese",
+        "aerunleadership",
+        "adultpair",
+        "d585-varo",
+        "d558-maelis",
+        "d579-ilva",
+        "d579-ilva-agency",
+        "d579-maelis",
+        "d581-naira",
+        "d589-game",
+        "vareth-identity",
+        "aeldric-voice",
+        "vareth-reunion",
+        "mare-clara",
+        "enna-vareth-family",
+        "ciran-yra",
+        "serenna-care",
+        "d590-coastal-cast",
+        "d590-friends",
+        "vareth-vessel",
+        "astra-design-age",
+        "miren-design-age"
+      ]
+    },
+    {
+      "scene": 5,
+      "purpose": "Uma canção para voltar: Second sheltered swimming and beach stop with sunset light, discovery and emotional payoff; Lucas and Lira familial conversation; Serenna and Aeldric independent moments, historical memory of Calderva; Sailing home with full original group song and spontaneous chorus; Return to Casa da Maré, dinner, friends compare memorable moments; intimate Lucas/Miren ending; Astra callback; Five routes, no forced cliffhanger; retain active world threads without administrative report",
+      "ids": [
+        "cadence",
+        "mirenlook",
+        "couple",
+        "friend",
+        "rail",
+        "astra",
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "design",
+        "genese",
+        "letterpromise",
+        "term",
+        "sea",
+        "unknowns",
+        "d581nox",
+        "aerunleadership",
+        "adultpair",
+        "d584-talis",
+        "d558-maelis",
+        "d589-open",
+        "calderva-first-rescue",
+        "vareth-identity",
+        "aeldric-voice",
+        "calderva-return",
+        "vareth-reunion",
+        "nona-mare",
+        "enna-vareth-family",
+        "ciran-yra",
+        "lanternas-fundo",
+        "conchas-velaria",
+        "conchas-return",
+        "argos-images",
+        "lira-yra-research",
+        "serenna-care",
+        "narei-sharing",
+        "beach-condition",
+        "d590-argos-landed",
+        "d590-coastal-cast",
+        "d590-rail-open",
+        "d590-velis",
+        "d590-friends",
+        "d590-lanterns",
+        "d590-sleep",
+        "vareth-vessel",
+        "astra-design-age",
+        "miren-design-age"
+      ]
+    }
+  ],
+  "r34_intent": {
+    "schema": "worldroot-r34-intent-v1",
+    "dimensions": {
+      "daily_life": {
+        "rule": "P110",
+        "requirement_id": "lived",
+        "status": "planned",
+        "reason": "Café, preparo voluntário, gastronomia compartilhada e retorno à hospedagem vividos em cena.",
+        "scenes": [
+          1,
+          4,
+          5
+        ]
+      },
+      "appearance": {
+        "rule": "P111",
+        "requirement_id": "appearance",
+        "status": "planned",
+        "reason": "Trajes e feições contextualizados pelas fichas aprovadas e escolhas individuais.",
+        "scenes": [
+          1,
+          3,
+          5
+        ]
+      },
+      "relationships": {
+        "rule": "P112",
+        "requirement_id": "relationships",
+        "status": "planned",
+        "reason": "Família Vareth, amizades, casamento e humor recíproco preservados sem presumir vínculos novos.",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "cast": {
+        "rule": "P113",
+        "requirement_id": "cast",
+        "status": "planned",
+        "reason": "Elenco histórico com iniciativas próprias, presença e conhecimento conferidos no texto.",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "wonder": {
+        "rule": "P114",
+        "requirement_id": "wonder",
+        "status": "planned",
+        "reason": "Navegação real, paisagens insulares, fauna e descobertas observadas sem inventar identificação.",
+        "scenes": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "rhythm": {
+        "rule": "P115",
+        "requirement_id": "rhythm",
+        "status": "planned",
+        "reason": "Cinco cenas desenvolvidas, cronologia real, humor variado e causalidade sem obstáculos artificiais.",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "design": {
+        "rule": "P119",
+        "requirement_id": "design",
+        "status": "planned",
+        "reason": "Preservar apresentação aprovada e menu literal de cinco escolhas, com opção especial e ação livre.",
+        "scenes": [
+          5
+        ]
+      }
+    },
+    "characters": [
+      {
+        "name": "Lucas",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar CODEX e fonte literal antes de atribuir traço."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Consultar CODEX e fonte literal antes de atribuir traço."
+          },
+          "age": {
+            "status": "sourced",
+            "reason": "D578 confirma ambos adultos; idade numérica de Lucas não inferida.",
+            "requirement_ids": [
+              "adultpair"
+            ]
+          }
+        }
+      },
+      {
+        "name": "Miren",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "sourced",
+            "reason": "Cabelos escuros confirmados na fonte narrativa recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ]
+          },
+          "relationship": {
+            "status": "sourced",
+            "reason": "Afeto e vínculos demonstrados na narrativa histórica.",
+            "requirement_ids": [
+              "couple"
+            ]
+          },
+          "age": {
+            "status": "sourced",
+            "requirement_ids": [
+              "miren-design-age"
+            ],
+            "reason": "Design atual adulto aprovado, separado de idade biográfica histórica."
+          }
+        }
+      },
+      {
+        "name": "Astra",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "astra"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "sourced",
+            "requirement_ids": [
+              "astra-design-age"
+            ],
+            "reason": "Design atual adulto aprovado, separado de idade biográfica histórica."
+          }
+        }
+      },
+      {
+        "name": "Kael",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Lysa",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "NÓX",
+        "scenes": [
+          1,
+          2,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços atuais adicionais dependem do fichário vinculado."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Consultar o Codex vinculado e fonte literal antes da fala."
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhuma nova relação íntima presumida neste planejamento."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Não inferir idade narrativa a partir de função ou aparência."
+          }
+        }
+      },
+      {
+        "name": "Varo",
+        "scenes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Comando e autonomia evidenciados na recepção histórica do D585.",
+            "requirement_ids": [
+              "d585-varo"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Nenhum novo vínculo afetivo ou romântico presumido neste episódio."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "Idade narrativa numérica não inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Ilva",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d579-ilva"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Maelis",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d579-maelis"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Naira",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d581-naira"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Sella",
+        "scenes": [
+          1,
+          2
+        ],
+        "fields": {
+          "appearance": {
+            "status": "unknown",
+            "reason": "Traços adicionais dependem de fichário e fonte recuperada, sem inferência de atributos."
+          },
+          "voice": {
+            "status": "sourced",
+            "reason": "Identidade, função e voz vinculadas a fonte literal recuperada.",
+            "requirement_ids": [
+              "d580-sella"
+            ]
+          },
+          "relationship": {
+            "status": "not_material",
+            "reason": "Não presumir novos vínculos íntimos ou românticos."
+          },
+          "age": {
+            "status": "unknown",
+            "reason": "A idade numérica não será inferida a partir de função."
+          }
+        }
+      },
+      {
+        "name": "Lira Selen Vareth",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "sourced",
+            "requirement_ids": [
+              "vareth-identity"
+            ],
+            "reason": "Voz e função histórica verificadas na fonte literal."
+          },
+          "relationship": {
+            "status": "sourced",
+            "requirement_ids": [
+              "vareth-reunion"
+            ],
+            "reason": "Relação sustentada por cena e história verificadas."
+          }
+        }
+      },
+      {
+        "name": "Aeldric Vareth",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "sourced",
+            "requirement_ids": [
+              "aeldric-voice"
+            ],
+            "reason": "Voz e função histórica verificadas na fonte literal."
+          },
+          "relationship": {
+            "status": "sourced",
+            "requirement_ids": [
+              "vareth-reunion"
+            ],
+            "reason": "Relação sustentada por cena e história verificadas."
+          }
+        }
+      },
+      {
+        "name": "Serenna Vareth",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "sourced",
+            "requirement_ids": [
+              "serenna-care"
+            ],
+            "reason": "Voz e função histórica verificadas na fonte literal."
+          },
+          "relationship": {
+            "status": "sourced",
+            "requirement_ids": [
+              "vareth-reunion"
+            ],
+            "reason": "Relação sustentada por cena e história verificadas."
+          }
+        }
+      },
+      {
+        "name": "Círan",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "sourced",
+            "requirement_ids": [
+              "ciran-yra"
+            ],
+            "reason": "Relação sustentada por cena e história verificadas."
+          }
+        }
+      },
+      {
+        "name": "Yra",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "sourced",
+            "requirement_ids": [
+              "lira-yra-research"
+            ],
+            "reason": "Voz e função histórica verificadas na fonte literal."
+          },
+          "relationship": {
+            "status": "sourced",
+            "requirement_ids": [
+              "ciran-yra"
+            ],
+            "reason": "Relação sustentada por cena e história verificadas."
+          }
+        }
+      },
+      {
+        "name": "Nárei",
+        "scenes": [
+          2,
+          3,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Selda Moran",
+        "scenes": [
+          1,
+          2,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Oren Falst",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Iana",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Enna Dorse",
+        "scenes": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "sourced",
+            "requirement_ids": [
+              "enna-vareth-family"
+            ],
+            "reason": "Relação sustentada por cena e história verificadas."
+          }
+        }
+      },
+      {
+        "name": "Ivo Narel",
+        "scenes": [
+          1,
+          2,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "sourced",
+            "requirement_ids": [
+              "enna-vareth-family"
+            ],
+            "reason": "Relação sustentada por cena e história verificadas."
+          }
+        }
+      },
+      {
+        "name": "Velis Aur",
+        "scenes": [
+          2,
+          3,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Névora Dain",
+        "scenes": [
+          2,
+          3,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Nysara",
+        "scenes": [
+          1,
+          3,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Dasha",
+        "scenes": [
+          1,
+          3,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      },
+      {
+        "name": "Káiron",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Idade numérica não inferida; design vigente se disponível."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Não criar traços físicos sem ficha ou evidência."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Preservar voz pela cena literal, sem atribuir traço novo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Vínculos atuais não inferidos sem confirmação em cena."
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "requirement_id": "vareth-reunion",
+      "reason": "Recuperar os vínculos históricos dos Vareth e o retorno de férias como experiência vivida."
+    }
+  },
+  "r35_plan": {
+    "schema": "worldroot-r35-plan-v1",
+    "part": "III",
+    "profile": "regular",
+    "scene_cards": [
+      {
+        "scene": 1,
+        "word_budget": 2200,
+        "experience": "O café, o complô e o vestido que não precisava de parecer técnico: Lucas and Miren plan affectionate breakfast prank, original serenade; Astra reciprocates; private Miren/Astra dressing room conversation with adult double entendres and emotional friendship, respects boundaries; Lira and Vareth announce excursion; others prepare distinct contributions; Oren and Círan banter; breakfast and market purchases, local food and packing; transition toward Nona Maré",
+        "reaction": "Carinho, risadas e resposta autônoma de Astra e dos demais amigos.",
+        "payoff": "Preparação e saída do grupo conforme o convite real de Aeldric.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 2,
+        "word_budget": 2200,
+        "experience": "O Véu de Prata e o almirante sem patente: Recover vessel two-mast dark hull silver details and service history; Aeldric introduces crew and shows familiar ship; captain retains nautical command; Yra and Lira guide group; Naira and Iana compare sail and ARGOS for pleasure; Káiron participates as free friend; Original sea songs with guitar, chorus, playful competition, first island reveal",
+        "reaction": "Alegria com a navegação, humor marítimo e contribuição independente dos amigos.",
+        "payoff": "Viagem efetiva no Véu de Prata, mantendo a identidade e comando do navio.",
+        "focus": [
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 3,
+        "word_budget": 2300,
+        "experience": "O mar de vidro: Slow entry into sheltered beach; all characters choose swim or shore activity; Underwater fish shoals and fantastic flora; historically documented lanternas de fundo and vélaria only if environment and condition support; no invented identification; Lira and Yra lead known navigation and share prior memories; Velis and Nárei contribute from proven expertise; Group swimming, harmless competitions, playful adult couples and friendships, Astra agency; discoveries lead to second leg",
+        "reaction": "Maravilhamento, competição espontânea e descobertas sustentadas por observação.",
+        "payoff": "Exploração de praia e fauna sem identificação ou conquista inventada.",
+        "focus": [
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 4,
+        "word_budget": 2400,
+        "experience": "O churrasco dos dois mundos: Barbecue aboard at suitable approved existing cooking area or portable safe adaptation, no permanent modification or unverified equipment; Lucas draws from Earth food traditions, local ingredients and Vareth hospitality; each friend contributes; Aeldric, Oren, Kael, Varo, Círan and Káiron comic rivalry; women actively determine games and stories; Food, maré-clara, music, sea breeze, affectionate private Miren/Astra callback; no repetitive gags; Second island exploration as light shifts, observe geographic landmarks without committing rail alignment",
+        "reaction": "Convivência culinária, música, humor próprio de cada personagem e partilha.",
+        "payoff": "Churrasco compartilhado sem modificar permanentemente o navio ou decidir obras.",
+        "focus": [
+          "daily_life",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      },
+      {
+        "scene": 5,
+        "word_budget": 1900,
+        "experience": "Uma canção para voltar: Second sheltered swimming and beach stop with sunset light, discovery and emotional payoff; Lucas and Lira familial conversation; Serenna and Aeldric independent moments, historical memory of Calderva; Sailing home with full original group song and spontaneous chorus; Return to Casa da Maré, dinner, friends compare memorable moments; intimate Lucas/Miren ending; Astra callback; Five routes, no forced cliffhanger; retain active world threads without administrative report",
+        "reaction": "Afeto familiar, pôr do sol, canção coletiva e retorno com memória viva.",
+        "payoff": "Retorno a Calderva, encerramento às 22h10 e menu original do dia seguinte.",
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ]
+      }
+    ],
+    "references": [
+      "cadence",
+      "couple",
+      "vareth-reunion",
+      "ciran-yra",
+      "lanternas-fundo",
+      "vareth-vessel",
+      "conchas-return",
+      "mare-clara",
+      "d590-rail-open",
+      "d590-sleep"
+    ],
+    "cadence_intent": "Preservar o plano autoral aprovado e as cenas completas da resposta original, sem atalhos ou reescrita.",
+    "adult_opportunity": "Humor adulto recíproco e não gráfico, amizade e afeto conjugal; Lira em contexto familiar não sexualizado.",
+    "epic_payoff": "Explorar enseadas reais no manuscrito, música, churrasco, família e maravilhamento, preservando a continuidade.",
+    "adult_focus": {
+      "body_identity": {
+        "status": "held",
+        "reason": "Não exigir detalhe corporal como quota; aparência contextual permanece na dimensão R34.",
+        "characters": [],
+        "scenes": []
+      },
+      "adult_conversation": {
+        "status": "planned",
+        "reason": "Conversa particular de amigas adultas e humor espontâneo recíproco sem presumir nova relação.",
+        "characters": [
+          "Miren",
+          "Astra"
+        ],
+        "scenes": [
+          1,
+          4
+        ],
+        "adulthood_reviewed": true
+      },
+      "reciprocal_attraction": {
+        "status": "planned",
+        "reason": "Afeto conjugal de Lucas e Miren sustentado por vínculo adulto histórico.",
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "scenes": [
+          1,
+          3,
+          5
+        ],
+        "adulthood_reviewed": true
+      }
+    },
+    "refinement": {
+      "schema": "worldroot-r35-refinement-v1",
+      "axes": {
+        "cadence": {
+          "reference_id": "cadence",
+          "aim": "Conservar cenas desenvolvidas sem condensação artificial ou repetição de falas.",
+          "scenes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "voice_identity": {
+          "reference_id": "ciran-yra",
+          "aim": "Distinguir humor, autonomia e competências dos amigos e tripulação.",
+          "scenes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "emotion_adult": {
+          "reference_id": "couple",
+          "aim": "Preservar afeto, amizade e reciprocidade adulta sem extrapolar vínculos.",
+          "scenes": [
+            1,
+            4,
+            5
+          ]
+        },
+        "wonder_payoff": {
+          "reference_id": "lanternas-fundo",
+          "aim": "Viver o oceano e suas maravilhas com descobertas observáveis e identificação prudente.",
+          "scenes": [
+            2,
+            3,
+            5
+          ]
+        },
+        "exposition": {
+          "reference_id": "vareth-reunion",
+          "aim": "Transformar legado em ações e lembranças concretas, não em relatório administrativo.",
+          "scenes": [
+            1,
+            2,
+            4,
+            5
+          ]
+        }
+      },
+      "identity_recovery": [
+        {
+          "character": "Lucas",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Miren",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Astra",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Kael",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Lysa",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "NÓX",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Varo",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Ilva",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Maelis",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Naira",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Sella",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Lira Selen Vareth",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Aeldric Vareth",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Serenna Vareth",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Círan",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Yra",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Nárei",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Selda Moran",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Oren Falst",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Iana",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Enna Dorse",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Ivo Narel",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Velis Aur",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Névora Dain",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Nysara",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Dasha",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        },
+        {
+          "character": "Káiron",
+          "source_review": "Referências canônicas e registros históricos mapeados; confirmar presença e lacunas contra a prosa recuperada.",
+          "voice_direction": "Preservar autonomia, voz, relações e competências individualmente evidenciadas, sem inferir novos fatos.",
+          "trait_gaps": "Idade, alias, aparência e localização não comprovados permanecem explicitamente pendentes."
+        }
+      ]
+    }
+  },
+  "r36_editorial_feedback": {
+    "mode": "APPROVED_POLICY_ONLY",
+    "policy_sha256": "1db3fde0f18fade1fc1414dbc99867c8a2e9649b75fc0da721816797140adb7f"
+  },
+  "recovery_provenance": {
+    "mode": "RECOVER_EXISTING_AUTHOR_VISIBLE_R2_NOT_PREWRITING",
+    "source_path": "editorial/continuations/LVI-C11-PIII-D591-AUTHOR-SOURCE/R2/source_export_literal.txt",
+    "source_git_blob": "d52300fa2d6f6f62777af8ebc18882fd10d71a28",
+    "source_sha256": "278d977ee070bc00972b8f095680cb363d3bfac59db529a20306d42741375f2c",
+    "approved_editorial_plan_blob": "de4312f8e7a0efae1cefe17d4c5c80032f059e94",
+    "author_plan_approval_blob": "7cba1d450aaafacaee820279eb04ded7e9fd1f99",
+    "note": "Original plan was approved before writing; native immutable preparation was missing. This request is for authorized recovery, not a claim of prewriting verification. Native gates remain mandatory."
+  }
+}
