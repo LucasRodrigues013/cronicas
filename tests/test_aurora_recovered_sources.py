@@ -93,6 +93,9 @@ class RecoveredSourceTest(unittest.TestCase):
           "sectors":"sectors","per_sector":"per_sector","homes":"homes","max_per_home":"homes","additional_capacity":"additional_capacity",
           "new_generation":"assembly_new","founders_present":"founders","founders_on_duty":"on_duty","other_participants":"other","total":"total"}
         for k,v in mapping.items():ev[k]=self.literal(1,e[v])
+        # The sentence continues with a list that includes moradores. Bind the exact
+        # attendance clause, not the list of participant categories.
+        ev["other_participants"]["anchor"]="Setecentos e sessenta outros participantes"
         for k in ("accommodated","unlocated","without_accommodation","total_capacity"):
             ev[k]=self.literal(1,e[k]);ev[k]["context"]=self.literal(1,e[k+"_context"])
         # The first line says "2,000 available places", not a current resident census.
