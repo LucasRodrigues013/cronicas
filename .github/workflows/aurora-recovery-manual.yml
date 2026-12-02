@@ -158,5 +158,115 @@ jobs:
           unset auth
           test "$(git -C archive rev-parse refs/remotes/origin/recovery/aurora-d596-d598-native)" = "$sha"
           echo "D598_STAGING_REMOTE_READBACK_VERIFIED $sha"
-      - name: Disclose release gate
-        run: echo 'STAGING ONLY; production pin and controlled release require verified approval and readback; no D599 generated.'
+      - name: Controlled production release after all native recovery gates
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONPATH: engine
+          PYTHONDONTWRITEBYTECODE: '1'
+          WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
+          RECOVERY_RUN: ${{ github.run_id }}
+          RECOVERY_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          from worldroot import unified_runtime as u
+          from worldroot.r33_runtime import verify_history
+          root=Path("archive").resolve()
+          pin="4a9b56af2dc72ef70dad9be6019c10555f87b956"
+          old_pin="874fffad0fca97f59eb95511ea3f58f6ff1a34c7"
+          base="7b8ffdcfc2288fa51b4b02d7d68c814a840c64d3"
+          eid="LVI-C12-PIV-D597-R2-AUTHOR-SOURCE"
+          draft="LVI-C12-PV-D598-AUTHOR-SOURCE"
+          def git(*args, data=None):
+              return subprocess.check_output(["git","-C",str(root),*args],input=data).decode().strip()
+          def read(path):return json.loads((root/path).read_text(encoding="utf-8"))
+          def write(path,obj):
+              (root/path).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          def blob(ref,path):return git("rev-parse",ref+":"+path)
+          import base64
+          token=os.environ["GH_TOKEN"]
+          header="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+token).encode()).decode()
+          def remote(*args):
+              return subprocess.check_output(["git","-C",str(root),"-c","http.extraheader="+header,*args],stderr=subprocess.DEVNULL).decode().strip()
+          stage=git("rev-parse","HEAD")
+          assert not git("status","--porcelain")
+          assert remote("ls-remote","origin","refs/heads/recovery/aurora-d596-d598-native").split()[0]==stage
+          assert git("merge-base",base,stage)==base
+          assert subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()==pin
+          state=u.verify(root,eid,68,pin)
+          head=state["head"]; pending=state["resume"]["latest_unclosed_draft"]
+          assert head["day"]==597 and head["hour"]=="23h18" and pending["episode_id"]==draft and pending["day"]==598
+          assert not list((root/"choices"/draft).glob("option-*.json"))
+          choice=read("choices/"+eid+"/option-4.json")
+          assert choice["option"]==4 and choice["free_text"]=="Escolho a opção 4 do D597 R2: A Era dos Horizontes."
+          proof=read("editorial/recovery/D597-R2/native-choice-provenance.json")
+          assert hashlib.sha256((root/proof["full_author_source"]).read_bytes()).hexdigest()==proof["source_sha256"]
+          receipt=read("delivery/reader_receipts/"+draft+".json")
+          assert receipt["status"]=="ARCHIVED_DRAFT_VERIFIED_FOR_READER" and receipt["canon_promoted"] is False
+          assert receipt["story_sha256"]==pending["source_sha256"]==hashlib.sha256((root/receipt["source_path"]).read_bytes()).hexdigest()
+          verify_history(root)
+          frozen=["requests/LVI-C09-PII-D580-AUTHOR-SOURCE.json","preparations/LVI-C09-PII-D580-AUTHOR-SOURCE.json","ops/WORLD_SIMULATION_ACTIVATION.json",
+                  "editorial/recovery/D596-R2/export-literal.txt","editorial/recovery/D597-R2/export-literal.txt","editorial/recovery/D598/export-literal.txt","editorial/recovery/D597-R2/author-choice-source.txt"]
+          for p in frozen:assert blob(base,p)==blob(stage,p),p
+          active=("choice-intake-qa.yml","git-canon-cycle.yml","worldroot-draft-inbox.yml","worldroot-r33-prepare.yml","worldroot-r36-convergence-config.yml")
+          production=remote("ls-remote","origin","refs/heads/story-archive").split()[0]
+          if production!=base:
+              raise RuntimeError("Production changed concurrently; refusing overwrite. Inspect live HEAD before retry.")
+          # Configuration-only commit: keep prior canonical state and historical policy fields.
+          git("checkout","--detach",base)
+          policy=read("ops/ENGINE_PUBLISHING_POLICY.json")
+          assert policy["engine_code_commit"]==old_pin
+          policy["engine_code_commit"]=pin
+          for k in ("r36_convergence","r36_maturity","world_simulation","unified_runtime"):
+              assert policy[k]["engine_commit"]==old_pin
+              policy[k]["engine_commit"]=pin
+          write("ops/ENGINE_PUBLISHING_POLICY.json",policy)
+          for name in active:
+              p=root/".github/workflows"/name
+              s=p.read_text(encoding="utf-8")
+              assert old_pin in s
+              p.write_text(s.replace(old_pin,pin),encoding="utf-8")
+          git("add","ops/ENGINE_PUBLISHING_POLICY.json",*[".github/workflows/"+n for n in active])
+          git("commit","-m","ops: author-authorized Aurora recovery exact runtime pin; configuration only")
+          config=git("rev-parse","HEAD")
+          allowed={"ops/ENGINE_PUBLISHING_POLICY.json",*[".github/workflows/"+n for n in active]}
+          assert set(git("diff","--name-only",base,config).splitlines())==allowed
+          for p in frozen+["canon/HEAD.json","canon/state.sqlite","canon/codex.sqlite","ops/RESUME.json"]:assert blob(config,p)==blob(base,p),p
+          assert subprocess.check_output(["git","-C","engine","hash-object","worldroot/editorial_policy.json"],text=True).strip()=="615151fc89228ddb222ea01613c23e977f8c418b"
+          assert policy["world_simulation"]["canon_promotion"] is False and policy["r36_maturity"]["formal_level7_certified"] is False
+          # Import only verified recovery delta. Preserve every source commit as second parent.
+          patch=subprocess.check_output(["git","-C",str(root),"diff","--binary",base,stage,"--",".",":(exclude)ops/ENGINE_PUBLISHING_POLICY.json",":(exclude).github/workflows/aurora-recovery-staging.yml"])
+          subprocess.run(["git","-C",str(root),"apply","--index","--binary","-"],input=patch,check=True)
+          tree=git("write-tree")
+          merged=git("commit-tree",tree,"-p",config,"-p",stage,"-m","canon: publish verified D596 R2 and D597 R2 closures and native unselected D598")
+          git("checkout","--detach",merged)
+          assert not git("status","--porcelain")
+          for p in frozen:assert blob(merged,p)==blob(base,p),p
+          live=u.verify(root,eid,68,pin)
+          assert live["head"]==head and live["resume"]["latest_unclosed_draft"]==pending
+          verify_history(root)
+          assert not list((root/"choices"/draft).glob("option-*.json"))
+          # Add durable evidence without modifying any native receipt or narrative.
+          record={"schema":"worldroot-aurora-controlled-release-v1","status":"NATIVE_GATES_VERIFIED_BEFORE_PUSH",
+              "author_authorization":"USER_MESSAGE_2026-12-02: Faça o fechamento definitivo e a persistência remota e a integração efetiva para liberarmos a história.",
+              "engine_pin":pin,"previous_production":base,"verified_staging":stage,"configuration_commit":config,
+              "native_merge_commit":merged,"head":head,"pending_draft":pending,"receipt":receipt,
+              "workflow_run":os.environ["RECOVERY_RUN"],"workflow_attempt":os.environ["RECOVERY_ATTEMPT"],
+              "frozen_paths":frozen,"independent_semantic_certification":False,"formal_level7_certification":False}
+          write("ops/AURORA_RECOVERY_RELEASE_20261202.json",record)
+          git("add","ops/AURORA_RECOVERY_RELEASE_20261202.json")
+          git("commit","-m","ops: record verified native recovery release evidence")
+          target=git("rev-parse","HEAD")
+          assert remote("ls-remote","origin","refs/heads/story-archive").split()[0]==base
+          remote("push","origin","HEAD:refs/heads/story-archive")
+          remote("fetch","-q","origin","refs/heads/story-archive:refs/remotes/origin/story-archive")
+          assert git("rev-parse","refs/remotes/origin/story-archive")==target
+          git("checkout","--detach","refs/remotes/origin/story-archive")
+          checked=u.verify(root,eid,68,pin)
+          assert checked["head"]==head and checked["resume"]["latest_unclosed_draft"]==pending
+          assert not list((root/"choices"/draft).glob("option-*.json"))
+          for p in frozen:assert blob(target,p)==blob(base,p),p
+          print("AURORA_PRODUCTION_REMOTE_READBACK_VERIFIED",target,head["closure_sha256"],pending["source_sha256"])
+          PY
