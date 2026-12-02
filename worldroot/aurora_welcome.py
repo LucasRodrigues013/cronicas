@@ -18,7 +18,7 @@ FIELDS={
     "assembly":{"new_generation","founders_present","founders_on_duty","other_participants","total"},
 }
 # Small written quantities not handled by the legacy population scanner.
-WORDS={0:r"\b(?:zero|nenhum[ao]?|não)\b",2:r"\bduas?\b|\bdois\b",10:r"\bdez\b",
+WORDS={0:r"\b(?:zero|nenhum[ao]?)\b",2:r"\bduas?\b|\bdois\b",10:r"\bdez\b",
        40:r"\bquarenta\b",60:r"\bsessenta\b",200:r"\bduzent[oa]s\b",
        240:r"\bduzent[oa]s e quarenta\b",400:r"\bquatrocent[oa]s\b",
        760:r"\bsetecent[oa]s e sessenta\b",800:r"\b(?:oitocent[oa]s|oito centenas)\b"}
@@ -81,11 +81,19 @@ def validate(prior,target,review,lines):
     w.need(isinstance(ev,dict) and set(ev)==set(flat),"Missing individual aggregate source anchors")
     for key,value in flat.items():
         e=ev[key]
-        w.need(isinstance(e,dict) and set(e)=={"line","anchor"} and w.anchor_ok(lines,e["line"],e["anchor"])
-               and quantity(e["anchor"],value) and re.search(CONTEXT[key],e["anchor"],re.I),
+        w.need(isinstance(e,dict) and set(e) in ({"line","anchor"},{"line","anchor","context"})
+               and w.anchor_ok(lines,e["line"],e["anchor"]) and quantity(e["anchor"],value),
                "Invalid literal welcome evidence: "+key)
+        context=e["anchor"]
+        if "context" in e:
+            extra=e["context"]
+            w.need(isinstance(extra,dict) and set(extra)=={"line","anchor"}
+                   and w.anchor_ok(lines,extra["line"],extra["anchor"]) and abs(extra["line"]-e["line"])<=3,
+                   "Invalid adjacent welcome context: "+key)
+            context+=" "+extra["anchor"]
+        w.need(re.search(CONTEXT[key],context,re.I),"Invalid literal welcome evidence: "+key)
         # A census/resident count cannot be relabelled as capacity/attendance.
-        w.need(not re.search(r"\b(?:popula[cç][aã]o|habitantes?|residentes?|moradores?|censo)\b",e["anchor"],re.I),
+        w.need(not re.search(r"\b(?:popula[cç][aã]o|habitantes?|residentes?|moradores?|censo)\b",context,re.I),
                "Residence/census needs its own evidence")
     clocks=event["clocks"]
     w.need(isinstance(clocks,dict) and set(clocks)==set(FIELDS),"Missing welcome event clocks")

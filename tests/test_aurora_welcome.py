@@ -52,6 +52,12 @@ class WelcomeTests(unittest.TestCase):
     def test_no_automatic_population_flow(self):
         self.review["interventions"]=[{"changes":[{"metric":"population","delta":10000}],"source":{"line":1}}]
         with self.assertRaisesRegex(ValueError,"counted again"):self.run_events()
+    def test_split_design_label_and_number(self):
+        self.lines.extend(["Capacidade total","10.800"])
+        self.e["evidence"]["total_capacity"]={"line":20,"anchor":"10.800","context":{"line":19,"anchor":"Capacidade total"}}
+        self.assertEqual(self.run_events()[1]["quantities"]["total_capacity"],10800)
+        self.e["evidence"]["total_capacity"]["context"]={"line":19,"anchor":"invented"}
+        with self.assertRaisesRegex(ValueError,"adjacent welcome context"):self.run_events()
     def test_scope_injection(self):
         self.e["membership_delta"]=10000
         with self.assertRaisesRegex(ValueError,"Invalid Aurora welcome"):self.run_events()
