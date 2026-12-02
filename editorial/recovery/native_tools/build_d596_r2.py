@@ -261,7 +261,7 @@ def build(root):
     r34rev=dict(schema="worldroot-r34-review-v1",opening=opening,dimensions=dims,
        comparison_result="Preservação literal da narrativa entregue; recuperação do formato de transporte não certifica o design original.",
        no_forced_scenes=True,no_unsupported_traits=True)
-    beats=[(451,533,733),(753,945,1227),(1457,1937,2259),(2521,2531,2897),(3025,3695,3985)]
+    beats=[(451,533,733),(753,945,1227),(1457,1937,2259),(2521,2531,2897),(3025,3689,3985)]
     notes=["Intimidade e humor levam Lucas a pedir companhia, não a um relatório.",
            "Reencontro e escolha dos veteranos levam à Base existente.",
            "A manifestação reúne forma, experiência sensorial e nascimento comprovado.",
@@ -287,7 +287,7 @@ def build(root):
     axis_moments={"cadence":[moment(1,733,"Saída da Torre conduz ao reencontro."),moment(4,2531,"Consequência física desacelera a cena grandiosa.")],
        "voice_identity":[moment(2,945,"Lucas defende diversidade com humor e linguagem própria."),moment(5,3523,"Velkar procura evidência em vez de impor uma resposta.")],
        "emotion_adult":[moment(1,533,"Afeto conjugal depois de uma conversa sobre responsabilidade."),moment(4,2531,"Amizade demonstrada no amparo físico.")],
-       "wonder_payoff":moments["wonder"],"exposition":[moment(2,973,"Convites tornam o planejamento ação."),moment(5,3695,"Nome preparado torna-se escolha pessoal.")]}
+       "wonder_payoff":moments["wonder"],"exposition":[moment(2,973,"Convites tornam o planejamento ação."),moment(5,3689,"Nome preparado é experimentado pela própria pessoa.")]}
     axis_notes={"cadence":"A prosa alterna convivência, deslocamento, fenômeno e colapso; muitos parágrafos curtos permanecem como característica da edição entregue.",
        "voice_identity":"O humor direto de Lucas contrasta com a investigação cautelosa de Velkar.",
        "emotion_adult":"A intimidade do amanhecer e o amparo após o desmaio oferecem momentos afetivos distintos.",
