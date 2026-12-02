@@ -142,4 +142,21 @@ class RecoveredSourceTest(unittest.TestCase):
         bad=self.residence_review();bad["unnamed_choices"]=0
         with self.assertRaisesRegex(ValueError,"residence count"):
             sim.append_event(prior(h2),h3,{"source_sha256":self.docs[2]["sha256"],residence.KEY:bad},self.lines[2],[])
+
+    def test_literal_overnight_recovery_only(self):
+        raw=self.raw[1]
+        body="\n".join(self.lines[1][7173-7137:11142-7137+1])+"\n"
+        body=re.sub(r"(?m)^([IVX]{1,8})\. (.+)$",r"## \1 — \2",body)
+        body=re.sub(r"(?m)^([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ .'-]{1,44}) - (.+)$",r"**\1 -** \2",body)
+        previous={"episode_id":"LVI-C12-PIII-D596-R2-AUTHOR-SOURCE","book":"Livro VI",
+                  "chapter":12,"part":"III","sequence":67,"day":596,"hour":"20h17"}
+        meta={"book":"Livro VI","chapter":12,"part":"IV","day":597,"hour":"23h18","location":"Base Aurora"}
+        # A single body byte or a different predecessor must not inherit the exception.
+        self.assertTrue(g._is_exact_aurora_r2_overnight(previous,meta,body))
+        g._chronology(previous,meta,prose=body)
+        self.assertFalse(g._is_exact_aurora_r2_overnight(previous,meta,body+"\n"))
+        with self.assertRaisesRegex(Exception,"only its current calendar day"):
+            g._chronology(previous,meta,prose=body+"\n")
+        self.assertFalse(g._is_exact_aurora_r2_overnight(dict(previous,sequence=66),meta,body))
+
 if __name__=="__main__":unittest.main()

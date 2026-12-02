@@ -473,6 +473,29 @@ def _is_exact_author_approved_c02_pv_exception(previous: dict, meta: dict,
     return True
 
 
+def _is_exact_aurora_r2_overnight(previous, meta, prose):
+    # Source-bound retrospective recovery only. D597 R2 begins at the
+    # D596 closure minute and lives the overnight welcome before its dawn.
+    # The body hash is from the immutable author-supplied TXT with only
+    # canonical heading and dialogue markup normalization. No generic
+    # relaxation of Livro VI calendar chronology.
+    if (previous.get("episode_id")!="LVI-C12-PIII-D596-R2-AUTHOR-SOURCE"
+            or previous.get("day")!=596 or previous.get("hour")!="20h17"
+            or previous.get("sequence")!=67
+            or meta.get("book")!="Livro VI" or meta.get("chapter")!=12
+            or meta.get("part")!="IV" or meta.get("day")!=597
+            or meta.get("hour")!="23h18" or not isinstance(prose,str)):
+        return False
+    start=prose.find("## I — Nenhum fica para trás\n")
+    if start<0 or sha(prose[start:].encode("utf-8"))!="1ddd804e4965c8d004f783e515d59a04a69ad6945826c971509e9c84fbb5b700":
+        return False
+    from .day_arc_audit import inspect_day_arc
+    arc=inspect_day_arc(prose)
+    return (arc["chronological"] and arc["days_touched"]==[596,597]
+            and arc["first"]=={"day":596,"hour":"20h17"}
+            and arc["last"]=={"day":597,"hour":"23h18"})
+
+
 def _chronology(previous: dict, meta: dict, *, prose: str | None = None,
                 book_open_approval_verified: bool = False):
     for key in ("day", "chapter", "part", "hour", "book", "location"):
@@ -495,7 +518,8 @@ def _chronology(previous: dict, meta: dict, *, prose: str | None = None,
         raise GateError("Book/day transition not approved")
     scoped_chronology_exception = _is_exact_author_approved_c02_pv_exception(
         previous, meta, prose)
-    if meta["book"] == "Livro VI" and not scoped_chronology_exception:
+    overnight_recovery = _is_exact_aurora_r2_overnight(previous,meta,prose)
+    if meta["book"] == "Livro VI" and not (scoped_chronology_exception or overnight_recovery):
         if meta["day"] > previous["day"] + 1:
             raise GateError("Livro VI narrates one calendar day at a time; multi-day jump rejected")
         if prose is not None:
