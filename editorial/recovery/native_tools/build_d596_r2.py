@@ -142,10 +142,14 @@ def build(root):
         rows=c.graph_rows(db,public=False)
     ids={x["id"] for x in rows}
     def loc(*names):
+        # Stable registry ID is stronger than an ambiguous alias.
         for name in names:
-            found=[x["id"] for x in rows if c.norm(name) in {c.norm(x["name"]),c.norm(x["id"]),*[c.norm(y) for y in x.get("aliases",[])]}]
+            if name in ids:return name
+        for name in names:
+            found=[x["id"] for x in rows if c.norm(name) in {c.norm(x["name"]),c.norm(x["id"]),*[c.norm(y) for y in x.get("aliases",[])]}
+                   and set(x["domains"]) & {"Atlas mundial","Ambientes"}]
             if len(set(found))==1:return found[0]
-        raise ValueError("Location not uniquely recovered: "+str(names))
+        raise ValueError("Location not uniquely recovered: "+str(names)+"; candidates "+str([(x["id"],x["name"]) for x in rows if any(c.norm(n) in c.norm(x["name"]) for n in names)]))
     torre=loc("torre-criador","Torre do Criador")
     campo=loc("Campo da Legião","Campo da Legiao","Campo de Treinamento","Três Arcos","tres-arcos")
     base=loc("Base Aurora","base-aurora","Campo Aurora","campo-aurora")

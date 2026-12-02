@@ -44,7 +44,7 @@ jobs:
         run: |
           cd omega-data
           python -m worldroot.omega_operational_export --archive-root ../fc-baseline --output "$RUNNER_TEMP/fc-index.json"
-      - name: Build recovered native inbox and run unmodified archive and close gates
+      - name: Build recovered native inbox with stable location IDs and run native archive and close gates
         env:
           PYTHONPATH: engine
           PYTHONDONTWRITEBYTECODE: '1'
