@@ -139,7 +139,7 @@ def check_population_review(lines,review,need):
     """Lexical coverage floor, not semantic completeness or autonomous fact extraction."""
     claims=review["claims"]; exclusions=review.get("population_non_state_mentions",[])
     need(isinstance(exclusions,list),"Invalid non-state review")
-    for x in population_candidates(lines,aurora_grammar="genesis_manifestation" in review or "aurora_welcome" in review):
+    for x in population_candidates(lines,aurora_grammar=any(k in review for k in ("genesis_manifestation","aurora_welcome","aurora_residence"))):
         matches=[c for c in claims if c.get("line")==x["line"] and c.get("value")==x["value"]
                  and (c.get("metric")=="population" or c.get("claim_type")=="CAPACITY")]
         skip=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
@@ -154,4 +154,8 @@ def check_population_review(lines,review,need):
         welcome=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
                  and c.get("match")==x["match"] and isinstance(c.get("reason"),str) and c["reason"].strip()
                  and non_population_exclusion(x,c,lines,review)]
-        need(bool(matches or skip or origins or welcome),"Unreviewed numeric population mention at line "+str(x["line"]))
+        from .aurora_residence import exclusion as residence_exclusion
+        residence=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
+                   and c.get("match")==x["match"] and isinstance(c.get("reason"),str) and c["reason"].strip()
+                   and residence_exclusion(x,c,lines,review)]
+        need(bool(matches or skip or origins or welcome or residence),"Unreviewed numeric population mention at line "+str(x["line"]))

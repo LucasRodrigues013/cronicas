@@ -42,6 +42,8 @@ def closed_binding(root,target,closure,review):
 def append_event(prior,target,review,lines,events):
     from .aurora_welcome import append_events as welcome_events
     events=welcome_events(prior,target,review,lines,events)
+    from .aurora_residence import append_event as residence_event
+    events=residence_event(prior,target,review,lines,events)
     event=review.get(KEY)
     if event is None:
         w.need(target["episode_id"]!=a.EPISODE,"Missing distinct GÊNESE manifestation in simulation review")

@@ -2,7 +2,7 @@ name: Aurora V3 prospective persistence candidate
 on:
   pull_request:
     branches: [main]
-    paths: ['worldroot/aurora_intake.py','worldroot/aurora_persistence.py','tests/test_aurora_persistence.py','worldroot/aurora_manifestation.py','worldroot/aurora_native.py','worldroot/rejected_draft.py','tests/test_aurora_manifestation.py','tests/test_aurora_native.py','tests/test_aurora_native_archive.py','.github/workflows/aurora-prospective-persistence.yml']
+    paths: ['worldroot/aurora_intake.py','worldroot/aurora_persistence.py','tests/test_aurora_persistence.py','worldroot/aurora_manifestation.py','worldroot/aurora_native.py','worldroot/rejected_draft.py','tests/test_aurora_manifestation.py','tests/test_aurora_native.py','tests/test_aurora_native_archive.py','worldroot/aurora_residence.py','tests/test_aurora_recovered_sources.py','.github/workflows/aurora-prospective-persistence.yml']
 permissions:
   contents: read
 jobs:
@@ -15,7 +15,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 2637b48a42b5b96b11d5f9b7abe2b669b4190e2c
+          ref: ac31a3b38ddb8f126ff0a84d231a7be6d7eca2f7
           path: archive
           persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -36,6 +36,14 @@ jobs:
           PYTHONDONTWRITEBYTECODE: "1"
         run: |
           python -m unittest discover -s tests -p test_aurora_native_archive.py -v
+          git -C archive diff --exit-code
+          test -z "$(git -C archive status --porcelain)"
+      - name: Rehearse recovered literal source evidence, not synthetic prose
+        env:
+          AURORA_R2_ARCHIVE_ROOT: archive
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python -m unittest discover -s tests -p test_aurora_recovered_sources.py -v
           git -C archive diff --exit-code
           test -z "$(git -C archive status --porcelain)"
       - name: Run pinned engine regressions
