@@ -112,6 +112,22 @@ jobs:
           unset auth
           test "$(git -C archive rev-parse refs/remotes/origin/recovery/aurora-d596-d598-native)" = "$sha"
           echo "D597_R2_STAGING_REMOTE_READBACK_VERIFIED $sha"
+      # D597 R2 already has a verified remote closure; resume from that checkpoint.
+      - name: Validate D598 refinement evidence before native archive
+        run: |
+          python - <<'PY'
+          import json,re
+          from pathlib import Path
+          root=Path("archive")
+          c=json.loads((root/"editorial/recovery/native_tools/d598.json").read_text())
+          source=(root/"editorial/recovery/D598/export-literal.txt").read_text().splitlines()
+          for name,rows in c["axis_moments"].items():
+              assert len(rows)>=2
+              for line,reason in rows:
+                  assert len(reason.split())>=5,(name,line,reason)
+                  assert len(re.findall(r"[^\W_]+",source[line-12404]))>=4,(name,line)
+          print("D598_REFINEMENT_SOURCE_PREFLIGHT_OK")
+          PY
       - name: Integrate D598 as exact unselected native draft and verify handoff
         env:
           PYTHONPATH: engine
