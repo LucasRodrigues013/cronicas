@@ -7,6 +7,7 @@ Production dispatch is deliberately fail-closed while archive visibility is publ
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import re
 import urllib.error
@@ -97,6 +98,33 @@ class GitHubREST:
              "DISPATCH_RESULT_UNKNOWN_RECONCILE")
         # Persist returned ID before checking run details; run metadata can lag.
         # Caller must invoke verify_run with exact binding before trusting a receipt.
+        return str(run_id)
+
+    def dispatch_public_candidate_audit(self,expected_commit):
+        """One narrowly allowlisted public code-only workflow; never production.
+        Requires unchanged reviewed workflow bytes on both refs, public visibility,
+        exact candidate commit, and an authorized token. No arbitrary inputs.
+        """
+        meta=self.metadata()
+        need(meta.get("private") is False and meta.get("visibility")=="public",
+             "PUBLIC_SYNTHETIC_AUDIT_ONLY")
+        need(self.repository=="LucasRodrigues013/cronicas","AUDIT_REPOSITORY_MISMATCH")
+        need(self.token or self.injected_transport,"DISPATCH_CREDENTIAL_REQUIRED")
+        branch="worldroot/r36-1-turn-candidate"
+        workflow="worldroot-orchestrator.yml"
+        path=".github/workflows/"+workflow
+        need(self.branch_commit(branch)==expected_commit,"STALE_DISPATCH_REF")
+        main=self.branch_commit("main")
+        approved="e0d53c22c61f8942d3a70249def71b94e2f10644"
+        for commit in (main,expected_commit):
+            raw=self.read_bytes(commit,path)
+            blob=hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()
+            need(blob==approved,"UNREVIEWED_AUDIT_WORKFLOW")
+        code,data=self.send("POST","/actions/workflows/"+workflow+"/dispatches",
+                            {"ref":branch,"return_run_details":True})
+        run_id=data.get("workflow_run_id") if isinstance(data,dict) else None
+        need(code in (200,201) and type(run_id) is int and run_id>0,
+             "DISPATCH_RESULT_UNKNOWN_RECONCILE")
         return str(run_id)
 
     def verify_run(self,run_id,workflow,branch,commit,actor,*,event,success=False):
