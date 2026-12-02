@@ -148,6 +148,9 @@ class RecoveredSourceTest(unittest.TestCase):
         body="\n".join(self.lines[1][7173-7137:11142-7137+1])+"\n"
         body=re.sub(r"(?m)^([IVX]{1,8})\. (.+)$",r"## \1 — \2",body)
         body=re.sub(r"(?m)^([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ .'-]{1,44}) - (.+)$",r"**\1 -** \2",body)
+        # Remove only complete presentation-only SVG lines; preserve narrative
+        # and original line positions. The raw export remains immutable.
+        body="\n".join("" if re.fullmatch(r"<svg\b.*</svg>",line) else line for line in body.split("\n"))
         previous={"episode_id":"LVI-C12-PIII-D596-R2-AUTHOR-SOURCE","book":"Livro VI",
                   "chapter":12,"part":"III","sequence":67,"day":596,"hour":"20h17"}
         meta={"book":"Livro VI","chapter":12,"part":"IV","day":597,"hour":"23h18","location":"Base Aurora"}

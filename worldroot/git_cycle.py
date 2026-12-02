@@ -477,7 +477,7 @@ def _is_exact_aurora_r2_overnight(previous, meta, prose):
     # Source-bound retrospective recovery only. D597 R2 begins at the
     # D596 closure minute and lives the overnight welcome before its dawn.
     # The body hash is from the immutable author-supplied TXT with only
-    # canonical heading and dialogue markup normalization. No generic
+    # canonical heading and dialogue markup normalization and removal of two SVG-only lines. No generic
     # relaxation of Livro VI calendar chronology.
     if (previous.get("episode_id")!="LVI-C12-PIII-D596-R2-AUTHOR-SOURCE"
             or previous.get("day")!=596 or previous.get("hour")!="20h17"
@@ -487,7 +487,7 @@ def _is_exact_aurora_r2_overnight(previous, meta, prose):
             or meta.get("hour")!="23h18" or not isinstance(prose,str)):
         return False
     start=prose.find("## I — Nenhum fica para trás\n")
-    if start<0 or sha(prose[start:].encode("utf-8"))!="1ddd804e4965c8d004f783e515d59a04a69ad6945826c971509e9c84fbb5b700":
+    if start<0 or sha(prose[start:].encode("utf-8"))!="073bc8fa64108e64aecd60d52c239a6ec5d14215c50222154801a0318e368286":
         return False
     from .day_arc_audit import inspect_day_arc
     arc=inspect_day_arc(prose)
