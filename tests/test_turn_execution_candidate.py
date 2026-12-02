@@ -6,7 +6,7 @@ from pathlib import Path
 from time import perf_counter
 
 from worldroot import turn_execution_candidate as t
-from test_r34_experience import R34Tests
+import test_r34_experience
 from test_r35_longform import plan
 
 HEAD = {"episode_id": "SYNTHETIC_HEAD", "sequence": 1}
@@ -16,7 +16,7 @@ PIN = "1"*40
 H = "a"*64
 
 def fixture():
-    r = R34Tests().request()
+    r = test_r34_experience.R34Tests().request()
     p = plan()["r35_plan"]
     p["references"] = ["hist", "hist2"]
     r["requirements"].append({"id":"hist2","domain":"identity","critical":True,"query":"Synthetic second reference"})
@@ -94,6 +94,8 @@ class CandidateTests(unittest.TestCase):
         def fail(*args):raise TimeoutError("unknown")
         with self.assertRaises(TimeoutError):t.dispatch_explicit(self.j,ident,"LOAD",n,fail,"workflow","ref",{})
         with self.assertRaisesRegex(ValueError,"RECONCILE_FIRST"):self.j.begin(ident,"LOAD")
+        with self.assertRaisesRegex(ValueError,"RECONCILE_FIRST"):
+            t.dispatch_explicit(self.j,ident,"LOAD",n,lambda *a:999,"workflow","ref",{})
         self.assertEqual(t.classify(TimeoutError()),"TRANSPORT_UNKNOWN")
     def test_run_id_and_readback(self):
         ident=self.turn();self.j.activate();self.finish(ident,"LOAD",self.j.begin(ident,"LOAD"))
