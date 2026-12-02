@@ -216,6 +216,15 @@ def build(root):
         m=re.match(r"^\*\*([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ0-9 '\-’]{1,44})\s*-\*\*\s+",ev(n))
         if not m:continue
         name=m.group(1).strip();ident=known_names.get(c.norm(name))
+        if any(x["id"]==ident for x in cards):
+            # A new manifested person is not in the prior HEAD alias index.
+            # Anchor the speaker to the already declared stable identity.
+            appearance(ident,n,base)
+            # R33's speaker check matches exact full name or explicit short
+            # form disposition; keep that alias reference without creating a person.
+            if not any(c.norm(x["name"])==c.norm(name) for x in unresolved):
+                unresolved.append(dict(name=name,**proof(n),reason="Forma curta de identidade Aurora já declarada: "+ident+"; vínculo ao registro individual confirmado, sem nova pessoa."))
+            continue
         if ident in covered:continue
         if not any(c.norm(x["name"])==c.norm(name) for x in unresolved):
             unresolved.append(dict(name=name,**proof(n),reason="Diálogo literal identificado; vínculo nativo ou localização não inferidos automaticamente."))
