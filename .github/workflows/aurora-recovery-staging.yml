@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 273e924ab65061d1e48dcadff4341575dc1d0906
+          ref: bdab0cbdd3a5e9282aad535e0c7d8af8696b7ec5
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -59,7 +59,7 @@ jobs:
           root=Path("archive").resolve()
           head=g.load(root/"canon/HEAD.json")
           eid="LVI-C12-PIII-D596-R2-AUTHOR-SOURCE"
-          pin="273e924ab65061d1e48dcadff4341575dc1d0906"
+          pin="bdab0cbdd3a5e9282aad535e0c7d8af8696b7ec5"
           assert head["sequence"]==66 and u.g.load(root/u.POLICY)["recovery_staging"]["status"]=="ISOLATED_NOT_PRODUCTION"
           assert u.require_exact_preparation(root,eid,head)
           result=u.archive(root,eid,head["episode_id"],66,pin)

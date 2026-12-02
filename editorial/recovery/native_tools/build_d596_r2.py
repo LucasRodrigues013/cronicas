@@ -125,7 +125,7 @@ def build(root):
     by_n={n:e for (n,*_),e in zip(event_specs,events)}
     knowledge=[]
     for n,persons in [(471,["Lucas","Miren"]),(671,["Lucas"]),(725,["Miren"]),
-                      (1095,["Naira","Lucas"]),(2259,["Lucas","Miren","Varo","Astra","Maelis","Kael","Lysa","Brannik","Sael"]),
+                      (1095,["Naira","Lucas"]),(2259,["Lucas"]),
                       (2521,["Miren","Varo","Káiron","Maelis"]),(2897,["Lucas","Miren","Maelis"]),
                       (2971,["Varo","Lucas"]),(3487,["Velkar"]),(3495,["Orelia","Velkar","Rhazek","Lethira","Serakh"]),
                       (3523,["Velkar","Lethira","Serakh"]),(3695,["Aurelith","Lucas","Miren","Varo"])]:
@@ -337,7 +337,7 @@ def build(root):
         entry=dict(**cand,classification="GENESIS_ORIGIN",event_id=genesis["event_id"],
                    reason="Referência ao mesmo acontecimento de origem, não residência.")
         if n==1215:
-            entry.update(classification="HYPOTHETICAL",reason="Intenção falada antes do nascimento.")
+            entry.update(reason="Intenção explícita do mesmo acontecimento posteriormente demonstrado, não população.")
         if not (sim.origin_exclusion(cand,entry,fl,simulation) if entry["classification"]=="GENESIS_ORIGIN" else guards.exclusion_supported(cand,entry,fl)):
             contexts=[{"line":i,"anchor":fl[i-1]} for i in range(max(1,cand["line"]-3),min(len(fl),cand["line"]+3)+1) if fl[i-1].strip()]
             found=False
