@@ -76,7 +76,7 @@ def check_codex(root, head):
             "SELECT count(*) FROM records").fetchone()[0]}
 
 
-def verify(root, expected_id, expected_sequence, engine_commit):
+def verify_base(root, expected_id, expected_sequence, engine_commit):
     root = Path(root).resolve()
     check_pin(root, engine_commit)
     head, resume = checked_head(root, expected_id, expected_sequence)
@@ -84,12 +84,18 @@ def verify(root, expected_id, expected_sequence, engine_commit):
     from .world_simulation import verify_state
     simulation = verify_state(root, head)
     codex = check_codex(root, head)
+    return {"head": head, "resume": resume, "codex": codex, "simulation": simulation}
+
+
+def verify(root, expected_id, expected_sequence, engine_commit):
+    root = Path(root).resolve()
+    base = verify_base(root, expected_id, expected_sequence, engine_commit)
+    head, resume = base["head"], base["resume"]
     latest = resume.get("latest_unclosed_draft") or head
     previous = latest["episode_id"]
     handoff = audit_turn_handoff(root, previous, expected_head_id=expected_id)
     need(handoff.get("ready") is True, "HANDOFF_NOT_VERIFIED")
-    return {"head": head, "resume": resume, "handoff": handoff,
-            "codex": codex, "simulation": simulation}
+    return {**base, "handoff": handoff}
 
 
 def require_exact_preparation(root, episode, head):
@@ -114,15 +120,34 @@ def require_exact_preparation(root, episode, head):
 
 
 def prepare(root, episode, expected_id, expected_sequence, engine_commit):
-    state = verify(root, expected_id, expected_sequence, engine_commit)
     root = Path(root).resolve()
     g.check_id(episode)
-    if state["resume"].get("latest_unclosed_draft"):
-        from .rejected_draft import validate, reconcile
-        if validate(root, state["head"], state["resume"], episode) is not None:
-            _legacy_tools(root)
-            from worldroot_memory_delta import resume as regenerate_resume
-            state["resume"] = reconcile(root, state["head"], state["resume"], episode, regenerate_resume)
+    check_pin(root, engine_commit)
+    head, resume = checked_head(root, expected_id, expected_sequence)
+    from .rejected_draft import validate, reconcile
+    if validate(root, head, resume, episode) is None:
+        return _prepare_verified(root, episode, expected_id, expected_sequence, engine_commit)
+
+    # The ordinary reader gate correctly rejects R1. Verify the committed state
+    # and the exact author rejection first, then reconcile the derived RESUME.
+    # The normal full handoff is still required, now against actual closed HEAD.
+    # If any phase fails, restore the original projection, never rewrite R1.
+    verify_base(root, expected_id, expected_sequence, engine_commit)
+    _legacy_tools(root)
+    from worldroot_memory_delta import resume as regenerate_resume
+    target = root / "ops/RESUME.json"
+    original = target.read_bytes()
+    projected = reconcile(root, head, resume, episode, regenerate_resume)
+    try:
+        return _prepare_verified(root, episode, expected_id, expected_sequence, engine_commit)
+    except Exception:
+        if g.load(root / "canon/HEAD.json") == head and g.load(target) == projected:
+            target.write_bytes(original)
+        raise
+
+
+def _prepare_verified(root, episode, expected_id, expected_sequence, engine_commit):
+    state = verify(root, expected_id, expected_sequence, engine_commit)
     need(state["resume"].get("latest_unclosed_draft") is None,
          "UNRESOLVED_PREVIOUS_DRAFT")
     need(not (root / "editorial/rejections" / (episode+".json")).exists(),
