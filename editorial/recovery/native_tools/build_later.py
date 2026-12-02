@@ -356,9 +356,12 @@ def main():
         _,doc,_=read(root,day)
         raw=(root/doc["choice_source"]).read_bytes()
         need(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==doc["choice_source_blob"] and doc["literal_choice"] in raw.decode() and doc["selection"]==4,"Author source mismatch")
-        # Whole author direction (including the accepted special option) is kept
-        # as free_text, not paraphrased into an invented later selection.
-        txt=raw.decode().strip()
+        # The full immutable author prompt is retained in its original blob;
+        # the ordinary choice envelope permits at most 2048 characters.
+        # Use only the uniquely matching literal selection, never an invented summary.
+        txt=doc["literal_choice"]
+        need(raw.decode().splitlines().count(txt)==1 and len(txt)<=2048,"Exact bounded selection absent or ambiguous")
+        write(root,"editorial/recovery/D597-R2/native-choice-provenance.json",dict(schema="worldroot-recovered-author-choice-v1",episode_id=eid,option=4,literal_choice=txt,full_author_source=doc["choice_source"],source_git_blob=doc["choice_source_blob"],source_sha256=hashlib.sha256(raw).hexdigest(),full_source_preserved=True))
         write(root,"choices/"+eid+"/option-4.json",dict(schema="worldroot-author-choice-v1",episode_id=eid,option=4,free_text=txt,author_source="USER_MESSAGE"))
         result=u.close(root,eid,head["episode_id"],head["sequence"],args.engine_pin)
         need(result["status"]=="CLOSED_LOCAL","Native closure status")
