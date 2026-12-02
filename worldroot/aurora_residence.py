@@ -79,7 +79,37 @@ def append_event(prior,target,review,lines,events):
            "resident_delta":0,"membership_delta":0,"person_origins":0,"occupancy":None}
     return sorted([*events,event],key=lambda e:e["minute"])
 
+
+def reference_exclusion(candidate, exclusion, lines, review):
+    """Exact D598 source-bound non-census references, not population changes."""
+    x=review.get(KEY)
+    if (not isinstance(x,dict) or x.get("schema")!=SCHEMA or x.get("cohort")!="aurora-g2"
+            or x.get("day")!=598 or not x.get("source_sha256")
+            or x.get("source_sha256")!=review.get("source_sha256")
+            or x.get("scope")!="CHOICES_ONLY_NO_INFERRED_OCCUPANCY_OR_TOTAL_CENSUS"
+            or x.get("confirmed_choices")!=286
+            or exclusion.get("classification")!="AURORA_RESIDENCE_REFERENCE"):
+        return False
+    proof=x.get("evidence",{}).get("aggregate",{})
+    if not w.anchor_ok(lines,proof.get("line"),proof.get("anchor","")):
+        return False
+    if not guards.quantity_present(proof["anchor"],286) or "decisões residenciais confirmadas" not in proof["anchor"]:
+        return False
+    i=candidate.get("line")
+    if type(i) is not int or not 1<=i<=len(lines):return False
+    line=lines[i-1]
+    if not candidate.get("match") or candidate["match"] not in line:return False
+    # Accept only the original two utterances, raw or native speaker transport.
+    promise="Lembro de você prometendo um milhão de habitantes e sendo corrigido por Lysa."
+    remainder="Neste primeiro conjunto conciliado, sim. Não são toda a população nova, e não vou adicionar automaticamente os outros 9.714 ao total residencial."
+    if line in ("KAEL: "+promise,"**KAEL -** "+promise):
+        return candidate.get("value")==1000000 and i<proof["line"]
+    if line in ("LYSA: "+remainder,"**LYSA -** "+remainder):
+        return candidate.get("value")==a.TOTAL-x["confirmed_choices"] and 0<i-proof["line"]<=8
+    return False
+
 def exclusion(candidate,exclusion,lines,review):
+    if reference_exclusion(candidate,exclusion,lines,review):return True
     x=review.get(KEY)
     if not isinstance(x,dict) or exclusion.get("classification")!="AURORA_RESIDENCE_DECISIONS":return False
     proof=x.get("evidence",{}).get("aggregate",{})
