@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: e59e9532ead17da7bd886034d5389e328b6eccc7
+          ref: e48aa040070e18aad362efe88bda495cce4848d7
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -44,58 +44,15 @@ jobs:
         run: |
           cd omega-data
           python -m worldroot.omega_operational_export --archive-root ../fc-baseline --output "$RUNNER_TEMP/fc-index.json"
-      - name: Build recovered native inbox with explicit adult review evidence and run native archive and close gates
+      - name: Recover D597 R2 through complete native gates
         env:
           PYTHONPATH: engine
           PYTHONDONTWRITEBYTECODE: '1'
           WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
         run: |
           set -euo pipefail
-          python archive/editorial/recovery/native_tools/build_d596_r2.py --archive-root archive
-          python - <<'PY'
-          from pathlib import Path
-          import hashlib, sqlite3, json
-          from worldroot import unified_runtime as u, git_cycle as g
-          root=Path("archive").resolve()
-          head=g.load(root/"canon/HEAD.json")
-          eid="LVI-C12-PIII-D596-R2-AUTHOR-SOURCE"
-          pin="e59e9532ead17da7bd886034d5389e328b6eccc7"
-          assert head["sequence"]==66 and u.g.load(root/u.POLICY)["recovery_staging"]["status"]=="ISOLATED_NOT_PRODUCTION"
-          assert u.require_exact_preparation(root,eid,head)
-          result=u.archive(root,eid,head["episode_id"],66,pin)
-          assert result["status"]=="ARCHIVED_LOCAL"
-          print("D596_R2_NATIVE_ARCHIVE_VERIFIED",result["source_sha256"],flush=True)
-          # The actual USER_MESSAGE is preserved in the reader export source.
-          manifest=g.load(root/"editorial/recovery/D596-D598-LITERAL-RECOVERY-20261202.json")
-          doc=manifest["episodes"][0]
-          assert doc["id"]==eid and doc["selection"]==4
-          choice_source=(root/doc["choice_source"]).read_bytes()
-          assert hashlib.sha1(b"blob "+str(len(choice_source)).encode()+b"\0"+choice_source).hexdigest()==doc["choice_source_blob"]
-          assert "\nOpção 4.\n" in choice_source.decode()
-          target=root/"choices"/eid/"option-4.json"
-          assert not target.exists()
-          target.parent.mkdir(parents=True,exist_ok=True)
-          target.write_bytes(g.canonical(dict(schema="worldroot-author-choice-v1",episode_id=eid,option=4,
-                   free_text="Gostei, mas achei que perdemos design, é um pouco de maravilhamento da cosia. Que podemos ter agora no próximo episódio junto. Verifique se temos algo que está ficando de fora ou que temos que corrigir também.",
-                   author_source="USER_MESSAGE")))
-          closed=u.close(root,eid,head["episode_id"],66,pin)
-          assert closed["status"]=="CLOSED_LOCAL"
-          now=g.load(root/"canon/HEAD.json")
-          assert now["sequence"]==67 and now["episode_id"]==eid
-          def verify_people():
-              with sqlite3.connect((root/"canon/codex.sqlite").as_uri()+"?mode=ro",uri=True) as db:
-                  assert db.execute("select count(*) from aurora_genesis_person").fetchone()[0]==10000
-                  assert db.execute("select count(*) from aurora_genesis_event").fetchone()[0]==1
-                  assert not db.execute("PRAGMA foreign_key_check").fetchall()
-          verify_people()
-          print("D596_R2_CLOSED_AND_10000_ORIGINS_VERIFIED",now["closure_sha256"],flush=True)
-          restored=g.restore(root)
-          assert restored["sequence"]==67 and g.load(root/"canon/HEAD.json")==now
-          verify_people()
-          u.verify(root,eid,67,pin)
-          print("D596_R2_RESTORE_VERIFIED",now["closure_sha256"],flush=True)
-          PY
-      - name: Persist successful closure only to isolated branch
+          python archive/editorial/recovery/native_tools/build_later.py --archive-root archive --day 597 --engine-pin e48aa040070e18aad362efe88bda495cce4848d7
+      - name: Persist verified D597 recovery only on staging branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -104,12 +61,11 @@ jobs:
           git -C archive config user.name "github-actions[bot]"
           git -C archive config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C archive add --all
-          git -C archive diff --cached --stat
-          git -C archive commit -m "recovery staging: D596 R2 closed, actual choice bound, 10000 origins and restore verified"
+          git -C archive commit -m "recovery staging: D597 R2 closed with authentic choice and verified restore"
           sha="$(git -C archive rev-parse HEAD)"
           auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/recovery/aurora-d596-d598-native
           git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" fetch -q origin refs/heads/recovery/aurora-d596-d598-native:refs/remotes/origin/recovery/aurora-d596-d598-native
           unset auth
           test "$(git -C archive rev-parse refs/remotes/origin/recovery/aurora-d596-d598-native)" = "$sha"
-          echo "D596_R2_STAGING_REMOTE_READBACK_VERIFIED $sha"
+          echo "D597_R2_STAGING_REMOTE_READBACK_VERIFIED $sha"
