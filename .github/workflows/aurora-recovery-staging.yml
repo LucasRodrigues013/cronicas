@@ -1,0 +1,94 @@
+name: Aurora recovered native staging preparation
+on:
+  push:
+    branches: ['recovery/aurora-d596-d598-native']
+    paths: ['.github/workflows/aurora-recovery-staging.yml']
+permissions:
+  contents: read
+concurrency:
+  group: aurora-native-recovery-staging
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.repository == 'LucasRodrigues013/cronicas' && github.ref == 'refs/heads/recovery/aurora-d596-d598-native'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          path: archive
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 273e924ab65061d1e48dcadff4341575dc1d0906
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9f7ef4adc1b73c576e8d5394de1c19772cb592e7'
+          path: omega-data
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9dd632fb0bcd84dfce5b631013fdc67d7492ac5d'
+          path: fc-baseline
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Reconstruct sealed historical locator pack
+        run: |
+          cd omega-data
+          python -m worldroot.omega_operational_export --archive-root ../fc-baseline --output "$RUNNER_TEMP/fc-index.json"
+      - name: Generate actual native preparation and verify untouched canon
+        env:
+          PYTHONPATH: engine
+          PYTHONDONTWRITEBYTECODE: '1'
+          WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from worldroot import unified_runtime as u
+          import hashlib, subprocess, json
+          root=Path("archive")
+          head=u.g.load(root/"canon/HEAD.json")
+          eid="LVI-C12-PIII-D596-R2-AUTHOR-SOURCE"
+          pin=subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()
+          assert pin=="273e924ab65061d1e48dcadff4341575dc1d0906" and head["sequence"]==66
+          assert u.g.load(root/u.POLICY)["recovery_staging"]["status"]=="ISOLATED_NOT_PRODUCTION"
+          before={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (root/"canon").rglob("*") if p.is_file()}
+          try:
+              result=u.prepare(root,eid,head["episode_id"],66,pin)
+              assert result["status"]=="PREPARED_LOCAL"
+              prep=u.require_exact_preparation(root,eid,head)
+              assert prep["preparation_sha256"]==result["preparation_sha256"]
+              assert before=={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (root/"canon").rglob("*") if p.is_file()}
+              u.verify(root,head["episode_id"],66,pin)
+              print("STAGING_NATIVE_PREPARATION_VERIFIED",result["preparation_sha256"])
+          except Exception as e:
+              print("STAGING_PREPARATION_FAILED",type(e).__name__)
+              raise
+          PY
+      - name: Persist preparation and reconciled RESUME only to isolated branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git -C archive add -- preparations/LVI-C12-PIII-D596-R2-AUTHOR-SOURCE.json ops/RESUME.json
+          test -z "$(git -C archive diff --name-only)"
+          test -z "$(git -C archive ls-files --others --exclude-standard)"
+          test "$(git -C archive diff --cached --name-only | sort)" = "$(printf '%s\n' ops/RESUME.json preparations/LVI-C12-PIII-D596-R2-AUTHOR-SOURCE.json)"
+          git -C archive config user.name "github-actions[bot]"
+          git -C archive config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C archive commit -m "recovery staging: persist native D596 R2 preparation and derived RESUME"
+          sha="$(git -C archive rev-parse HEAD)"
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/recovery/aurora-d596-d598-native
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" fetch -q origin refs/heads/recovery/aurora-d596-d598-native:refs/remotes/origin/recovery/aurora-d596-d598-native
+          unset auth
+          test "$(git -C archive rev-parse refs/remotes/origin/recovery/aurora-d596-d598-native)" = "$sha"
+          echo "STAGING_REMOTE_READBACK_VERIFIED $sha"
