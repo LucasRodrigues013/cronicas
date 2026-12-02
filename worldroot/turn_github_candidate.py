@@ -30,6 +30,7 @@ class GitHubREST:
         self.token = token
         self.timeout = timeout
         self.send = send or self._send
+        self.injected_transport = send is not None
 
     def _send(self, method, path, data=None):
         headers={"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2026-03-10",
@@ -86,7 +87,7 @@ class GitHubREST:
         A 204 or ambiguous timeout must be reconciled, never blindly retried.
         """
         self.require_private()
-        need(self.token or self.send!=self._send,"DISPATCH_CREDENTIAL_REQUIRED")
+        need(self.token or self.injected_transport,"DISPATCH_CREDENTIAL_REQUIRED")
         need(re.fullmatch(r"[A-Za-z0-9_.-]+\.ya?ml",workflow) is not None,"WORKFLOW_FILE_REQUIRED")
         need(self.branch_commit(ref)==expected_commit,"STALE_DISPATCH_REF")
         code,data=self.send("POST","/actions/workflows/"+workflow+"/dispatches",
@@ -94,7 +95,8 @@ class GitHubREST:
         run_id=data.get("workflow_run_id") if isinstance(data,dict) else None
         need(code in (200,201) and type(run_id) is int and run_id>0,
              "DISPATCH_RESULT_UNKNOWN_RECONCILE")
-        self.verify_run(run_id,workflow,ref,expected_commit,actor,event="workflow_dispatch")
+        # Persist returned ID before checking run details; run metadata can lag.
+        # Caller must invoke verify_run with exact binding before trusting a receipt.
         return str(run_id)
 
     def verify_run(self,run_id,workflow,branch,commit,actor,*,event,success=False):
@@ -163,7 +165,9 @@ def reader_readback(api,commit,episode,*,expected_story_sha,expected_head=None):
             "semantic_certification":False}
 
 def regression_receipt(api,*,run_id,workflow,branch,actor,inputs,job_name,step_name):
-    """Cache proof only for exact successful regression workflow and all pins."""
+    """Record successful run metadata; declared input pins are not attested by it.
+    This evidence cannot authorize skipping regression or native episode gates.
+    """
     key=cache_key(**inputs)
     run=api.verify_run(run_id,workflow,branch,inputs["engine"],actor,event="push",success=True)
     data=api.get("/actions/runs/"+str(run_id)+"/jobs?filter=latest&per_page=100")
