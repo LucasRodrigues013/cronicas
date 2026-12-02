@@ -124,6 +124,22 @@ class NativeTransportTests(unittest.TestCase):
         self.assertEqual(gh.check_cached_regression(api,r,args),r)
         with self.assertRaisesRegex(ValueError,"CACHE_STALE"):
             gh.check_cached_regression(api,r,{**args,"corpus":"b"*64})
+    def test_attestation_cache_matches_exact_run_attempt_and_inputs(self):
+        api=gh.GitHubREST("owner/repo",send=MemoryAPI())
+        args=dict(engine=PIN,policy=H,dependencies=H,corpus=H,suite=H,runner="linux",interpreter="3.12")
+        att=dict(schema="worldroot-synthetic-regression-attestation-v1",run_id=123,run_attempt=1,
+                 inputs=args,cache_key=journal.cache_key(**args),synthetic_only=True,
+                 production_cache_authorized=False)
+        options=dict(run_id=123,workflow="test.yml",branch="test",actor="owner",inputs=args,
+                     job_name="test",step_name="suite")
+        marker=lambda obj:"timestamp R36_1_REGRESSION_ATTESTATION="+json.dumps(obj)
+        r=gh.verify_attested_regression(api,**options,read_job_log=lambda jid:marker(att))
+        self.assertTrue(r["synthetic_cache_validated"])
+        self.assertFalse(r["production_cache_authorized"])
+        with self.assertRaisesRegex(ValueError,"REGRESSION_ATTESTATION_MISMATCH"):
+            gh.verify_attested_regression(api,**options,read_job_log=lambda jid:marker({**att,"run_attempt":2}))
+        with self.assertRaisesRegex(ValueError,"UNIQUE_REGRESSION_ATTESTATION_REQUIRED"):
+            gh.verify_attested_regression(api,**options,read_job_log=lambda jid:marker(att)+"\n"+marker(att))
     def test_three_native_component_rehearsals_real_git_readback(self):
         start=perf_counter()
         for index in range(3):
