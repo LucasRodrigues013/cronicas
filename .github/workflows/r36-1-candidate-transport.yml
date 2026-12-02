@@ -62,3 +62,47 @@ jobs:
                 "inputs":inputs,"cache_key":cache_key(**inputs),"elapsed_seconds":round(time.monotonic()-start,6),
                 "synthetic_only":True,"production_cache_authorized":False},sort_keys=True,separators=(",",":")))
           PY
+
+  dispatch-code-only:
+    if: github.repository == 'LucasRodrigues013/cronicas' && github.ref == 'refs/heads/worldroot/r36-1-turn-candidate' && github.event.repository.private == false && github.actor == 'LucasRodrigues013'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Dispatch only pinned public code audit and reconcile actual run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os,time,json
+          from worldroot.turn_github_candidate import GitHubREST
+          api=GitHubREST(os.environ["GITHUB_REPOSITORY"],os.environ["GH_TOKEN"])
+          commit=os.environ["GITHUB_SHA"]
+          rid=api.dispatch_public_candidate_audit(commit)
+          print("AUDIT_DISPATCH_RUN_ID="+rid,flush=True)
+          for _ in range(24):
+              try:run=api.get("/actions/runs/"+rid)
+              except RuntimeError as e:
+                  if str(e)!="GITHUB_HTTP_404":raise
+                  time.sleep(5);continue
+              api.verify_run(rid,"worldroot-orchestrator.yml","worldroot/r36-1-turn-candidate",commit,
+                             "github-actions[bot]",event="workflow_dispatch")
+              if run.get("status")=="completed":
+                  assert run.get("conclusion")=="success"
+                  jobs=api.get("/actions/runs/"+rid+"/jobs?filter=latest&per_page=100")["jobs"]
+                  private=[j for j in jobs if j["name"]=="verify-story-archive"]
+                  assert len(private)==1 and private[0]["conclusion"]=="skipped"
+                  print("AUDIT_DISPATCH_VERIFIED="+json.dumps({"run_id":int(rid),"commit":commit,"conclusion":"success","archive_job":"skipped","production_write":False}))
+                  break
+              time.sleep(5)
+          else:
+              raise SystemExit("AUDIT_DISPATCH_PENDING_RECONCILE_EXISTING_ID")
+          PY
