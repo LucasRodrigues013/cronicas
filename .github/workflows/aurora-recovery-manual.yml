@@ -174,6 +174,40 @@ jobs:
           unset auth
           test "$(git -C archive rev-parse refs/remotes/origin/recovery/aurora-d596-d598-native)" = "$sha"
           echo "D598_STAGING_REMOTE_READBACK_VERIFIED $sha"
+      - name: Publish and read back complete Chapter XII package without selecting D599
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          python archive/tools/github_chapter_publisher.py --archive-root archive --episode-id LVI-C12-PV-D598-AUTHOR-SOURCE
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          root=Path("archive")
+          p=root/"delivery/github_chapters/LIVRO-VI-C12.json"
+          receipt=json.loads(p.read_text())
+          assert receipt["part_count"]==5
+          assert [x["part"] for x in receipt["parts"]]==list(("I","II","III","IV","V"))
+          assert receipt["parts"][-1]["episode_id"]=="LVI-C12-PV-D598-AUTHOR-SOURCE"
+          assert all(x["canonical_closed"] for x in receipt["parts"][:4])
+          assert receipt["parts"][-1]["canonical_closed"] is False
+          for item in receipt["artifacts"]:
+              data=(root/item["path"]).read_bytes()
+              assert len(data)==item["bytes"] and hashlib.sha256(data).hexdigest()==item["sha256"]
+          print("D598_COMPLETE_CHAPTER_PACKAGE_VERIFIED")
+          PY
+          git -C archive add -- chapters/ delivery/github_chapters/
+          if ! git -C archive diff --cached --quiet; then
+            git -C archive commit -m "recovery staging: verified complete Chapter XII package without canon promotion"
+          fi
+          sha="$(git -C archive rev-parse HEAD)"
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/recovery/aurora-d596-d598-native
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" fetch -q origin refs/heads/recovery/aurora-d596-d598-native:refs/remotes/origin/recovery/aurora-d596-d598-native
+          unset auth
+          test "$(git -C archive rev-parse refs/remotes/origin/recovery/aurora-d596-d598-native)" = "$sha"
+          echo "CHAPTER_XII_STAGING_READBACK_VERIFIED $sha"
       - name: Controlled production release after all native recovery gates
         env:
           GH_TOKEN: ${{ github.token }}
