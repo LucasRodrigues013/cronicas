@@ -1,0 +1,53 @@
+{
+  "schema": "worldroot-recovery-integration-status-v1",
+  "status": "RECOVERED_AND_PARTIALLY_INTEGRATED_NATIVE_RELEASE_BLOCKED",
+  "source_manifest": "editorial/recovery/D596-D598-LITERAL-RECOVERY-20261202.json",
+  "source_manifest_blob": "4180f4b53d9916c7d09b3bf7ceba0375dcd10905",
+  "archive_request_candidate": "editorial/recovery/D596-R2/native-request-candidate.json",
+  "archive_request_blob": "d8ceb2d8b25eed082b552315b93ba90229c54a4c",
+  "passing_candidate": {
+    "commit": "83625b615c5a3aae7eb13ba9a3c2dab1e32ffc2a",
+    "runs": [
+      46892448670,
+      46892448527,
+      46892448549,
+      46892448507,
+      46892448647,
+      46892435599
+    ],
+    "regression": {
+      "total": 953,
+      "passed": 939,
+      "skipped": 14,
+      "failures": 0
+    },
+    "dedicated_suites_passed": [
+      7,
+      3,
+      4
+    ]
+  },
+  "latest_preparation_rehearsal": {
+    "commit": "f8e59620e11037869fe8d3556a37c685c14d7afb",
+    "run": 46893414798,
+    "job": 143503278920,
+    "result": "FAILURE",
+    "error": "HANDOFF_NOT_VERIFIED",
+    "stage": "unified_runtime.verify prior to preparation",
+    "cause_not_fully_diagnosed": true
+  },
+  "head": {
+    "episode": "LVI-C12-PII-D595-AUTHOR-SOURCE",
+    "sequence": 66
+  },
+  "active_engine_pin": "874fffad0fca97f59eb95511ea3f58f6ff1a34c7",
+  "next_steps": [
+    "Diagnose handoff gate against rejected D596 R1, preserve integrity checks; run real native preparation rehearsal.",
+    "Build and validate exact native recovered manuscript inboxes and reviews; no artificial preparation timestamp or author choice.",
+    "Qualify membership and institutional command and demonstrated progression with explicit evidence; resolve D598 speaker discrepancy without silent overwrite.",
+    "Rehearse archive and closure of selected D596 R2 and D597 R2, restore and replay, controlled release; archive D598 unselected. Do not select D599."
+  ],
+  "canon_changed": false,
+  "published_engine": false,
+  "ready_for_new_episode": false
+}
