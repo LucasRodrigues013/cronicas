@@ -1,0 +1,1150 @@
+{
+  "part": "V",
+  "title": "A ERA DOS HORIZONTES",
+  "epigraph": 12418,
+  "location": "Base Aurora; Três Arcos; Campo Aurora; Renshar em investigação independente",
+  "fronts": "Legião · Cultura · Horizonte Aberto · Horizon Space · Renshar",
+  "bounds": [
+    12438,
+    12738,
+    13016,
+    13605,
+    14305
+  ],
+  "checkpoint": [
+    15274,
+    15331
+  ],
+  "choices": [
+    [
+      15347,
+      [
+        15349
+      ]
+    ],
+    [
+      15355,
+      [
+        15357
+      ]
+    ],
+    [
+      15363,
+      [
+        15365
+      ]
+    ],
+    [
+      15373,
+      [
+        15375,
+        15377
+      ]
+    ]
+  ],
+  "rewards": [
+    "Primeira etapa física do veículo experimental, sem voo antecipado.",
+    "Desenvolvimento de protótipo e instrumentos sem antecipar órbita.",
+    "Investigação autônoma da passagem ancestral e continuidade de Aurora.",
+    "Convergência das frentes descritas na escolha especial original, sem resultado garantido."
+  ],
+  "risks": [
+    "O veículo ainda precisa de desenvolvimento e verificação.",
+    "Protótipo não equivale a missão orbital.",
+    "O mecanismo ancestral permanece desconhecido.",
+    "Nenhum lançamento ou resultado orbital antecipado."
+  ],
+  "prior": [
+    [
+      "d597-acolhimento",
+      "event",
+      "Para aquela noite, as equipes haviam destinado duas mil vagas verificadas",
+      "Acolhimento em vagas verificadas e temporárias, distinto de residência permanente."
+    ],
+    [
+      "d597-moradia",
+      "event",
+      "Os responsáveis disponibilizaram um conjunto inicial de quatrocentas novas moradias compactas",
+      "Quatrocentas moradias complementares de Aurora, sem ocupação compulsória."
+    ],
+    [
+      "d597-judicial",
+      "event",
+      "O compromisso assumido com a futura estrutura judicial não havia desaparecido",
+      "Compromisso judicial de Varo ainda vigente no encerramento anterior; não antecipar sua mudança."
+    ],
+    [
+      "d597-cultural",
+      "event",
+      "A ideia do Third Arc, que vinha sendo desenvolvida",
+      "Third Arc iniciou atividade cultural provisória no festival anterior."
+    ],
+    [
+      "d597-names",
+      "identity",
+      "Os dez confirmaram os nomes.",
+      "Os dez candidatos confirmaram seus próprios nomes no D597 R2."
+    ]
+  ],
+  "requirements": [
+    [
+      "couple",
+      "mirenlook",
+      "adultpair",
+      "cadence",
+      "d581nox",
+      "d594-nox",
+      "d595-invite",
+      "d595-legacy",
+      "d597-acolhimento",
+      "d597-moradia",
+      "d579-maelis"
+    ],
+    [
+      "kael",
+      "lysaaction",
+      "rail",
+      "d595-shelter",
+      "d597-moradia",
+      "d597-acolhimento"
+    ],
+    [
+      "founders551",
+      "founders-varoguard",
+      "d551-veterans",
+      "d585-varo",
+      "d594-judicial",
+      "varo539",
+      "varo539-condition",
+      "genese",
+      "d597-judicial",
+      "d597-names"
+    ],
+    [
+      "calderva-wonder",
+      "astra",
+      "d595-velkar-route",
+      "d595-velkar-evidence",
+      "d595-velkar-independence",
+      "velkar569",
+      "velkar-knowledge",
+      "d594-method",
+      "d594-orelia",
+      "d594-companions",
+      "unknowns",
+      "d597-cultural"
+    ],
+    [
+      "first-future",
+      "first-victory",
+      "genese",
+      "aerunleadership",
+      "rail",
+      "cadence",
+      "couple"
+    ]
+  ],
+  "dimensions": {
+    "daily_life": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "appearance": [
+      1,
+      2
+    ],
+    "relationships": [
+      1,
+      4,
+      5
+    ],
+    "cast": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "wonder": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "rhythm": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "design": [
+      1,
+      5
+    ]
+  },
+  "characters": {
+    "Lucas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "Miren": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "Astra": [
+      2,
+      3,
+      5
+    ],
+    "Kael": [
+      1,
+      2,
+      4
+    ],
+    "Lysa": [
+      1,
+      2,
+      4
+    ],
+    "NÓX": [
+      1,
+      5
+    ],
+    "Varo": [
+      3,
+      5
+    ],
+    "Maelis": [
+      3
+    ],
+    "Káiron": [
+      1,
+      5
+    ],
+    "Rhem": [
+      3
+    ],
+    "Círan": [
+      1,
+      3
+    ],
+    "Brannik": [
+      2,
+      3,
+      5
+    ],
+    "Velkar Draen": [
+      4
+    ],
+    "Orelia Voss": [
+      4
+    ],
+    "Serakh Il-Varenn": [
+      4
+    ],
+    "Lethira": [
+      4
+    ],
+    "Aurelith Vaelora": [
+      1,
+      3,
+      5
+    ],
+    "Seraphyne Asteris": [
+      1,
+      3,
+      5
+    ],
+    "Dravenn Tharion": [
+      1,
+      3,
+      5
+    ],
+    "Lyrielle Noctaris": [
+      3,
+      5
+    ],
+    "Vaelkor Draxen": [
+      1,
+      3,
+      5
+    ],
+    "Elyssara Aerith": [
+      2,
+      5
+    ],
+    "Kharvon Emberthal": [
+      3,
+      5
+    ],
+    "Isolde Lumevera": [
+      1,
+      3
+    ],
+    "Nyssara Vesperis": [
+      1,
+      3
+    ],
+    "Theryon Valcrest": [
+      3
+    ],
+    "Kaelthar Orivenn": [
+      1,
+      5
+    ],
+    "Naira": [
+      5
+    ],
+    "Sael": [
+      2,
+      3,
+      5
+    ],
+    "Dovara Albacrest": [
+      1,
+      2,
+      4
+    ],
+    "Brenara Silvadell": [
+      1,
+      2,
+      4
+    ],
+    "Kethara Elarmere": [
+      1,
+      4
+    ],
+    "Rumo": [
+      5
+    ],
+    "Caedren": [
+      3
+    ],
+    "Véria": [
+      4
+    ],
+    "Séria Nal": [
+      4
+    ]
+  },
+  "budgets": [
+    2500,
+    2400,
+    3300,
+    3100,
+    4500
+  ],
+  "notes": [
+    "O despertar e os novos companheiros mostram a autonomia cotidiana; visitas voluntárias ao distrito.",
+    "Visita ao Horizonte Aberto, duas decisões residenciais nominadas, subtotal conciliado e módulo ferroviário em ensaio de bancada.",
+    "Formação voluntária, Asas da Aurora, retirada judicial de Varo, identidades das ordens e ensaio cooperativo do Bastião.",
+    "Third Arc ganha existência física e música; investigação independente em Renshar abre passagem ancestral sem descobrir sua finalidade.",
+    "Campo Aurora recebe a implantação material e fundação de Horizon Space; sonho espacial ainda sem lançamento, encerramento íntimo na Base."
+  ],
+  "cadence": "Preservar cinco movimentos, cotidiano, residência, formação, cultura, descoberta ancestral e construção espacial, com o retorno à vida pessoal no fechamento.",
+  "payoff": "A Era dos Horizontes: escolhas residenciais conciliadas, evolução de Aurelith e Varo, Third Arc materializado, passagem ancestral aberta e Horizon Space fundada com implantação material, sem voo ou órbita.",
+  "adult": {
+    "adult_conversation": [
+      [
+        12456,
+        "Lucas",
+        "Cuidado íntimo e recuperação física descritos no início do dia."
+      ],
+      [
+        15234,
+        "Miren",
+        "Resposta amorosa recíproca no encerramento."
+      ]
+    ],
+    "reciprocal_attraction": [
+      [
+        12516,
+        "Lucas",
+        "Lucas expressa admiração pela esposa."
+      ],
+      [
+        13905,
+        "Lucas",
+        "Miren observa Lucas tocar e ele responde com um sorriso próprio do vínculo."
+      ]
+    ]
+  },
+  "axis_notes": {
+    "cadence": "Alternar cotidiano e descobertas progressivas, preservar desfecho íntimo.",
+    "voice_identity": "Conservar as diferentes decisões dos companheiros, humor de Lucas e autoria das falas.",
+    "emotion_adult": "O casal mantém afeto recíproco sem acrescentar cena.",
+    "wonder_payoff": "Asas, arquitetura cultural, passagem ancestral e implantação espacial são resultados distintos e concretos.",
+    "exposition": "Números sustentam a conciliação residencial sem substituir a experiência ou inventar censo."
+  },
+  "beats": [
+    [
+      12444,
+      12574,
+      12728
+    ],
+    [
+      12744,
+      12922,
+      12956
+    ],
+    [
+      13124,
+      13254,
+      13542
+    ],
+    [
+      13653,
+      13787,
+      14223
+    ],
+    [
+      14307,
+      14561,
+      15064
+    ]
+  ],
+  "appearance": [
+    "Aurelith Vaelora",
+    "tranças castanho-escuras"
+  ],
+  "opportunities": {
+    "daily_life": [
+      [
+        12528,
+        "Dovara descobre uma preferência pelo cultivo."
+      ],
+      [
+        13941,
+        "Artistas e recém-chegados desenvolvem interesses próprios."
+      ]
+    ],
+    "appearance": [
+      [
+        12574,
+        "Aurelith aparece com tranças castanho-escuras e olhos âmbar."
+      ],
+      [
+        12508,
+        "Miren veste uma túnica verde-petróleo com linhas prateadas."
+      ]
+    ],
+    "relationships": [
+      [
+        12456,
+        "O casal divide cuidado e repouso."
+      ],
+      [
+        15234,
+        "Miren declara amor de forma recíproca."
+      ]
+    ],
+    "cast": [
+      [
+        13346,
+        "Varo toma decisão institucional própria."
+      ],
+      [
+        14349,
+        "Rumo manifesta interesse voluntário por futuras missões."
+      ]
+    ],
+    "wonder": [
+      [
+        13254,
+        "Aurelith reconhece uma manifestação nomeada Asas da Aurora."
+      ],
+      [
+        14561,
+        "A implantação material ilumina a paisagem."
+      ]
+    ],
+    "rhythm": [
+      [
+        12728,
+        "O deslocamento preserva a paisagem e a vida independente."
+      ],
+      [
+        15184,
+        "A narrativa retorna à Base antes do encerramento."
+      ]
+    ]
+  },
+  "axis_moments": {
+    "cadence": [
+      [
+        12444,
+        "Abertura cotidiana."
+      ],
+      [
+        15184,
+        "Retorno à Base no final."
+      ]
+    ],
+    "voice_identity": [
+      [
+        12922,
+        "Lucas insiste na precisão dos números."
+      ],
+      [
+        14349,
+        "Rumo escolhe participar por interesse próprio."
+      ]
+    ],
+    "emotion_adult": [
+      [
+        12456,
+        "Cuidado e intimidade do casal."
+      ],
+      [
+        15234,
+        "Reciprocidade expressa por Miren."
+      ]
+    ],
+    "wonder_payoff": [
+      [
+        13270,
+        "Desvio parcial demonstrado, voo não demonstrado."
+      ],
+      [
+        14561,
+        "Escala sensorial da criação material."
+      ]
+    ],
+    "exposition": [
+      [
+        12900,
+        "Subtotal de escolhas não equivale a censo."
+      ],
+      [
+        15066,
+        "Fundação não equivale a estrutura profissional já concluída."
+      ]
+    ]
+  },
+  "coherence": "Preservar continuidade material e autonomia. Residência não é censo, formação não é patente, comando definitivo não foi conferido, voo não foi demonstrado, a finalidade ancestral segue desconhecida.",
+  "magic": 14541,
+  "review": {
+    "continuity": [
+      12444,
+      "A manhã seguinte começa na Base Aurora."
+    ],
+    "causality": [
+      12900,
+      "Capacidade verificada antes das escolhas residenciais."
+    ],
+    "identity_voice": [
+      12922,
+      "Lucas distingue verdade de projeção."
+    ],
+    "relationships": [
+      15234,
+      "Vínculo recíproco com Miren."
+    ],
+    "power_inventory": [
+      14837,
+      "Manifestação material, não criação de novas vidas."
+    ],
+    "world_agency": [
+      14223,
+      "Investigação independente de Renshar."
+    ],
+    "sensory_wonder": [
+      14561,
+      "Implantação percebida pela luz na paisagem."
+    ],
+    "arc_payoff": [
+      15064,
+      "Fundação da organização espacial."
+    ],
+    "knowledge_location": [
+      15194,
+      "Renshar permanece com conhecimento próprio."
+    ]
+  },
+  "fantasy": [
+    14561,
+    14875,
+    "A luz desenha a paisagem e as estruturas tornam-se visíveis.",
+    "Lucas reage à escala da criação.",
+    "Profissionais e companheiros desenvolvem atividades próprias e preservam os setores existentes.",
+    "Implantação material de Horizon Space sem lançamento."
+  ],
+  "evolution": [
+    "Aurelith",
+    13280,
+    "Escolhe aprender a utilizar a manifestação.",
+    "Inicia desenvolvimento voluntário, sem atribuição de patente ou domínio de voo."
+  ],
+  "independent": [
+    "Forja desenvolve módulo de ensaio ferroviário sem aprovar transporte efetivo.",
+    "Varo formaliza a retirada judicial e conduz a próxima etapa de integração.",
+    "Velkar e sua comitiva abrem passagem ancestral em Renshar e mantêm investigação própria.",
+    "Artistas e novos moradores continuam atividades próprias."
+  ],
+  "unknowns": [
+    "Censo total, ocupação, adesão militar e capacidade integral não conciliados.",
+    "Nomeação definitiva de Marechal Supremo pendente.",
+    "Voo de Aurelith, lançamento espacial e órbita não demonstrados.",
+    "Finalidade e autoria do mecanismo ancestral desconhecidas.",
+    "Atribuição da última fala divergente entre manuscrito editorial e exportação literal; preservar ambas."
+  ],
+  "events": [
+    [
+      12456,
+      "05h53",
+      598,
+      "Lucas acorda na Base Aurora junto de Miren, com fadiga reduzida e recuperação ainda em andamento.",
+      "PRIVADO_PERSONAGEM",
+      [
+        "Lucas",
+        "Miren"
+      ]
+    ],
+    [
+      12528,
+      "06h41",
+      598,
+      "Dovara Albacrest demonstra interesse em cultivar plantas e escolhe o próprio nome.",
+      "PUBLICO",
+      [
+        "Dovara"
+      ]
+    ],
+    [
+      12558,
+      "06h41",
+      598,
+      "Kethara Elarmere experimenta imitar o canto de uma ave e desperta a curiosidade dos companheiros.",
+      "PUBLICO",
+      [
+        "Kethara",
+        "Seraphyne"
+      ]
+    ],
+    [
+      12574,
+      "06h41",
+      598,
+      "Aurelith prepara café e oferece uma xícara a Lucas.",
+      "PUBLICO",
+      [
+        "Aurelith",
+        "Lucas"
+      ]
+    ],
+    [
+      12676,
+      "07h32",
+      598,
+      "Transportes de visita voluntária ao Horizonte Aberto mantêm horários, retorno e acolhimento de quem fica.",
+      "PUBLICO",
+      []
+    ],
+    [
+      12744,
+      "08h24",
+      598,
+      "Horizonte Aberto recebe visitantes em infraestrutura existente, sem nova criação do distrito.",
+      "PUBLICO",
+      []
+    ],
+    [
+      12884,
+      "10h06",
+      598,
+      "Dovara confirma escolha de residência habitual no Horizonte Aberto após verificação.",
+      "PRIVADO_PERSONAGEM",
+      [
+        "Dovara"
+      ]
+    ],
+    [
+      12886,
+      "10h06",
+      598,
+      "Brenara confirma separadamente sua escolha residencial.",
+      "PRIVADO_PERSONAGEM",
+      [
+        "Brenara"
+      ]
+    ],
+    [
+      12900,
+      "10h06",
+      598,
+      "286 decisões residenciais conciliadas com capacidade e serviços verificados; censo total e ocupação não inferidos.",
+      "PUBLICO",
+      [
+        "Lysa",
+        "Kael",
+        "Lucas"
+      ]
+    ],
+    [
+      12914,
+      "10h06",
+      598,
+      "Linhagem mínima conhecida de 10.312 origens não equivale à população nem ao efetivo militar.",
+      "PUBLICO",
+      [
+        "Lysa",
+        "Kael",
+        "Lucas"
+      ]
+    ],
+    [
+      12968,
+      "10h39",
+      598,
+      "Horizonte de Ferro Arcano possui 31,6 quilômetros ensaiados; expansão distinta do ramal logístico.",
+      "PUBLICO",
+      [
+        "Brannik",
+        "Sael"
+      ]
+    ],
+    [
+      12988,
+      "10h39",
+      598,
+      "Módulo logístico tem verificações de bancada; transporte ferroviário efetivo ainda não aprovado.",
+      "PUBLICO",
+      [
+        "Brannik",
+        "Sael"
+      ]
+    ],
+    [
+      13254,
+      null,
+      598,
+      "Primeira manifestação das Asas da Aurora é nomeada por Lucas.",
+      "PUBLICO",
+      [
+        "Lucas",
+        "Aurelith",
+        "Seraphyne"
+      ]
+    ],
+    [
+      13270,
+      null,
+      598,
+      "Desvio parcial de corrente arcana em treino; voo e limites não demonstrados.",
+      "PUBLICO",
+      [
+        "Aurelith",
+        "Astra"
+      ]
+    ],
+    [
+      13346,
+      "12h36",
+      598,
+      "Varo retira legitimamente sua aceitação da futura presidência judicial; instituição conserva autonomia.",
+      "PUBLICO",
+      [
+        "Varo"
+      ]
+    ],
+    [
+      13348,
+      "12h36",
+      598,
+      "Varo conduz próxima etapa de integração e proposta de comando unificado, sem nomeação definitiva como Marechal Supremo.",
+      "PUBLICO",
+      [
+        "Varo"
+      ]
+    ],
+    [
+      13414,
+      "13h18",
+      598,
+      "Oito ordens recebem referências visuais iniciais de formação.",
+      "PUBLICO",
+      []
+    ],
+    [
+      13448,
+      "13h18",
+      598,
+      "Interessados recebem insígnias sem patente, conforme escolhas voluntárias de formação.",
+      "PUBLICO",
+      [
+        "Aurelith",
+        "Seraphyne",
+        "Theryon",
+        "Dravenn"
+      ]
+    ],
+    [
+      13490,
+      "14h02",
+      598,
+      "Bastião Primordial é criado e nomeado.",
+      "PUBLICO",
+      [
+        "Lucas",
+        "Varo"
+      ]
+    ],
+    [
+      13538,
+      "14h02",
+      598,
+      "Primeiro Juramento é nomeado após ensaio cooperativo voluntário de defesa.",
+      "PUBLICO",
+      [
+        "Lucas",
+        "Varo",
+        "Rhem",
+        "Caedren",
+        "Astra"
+      ]
+    ],
+    [
+      13787,
+      "16h04",
+      598,
+      "Third Arc existe materialmente junto da área cultural e comercial já liberada.",
+      "PUBLICO",
+      [
+        "Lucas"
+      ]
+    ],
+    [
+      13907,
+      "17h12",
+      598,
+      "Primeira apresentação musical desenvolve sequência iniciada nas férias em Calderva.",
+      "PUBLICO",
+      [
+        "Lucas",
+        "Miren"
+      ]
+    ],
+    [
+      14043,
+      "16h28",
+      598,
+      "Velkar aplica Ruptura Soberana de maneira específica sobre vínculo percebido na passagem ancestral.",
+      "PRIVADO_PERSONAGEM",
+      [
+        "Velkar",
+        "Orelia",
+        "Lethira",
+        "Serakh"
+      ]
+    ],
+    [
+      14223,
+      null,
+      598,
+      "Passagem ancestral aberta e mecanismo geométrico descoberto; finalidade não identificada.",
+      "PRIVADO_PERSONAGEM",
+      [
+        "Velkar",
+        "Orelia",
+        "Lethira",
+        "Serakh"
+      ]
+    ],
+    [
+      14349,
+      "18h49",
+      598,
+      "Rumo declara interesse voluntário em desenvolver futuras missões espaciais.",
+      "PUBLICO",
+      [
+        "Rumo",
+        "Lucas"
+      ]
+    ],
+    [
+      14381,
+      "18h49",
+      598,
+      "Corredores aéreos e acessos existentes são preservados na implantação espacial.",
+      "PUBLICO",
+      []
+    ],
+    [
+      14837,
+      "20h17",
+      598,
+      "Implantação material de infraestrutura espacial, sem novas origens pessoais.",
+      "PUBLICO",
+      [
+        "Lucas",
+        "Miren"
+      ]
+    ],
+    [
+      15064,
+      null,
+      598,
+      "Horizon Space formalmente fundada com participantes voluntários; estrutura profissional ainda em desenvolvimento.",
+      "PUBLICO",
+      [
+        "Lucas"
+      ]
+    ],
+    [
+      15076,
+      null,
+      598,
+      "Rumo confirma interesse voluntário nas futuras missões.",
+      "PUBLICO",
+      [
+        "Rumo"
+      ]
+    ],
+    [
+      15194,
+      "23h06",
+      598,
+      "Renshar conserva registros e tem nova via de investigação; sem compartilhar automaticamente o conhecimento com Aurora.",
+      "PRIVADO_PERSONAGEM",
+      [
+        "Velkar",
+        "Lethira",
+        "Serakh"
+      ]
+    ],
+    [
+      15264,
+      "23h18",
+      598,
+      "Encerramento do Capítulo XII, com Lucas e Miren na Base Aurora.",
+      "PRIVADO_PERSONAGEM",
+      [
+        "Lucas",
+        "Miren"
+      ]
+    ]
+  ],
+  "attributes": [
+    [
+      "lucas",
+      12456,
+      "condition",
+      "Fadiga diminuída desde avaliação de Maelis; ainda sente cansaço ao levantar depressa.",
+      598,
+      "05h53",
+      "PRIVATE_CHARACTER"
+    ],
+    [
+      "Aurelith Vaelora",
+      13270,
+      "asas_da_aurora",
+      "Primeiro desvio parcial em treinamento; voo, sustentação e limites não demonstrados.",
+      598,
+      null,
+      "WORLD"
+    ],
+    [
+      "varo",
+      13346,
+      "judicial_status",
+      "Retirada legítima da aceitação da futura presidência; autonomia do Judiciário preservada.",
+      598,
+      "12h36",
+      "WORLD"
+    ],
+    [
+      "varo",
+      13348,
+      "comando_unificado",
+      "Conduz integração e proposta de comando unificado; designação definitiva como Marechal Supremo pendente.",
+      598,
+      "12h36",
+      "WORLD"
+    ],
+    [
+      "varo",
+      13542,
+      "primeiro_juramento",
+      "Primeira aplicação de proteção ampliada por equipamento e cooperação voluntária.",
+      598,
+      "14h02",
+      "WORLD"
+    ],
+    [
+      "velkar",
+      14223,
+      "renshar_investigacao",
+      "Passagem aberta, aplicação específica da Ruptura Soberana, mecanismo geométrico de finalidade desconhecida.",
+      598,
+      null,
+      "PRIVATE_CHARACTER"
+    ]
+  ],
+  "appearances": [
+    [
+      "lucas",
+      12444,
+      "base-aurora",
+      598,
+      "05h53",
+      "PRIVATE_CHARACTER"
+    ],
+    [
+      "miren",
+      12444,
+      "base-aurora",
+      598,
+      "05h53",
+      "PRIVATE_CHARACTER"
+    ],
+    [
+      "Aurelith Vaelora",
+      12574,
+      "base-aurora",
+      598,
+      "06h41",
+      "WORLD"
+    ],
+    [
+      "lucas",
+      13018,
+      "base-aurora",
+      598,
+      "11h47",
+      "WORLD"
+    ],
+    [
+      "velkar",
+      14043,
+      "renshar",
+      598,
+      "16h28",
+      "PRIVATE_CHARACTER"
+    ],
+    [
+      "lucas",
+      15184,
+      "base-aurora",
+      598,
+      "23h06",
+      "PRIVATE_CHARACTER"
+    ],
+    [
+      "miren",
+      15184,
+      "base-aurora",
+      598,
+      "23h06",
+      "PRIVATE_CHARACTER"
+    ]
+  ],
+  "assets": [
+    [
+      "Bastião Primordial",
+      "bastiao-primordial",
+      [
+        "Arsenal",
+        "Magia e poderes"
+      ],
+      13490,
+      "estado_d598",
+      "Materializado e ensaiado sob carga controlada."
+    ],
+    [
+      "O Primeiro Juramento",
+      "primeiro-juramento",
+      [
+        "Magia e poderes"
+      ],
+      13538,
+      "estado_d598",
+      "Primeiro ensaio cooperativo voluntário; não implica controle da vontade."
+    ],
+    [
+      "Asas da Aurora",
+      "asas-da-aurora",
+      [
+        "Magia e poderes"
+      ],
+      13270,
+      "estado_d598",
+      "Desvio parcial em ensaio; sem voo demonstrado."
+    ],
+    [
+      "Third Arc",
+      "third-arc",
+      [
+        "Ambientes",
+        "Cultura e economia"
+      ],
+      13787,
+      "estado_d598",
+      "Edifício existente com primeira apresentação musical."
+    ],
+    [
+      "Horizon Space",
+      "horizon-space",
+      [
+        "Organizações",
+        "Tecnologia"
+      ],
+      15064,
+      "estado_d598",
+      "Fundação e implantação material; sem lançamento ou órbita."
+    ],
+    [
+      "Ferrovia dos Dois Horizontes",
+      "ferrovia-dos-dois-horizontes",
+      [
+        "Tecnologia",
+        "Atlas mundial"
+      ],
+      12988,
+      "estado_d598",
+      "Estudo paralelo e módulo logístico em bancada; extensão não construída."
+    ]
+  ],
+  "population": {
+    "12470": [
+      "HISTORICAL",
+      12470
+    ],
+    "12696": [
+      "HISTORICAL",
+      12696
+    ],
+    "12878": [
+      "HISTORICAL",
+      12878
+    ],
+    "12904": [
+      "HYPOTHETICAL",
+      12906
+    ],
+    "12906": [
+      "HYPOTHETICAL",
+      12906
+    ],
+    "12918": [
+      "ESTIMATE",
+      12918
+    ],
+    "14835": [
+      "HYPOTHETICAL",
+      14835
+    ],
+    "15208": [
+      "HISTORICAL",
+      15208
+    ]
+  }
+}
