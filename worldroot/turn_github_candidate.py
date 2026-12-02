@@ -187,3 +187,33 @@ def check_cached_regression(api,receipt,inputs):
         job_name=receipt["job_name"],step_name=receipt["step_name"])
     need(actual==receipt,"CACHE_RECEIPT_CHANGED")
     return actual
+
+def verify_attested_regression(api,*,run_id,workflow,branch,actor,inputs,job_name,step_name,read_job_log):
+    """Revalidate actual successful CI job and its emitted exact-input attestation.
+
+    read_job_log MUST be a trusted authenticated adapter to that exact job's log.
+    The caller must pin the reviewed workflow and trust the hosted CI boundary.
+    Synthetic evidence never authorizes reuse for a production corpus.
+    """
+    need(callable(read_job_log),"TRUSTED_JOB_LOG_READER_REQUIRED")
+    receipt=regression_receipt(api,run_id=run_id,workflow=workflow,branch=branch,
+        actor=actor,inputs=inputs,job_name=job_name,step_name=step_name)
+    raw=read_job_log(receipt["job_id"])
+    need(isinstance(raw,str) and len(raw.encode())<=32_000_000,"INVALID_JOB_LOG")
+    prefix="R36_1_REGRESSION_ATTESTATION="
+    # GitHub log lines have timestamps; require exact JSON following marker.
+    rows=[]
+    for line in raw.splitlines():
+        marker=line.find(prefix+"{")
+        if marker>=0:
+            try:rows.append(json.loads(line[marker+len(prefix):]))
+            except (ValueError,TypeError):raise ValueError("INVALID_REGRESSION_ATTESTATION") from None
+    need(len(rows)==1,"UNIQUE_REGRESSION_ATTESTATION_REQUIRED")
+    att=rows[0]
+    need(att.get("schema")=="worldroot-synthetic-regression-attestation-v1" and
+         att.get("run_id")==int(run_id) and att.get("run_attempt")==receipt["run_attempt"] and
+         att.get("inputs")==inputs and att.get("cache_key")==receipt["cache_key"] and
+         att.get("synthetic_only") is True and att.get("production_cache_authorized") is False,
+         "REGRESSION_ATTESTATION_MISMATCH")
+    return {**receipt,"attestation_sha256":seal(att),"synthetic_cache_validated":True,
+            "production_cache_authorized":False,"cache_reuse_authorized":False}
