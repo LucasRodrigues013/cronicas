@@ -8,7 +8,26 @@
 2. **SAVE:** ao receber a escolha real, fecha a parte anterior pelo runtime. Prepara a parte seguinte pelo mecanismo vigente. Grava os segmentos exatos em `production/<id>/segments/` conforme o contrato R35, antes de apresentação final; preserva o manuscrito e o menu completos no inbox autenticado. Cada escrita tem retorno verificado. A gravação dos segmentos é proteção contra perda, não aprovação literária ou promoção canônica. Não regenerar nem sobrescrever segmento imutável para corrigir metadado.
 3. **PLAY:** chama os validadores existentes pelo runtime e aguarda resultado efetivo dentro da execução disponível. Relê o texto arquivado, manifesto e recibo SHA-256. Só entrega como episódio oficial salvo após confirmação; se falhar, conserva a fonte, informa pendência e corrige o metadado específico. O usuário não precisa pedir save manual. A escolha seguinte continua sendo a única autorização de fechamento.
 
-**Limite real:** não existe hook automático ChatGPT → GitHub; o conector precisa ser chamado em cada turno. Este README documenta a disciplina de execução, não garante que todo chat a invocará. A futura simplificação de gates deve separar persistência bruta de homologação editorial, sem reduzir integridade, autorização ou continuidade; mudanças de código exigem testes e aprovação específica. Não iniciar D599 sem a escolha real do D598.
+**Limite real:** não existe hook automático ChatGPT → GitHub; o conector precisa ser chamado em cada turno. Este README documenta a disciplina de execução, não garante que todo chat a invocará. A política operacional vigente já distingue persistência bruta de homologação editorial; a nova rotina ponta a ponta ainda requer comprovação. Mudanças de código exigem testes e aprovação específica. Não iniciar D599 sem a escolha real do D598.
+
+
+## WORLDROOT Command System — interface operacional R36 (02/12/2026)
+
+Comandos são atalhos interpretados pelo assistente conectado, não novos endpoints ou um runtime paralelo. A política viva em `ops/ENGINE_PUBLISHING_POLICY.json` prevalece; nenhum comando ignora gates, escolhe pelo autor ou autoriza retcon.
+
+| Comando | Operação |
+|---|---|
+| /PLAY | LOAD → escolha real (quando presente) → fechamento anterior → preparação → geração e SAVE bruto → inbox → validação nativa → leitura remota → entrega. |
+| /LOAD | Consultar HEAD, RESUME, política/pin, recibo e fontes necessárias; somente leitura. |
+| /SAVE | Persistir fonte exata disponível e conferir retorno; se já salva, verificar idempotentemente. Não inventar texto nem promover cânone. |
+| /STATUS | Informar estado remoto, save bruto/validado/canônico e falhas reais; somente leitura. |
+| /REPAIR | Reexecutar somente a fase pendente mediante os gatilhos vigentes, conservando fonte e escolhas; sem gerar nova narrativa. |
+| /AUDIT | Auditoria explícita; não alterar cânone nem iniciar episódio. |
+| /SYNC | Comparar chat e fonte remota quando a fonte literal estiver acessível; recuperar somente conteúdo comprovado, não inferir lacunas. |
+| /CODEX | Consultar fontes verificadas do elenco, mundo, poderes, inventário e conhecimento; somente leitura. |
+
+Linguagem natural equivalente também aciona os comandos. Uma escolha real do autor implica /PLAY; /PLAY sem nova escolha apenas retoma a apresentação do último episódio salvo e seu menu, sem avançar HEAD. Em todo turno narrativo, executar LOAD e SAVE como etapas obrigatórias, não como solicitações adicionais ao jogador. Em falha: manter o texto bruto já persistido, declarar status real, corrigir somente o necessário e impedir entrega oficial até o recibo. Não confundir memória contextual com banco canônico. Não prometer captura automática de chat: a chamada real do conector é obrigatória.
+
 
 
 **WORLDROOT R27 · CONTRATO OBRIGATÓRIO DE GRAVAÇÃO INTEGRAL**
