@@ -160,11 +160,16 @@ jobs:
               def publish():
                   with tempfile.TemporaryDirectory() as d:
                       remote=Path(d)/"replay.git";remote.mkdir();bridge.git(remote,"init","--bare","--quiet")
+                      # Disposable shallow checkout: allow only this local receiver to record its shallow boundary.
+                      bridge.git(remote,"config","receive.shallowUpdate","true")
                       ref="refs/heads/synthetic-r36-1/historical"
+                      print("REPLAY_GIT_STAGE",flush=True)
                       git("add","-A")
                       git("-c","user.name=isolated-replay","-c","user.email=replay@example.invalid","commit","-m","isolated historical replay only")
                       commit=git("rev-parse","HEAD").decode().strip()
+                      print("REPLAY_GIT_PUSH_LOCAL",flush=True)
                       git("push",str(remote),"HEAD:"+ref)
+                      print("REPLAY_GIT_READBACK_LOCAL",flush=True)
                       must(bridge.git(remote,"rev-parse",ref).decode().strip()==commit,"REMOTE_REF_MISMATCH")
                       class LocalAPI:
                           def read_bytes(self,rev,path):
