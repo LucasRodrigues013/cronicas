@@ -98,6 +98,20 @@ def actual_preparation(legacy,head):
     return result["preparation_sha256"]
 
 class NativeTransportTests(unittest.TestCase):
+    def test_public_audit_dispatch_only_exact_allowlisted_code(self):
+        workflow=(Path(__file__).resolve().parents[1]/".github/workflows/worldroot-orchestrator.yml").read_bytes()
+        fake=MemoryAPI({".github/workflows/worldroot-orchestrator.yml":workflow},private=False)
+        api=gh.GitHubREST("LucasRodrigues013/cronicas",send=fake)
+        self.assertEqual(api.dispatch_public_candidate_audit(PIN),"123")
+        self.assertEqual([p for m,p in fake.calls if m=="POST"],
+                         ["/actions/workflows/worldroot-orchestrator.yml/dispatches"])
+        fake.calls.clear()
+        fake.files[".github/workflows/worldroot-orchestrator.yml"]=b"changed"
+        with self.assertRaisesRegex(ValueError,"UNREVIEWED_AUDIT_WORKFLOW"):
+            api.dispatch_public_candidate_audit(PIN)
+        self.assertFalse(any(m=="POST" for m,p in fake.calls))
+        with self.assertRaisesRegex(ValueError,"AUDIT_REPOSITORY_MISMATCH"):
+            gh.GitHubREST("other/repo",send=fake).dispatch_public_candidate_audit(PIN)
     def test_privacy_blocks_dispatch_before_post(self):
         fake=MemoryAPI(private=False);api=gh.GitHubREST("owner/repo",send=fake)
         with self.assertRaisesRegex(ValueError,"ARCHIVE_VISIBILITY_HOLD"):
