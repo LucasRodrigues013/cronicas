@@ -21,6 +21,9 @@ def read(root,day):
     return m,d,lambda n:lines[n-d["range"][0]]
 def scene_no(n,cfg):return max(i for i,b in enumerate(cfg["bounds"],1) if b<=n)
 def norm_line(line,day):
+    # Complete SVG-only lines are presentation assets, not narrative. Their
+    # original text and positions remain in the export and provenance map.
+    if re.fullmatch(r"<svg\b.*</svg>",line):return ""
     line=re.sub(r"^([IVX]{1,8})\. (.+)$",r"## \1 — \2",line)
     # D597 exact hash uses the same transport normalization as D596.
     if day==597:return re.sub(r"^([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ .'-]{1,44}) - (.+)$",r"**\1 -** \2",line)
