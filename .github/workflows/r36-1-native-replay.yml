@@ -1,0 +1,181 @@
+name: WORLDROOT R36.1 - three exact historical native replays
+on:
+  push:
+    branches: [worldroot/r36-1-turn-candidate]
+    paths: ['.github/workflows/r36-1-native-replay.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.repository == 'LucasRodrigues013/cronicas' && github.actor == 'LucasRodrigues013' && github.ref == 'refs/heads/worldroot/r36-1-turn-candidate'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - day: 596
+            baseline: '7c378f030cb2c297840f1be07cd7bba3df580f5a'
+            episode: LVI-C12-PIII-D596-R2-AUTHOR-SOURCE
+            previous: LVI-C12-PII-D595-AUTHOR-SOURCE
+            sequence: 66
+            option: 1
+          - day: 597
+            baseline: 'b7768a5f9ba2212ddab92777a62915c996fe9ba8'
+            episode: LVI-C12-PIV-D597-R2-AUTHOR-SOURCE
+            previous: LVI-C12-PIII-D596-R2-AUTHOR-SOURCE
+            sequence: 67
+            option: 4
+          - day: 598
+            baseline: 'b103365ab6cf351e56b8322b9d14972280fe952d'
+            episode: LVI-C12-PV-D598-AUTHOR-SOURCE
+            previous: LVI-C12-PIV-D597-R2-AUTHOR-SOURCE
+            sequence: 68
+            option: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '3da3be4754dac7fc1e590e72e9715a27fc90f342'
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ matrix.baseline }}
+          path: archive
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '51b7acc0dcc794779a17d9c2034c72412636cc23'
+          path: reference
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9f7ef4adc1b73c576e8d5394de1c19772cb592e7'
+          path: omega-data
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9dd632fb0bcd84dfce5b631013fdc67d7492ac5d'
+          path: fc-baseline
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Rebuild exact OMEGA locator pack
+        run: |
+          cd omega-data
+          python -m worldroot.omega_operational_export --archive-root ../fc-baseline --output "$RUNNER_TEMP/fc-index.json" > "$RUNNER_TEMP/omega.log" 2>&1
+      - name: Replay all native gates and verify exact immutable source and real choice
+        env:
+          PYTHONPATH: engine
+          PYTHONDONTWRITEBYTECODE: '1'
+          WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
+          EPISODE: ${{ matrix.episode }}
+          PREVIOUS: ${{ matrix.previous }}
+          SEQUENCE: ${{ matrix.sequence }}
+          OPTION: ${{ matrix.option }}
+          BASELINE: ${{ matrix.baseline }}
+          ENGINE: '3da3be4754dac7fc1e590e72e9715a27fc90f342'
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,tempfile,sys
+          from pathlib import Path
+          from worldroot import unified_runtime as u
+          from worldroot import turn_native_candidate as bridge
+          from worldroot import turn_execution_candidate as tx
+          from worldroot import turn_github_candidate as gh
+          from worldroot.r33_runtime import digest
+          root=Path("archive").resolve(); reference=Path("reference").resolve()
+          episode=os.environ["EPISODE"]; prev=os.environ["PREVIOUS"]; seq=int(os.environ["SEQUENCE"]); pin=os.environ["ENGINE"]
+          g=u.g; load=g.load; phases=[]; current="INIT"
+          def sha(raw):return hashlib.sha256(raw).hexdigest()
+          def must(ok,code):
+              if not ok:raise ValueError(code)
+          def step(name,fn):
+              global current
+              current=name;start=time.monotonic()
+              print("REPLAY_PHASE_START",name,flush=True)
+              result=fn()
+              phases.append({"phase":name,"seconds":round(time.monotonic()-start,3)})
+              print("REPLAY_PHASE_OK",name,flush=True)
+              return result
+          def git(*args):return bridge.git(root,*args)
+          def exact(rel):
+              raw=(reference/rel).read_bytes()
+              bridge.immutable_bytes(root,rel,raw)
+              return raw
+          try:
+              must(git("rev-parse","HEAD").decode().strip()==os.environ["BASELINE"],"BASELINE_MISMATCH")
+              must(subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()==pin,"ENGINE_MISMATCH")
+              git("remote","remove","origin")
+              head=load(root/"canon/HEAD.json");head_raw=(root/"canon/HEAD.json").read_bytes()
+              must(head["episode_id"]==prev and head["sequence"]==seq,"HEAD_MISMATCH")
+              must(not (root/"episodes"/episode/"draft/manifesto_imutavel.json").exists(),"ALREADY_ARCHIVED")
+              # Local config only; historical snapshot remains intact in Git.
+              policy_path=root/u.POLICY;policy=load(policy_path)
+              policy["engine_code_commit"]=pin
+              for key in ("r36_convergence","r36_maturity","world_simulation","unified_runtime"):
+                  if key in policy:policy[key]["engine_commit"]=pin
+              policy_path.write_bytes(g.canonical(policy))
+              step("LOAD",lambda:u.verify_base(root,prev,seq,pin))
+              prior_choice=f"choices/{prev}/option-{os.environ['OPTION']}.json"
+              prior=load(root/prior_choice)
+              must((root/prior_choice).read_bytes()==(reference/prior_choice).read_bytes(),"PRIOR_CHOICE_NOT_EXACT")
+              must(prior["author_source"]=="USER_MESSAGE","PRIOR_CHOICE_NOT_AUTHOR")
+              step("CHOICE_AND_PRIOR_CLOSE",lambda:g.verify_db(root,head))
+              reqpath=f"requests/{episode}.json";exact(reqpath);request=load(root/reqpath)
+              prep_path=root/"preparations"/(episode+".json")
+              original_prep=(reference/"preparations"/(episode+".json")).read_bytes()
+              if prep_path.exists():
+                  must(prep_path.read_bytes()==original_prep,"HISTORICAL_PREPARATION_CONFLICT")
+                  # Recompute from the immutable request in disposable checkout only.
+                  prep_path.unlink()
+              prepared=step("PREPARE",lambda:bridge.native_phase(root,"PREPARE",episode,prev,seq,pin,request=request,choice=prior))
+              must(prep_path.read_bytes()==original_prep,"REPLAY_PREPARATION_BYTES_MISMATCH")
+              must((root/"canon/HEAD.json").read_bytes()==head_raw,"PREPARE_CHANGED_HEAD")
+              inbox=f"inbox/{episode}.json";payload=load(reference/inbox)
+              must(payload["r33_review"]["preparation_sha256"]==prepared["preparation_sha256"],"INBOX_PREPARATION_MISMATCH")
+              segments=[(reference/r["path"]).read_text(encoding="utf-8") for r in payload["longform_segments"]]
+              original_story=(reference/"episodes"/episode/"draft/narrativa_integral.md").read_bytes()
+              must(payload["full_text"].encode()==original_story,"SOURCE_PARITY")
+              step("GENERATE_EXACT_HISTORICAL_REPLAY",lambda:must("".join(segments)==payload["prose"],"SEGMENT_PARITY"))
+              saved=step("SAVE_RAW",lambda:bridge.stage_raw(root,episode,segments,payload))
+              must(saved["story_sha256"]==sha(original_story),"RAW_HASH_MISMATCH")
+              must((root/inbox).read_bytes()==(reference/inbox).read_bytes(),"INBOX_BYTES_MISMATCH")
+              archived=step("ARCHIVE_NATIVE",lambda:bridge.native_phase(root,"ARCHIVE",episode,prev,seq,pin))
+              must(archived["source_sha256"]==sha(original_story),"ARCHIVE_HASH_MISMATCH")
+              must((root/"canon/HEAD.json").read_bytes()==head_raw,"ARCHIVE_CHANGED_HEAD")
+              step("VERIFY_NATIVE",lambda:bridge.native_phase(root,"VERIFY",episode,prev,seq,pin))
+              # Actual existing historical choice, copied exactly only after archive.
+              next_choice=f"choices/{episode}/option-4.json"
+              must(not (root/next_choice).exists(),"CHOICE_ALREADY_PRESENT")
+              exact(next_choice);must(load(root/next_choice)["author_source"]=="USER_MESSAGE","NEXT_CHOICE_NOT_AUTHOR")
+              closed=step("CLOSE_HISTORICAL_CHOICE",lambda:bridge.native_phase(root,"CLOSE",episode,prev,seq,pin))
+              newhead=load(root/"canon/HEAD.json")
+              must(newhead["episode_id"]==episode and newhead["sequence"]==seq+1,"CLOSURE_MISMATCH")
+              expected_closure=load(reference/"canon/episodes"/(episode+".json"))
+              must(load(root/"canon/episodes"/(episode+".json"))==expected_closure,"HISTORICAL_CLOSURE_BYTES_MISMATCH")
+              step("VERIFY_CLOSED_NATIVE",lambda:bridge.native_phase(root,"VERIFY",episode,episode,seq+1,pin))
+              # All changes go to a local disposable bare Git remote, never GitHub.
+              def publish():
+                  with tempfile.TemporaryDirectory() as d:
+                      remote=Path(d)/"replay.git";remote.mkdir();bridge.git(remote,"init","--bare","--quiet")
+                      ref="refs/heads/synthetic-r36-1/historical"
+                      git("add","-A")
+                      git("-c","user.name=isolated-replay","-c","user.email=replay@example.invalid","commit","-m","isolated historical replay only")
+                      commit=git("rev-parse","HEAD").decode().strip()
+                      git("push",str(remote),"HEAD:"+ref)
+                      must(bridge.git(remote,"rev-parse",ref).decode().strip()==commit,"REMOTE_REF_MISMATCH")
+                      class LocalAPI:
+                          def read_bytes(self,rev,path):
+                              return bridge.git(remote,"show",rev+":"+path)
+                      result=gh.reader_readback(LocalAPI(),commit,episode,expected_story_sha=sha(original_story),expected_head=newhead)
+                      must(result["story_sha256"]==sha(original_story),"REMOTE_STORY_MISMATCH")
+                      return result
+              read=step("PLAY_READBACK_ONLY",publish)
+              print("HISTORICAL_REPLAY_RECEIPT="+json.dumps({"schema":"worldroot-r36-1-historical-replay-v1","engine":pin,"baseline":os.environ["BASELINE"],"episode":episode,"sequence":seq+1,"story_sha256":sha(original_story),"preparation_sha256":prepared["preparation_sha256"],"closure_sha256":newhead["closure_sha256"],"remote_commit":read["commit"],"readback_artifacts":len(read["artifacts"]),"phases":phases,"new_generation":False,"production_changed":False,"semantic_certification":False},sort_keys=True),flush=True)
+          except Exception as exc:
+              # No raw exception or narrative in public CI.
+              print("HISTORICAL_REPLAY_BLOCKED",current,type(exc).__name__,sha(str(exc).encode()),flush=True)
+              raise SystemExit(1)
+          PY
