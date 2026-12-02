@@ -295,8 +295,8 @@ def build(root):
           dict(**moment(1,519,"Lucas reconhece a vulnerabilidade do primeiro dia."),character="Lucas"),
           dict(**moment(1,529,"Miren valoriza a necessidade humana dos outros."),character="Miren")],non_graphic_and_agency_reviewed=True),
         "reciprocal_attraction":dict(status="applied",assessment="Afeto entre adultos estabelecidos, voluntário e não explícito.",moments=[
-          dict(**moment(1,471,"Aproximação espontânea ao despertar."),character="Lucas"),
-          dict(**moment(1,533,"Beijo após conversa emocional."),character="Lucas")],non_graphic_and_agency_reviewed=True)}
+          dict(**moment(1,471,"A aproximação espontânea ao despertar estabelece intimidade recíproca."),character="Lucas"),
+          dict(**moment(1,533,"O beijo após a conversa emocional preserva o vínculo conjugal."),character="Lucas")],non_graphic_and_agency_reviewed=True)}
     axis_moments={"cadence":[moment(1,733,"Saída da Torre conduz ao reencontro."),moment(4,2531,"Consequência física desacelera a cena grandiosa.")],
        "voice_identity":[moment(2,945,"Lucas defende diversidade com humor e linguagem própria."),moment(5,3523,"Velkar procura evidência em vez de impor uma resposta.")],
        "emotion_adult":[moment(1,533,"Afeto conjugal depois de uma conversa sobre responsabilidade."),moment(4,2531,"Amizade demonstrada no amparo físico.")],
