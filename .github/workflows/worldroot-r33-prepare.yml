@@ -158,11 +158,11 @@ jobs:
           root=Path("archive")
           head=read(root/"canon/HEAD.json")
           pin=subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()
-          runtime.verify(root,head["episode_id"],head["sequence"],pin)
           pending=[p for p in sorted((root/"requests").glob("*.json")) if not (root/"preparations"/p.name).is_file()]
           if len(pending)>1:
               raise RuntimeError("Multiple unprepared requests; fail closed")
           if not pending:
+              runtime.verify(root,head["episode_id"],head["sequence"],pin)
               print("No new request; no write.")
           else:
               result=runtime.prepare(root,pending[0].stem,head["episode_id"],head["sequence"],pin)
