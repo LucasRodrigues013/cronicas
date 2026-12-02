@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 266b6a087aad49c31f567379659af6a7b7f7bedf
+          ref: 4a9b56af2dc72ef70dad9be6019c10555f87b956
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -61,7 +61,7 @@ jobs:
           from pathlib import Path
           from worldroot import unified_runtime as u
           root=Path("archive")
-          pin="266b6a087aad49c31f567379659af6a7b7f7bedf"
+          pin="4a9b56af2dc72ef70dad9be6019c10555f87b956"
           head=u.g.load(root/"canon/HEAD.json")
           u.check_pin(root,pin)
           if head["day"]==596 and head["sequence"]==67:
@@ -106,7 +106,7 @@ jobs:
           from pathlib import Path
           from worldroot import unified_runtime as u
           root=Path("archive")
-          pin="266b6a087aad49c31f567379659af6a7b7f7bedf"
+          pin="4a9b56af2dc72ef70dad9be6019c10555f87b956"
           head=u.g.load(root/"canon/HEAD.json")
           eid="LVI-C12-PV-D598-AUTHOR-SOURCE"
           assert head["episode_id"]=="LVI-C12-PIV-D597-R2-AUTHOR-SOURCE" and head["sequence"]==68

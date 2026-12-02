@@ -289,6 +289,9 @@ def build(root,day,cfg):
         else:
             x=dict(**cand,classification="AURORA_RESIDENCE_DECISIONS",reason="Subtotal de escolhas voluntárias, não ocupação comprovada.")
             if residence.exclusion(cand,x,fl,sim):entry=x
+            if entry is None:
+                x=dict(**cand,classification="AURORA_RESIDENCE_REFERENCE",reason="Referência histórica ou saldo não alocado explicitamente separado do censo no D598.")
+                if residence.exclusion(cand,x,fl,sim):entry=x
         if entry is None:
             # Explicitly reviewed narrative line only. No automatic assumption.
             spec=cfg["population"].get(str(n))
