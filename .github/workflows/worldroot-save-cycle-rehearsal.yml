@@ -112,7 +112,7 @@ jobs:
           data=timed("BUILD_EXACT_REPLAY",lambda:builder.build(root,598,cfg))
           assert data["full_text"].encode()==raw.read_bytes()
           bad=copy.deepcopy(data["narrative_direction"])
-          bad["independent_world"]=["TEST INVALID"]
+          bad["independent_world"]=["TEST"]
           assert narrative_director.validate_direction(head,bad)["errors"]
           assert raw.read_bytes()==data["full_text"].encode() and (root/"canon/HEAD.json").read_bytes()==original
           print("FAILED_REVIEW_DOES_NOT_DESTROY_RAW_SAVE")
