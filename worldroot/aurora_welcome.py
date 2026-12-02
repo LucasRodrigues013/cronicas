@@ -129,7 +129,44 @@ def append_events(prior,target,review,lines,events):
             "individual_assignments":None})
     return sorted(out,key=lambda e:e["minute"])
 
+# Exact repeated references in the recovered D597 R2. No new event is
+# created; every reference is reconciled to the sealed aggregate evidence.
+REPEAT_REFERENCES={
+    "Dez mil pessoas.": ("shelter","accommodated","Agora contemplava as consequências daquele milagre."),
+    "A primeira casa de dez mil pessoas": ("shelter","accommodated","Operação de acolhimento · Durante a tarde e a noite"),
+    "11.000 pessoas": ("assembly","total","ENCONTRO DO NOVO HORIZONTE · PRESENÇAS NA ESPLANADA"),
+    "**LUCAS -** Vocês receberam dez mil pessoas em menos de um dia. Deram a elas comida, água, abrigo, cuidado e companhia.": ("shelter","accommodated",None),
+    "**LUCAS -** Mas eu não criei propriedades. Não criei ferramentas. Não criei dez mil pessoas para dizerem sim a tudo que eu pedir.": ("assembly","new_generation",None),
+    "Não sabia que, naquele mesmo dia, onze mil pessoas haviam contemplado uma projeção gigantesca em Aurora.": ("assembly","total",None),
+}
+LINEAGE_CONTEXT="Linhagem mínima identificada: fundadores, manifestações intermediárias recuperadas e nova geração Aurora."
+
+def repeated_reference(candidate,exclusion,lines,review):
+    e=review.get(KEY)
+    if not isinstance(e,dict) or e.get("schema")!=SCHEMA or e.get("cohort")!="aurora-g2" or e.get("source_sha256")!=review.get("source_sha256"):
+        return False
+    i=candidate.get("line")
+    if type(i) is not int or not 1<=i<=len(lines):return False
+    line=lines[i-1]
+    if not candidate.get("match") or candidate["match"] not in line:return False
+    nearby=lines[max(0,i-5):min(len(lines),i+4)]
+    if exclusion.get("classification")=="AURORA_WELCOME_LINEAGE":
+        # Historical minimum, not a demographic measurement, occupancy or
+        # additional cohort. The original checkpoint states the scope.
+        return (line=="10.312 pessoas" and candidate["value"]==10312
+                and "LEGADO DA GÊNESE" in nearby and LINEAGE_CONTEXT in nearby
+                and e.get("shelter",{}).get("accommodated")==a.TOTAL)
+    spec=REPEAT_REFERENCES.get(line)
+    if not spec or exclusion.get("classification")!="AURORA_WELCOME_AGGREGATE":return False
+    group,field,context=spec
+    if (exclusion.get("group"),exclusion.get("field"))!=(group,field) or (context and context not in nearby):return False
+    proof=e.get("evidence",{}).get(field,{})
+    return (e.get(group,{}).get(field)==candidate["value"]
+            and w.anchor_ok(lines,proof.get("line"),proof.get("anchor"))
+            and quantity(proof["anchor"],candidate["value"]))
+
 def non_population_exclusion(candidate,exclusion,lines,review):
+    if repeated_reference(candidate,exclusion,lines,review):return True
     event=review.get(KEY)
     if not isinstance(event,dict) or exclusion.get("classification")!="AURORA_WELCOME_AGGREGATE":
         return False

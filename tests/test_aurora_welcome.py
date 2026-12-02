@@ -67,4 +67,16 @@ class WelcomeTests(unittest.TestCase):
         self.assertTrue(a.non_population_exclusion(c,x,self.lines,self.review))
         self.lines[17]+=" residentes"
         self.assertFalse(a.non_population_exclusion(c,x,self.lines,self.review))
+    def test_repeated_source_references_are_not_new_population(self):
+        self.lines.extend(["ENCONTRO DO NOVO HORIZONTE · PRESENÇAS NA ESPLANADA","","11.000 pessoas","","LEGADO DA GÊNESE","","10.312 pessoas","",a.LINEAGE_CONTEXT])
+        x={"classification":"AURORA_WELCOME_AGGREGATE","group":"assembly","field":"total"}
+        candidate={"line":21,"value":11000,"match":"11.000 pessoas"}
+        self.assertTrue(a.non_population_exclusion(candidate,x,self.lines,self.review))
+        self.assertFalse(a.non_population_exclusion(dict(candidate,value=11001),x,self.lines,self.review))
+        self.lines[20]="11.000 moradores"
+        self.assertFalse(a.non_population_exclusion(candidate,x,self.lines,self.review))
+        lineage={"line":25,"value":10312,"match":"10.312 pessoas"}
+        self.assertTrue(a.non_population_exclusion(lineage,{"classification":"AURORA_WELCOME_LINEAGE"},self.lines,self.review))
+        self.lines[26]=""
+        self.assertFalse(a.non_population_exclusion(lineage,{"classification":"AURORA_WELCOME_LINEAGE"},self.lines,self.review))
 if __name__=="__main__":unittest.main()
