@@ -2,7 +2,9 @@
 
 ## Operação diária: LOAD → SAVE → PLAY
 
-**Contrato de execução simplificado (02/12/2026).** A autoridade é a branch privada `story-archive` e o pin vivo em `ops/ENGINE_PUBLISHING_POLICY.json`. Não usar snapshots impressos neste README como estado atual. As 130 regras editoriais, todos os gates nativos, escolhas reais e artefatos imutáveis continuam vigentes; esta orientação não modifica código, cânone ou esquema.
+**Visibilidade pública aprovada pelo autor (02/12/2026).** Todo o projeto, incluindo `story-archive`, permanece público por decisão expressa registrada em `ops/ENGINE_PUBLISHING_POLICY.json#repository_visibility`. Não confundir visibilidade com permissão de escrita; segredos, tokens e dados pessoais alheios ao projeto não devem ser publicados. Os identificadores históricos do cânone permanecem imutáveis. A aprovação não ativa o candidato R36.1 nem permite promover escolhas sintéticas.
+
+**Contrato de execução simplificado (02/12/2026).** A autoridade é a branch `story-archive` e o pin vivo em `ops/ENGINE_PUBLISHING_POLICY.json`. Não usar snapshots impressos neste README como estado atual. As 130 regras editoriais, todos os gates nativos, escolhas reais e artefatos imutáveis continuam vigentes; esta orientação não modifica código, cânone ou esquema.
 
 1. **LOAD:** no início de todo turno narrativo, o assistente chama realmente o conector GitHub e lê `canon/HEAD.json`, `ops/RESUME.json`, política/pin e recibo do último episódio. Recupera as fontes relevantes à escolha; não carrega todo o corpus sem necessidade. Em conflito ou indisponibilidade, não inventa estado.
 2. **SAVE:** ao receber a escolha real, fecha a parte anterior pelo runtime. Prepara a parte seguinte pelo mecanismo vigente. Grava os segmentos exatos em `production/<id>/segments/` conforme o contrato R35, antes de apresentação final; preserva o manuscrito e o menu completos no inbox autenticado. Cada escrita tem retorno verificado. A gravação dos segmentos é proteção contra perda, não aprovação literária ou promoção canônica. Não regenerar nem sobrescrever segmento imutável para corrigir metadado.
