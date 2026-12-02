@@ -44,7 +44,7 @@ jobs:
         run: |
           cd omega-data
           python -m worldroot.omega_operational_export --archive-root ../fc-baseline --output "$RUNNER_TEMP/fc-index.json"
-      - name: Recover D597 R2 through complete native gates
+      - name: Recover D597 R2 with corrected literal literary review through complete native gates
         env:
           PYTHONPATH: engine
           PYTHONDONTWRITEBYTECODE: '1'
