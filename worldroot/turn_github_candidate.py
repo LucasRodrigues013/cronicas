@@ -1,0 +1,185 @@
+"""Candidate R36.1 real transport and native readback; no auto activation.
+
+Uses GitHub REST API version 2026-03-10. A caller must supply a scoped token
+through its own authorized execution environment, never through chat text.
+Production dispatch is deliberately fail-closed while archive visibility is public.
+"""
+from __future__ import annotations
+
+import base64
+import json
+import re
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import PurePosixPath
+
+from .turn_execution_candidate import need, valid_sha, HEX40, sha, remote_readback, cache_key, seal
+from .r33_runtime import digest, persist
+from .git_cycle import check_id
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+class GitHubREST:
+    """Fixed HTTPS origin, bounded responses, no automatic retries or redirects."""
+    def __init__(self, repository, token=None, *, timeout=20, send=None):
+        need(isinstance(repository,str) and re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repository), "INVALID_REPOSITORY")
+        self.repository = repository
+        self.token = token
+        self.timeout = timeout
+        self.send = send or self._send
+
+    def _send(self, method, path, data=None):
+        headers={"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2026-03-10",
+                 "User-Agent":"WORLDROOT-R36.1-candidate"}
+        if self.token:
+            headers["Authorization"]="Bearer "+self.token
+        body=None if data is None else json.dumps(data).encode()
+        if body is not None:headers["Content-Type"]="application/json"
+        req=urllib.request.Request("https://api.github.com/repos/"+self.repository+path,
+                                   data=body,headers=headers,method=method)
+        try:
+            with urllib.request.build_opener(NoRedirect()).open(req,timeout=self.timeout) as response:
+                raw=response.read(8_000_001)
+                need(len(raw)<=8_000_000,"RESPONSE_TOO_LARGE")
+                return response.status,json.loads(raw) if raw else {}
+        except urllib.error.HTTPError as e:
+            # Never include request headers, body, server message or corpus.
+            raise RuntimeError("GITHUB_HTTP_"+str(e.code)) from None
+
+    def get(self,path):
+        code,data=self.send("GET",path,None)
+        need(code==200 and isinstance(data,dict),"GITHUB_READ_FAILED")
+        return data
+
+    def metadata(self):
+        return self.get("")
+
+    def require_private(self):
+        meta=self.metadata()
+        need(meta.get("private") is True and meta.get("visibility")=="private",
+             "ARCHIVE_VISIBILITY_HOLD")
+        return meta
+
+    def branch_commit(self,branch):
+        need(isinstance(branch,str) and bool(branch),"BRANCH_REQUIRED")
+        data=self.get("/branches/"+urllib.parse.quote(branch,safe=""))
+        commit=data.get("commit",{}).get("sha")
+        need(valid_sha(commit,HEX40),"INVALID_REMOTE_COMMIT")
+        return commit
+
+    def read_bytes(self,commit,path):
+        need(valid_sha(commit,HEX40),"IMMUTABLE_COMMIT_REQUIRED")
+        p=PurePosixPath(path)
+        need(not p.is_absolute() and ".." not in p.parts and str(p)==path,"UNSAFE_REMOTE_PATH")
+        data=self.get("/contents/"+urllib.parse.quote(path,safe="/")+"?ref="+commit)
+        need(data.get("type")=="file" and data.get("encoding")=="base64",
+             "REMOTE_FILE_UNAVAILABLE")
+        raw=base64.b64decode("".join(data["content"].split()),validate=True)
+        need(len(raw)==data.get("size"),"REMOTE_SIZE_MISMATCH")
+        return raw
+
+    def dispatch(self,workflow,ref,inputs,*,expected_commit,actor):
+        """Only private repositories; caller journals claim before invoking.
+        A 204 or ambiguous timeout must be reconciled, never blindly retried.
+        """
+        self.require_private()
+        need(self.token or self.send!=self._send,"DISPATCH_CREDENTIAL_REQUIRED")
+        need(re.fullmatch(r"[A-Za-z0-9_.-]+\.ya?ml",workflow) is not None,"WORKFLOW_FILE_REQUIRED")
+        need(self.branch_commit(ref)==expected_commit,"STALE_DISPATCH_REF")
+        code,data=self.send("POST","/actions/workflows/"+workflow+"/dispatches",
+                            {"ref":ref,"inputs":inputs,"return_run_details":True})
+        run_id=data.get("workflow_run_id") if isinstance(data,dict) else None
+        need(code in (200,201) and type(run_id) is int and run_id>0,
+             "DISPATCH_RESULT_UNKNOWN_RECONCILE")
+        self.verify_run(run_id,workflow,ref,expected_commit,actor,event="workflow_dispatch")
+        return str(run_id)
+
+    def verify_run(self,run_id,workflow,branch,commit,actor,*,event,success=False):
+        need(str(run_id).isdecimal(),"RUN_ID_REQUIRED")
+        run=self.get("/actions/runs/"+str(run_id))
+        need(run.get("id")==int(run_id) and run.get("head_sha")==commit and
+             run.get("head_branch")==branch and run.get("path","").split("@")[0]==".github/workflows/"+workflow and
+             run.get("actor",{}).get("login")==actor and run.get("event")==event,
+             "RUN_BINDING_MISMATCH")
+        if success:
+            need(run.get("status")=="completed" and run.get("conclusion")=="success",
+                 "RUN_NOT_SUCCESSFUL")
+        return run
+
+def reader_readback(api,commit,episode,*,expected_story_sha,expected_head=None):
+    """Independent exact-byte parity, not a replacement for native release gate."""
+    check_id(episode)
+    prefix="episodes/"+episode+"/draft/"
+    manifest_path=prefix+"manifesto_imutavel.json"
+    receipt_path="delivery/reader_receipts/"+episode+".json"
+    inbox_path="inbox/"+episode+".json"
+    manifest_raw=api.read_bytes(commit,manifest_path)
+    receipt_raw=api.read_bytes(commit,receipt_path)
+    inbox_raw=api.read_bytes(commit,inbox_path)
+    manifest=json.loads(manifest_raw)
+    receipt=json.loads(receipt_raw)
+    inbox=json.loads(inbox_raw)
+    story_path=prefix+"narrativa_integral.md"
+    need(manifest.get("schema")=="worldroot-episode-package-v1" and manifest.get("delivery_id")==episode,
+         "MANIFEST_ID_MISMATCH")
+    need(receipt.get("schema")=="worldroot-reader-release-receipt-v1" and receipt.get("episode_id")==episode
+         and receipt.get("status")=="ARCHIVED_DRAFT_VERIFIED_FOR_READER" and receipt.get("source_path")==story_path,
+         "READER_RECEIPT_MISMATCH")
+    need(inbox.get("delivery_id")==episode and isinstance(inbox.get("full_text"),str) and
+         isinstance(inbox.get("prose"),str) and bool(inbox["prose"].strip()) and
+         inbox["full_text"].startswith(inbox["prose"]),"INBOX_SOURCE_MISMATCH")
+    need(expected_story_sha==manifest.get("original_readback_sha256")==receipt.get("story_sha256")==
+         sha(inbox["full_text"].encode()),"STORY_HASH_MISMATCH")
+    files=manifest.get("artifacts",{})
+    need(isinstance(files,dict) and "narrativa_integral.md" in files,"MANIFEST_ARTIFACTS_REQUIRED")
+    expected={manifest_path:sha(manifest_raw),receipt_path:sha(receipt_raw),inbox_path:sha(inbox_raw)}
+    for name,entry in files.items():
+        need(PurePosixPath(name).name==name and isinstance(entry,dict),"UNSAFE_MANIFEST_ARTIFACT")
+        path=prefix+name
+        raw=api.read_bytes(commit,path)
+        need(len(raw)==entry.get("bytes") and sha(raw)==entry.get("sha256"),"MANIFEST_BYTES_MISMATCH")
+        expected[path]=entry["sha256"]
+    need(expected[story_path]==expected_story_sha,"STORY_ARTIFACT_MISMATCH")
+    records=inbox.get("longform_segments")
+    if inbox.get("metadata",{}).get("worldroot_revision")==35:
+        need(isinstance(records,list) and 2<=len(records)<=6,"R35_SEGMENTS_REQUIRED")
+        parts=[]
+        for i,record in enumerate(records,1):
+            path=f"production/{episode}/segments/{i:02d}.md"
+            need(record.get("part")==i and record.get("path")==path,"SEGMENT_ORDER_MISMATCH")
+            raw=api.read_bytes(commit,path)
+            need(len(raw)<=350000 and sha(raw)==record.get("sha256"),"SEGMENT_HASH_MISMATCH")
+            parts.append(raw);expected[path]=record["sha256"]
+        need(b"".join(parts)==inbox["prose"].encode(),"SEGMENT_PARITY_MISMATCH")
+    if expected_head is not None:
+        raw=api.read_bytes(commit,"canon/HEAD.json")
+        need(json.loads(raw)==expected_head,"STALE_REMOTE_HEAD")
+        expected["canon/HEAD.json"]=sha(raw)
+    return {"status":"REMOTE_BYTES_VERIFIED_NATIVE_GATE_STILL_REQUIRED","episode":episode,
+            "story_sha256":expected_story_sha,"commit":commit,"artifacts":expected,
+            "semantic_certification":False}
+
+def regression_receipt(api,*,run_id,workflow,branch,actor,inputs,job_name,step_name):
+    """Cache proof only for exact successful regression workflow and all pins."""
+    key=cache_key(**inputs)
+    run=api.verify_run(run_id,workflow,branch,inputs["engine"],actor,event="push",success=True)
+    data=api.get("/actions/runs/"+str(run_id)+"/jobs?filter=latest&per_page=100")
+    jobs=[j for j in data.get("jobs",[]) if j.get("name")==job_name]
+    need(len(jobs)==1 and jobs[0].get("conclusion")=="success","REGRESSION_JOB_NOT_SUCCESSFUL")
+    steps=[s for s in jobs[0].get("steps",[]) if s.get("name")==step_name]
+    need(len(steps)==1 and steps[0].get("conclusion")=="success","REGRESSION_STEP_NOT_SUCCESSFUL")
+    return {"schema":"worldroot-regression-evidence-v1","cache_key":key,"inputs":inputs,
+            "run_id":int(run_id),"run_attempt":run.get("run_attempt"),"job_id":jobs[0]["id"],
+            "workflow":workflow,"branch":branch,"actor":actor,"job_name":job_name,"step_name":step_name,
+            "skip_native_episode_gates":False,"cache_reuse_authorized":False}
+
+def check_cached_regression(api,receipt,inputs):
+    need(receipt.get("inputs")==inputs and receipt.get("cache_key")==cache_key(**inputs),"CACHE_STALE")
+    actual=regression_receipt(api,run_id=receipt["run_id"],workflow=receipt["workflow"],
+        branch=receipt["branch"],actor=receipt["actor"],inputs=inputs,
+        job_name=receipt["job_name"],step_name=receipt["step_name"])
+    need(actual==receipt,"CACHE_RECEIPT_CHANGED")
+    return actual
