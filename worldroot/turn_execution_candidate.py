@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import stat
 import re
 import sqlite3
 from contextlib import contextmanager
@@ -45,6 +47,7 @@ def schema_guard(request, choice, head, policy_text=None):
     """Read-only fast guard. Native validators retain final authority."""
     need(request.get("schema") == "worldroot-r33-request-v1" and
          request.get("project") == "CRONICAS_DE_UM_NOVO_MUNDO", "INVALID_REQUEST")
+    native.g.check_id(request.get("delivery_id", ""))
     need(request.get("head") == head, "STALE_HEAD")
     need(choice.get("schema") == "worldroot-author-choice-v1" and
          choice.get("author_source") == "USER_MESSAGE" and
@@ -111,6 +114,16 @@ class Journal:
         path = Path(path).absolute()
         need(path.parent.is_dir() and not path.is_symlink(), "UNSAFE_JOURNAL")
         need(not any((p / ".git").exists() for p in path.parents), "JOURNAL_OUTSIDE_GIT_REQUIRED")
+        need(os.name == "posix", "OWNER_ONLY_POSIX_REQUIRED")
+        if not path.exists():
+            try:
+                fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
+                os.close(fd)
+            except FileExistsError:
+                pass
+        info = path.lstat()
+        need(stat.S_ISREG(info.st_mode) and info.st_uid == os.getuid()
+             and not (info.st_mode & 0o077), "OWNER_ONLY_JOURNAL_REQUIRED")
         self.db = sqlite3.connect(path, isolation_level=None, timeout=5)
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA foreign_keys=ON")
@@ -184,11 +197,17 @@ class Journal:
             self.db.execute("INSERT INTO attempts VALUES(?,?,?,'STARTED',NULL,NULL,?)",
                             (ident, phase, attempt, time_ns()))
         return attempt
+    def claim_dispatch(self, ident, phase, attempt):
+        with self.tx():
+            self._active(ident, phase)
+            cur = self.db.execute("UPDATE attempts SET state='DISPATCHING' WHERE turn_id=? AND phase=? AND attempt=? AND state='STARTED'",
+                                  (ident, phase, attempt))
+            need(cur.rowcount == 1, "RECONCILE_FIRST")
     def attach_run(self, ident, phase, attempt, run_id):
         need(isinstance(run_id, str) and run_id.isdecimal(), "RUN_ID_REQUIRED")
         with self.tx():
             self._active(ident, phase)
-            cur = self.db.execute("UPDATE attempts SET run_id=? WHERE turn_id=? AND phase=? AND attempt=? AND state='STARTED' AND (run_id IS NULL OR run_id=?)",
+            cur = self.db.execute("UPDATE attempts SET run_id=?,state='DISPATCHED' WHERE turn_id=? AND phase=? AND attempt=? AND state IN ('DISPATCHING','DISPATCHED') AND (run_id IS NULL OR run_id=?)",
                                   (run_id, ident, phase, attempt, run_id))
             need(cur.rowcount == 1, "ATTEMPT_CONFLICT")
     def reconcile_failure(self, ident, phase, attempt, *, terminal, absence_verified, code):
@@ -199,7 +218,7 @@ class Journal:
              "RECONCILE_FIRST")
         with self.tx():
             self._active(ident, phase)
-            cur = self.db.execute("UPDATE attempts SET state='FAILED_CONFIRMED',error=? WHERE turn_id=? AND phase=? AND attempt=? AND state='STARTED'",
+            cur = self.db.execute("UPDATE attempts SET state='FAILED_CONFIRMED',error=? WHERE turn_id=? AND phase=? AND attempt=? AND state IN ('STARTED','DISPATCHING','DISPATCHED')",
                                   (code, ident, phase, attempt))
             need(cur.rowcount == 1, "ATTEMPT_CONFLICT")
     def finish(self, ident, phase, attempt, *, evidence, remote_commit=None, expected=None, read_bytes=None):
@@ -215,7 +234,7 @@ class Journal:
             row = self._active(ident, phase)
             last = self.db.execute("SELECT * FROM attempts WHERE turn_id=? AND phase=? AND attempt=?",
                                    (ident, phase, attempt)).fetchone()
-            need(last is not None and last["state"] == "STARTED", "ATTEMPT_CONFLICT")
+            need(last is not None and last["state"] in ("STARTED", "DISPATCHING", "DISPATCHED"), "ATTEMPT_CONFLICT")
             receipt = dict(turn=ident, phase=phase, attempt=attempt,
                            evidence=evidence, remote=remote, run_id=last["run_id"])
             self.db.execute("INSERT INTO receipts VALUES(?,?,?,?)",
@@ -238,6 +257,7 @@ def dispatch_explicit(journal, ident, phase, attempt, transport, workflow, ref, 
     No default network client is installed or assumed.
     """
     need(callable(transport) and bool(workflow and ref), "DISPATCH_TRANSPORT_UNAVAILABLE")
+    journal.claim_dispatch(ident, phase, attempt)
     run_id = transport(workflow, ref, inputs)
     journal.attach_run(ident, phase, attempt, str(run_id))
     return str(run_id)
