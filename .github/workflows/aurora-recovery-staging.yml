@@ -51,6 +51,7 @@ jobs:
           WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
         run: |
           set -euo pipefail
+          # Re-execute the exact reviewed recovery on a fresh isolated checkout.
           python archive/editorial/recovery/native_tools/build_later.py --archive-root archive --day 597 --engine-pin 266b6a087aad49c31f567379659af6a7b7f7bedf
       - name: Persist verified D597 recovery only on staging branch
         env:
