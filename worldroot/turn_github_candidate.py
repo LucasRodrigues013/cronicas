@@ -245,3 +245,64 @@ def verify_attested_regression(api,*,run_id,workflow,branch,actor,inputs,job_nam
          "REGRESSION_ATTESTATION_MISMATCH")
     return {**receipt,"attestation_sha256":seal(att),"synthetic_cache_validated":True,
             "production_cache_authorized":False,"cache_reuse_authorized":False}
+
+def publish_synthetic_receipts(api,*,base,run_id,attempt,bundles):
+    """Real GitHub Git Data transaction; isolated code-fixture receipts ONLY.
+
+    No narrative bytes, no user choice, no production branch, no force update.
+    The complete three-case evidence is committed atomically to a unique audit ref.
+    """
+    need(api.repository=="LucasRodrigues013/cronicas" and valid_sha(base,HEX40)
+         and type(run_id) is int and run_id>0 and type(attempt) is int and attempt>0,
+         "SYNTHETIC_PUBLICATION_SCOPE")
+    meta=api.metadata()
+    need(meta.get("private") is False and meta.get("visibility")=="public",
+         "PUBLIC_SYNTHETIC_AUDIT_ONLY")
+    need(api.branch_commit("worldroot/r36-1-turn-candidate")==base,"STALE_CANDIDATE_BASE")
+    need(isinstance(bundles,list) and len(bundles)==3,"THREE_SYNTHETIC_CASES_REQUIRED")
+    ref=f"refs/heads/audit/r36-1-synthetic-{run_id}-{attempt}"
+    expected={}
+    raw_files={}
+    for index,item in enumerate(bundles,1):
+        need(set(item)=={"case","preparation_sha256","story_sha256","local_commit","artifacts"}
+             and item["case"]==index and valid_sha(item["preparation_sha256"]) and
+             valid_sha(item["story_sha256"]) and valid_sha(item["local_commit"],HEX40)
+             and isinstance(item["artifacts"],dict) and len(item["artifacts"])==5
+             and all(isinstance(k,str) and valid_sha(v) for k,v in item["artifacts"].items()),
+             "INVALID_SYNTHETIC_EVIDENCE")
+        # Never persist paths or manuscript text received from a caller.
+        obj={"schema":"worldroot-r36-1-synthetic-receipt-v1","case":index,
+             "preparation_sha256":item["preparation_sha256"],"story_sha256":item["story_sha256"],
+             "local_commit":item["local_commit"],"artifact_hashes":sorted(item["artifacts"].values()),
+             "run_id":run_id,"run_attempt":attempt,"engine":base,
+             "production":False,"semantic_certification":False}
+        path=f"audit/r36-1-synthetic/case-{index}.json"
+        raw=__import__("json").dumps(obj,sort_keys=True,separators=(",",":")).encode()+b"\n"
+        raw_files[path]=raw
+        expected[path]=sha(raw)
+    def write(method,path,data,want):
+        code,obj=api.send(method,path,data)
+        need(code==want and isinstance(obj,dict),"GIT_DATA_WRITE_UNCONFIRMED")
+        return obj
+    parent=api.get("/git/commits/"+base)
+    tree=parent.get("tree",{}).get("sha")
+    need(valid_sha(tree,HEX40),"GIT_PARENT_TREE_REQUIRED")
+    entries=[]
+    for path,raw in sorted(raw_files.items()):
+        obj=write("POST","/git/blobs",{"encoding":"base64","content":base64.b64encode(raw).decode()},201)
+        blob=hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()
+        need(obj.get("sha")==blob,"GIT_BLOB_MISMATCH")
+        entries.append({"path":path,"mode":"100644","type":"blob","sha":blob})
+    tree_obj=write("POST","/git/trees",{"base_tree":tree,"tree":entries},201)
+    need(valid_sha(tree_obj.get("sha"),HEX40),"GIT_TREE_MISMATCH")
+    commit_obj=write("POST","/git/commits",{"message":"Synthetic R36.1 receipt evidence only",
+                         "tree":tree_obj["sha"],"parents":[base]},201)
+    commit=commit_obj.get("sha")
+    need(valid_sha(commit,HEX40),"GIT_COMMIT_MISMATCH")
+    # Unique ref creation is the atomic publication boundary; no retry on ambiguity.
+    created=write("POST","/git/refs",{"ref":ref,"sha":commit},201)
+    need(created.get("ref")==ref and created.get("object",{}).get("sha")==commit,
+         "GIT_REF_MISMATCH")
+    need(api.branch_commit(ref.removeprefix("refs/heads/"))==commit,"REMOTE_REF_MISMATCH")
+    verified=remote_readback(commit,expected,api.read_bytes)
+    return {**verified,"ref":ref,"base":base,"cases":3,"production":False}
