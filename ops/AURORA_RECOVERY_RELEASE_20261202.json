@@ -1,0 +1,40 @@
+{
+  "schema": "worldroot-aurora-controlled-release-v1",
+  "status": "PRODUCTION_PUBLISHED_REMOTE_READBACK_VERIFIED",
+  "date": "2026-12-02",
+  "author_authorization": "USER_MESSAGE_2026-12-02: fechamento definitivo, persistência remota, integração efetiva e homologação do motor",
+  "previous_production": "7b8ffdcfc2288fa51b4b02d7d68c814a840c64d3",
+  "configuration_commit": "005e2efd877e7219d9b4d6abcf1753c647b510af",
+  "verified_staging": "c530c4395a39741965c325a4088c8f89abb6304d",
+  "native_merge_commit": "2a571e42649c0d3dac7e0b3abab8937913d5e930",
+  "engine_pin": "4a9b56af2dc72ef70dad9be6019c10555f87b956",
+  "workflow_run": 46935929598,
+  "workflow_job": 143657527804,
+  "workflow_conclusion": "FAILURE_AT_FINAL_PUSH_ONLY; ALL_NATIVE_GATES_AND_MERGED_TREE_VERIFICATION_PASSED",
+  "publication_method": "AUTHENTICATED_CONNECTOR_TWO_FAST_FORWARDS_EXPECTED_SHA_NO_FORCE",
+  "remote_readback": {
+    "ref": "story-archive",
+    "head_day": 597,
+    "head_sequence": 68,
+    "closure_sha256": "f46e530dcdbddeed4d4a9df78d3f40dce76ed76d9594f7966dd80a619ddf5018",
+    "pending_episode": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+    "pending_day": 598,
+    "source_bytes": 113935,
+    "independent_connector_sha256_recomputed": "4b5637ae6b3f423f393cc05589cf691ba86e47a9c8fa919e14d5a2a65b204810",
+    "reader_receipt": "ARCHIVED_DRAFT_VERIFIED_FOR_READER",
+    "chapter_parts": 5,
+    "chapter_combined_sha256": "1e24ebe91648de37914f27c91816b840434d5bff1523ef7852f87a5578763f64",
+    "d598_choice_absent": true
+  },
+  "native_regression": {
+    "tests": 960,
+    "skipped": 16,
+    "failed": 0
+  },
+  "data_tree_comparison": "ALL_BLOBS_IDENTICAL_TO_VALIDATED_STAGING_EXCEPT_EXPECTED_PRODUCTION_CONFIG_AND_REMOVAL_OF_STAGING_WORKFLOW",
+  "formal_level7_certification": false,
+  "independent_semantic_certification": false,
+  "automatic_chat_capture": false,
+  "next": "AUTHOR_CHOICE_D598_THEN_NORMAL_CLOSE_PREPARE_SAVE_VERIFY_DISPLAY",
+  "limits": "No new production narrative cycle executed after release; final workflow push error details were suppressed; connector publication and remote content readback confirmed. No D599 generated."
+}
