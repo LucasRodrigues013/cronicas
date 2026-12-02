@@ -332,7 +332,11 @@ def main():
     data=build(root,day,cfg)
     print("NATIVE_INBOX_BUILT",eid,sha(data["full_text"]),len(data["reviewed_events"]),flush=True)
     # Independent dry checks collect failures in one run rather than hiding later gates.
+    from worldroot.narrative_director import validate_direction
+    from worldroot.reader_experience import validate_reader_review, previous_canonical_scene_counts
     checks=[
+       ("R25_DIRECTION",lambda:validate_direction(head,data["narrative_direction"])),
+       ("R25_READER",lambda:validate_reader_review(data["prose"],data["reader_review"],previous_counts=previous_canonical_scene_counts(root,data["metadata"]))),
        ("R34",lambda:r34.validate_delivery(req,data)),
        ("R35",lambda:r35.validate_delivery(root,req,data,r33.author_context(root,head)["choice"])),
        ("R32",lambda:__import__("worldroot.r32_release",fromlist=["release_review"]).release_review(root,head,data)),
