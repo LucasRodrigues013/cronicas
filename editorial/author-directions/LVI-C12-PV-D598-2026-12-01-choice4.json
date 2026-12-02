@@ -1,0 +1,129 @@
+{
+  "schema": "worldroot-editorial-author-choice-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "status": "GENUINE_AUTHOR_CHOICE_RECORDED_PENDING_NATIVE_ARCHIVE",
+  "author_source": "USER_MESSAGE",
+  "literal_choice": "Escolho a opção 4 do D597 R2: A Era dos Horizontes.",
+  "episode_selected": "LVI-C12-PIV-D597-R2-AUTHOR-SOURCE",
+  "choice": 4,
+  "title": "A Era dos Horizontes",
+  "options_source": "editorial/recovery/d596-d597-r2-continuity-reconciliation-20261201.json",
+  "options_source_git_blob": "2e49207c28b8e1410d73026272fe19342594913d",
+  "next_episode": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+  "canonical_head_at_choice": {
+    "episode_id": "LVI-C12-PII-D595-AUTHOR-SOURCE",
+    "sequence": 66,
+    "closure_sha256": "97491068a141ec64051d0313b945c8f565eff6dfbab84cfebd8dada1bb27d4b2"
+  },
+  "native_choice_written": false,
+  "canon_promotion": false,
+  "author_direction": {
+    "literary_target": {
+      "words_min_target": 15000,
+      "words_max_target": 20000,
+      "weighted_score_target": 9.9,
+      "score_not_automatic": true,
+      "weights": {
+        "canon": 15,
+        "prose": 15,
+        "emotion": 15,
+        "wonder": 10,
+        "characters": 10,
+        "progression": 10,
+        "fantasy": 10,
+        "rhythm": 5,
+        "world": 5,
+        "design": 5
+      }
+    },
+    "five_movements": [
+      "Amanhecer na Base Aurora, Lucas e Miren, consequências da Grande GÊNESE; nomes, vozes, natureza, cultura e vocações.",
+      "Horizonte Aberto existente, visitas e moradia voluntária; primeiro censo reconciliado por Kael/Lysa quando sustentado; preservar 400 moradias adicionais de Aurora.",
+      "Grande Legião: Varo, D539 judicial transition, Aurelith and ten candidates, founder legacy, eight divisions, earned abilities and equipment, no compulsory enrolment.",
+      "Third Arc physical site, autonomous culture and lived music; Velkar independent ancestral expedition advances from lateral opening and light response.",
+      "Horizon Space foundation and Campo Aurora expansion in extraordinary GÊNESE scene; rail development in parallel; material payoff, no launch or orbital result before chapter XIII."
+    ],
+    "guards": [
+      "No replay of D597 ceremonies or initial setup; no new duplicate city; no software limitation narrated as GÊNESE limitation; no secret CREATION disclosure or automatic rank/power; no launch ASCENDENTE X or HORIZON PRIME; no fabricated census, license, route, membership, measurements or completion.",
+      "Preserve five movements, native R35 longform floor, visual identity, explicit dialogues, timestamps, four principal choices + action free; no external images; audit backstage; only after actual native gates.",
+      "Recover D596 R2 and D597 R2 originals, exclude rejected versions; no substituted excerpt for complete manuscript. No D598 text before gate."
+    ],
+    "historical_corrections": {
+      "horizonte_aberto": {
+        "source": "episodes/LVI-C01-PIII-D539-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f3569f6759ca492665b4aae613a6f442d58270d6",
+        "line": 3657,
+        "anchor": "Horizonte Aberto fisicamente construído, com 40 mil moradias e capacidade projetada para 100 mil futuros residentes, além de parques, escolas, edifícios de saúde, comércio e infraestrutura. Testes operacionais e ocupação ainda pendentes.",
+        "homes": 40000,
+        "design_capacity": 100000,
+        "measured_residence": null
+      },
+      "railway_existing": {
+        "source": "episodes/LVI-C08-PV-D578-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "f76077f699aa4fe231a0f78e80a9288c2e3c6106",
+        "line": 735,
+        "anchor": "31,6 km de guia física, ponte e terminal civil do Campo Aurora concluídos. Ensaios completos e primeira viagem inaugural realizados.",
+        "length_km": 31.6
+      },
+      "railway_two_horizons": {
+        "source": "episodes/LVI-C12-PI-D594-R2-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "git_blob": "c88e8460893edfc85d6c48ed9283179120dc0dfb",
+        "line": 1849,
+        "anchor": "**BRANNIK -** Temos aqueles trinta e um quilômetros e seiscentos metros ensaiados. Isso não faz deste risco uma ferrovia pronta.",
+        "scope": "Três Arcos–Calderva long-distance extension, separate from existing local connection and possible spaceport logistics spur; two drawings held by Vareth, contributions Lira and Naira ARGOS references; no route/length/approval/operating speed inferred."
+      },
+      "census": {
+        "historical_reference_D367": 2918,
+        "editorial_estimate_D579": 11007,
+        "conditional_projection": 21007,
+        "permanent_population": null,
+        "do_not_add_founders_again": true
+      },
+      "d597": {
+        "accommodation_total": 10800,
+        "accommodated": 10000,
+        "new_homes": 400,
+        "new_capacity": 800,
+        "assembly": 11000,
+        "founders_present": 240,
+        "founders_on_duty": 60,
+        "other_participants": 760,
+        "screen_m": [
+          120,
+          45
+        ],
+        "condition": "Lucas and Miren at Base Aurora, 23h18; continuing recovery, no GÊNESE nerf"
+      },
+      "varo": {
+        "source": "episodes/LVI-C01-PIII-D539-AUTHOR-SOURCE/draft/narrativa_integral.md",
+        "line": 1481,
+        "anchor": "VARO — Não vou presidir o Judiciário e continuar comandando operações militares.",
+        "judicial_transition": "unresolved; legitimate institutional resolution required before supreme command"
+      }
+    },
+    "required_sources": [
+      "planning/book-vi/projeto-aurora-segunda-genese-legiao-v2.json",
+      "planning/book-vi/projeto-aurora-segunda-genese-legiao-v3-delta.json",
+      "planning/book-vi/era-dos-horizontes-v5-AUTHOR-APPROVED.json",
+      "planning/genesis-horizon-space@3dbd5fe1a713ecd5c07a089b49420809955bd0de:planning/book-vi/genesis-horizon-space/MASTERPLAN-V4.md",
+      "planning/book-vi/velkar-legado-ancestral-v1-SIGILOSO.json",
+      "editorial/codex-staging/aurora-v3/named-concepts.json",
+      "editorial/registries/genese-lineage-d579-v1.json",
+      "editorial/author-intent-pending/tres-arcos-demographic-reconstruction-d367-d579-v1.json"
+    ],
+    "comparison_episodes": [
+      "D565",
+      "D566",
+      "D551",
+      "D591 R2",
+      "D596 R2",
+      "D597 R2"
+    ]
+  },
+  "blockers": [
+    "Exact complete D596 R2 and D597 R2 original reader manuscripts unavailable as transferable sources after GitHub, files and conversation recovery searches; D597 visible in chat but no native exact export file.",
+    "PR #83 open and PR #87 draft, not merged; current CI 6/6 on f3180afa, no native production pin.",
+    "Native closure and restore with original manuscripts not executed; individual residence/membership/capacity and institutional gates remain."
+  ],
+  "d598_started": false
+}
