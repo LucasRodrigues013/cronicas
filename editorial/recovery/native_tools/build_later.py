@@ -280,6 +280,9 @@ def build(root,day,cfg):
                     x=dict(**cand,classification="AURORA_WELCOME_AGGREGATE",group=group,field=field,reason="Quantidade de acolhimento, capacidade ou participação vinculada à observação, não censo.")
                     if welcome.non_population_exclusion(cand,x,fl,sim):entry=x;break
                 if entry:break
+            if entry is None:
+                x=dict(**cand,classification="AURORA_WELCOME_LINEAGE",reason="Linhagem mínima histórica explicitamente identificada; não representa população residente.")
+                if welcome.non_population_exclusion(cand,x,fl,sim):entry=x
         else:
             x=dict(**cand,classification="AURORA_RESIDENCE_DECISIONS",reason="Subtotal de escolhas voluntárias, não ocupação comprovada.")
             if residence.exclusion(cand,x,fl,sim):entry=x

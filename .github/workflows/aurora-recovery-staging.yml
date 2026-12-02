@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: e48aa040070e18aad362efe88bda495cce4848d7
+          ref: bff7745207dfec56050e6f9b443576aad28c4daa
           path: engine
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -51,7 +51,7 @@ jobs:
           WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
         run: |
           set -euo pipefail
-          python archive/editorial/recovery/native_tools/build_later.py --archive-root archive --day 597 --engine-pin e48aa040070e18aad362efe88bda495cce4848d7
+          python archive/editorial/recovery/native_tools/build_later.py --archive-root archive --day 597 --engine-pin bff7745207dfec56050e6f9b443576aad28c4daa
       - name: Persist verified D597 recovery only on staging branch
         env:
           GH_TOKEN: ${{ github.token }}
