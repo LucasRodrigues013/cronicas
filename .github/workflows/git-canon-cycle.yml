@@ -8,6 +8,8 @@ on:
       - 'choices/*/option-*.json'
       - 'canon/BOOK_END_REQUEST.json'
       - 'tools/worldroot_canon_selection_guard.py'
+      - 'ops/requests/retry-close.json'
+  workflow_dispatch:
 
 concurrency:
   group: worldroot-story-write
