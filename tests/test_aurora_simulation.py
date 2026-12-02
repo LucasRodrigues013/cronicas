@@ -60,6 +60,13 @@ class AuroraSimulationTests(unittest.TestCase):
             self.e["cohort"]="aurora-g2"
         self.lines[3]="Dez mil moradores."
         self.assertFalse(s.origin_exclusion({"line":4,"value":10000},exclusion,self.lines,self.review))
+    def test_aurora_population_noun_boundaries(self):
+        self.assertEqual(guards.population_candidates(
+            ["Criações pessoais intermediárias identificadas  12"],aurora_grammar=True),[])
+        self.assertTrue(guards.population_candidates(
+            ["12 pessoas","dez mil novas pessoas","12 moradores"],aurora_grammar=True))
+        self.assertTrue(guards.population_candidates(
+            ["Criações pessoais intermediárias identificadas  12"],aurora_grammar=False))
     def test_legacy_unchanged(self):
         target={**self.target,"episode_id":"old"}
         events=[{"id":"old","minute":3}]

@@ -103,10 +103,14 @@ def quantity_present(anchor,value):
 def population_candidates(lines, *, aurora_grammar=False):
     # New Aurora grammar is scoped to the new sealed review; replay of older
     # immutable reviews retains its historical lexical coverage rules.
-    word_near=re.compile(WORD_NEAR.pattern.replace("novos?","nov[oa]s?"),re.I) if aurora_grammar else WORD_NEAR
+    # Match population nouns as words, not prefixes of unrelated adjectives
+    # (e.g. "criações pessoais intermediárias identificadas 12").
+    bounded=r"\b"+TERMS+r"\b"
+    near=re.compile(NEAR.pattern.replace(TERMS,bounded),re.I) if aurora_grammar else NEAR
+    word_near=re.compile(WORD_NEAR.pattern.replace("novos?","nov[oa]s?").replace(TERMS,bounded),re.I) if aurora_grammar else WORD_NEAR
     out=[]
     for i,line in enumerate(lines,1):
-        for m in NEAR.finditer(line):
+        for m in near.finditer(line):
             number=m.group("after") or m.group("before")
             val=parse_number(number)
             if val is not None: out.append({"line":i,"value":val,"match":m.group(0)})
