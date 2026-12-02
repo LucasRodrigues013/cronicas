@@ -1,0 +1,64 @@
+name: R36.1 candidate API and cache evidence
+on:
+  push:
+    branches: [worldroot/r36-1-turn-candidate]
+    paths:
+      - 'worldroot/turn_*_candidate.py'
+      - 'tests/test_turn_*_candidate.py'
+      - '.github/workflows/r36-1-candidate-transport.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  synthetic-api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Verify actual GitHub candidate bytes without accessing archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os, json
+          from pathlib import Path
+          from worldroot.turn_github_candidate import GitHubREST
+          from worldroot.turn_execution_candidate import remote_readback, sha
+          api=GitHubREST(os.environ["GITHUB_REPOSITORY"],os.environ["GH_TOKEN"])
+          commit=os.environ["GITHUB_SHA"]
+          names=["worldroot/turn_execution_candidate.py","worldroot/turn_github_candidate.py","worldroot/turn_native_candidate.py","tests/test_turn_native_candidate.py"]
+          expected={p:sha(Path(p).read_bytes()) for p in names}
+          verified=remote_readback(commit,expected,api.read_bytes)
+          meta=api.metadata()
+          print(json.dumps({"actual_github_readback":len(verified["artifacts"]),"commit":commit,
+                            "visibility":meta["visibility"],"write_performed":False,"story_archive_accessed":False}))
+          PY
+      - name: Run full synthetic suite and emit exact regression evidence
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform,subprocess,sys,time
+          from pathlib import Path
+          from worldroot.editorial_guard import POLICY_PATH
+          from worldroot.turn_execution_candidate import cache_key, sha
+          def tree(paths):
+              names=subprocess.check_output(["git","ls-files","-z","--",*paths]).decode().strip("\0").split("\0")
+              names=[p for p in names if p]
+              return sha(json.dumps({p:sha(Path(p).read_bytes()) for p in sorted(names)},sort_keys=True,separators=(",",":")).encode())
+          assert os.environ["GITHUB_REF"]=="refs/heads/worldroot/r36-1-turn-candidate"
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==os.environ["GITHUB_SHA"]
+          inputs={"engine":os.environ["GITHUB_SHA"],"policy":sha(POLICY_PATH.read_bytes()),
+                  "dependencies":tree(["worldroot",".github/workflows/r36-1-candidate-transport.yml","pyproject.toml","requirements.txt"]),
+                  "corpus":tree(["tests"]),"suite":tree(["tests"]),
+                  "runner":platform.platform(),"interpreter":sys.version}
+          start=time.monotonic()
+          subprocess.run([sys.executable,"-m","unittest","discover","-s","tests","-q"],check=True,timeout=90)
+          print("R36_1_REGRESSION_ATTESTATION="+json.dumps({"schema":"worldroot-synthetic-regression-attestation-v1",
+                "run_id":int(os.environ["GITHUB_RUN_ID"]),"run_attempt":int(os.environ["GITHUB_RUN_ATTEMPT"]),
+                "inputs":inputs,"cache_key":cache_key(**inputs),"elapsed_seconds":round(time.monotonic()-start,6),
+                "synthetic_only":True,"production_cache_authorized":False},sort_keys=True,separators=(",",":")))
+          PY
