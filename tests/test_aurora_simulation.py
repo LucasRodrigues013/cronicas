@@ -45,6 +45,21 @@ class AuroraSimulationTests(unittest.TestCase):
         self.review["population_non_state_mentions"]=[{**x,"event_id":self.e["event_id"],
                 "classification":"GENESIS_ORIGIN","reason":"Origins, not permanent residence"}]
         with self.assertRaises(ValueError):guards.check_population_review(self.lines,self.review,w.need)
+    def test_recovered_reference_is_not_a_second_event(self):
+        self.lines=["**LUCAS -** Eu vou criar dez mil pessoas daqui a pouco!",
+                    "GÊNESE surgiu.","Dez mil novas pessoas despertaram.",
+                    "**LUCAS -** Não dá pra conhecer dez mil pessoas num dia, né?"]
+        self.e["cause"]={"line":2,"anchor":self.lines[1]}
+        self.e["result"]={"line":3,"anchor":self.lines[2]}
+        for line in (1,4):
+            candidate={"line":line,"value":10000}
+            exclusion={"event_id":self.e["event_id"]}
+            self.assertTrue(s.origin_exclusion(candidate,exclusion,self.lines,self.review))
+            self.e["cohort"]="wrong"
+            self.assertFalse(s.origin_exclusion(candidate,exclusion,self.lines,self.review))
+            self.e["cohort"]="aurora-g2"
+        self.lines[3]="Dez mil moradores."
+        self.assertFalse(s.origin_exclusion({"line":4,"value":10000},exclusion,self.lines,self.review))
     def test_legacy_unchanged(self):
         target={**self.target,"episode_id":"old"}
         events=[{"id":"old","minute":3}]

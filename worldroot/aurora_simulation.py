@@ -86,6 +86,25 @@ def origin_exclusion(candidate,exclusion,lines,review):
     # A line discussing residency/census is never silently reclassified as origin.
     if re.search(r"popula[cç][aã]o|habitantes?|residentes?|moradores?|censo|recenseamento",context,re.I):
         return False
+    # Exact references in the recovered D596 R2, including pre-event intent
+    # and subsequent dialogue. These do not assert another manifestation.
+    references={
+        "**LUCAS -** Eu vou criar dez mil pessoas daqui a pouco!": "before",
+        "E, onde antes existia uma imensidão de luz, permaneceram dez mil pessoas.": "after",
+        "Não sabia que dez mil pessoas haviam aberto os olhos naquele dia.": "after",
+        "**LUCAS -** Não dá pra conhecer dez mil pessoas num dia, né?": "after",
+        "Dez mil pessoas que não existiam antes daquele acontecimento.": "after",
+    }
+    phase=references.get(context.strip())
+    if phase:
+        cause=event.get("cause",{}); result=event.get("result",{})
+        return bool(event.get("event_id")==a.EPISODE+"-aurora-g2"
+            and event.get("cohort")=="aurora-g2" and event.get("count")==a.TOTAL
+            and event.get("resident_delta")==0 and event.get("membership_delta")==0
+            and event.get("source_sha256")==review.get("source_sha256")
+            and w.anchor_ok(lines,cause.get("line"),cause.get("anchor"))
+            and w.anchor_ok(lines,result.get("line"),result.get("anchor"))
+            and (line<cause["line"] if phase=="before" else line>result["line"]))
     extra=exclusion.get("context")
     if isinstance(extra,dict) and type(extra.get("line")) is int and abs(extra["line"]-line)<=3 and w.anchor_ok(lines,extra["line"],extra.get("anchor")):
         context+=" "+extra["anchor"]
