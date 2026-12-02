@@ -154,8 +154,14 @@ class NativeTransportTests(unittest.TestCase):
             gh.verify_attested_regression(api,**options,read_job_log=lambda jid:marker({**att,"run_attempt":2}))
         with self.assertRaisesRegex(ValueError,"UNIQUE_REGRESSION_ATTESTATION_REQUIRED"):
             gh.verify_attested_regression(api,**options,read_job_log=lambda jid:marker(att)+"\n"+marker(att))
+    def test_synthetic_remote_publication_rejects_unscoped_evidence(self):
+        fake=MemoryAPI(private=False);api=gh.GitHubREST("owner/repo",send=fake)
+        with self.assertRaisesRegex(ValueError,"SYNTHETIC_PUBLICATION_SCOPE"):
+            gh.publish_synthetic_receipts(api,base=PIN,run_id=1,attempt=1,bundles=[])
+        self.assertFalse(any(m=="POST" for m,p in fake.calls))
     def test_three_native_component_rehearsals_real_git_readback(self):
         start=perf_counter()
+        self.bundles=[]
         for index in range(3):
             # Real native bootstrap/close/DB replay, using existing offline fixture only.
             legacy=test_git_cycle.GitCycleTest();legacy.setUp()
@@ -165,7 +171,11 @@ class NativeTransportTests(unittest.TestCase):
                 head=load(legacy.root/"canon/HEAD.json")
                 self.assertEqual(head["sequence"],1)
                 verify_db(legacy.root,head);verify_episode(legacy.root,test_git_cycle.ID)
-                self.assertTrue(journal.valid_sha(actual_preparation(legacy,head)))
+                preparation_sha=actual_preparation(legacy,head)
+                self.assertTrue(journal.valid_sha(preparation_sha))
+                packet_path=next((legacy.root/"preparations").glob("*.json"))
+                packet_bytes=packet_path.read_bytes()
+                packet_name=packet_path.name
             finally:legacy.doCleanups()
             with tempfile.TemporaryDirectory() as d:
                 base=Path(d);root=base/"work";root.mkdir();remote=base/"remote.git";remote.mkdir()
@@ -186,12 +196,14 @@ class NativeTransportTests(unittest.TestCase):
                 raw=bridge.stage_raw(root,eid,chunks,payload)
                 self.assertTrue(raw["native_segments"]["verified"])
                 self.assertTrue(validate_delivery(root,req,payload,{"option":4})["segments"]["verified"])
-                # Native immutable preparation writer (not full R33 recovery).
-                prep="preparations/"+eid+".json"
-                persist(root/prep,{"fixture_only":True,"source_sha256":raw["story_sha256"]})
+                # Preserve the separately exercised actual native R33 packet, not a placeholder.
+                prep="preparations/"+packet_name
+                bridge.immutable_bytes(root,prep,packet_bytes)
                 pub=bridge.publish_rehearsal(root,remote,branch,commit,list(raw["artifacts"])+[prep])
                 self.assertFalse(pub["production"])
                 self.assertEqual(len(pub["artifacts"]),5)
+                self.bundles.append(dict(case=index+1,preparation_sha256=preparation_sha,
+                    story_sha256=raw["story_sha256"],local_commit=pub["commit"],artifacts=pub["artifacts"]))
                 self.assertEqual(bridge.stage_raw(root,eid,chunks,payload),raw)
                 with self.assertRaisesRegex(ValueError,"RAW_SOURCE_PARITY"):
                     bridge.stage_raw(root,eid,[chunks[0]+"altered",chunks[1]],payload)
