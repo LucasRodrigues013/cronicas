@@ -2,6 +2,7 @@
 import base64
 import json
 import tempfile
+import shutil
 import unittest
 from pathlib import Path
 from time import perf_counter
@@ -15,6 +16,12 @@ from worldroot.r33_runtime import persist
 from worldroot.r35_longform import validate_delivery
 import test_git_cycle
 import test_r35_longform
+import test_history_index
+import test_turn_execution_candidate
+from worldroot.r33_runtime import prepare_from_request, digest as native_digest
+from worldroot.memory_continuity import DOMAINS
+from worldroot.editorial_guard import POLICY_PATH
+from worldroot.r35_refinement import AXES
 
 PIN="1"*40
 H="a"*64
@@ -47,6 +54,48 @@ def reader_fixture():
     inbox={"delivery_id":E,"prose":prose,"full_text":prose,"metadata":{"worldroot_revision":35},"longform_segments":records}
     files.update({source:story,prefix+"manifesto_imutavel.json":canonical(manifest),"delivery/reader_receipts/"+E+".json":canonical(receipt),"inbox/"+E+".json":canonical(inbox)})
     return files,gh.sha(story)
+
+def actual_preparation(legacy,head):
+    history=test_history_index.DriveLiteralHistoryTests()
+    history.setUp()
+    try:shutil.copytree(history.root/"history",legacy.root/"history")
+    finally:history.doCleanups()
+    req=test_turn_execution_candidate.fixture()
+    choice=load(legacy.choice)
+    req["head"]=head;req["choice_sha256"]=native_digest(choice)
+    req["scene_plan"][0]["purpose"]="Synthetic fixture verifies native evidence and contextual planning."
+    req["domain_review"]={d:{"applicable":any(r["domain"]==d for r in req["requirements"]),
+                             "reason":"Synthetic coverage; no production data or new author choice."} for d in DOMAINS}
+    policy=POLICY_PATH.read_text(encoding="utf-8").splitlines(keepends=True)
+    for rid,ref in req["reviewed"].items():
+        if ref.get("source")=="AUTHOR_POLICY":
+            ref.update(status="REVIEWED_SUPPORTED",claim="Synthetic planning retains the actual active author policy.",
+                       anchor_sha=gh.sha("".join(policy[ref["line_start"]-1:ref["line_end"]]).encode()))
+    name=test_history_index.NAMES[0]
+    lines=(legacy.root/"history/sources"/name).read_text(encoding="utf-8").splitlines(keepends=True)
+    anchors=[i for i,line in enumerate(lines,1) if line.startswith("DIA ")]
+    for rid,n in zip(("hist","hist2"),anchors[:2]):
+        req["reviewed"][rid]={"source":name,"line_start":n,"line_end":n,"status":"REVIEWED_SUPPORTED",
+                              "claim":"Synthetic source shows conversation and independent decisions.",
+                              "anchor_sha":gh.sha(lines[n-1].encode())}
+    card=req["r34_intent"]["characters"][0]
+    card["fields"]["appearance"]={"status":"unknown","reason":"Synthetic source does not establish the character appearance."}
+    req["r35_plan"]["refinement"]={"schema":"worldroot-r35-refinement-v1",
+        "axes":{k:{"aim":"Synthetic contextual review retains the distinct objective "+k,
+                    "reference_id":"hist","scenes":[1]} for k in AXES},
+        "identity_recovery":[{"character":card["name"],"source_review":"The fixture contains only synthetic evidence.",
+                              "voice_direction":"Keep synthetic dialogue and identity consistent.",
+                              "trait_gaps":"Do not infer any missing physical feature."}]}
+    path=legacy.root/"requests"/(req["delivery_id"]+".json")
+    persist(path,req)
+    before=(legacy.root/"canon/HEAD.json").read_bytes()
+    result=prepare_from_request(legacy.root,req)
+    assert result["result"]=="CREATED"
+    packet=load(legacy.root/"preparations"/path.name)
+    assert packet["memory"]["coverage"]==1.0 and packet["r35_plan_structure"]["floor"]==9500
+    assert prepare_from_request(legacy.root,req)["result"]=="IDEMPOTENT"
+    assert (legacy.root/"canon/HEAD.json").read_bytes()==before
+    return result["preparation_sha256"]
 
 class NativeTransportTests(unittest.TestCase):
     def test_privacy_blocks_dispatch_before_post(self):
@@ -86,6 +135,7 @@ class NativeTransportTests(unittest.TestCase):
                 head=load(legacy.root/"canon/HEAD.json")
                 self.assertEqual(head["sequence"],1)
                 verify_db(legacy.root,head);verify_episode(legacy.root,test_git_cycle.ID)
+                self.assertTrue(journal.valid_sha(actual_preparation(legacy,head)))
             finally:legacy.doCleanups()
             with tempfile.TemporaryDirectory() as d:
                 base=Path(d);root=base/"work";root.mkdir();remote=base/"remote.git";remote.mkdir()
@@ -117,6 +167,6 @@ class NativeTransportTests(unittest.TestCase):
                     bridge.stage_raw(root,eid,[chunks[0]+"altered",chunks[1]],payload)
                 with self.assertRaisesRegex(ValueError,"STALE_LOCAL_BASE"):
                     bridge.publish_rehearsal(root,remote,branch,commit,list(raw["artifacts"]))
-        print("NATIVE_COMPONENT_REHEARSALS=3 LOCAL_GIT_REMOTE_READBACKS=3 elapsed_seconds=%.6f"%(perf_counter()-start))
+        print("NATIVE_COMPONENT_REHEARSALS=3 NATIVE_R33_PREPARATIONS=3 LOCAL_GIT_REMOTE_READBACKS=3 elapsed_seconds=%.6f"%(perf_counter()-start))
 
 if __name__=="__main__":unittest.main()
