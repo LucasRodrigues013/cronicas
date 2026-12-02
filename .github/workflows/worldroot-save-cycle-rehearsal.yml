@@ -1,0 +1,205 @@
+name: WORLDROOT R36 - isolated save cycle reverse engineering
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/worldroot-save-cycle-rehearsal.yml']
+permissions:
+  contents: read
+concurrency:
+  group: worldroot-disposable-save-cycle
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.repository == 'LucasRodrigues013/cronicas' && github.ref == 'refs/heads/main' && github.actor == 'LucasRodrigues013'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '4a9b56af2dc72ef70dad9be6019c10555f87b956'
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 'f1d1196642140a32ffd8e73c17a070ccddccd1a8'
+          path: archive
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9f7ef4adc1b73c576e8d5394de1c19772cb592e7'
+          path: omega-data
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '9dd632fb0bcd84dfce5b631013fdc67d7492ac5d'
+          path: fc-baseline
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Verify production is not touched and raw save exists before validation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          test "$(git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" ls-remote origin refs/heads/story-archive | cut -f1)" = "2eb8e714ea890a4a4cf96ec9d904fc6900c7a9bb"
+          test "$(git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" ls-remote origin refs/heads/audit/r36-save-cycle-20261202 | cut -f1)" = "f1d1196642140a32ffd8e73c17a070ccddccd1a8"
+          unset auth
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          root=Path("archive")
+          x=json.loads((root/"audit/save-cycle-20261202/input.json").read_text())
+          raw=(root/x["raw_path"]).read_bytes()
+          assert x["status"]=="TEST_ONLY_NOT_CANON" and len(raw)==x["source_bytes"] and hashlib.sha256(raw).hexdigest()==x["raw_sha256"]
+          assert not (root/"episodes"/x["source_episode"]).exists()
+          print("RAW_SAVE_REMOTE_PREVALIDATION_VERIFIED",len(raw),x["raw_sha256"])
+          PY
+      - name: Reconstruct locator pack and baseline regression
+        env:
+          PYTHONPATH: engine
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          (cd omega-data && time python -m worldroot.omega_operational_export --archive-root ../fc-baseline --output "$RUNNER_TEMP/fc-index.json")
+          time python -m unittest discover -s engine/tests -q
+      - name: Replay real D598 with exact native gate timing and injected failed review
+        env:
+          PYTHONPATH: engine
+          PYTHONDONTWRITEBYTECODE: '1'
+          WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import cProfile,pstats,json,hashlib,sys,time,copy
+          from pathlib import Path
+          from worldroot import unified_runtime as u
+          from worldroot import narrative_director
+          root=Path("archive").resolve()
+          pin="4a9b56af2dc72ef70dad9be6019c10555f87b956"
+          eid="LVI-C12-PV-D598-AUTHOR-SOURCE"
+          head=u.g.load(root/"canon/HEAD.json")
+          original=(root/"canon/HEAD.json").read_bytes()
+          manifest=json.loads((root/"audit/save-cycle-20261202/input.json").read_text())
+          raw=root/manifest["raw_path"]
+          assert head["sequence"]==68
+          sys.path.insert(0,str(root/"editorial/recovery/native_tools"))
+          import build_later as builder
+          cfg=u.g.load(root/"editorial/recovery/native_tools/d598.json")
+          phases=[]
+          def timed(name,fn):
+              p=cProfile.Profile();start=time.perf_counter()
+              try: result=p.runcall(fn)
+              finally:
+                  elapsed=time.perf_counter()-start
+                  stats=pstats.Stats(p)
+                  rows=[]
+                  for (file,line,func),(primitive,calls,self_t,cumulative,_) in stats.stats.items():
+                      if "/worldroot/" not in file and "/archive/tools/" not in file and "/native_tools/" not in file:continue
+                      if func in ("verify","verify_base","verify_db","check_codex","verify_state","audit_turn_handoff","audit_release","verify_episode","verify_history","validate_delivery","validate_direction","validate_submission","prepare_from_request","preflight","sync","publish","restore","review_deltas","verify_longform_segments","verify_tree","close","archive","prepare","build","make_request","archive_inbox","_assemble"):
+                          rows.append({"module":Path(file).name,"function":func,"calls":calls,"self_s":round(self_t,4),"inclusive_s":round(cumulative,4)})
+                  row={"phase":name,"seconds":round(elapsed,3),"operations":sorted(rows,key=lambda x:-x["inclusive_s"])[:35]}
+                  phases.append(row);print("PROFILE",json.dumps(row,sort_keys=True),flush=True)
+              return result
+          timed("LOAD",lambda:u.verify(root,head["episode_id"],68,pin))
+          req=timed("REQUEST",lambda:builder.make_request(root,598,cfg))
+          timed("PREPARE",lambda:u.prepare(root,eid,head["episode_id"],68,pin))
+          data=timed("BUILD_EXACT_REPLAY",lambda:builder.build(root,598,cfg))
+          assert data["full_text"].encode()==raw.read_bytes()
+          bad=copy.deepcopy(data["narrative_direction"])
+          bad["independent_world"]=["TEST INVALID"]
+          assert narrative_director.validate_direction(head,bad)["errors"]
+          assert raw.read_bytes()==data["full_text"].encode() and (root/"canon/HEAD.json").read_bytes()==original
+          print("FAILED_REVIEW_DOES_NOT_DESTROY_RAW_SAVE")
+          result=timed("NATIVE_ARCHIVE",lambda:u.archive(root,eid,head["episode_id"],68,pin))
+          assert result["source_sha256"]==manifest["raw_sha256"]
+          state=timed("VERIFY_READER",lambda:u.verify(root,head["episode_id"],68,pin))
+          assert state["resume"]["latest_unclosed_draft"]["episode_id"]==eid
+          assert (root/"canon/HEAD.json").read_bytes()==original
+          assert not list((root/"choices"/eid).glob("option-*.json"))
+          assert (root/"episodes"/eid/"draft/narrativa_integral.md").read_bytes()==raw.read_bytes()
+          assert (root/"delivery/github_chapters/LIVRO-VI-C12.json").is_file()
+          report={"schema":"worldroot-save-cycle-profile-v1","scope":"DISPOSABLE_EXACT_D598_REPLAY","status":"NATIVE_ARCHIVE_VERIFIED","source_sha256":manifest["raw_sha256"],"phases":phases,"production_changed":False,"test_choice_persisted":False}
+          (root/"audit/save-cycle-20261202/profile.json").write_text(json.dumps(report,indent=2)+"\n")
+          print("NATIVE_REPLAY_SAVE_VERIFIED",result["source_sha256"])
+          PY
+      - name: Persist replay only to disposable branch and independently fetch exact save
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git -C archive config user.name "github-actions[bot]"
+          git -C archive config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C archive add -A
+          git -C archive commit -m "test only: native D598 replay and performance profile; no author selection"
+          sha="$(git -C archive rev-parse HEAD)"
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/audit/r36-save-cycle-20261202
+          git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" fetch -q origin refs/heads/audit/r36-save-cycle-20261202:refs/remotes/origin/audit/r36-save-cycle-20261202
+          test "$(git -C archive rev-parse refs/remotes/origin/audit/r36-save-cycle-20261202)" = "$sha"
+          test "$(git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" ls-remote origin refs/heads/story-archive | cut -f1)" = "2eb8e714ea890a4a4cf96ec9d904fc6900c7a9bb"
+          unset auth
+          echo "TEST_SAVE_REMOTE_READBACK_VERIFIED $sha"
+      - name: Test hypothetical next choice and rollback in local disposable checkout only
+        env:
+          PYTHONPATH: engine
+          PYTHONDONTWRITEBYTECODE: '1'
+          WORLDROOT_FC_INDEX: ${{ runner.temp }}/fc-index.json
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import cProfile,pstats,json,subprocess,time
+          from pathlib import Path
+          from worldroot import unified_runtime as u
+          from worldroot.world_simulation import restore_snapshot
+          root=Path("archive").resolve()
+          pin="4a9b56af2dc72ef70dad9be6019c10555f87b956"
+          eid="LVI-C12-PV-D598-AUTHOR-SOURCE"
+          head=u.g.load(root/"canon/HEAD.json")
+          saved=subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],text=True).strip()
+          path=root/"choices"/eid/"option-4.json"
+          assert not path.exists()
+          # Synthetic envelope in ephemeral runner only. Never push or claim an actual author selection.
+          path.parent.mkdir(parents=True,exist_ok=True)
+          path.write_text(json.dumps({"schema":"worldroot-author-choice-v1","episode_id":eid,"option":4,"free_text":"TESTE SINTÉTICO ISOLADO SEM VALOR AUTORAL OU CANÔNICO","author_source":"USER_MESSAGE"}))
+          try:
+              profile=cProfile.Profile();start=time.perf_counter()
+              result=profile.runcall(u.close,root,eid,head["episode_id"],68,pin)
+              print("TEST_CLOSE_SECONDS",round(time.perf_counter()-start,3))
+              assert result["sequence"]==69
+              closed=u.g.load(root/"canon/HEAD.json")
+              start=time.perf_counter()
+              u.g.restore(root)
+              restore_snapshot(root,closed)
+              state=u.verify(root,eid,69,pin)
+              assert state["head"]==closed and state["resume"]["latest_unclosed_draft"] is None
+              print("TEST_RESTORE_SECONDS",round(time.perf_counter()-start,3))
+              print("HYPOTHETICAL_CLOSE_AND_RESTORE_VERIFIED",state["head"]["sequence"],state["codex"])
+              rows=[]
+              for (f,l,n),(primitive,calls,own,total,_) in pstats.Stats(profile).stats.items():
+                  if "/worldroot/" in f and n in ("verify","verify_db","verify_state","audit_turn_handoff","audit_release","verify_episode","review_deltas","verify_tree","sync","close","prepare_close","check_codex"):
+                      rows.append({"module":Path(f).name,"function":n,"calls":calls,"self_s":round(own,4),"inclusive_s":round(total,4)})
+              print("CLOSE_PROFILE",json.dumps(sorted(rows,key=lambda x:-x["inclusive_s"])[:30]))
+          finally:
+              subprocess.run(["git","-C",str(root),"reset","--hard",saved],check=True)
+              subprocess.run(["git","-C",str(root),"clean","-fd"],check=True)
+              assert not path.exists()
+              assert u.g.load(root/"canon/HEAD.json")==head
+              u.verify(root,head["episode_id"],68,pin)
+              print("ROLLBACK_VERIFIED_TEST_ONLY_NO_CHOICE_PERSISTED")
+          PY
+      - name: Confirm final production ref unchanged
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          test "$(git -C archive -c "http.extraheader=AUTHORIZATION: basic $auth" ls-remote origin refs/heads/story-archive | cut -f1)" = "2eb8e714ea890a4a4cf96ec9d904fc6900c7a9bb"
+          unset auth
+          echo "PRODUCTION_UNCHANGED"
