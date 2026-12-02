@@ -359,8 +359,8 @@ def census(root,entity):
     baseline_record=s["population_baselines"][entity]
     baseline=baseline_record["value"]
     flows={"births":0,"deaths":0,"immigration":0,"emigration":0}
-    for p in sorted((root/BASE/"journal").glob("*.json")):
-        entry=read(p)
+    entries=[read(p) for p in sorted((root/BASE/"journal").glob("*.json"))]
+    for entry in entries:
         if entry["target"]["sequence"]<=baseline_record["head"]["sequence"]:continue
         for ev in entry["events"]:
             if ev["status"]!="APPLIED": continue
@@ -373,7 +373,7 @@ def census(root,entity):
     if baseline is not None:
         need(current==baseline+flows["births"]-flows["deaths"]+flows["immigration"]-flows["emigration"],"Population balance mismatch")
     limits=c["entities"][entity]["metrics"]["population"]["limits"]
-    return dict(status="UNKNOWN_BASELINE" if baseline is None else "MODEL_PROJECTION",
+    result=dict(status="UNKNOWN_BASELINE" if baseline is None else "MODEL_PROJECTION",
         entity=entity,head=s["head"],baseline_head=baseline_record["head"],baseline_population=baseline,
         population=current,recorded_model_flows=flows if baseline is not None else None,
         incoming_in_transit=sum(r["people"] for r in s.get("transit",{}).values() if r["destination"]==entity),
@@ -381,6 +381,10 @@ def census(root,entity):
         capacity={k:s["metrics"][entity][k] for k in limits},model_sha256=s["config_sha256"],
         baseline_evidence=baseline_record["evidence"],
         note="Model flows since baseline, not independently measured vital statistics.")
+    from .aurora_census import observations
+    aurora=observations(entries,entity)
+    if aurora is not None:result["aurora_historical_observations"]=aurora
+    return result
 
 def verify_state(root,head):
     if not (root/BASE/"config.json").exists():
