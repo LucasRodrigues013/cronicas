@@ -1,10 +1,11 @@
 {
   "schema": "worldroot-phase-retry-v1",
   "phase": "archive",
-  "delivery_id": "LVI-C13-PI-D599-R2-AUTHOR-SOURCE",
-  "retry_id": "D599-R2-archive-after-R26-context-2026-12-03",
-  "reason": "Narrow R26 context repair validated: 964 tests; retry exact unchanged inbox.",
-  "engine_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
-  "source_commit": "9c8beb6100402b8f8a004e143b89ba3d9b29b43d",
-  "author_source": "USER_MESSAGE"
+  "episode_id": "LVI-C13-PIII-D601-AUTHOR-SOURCE",
+  "expected_head": "LVI-C13-PII-D600-AUTHOR-SOURCE",
+  "expected_sequence": 71,
+  "author_source": "USER_MESSAGE",
+  "reason": "Author-authorized narrow D601 R26 context repair activated and read back; retry archive only.",
+  "engine_commit": "b2c13585af78b975e3849aee409865c7243dab3e",
+  "nonce": "D601-R26-20261203-b2c13585"
 }
