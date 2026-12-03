@@ -1,12 +1,10 @@
 {
-  "schema": "worldroot-operational-retry-v1",
+  "schema": "worldroot-phase-retry-v1",
   "phase": "archive",
-  "purpose": "Idempotent production verification after R36 operational simplification; no author choice, no generation",
-  "expected_head": "LVI-C12-PIV-D597-R2-AUTHOR-SOURCE",
-  "expected_sequence": 68,
-  "expected_pending_draft": "LVI-C12-PV-D598-AUTHOR-SOURCE",
-  "expected_new_inboxes": 0,
-  "configuration_commit": "1869766a19cb472fe2fc7b6a58fbcd45a21ed80e",
-  "request_id": "R36-20261202-PRODUCTION-ARCHIVE-SMOKE-01",
-  "scope": "verify already saved episode; no new source"
+  "delivery_id": "LVI-C13-PI-D599-R2-AUTHOR-SOURCE",
+  "retry_id": "D599-R2-archive-after-R26-context-2026-12-03",
+  "reason": "Narrow R26 context repair validated: 964 tests; retry exact unchanged inbox.",
+  "engine_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
+  "source_commit": "9c8beb6100402b8f8a004e143b89ba3d9b29b43d",
+  "author_source": "USER_MESSAGE"
 }
