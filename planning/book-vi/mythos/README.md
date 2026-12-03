@@ -70,3 +70,7 @@ Pendências: refinar física arcana/assinatura e mecanismos de assimilação; re
 
 ## 10. Continuidade aprovada — MYTHOS V3 (03/12/2026)
 Consultar também [02-CALAMIDADE-FENRIR-V3.md](02-CALAMIDADE-FENRIR-V3.md), direção autoral mais recente de combate e escala: Fenrir maior que a Torre do Criador, marcha a Três Arcos, Protocolo Guardião e bunkers, ruptura da Égide do Horizonte e resistência da Égide Interna, batalha fora das muralhas, Valquírias e Káiron em protagonismo, herói errante e outras ameaças em paralelo. V3 substitui somente dimensões e cenário inicial de Fenrir de V2; mantém todas as demais diretrizes e mistérios. Pré-produção, não novo cânone nem escolha. O índice ativo já aponta a esta bíblia. Consultar ambos nas preparações pertinentes.
+
+
+## 11. Continuidade aprovada — MYTHOS V4 (03/12/2026)
+Ler [03-ASCENSAO-DOS-GUARDIOES-V4.md](03-ASCENSAO-DOS-GUARDIOES-V4.md) como refinamento mais recente da campanha de cinco partes V3, mantendo V2/V3. Autor determina despertar natural das 2.000 Valquírias com armaduras e de outros criados conforme afinidades; Káiron com força, saltos e voo em escala extraordinária; Varo, dez capitães dos 300 e Círan em protagonismo; NÓX guardião e Lucas protegendo a cidade antes de entrar em combate apenas no final. Anatomia arcana de Fenrir, referências externas e coreografia detalhadas. Direção de pré-produção, sem episódio novo, sem alteração de motor/cânone; preservar autonomia, evidência individual e escolha legítima.
