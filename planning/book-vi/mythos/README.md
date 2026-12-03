@@ -102,3 +102,7 @@ Autor determina que Fenrir não seja morto e deseja tê-lo como aliado. Consulta
 
 ## 18. Fenrir inteligente e convivência — direção autoral (03/12/2026)
 Consultar [09-FENRIR-CONSCIENCIA-E-CONVIVENCIA-V1.md](09-FENRIR-CONSCIENCIA-E-CONVIVENCIA-V1.md). Autor determina Fenrir inteligente após calamidade, com referência à convivência de Campfire Cooking. Instinto/descompasso pode obscurecer lucidez no confronto; após estabilização, desenvolver comunicação e personalidade próprias, orgulho, humor, preferências e aventuras voluntárias. Não reduzir inteligência à forma física, não impor submissão nem copiar Fel. Preservar 08 e demais planejamentos; mecanismos específicos prospectivos, nenhum episódio ou motor alterado.
+
+
+## 19. Primeiro Grande Encontro da Legião — direção autoral (03/12/2026)
+Consultar [10-PRIMEIRO-GRANDE-ENCONTRO-LEGIAO-V1.md](10-PRIMEIRO-GRANDE-ENCONTRO-LEGIAO-V1.md): Varo coordena censo voluntário, divisões e primeiro treinamento geral conjunto enquanto Horizon avança; competição final entre os dez campeões originais e dez novos candidatos, sem resultados predeterminados. Recuperação de elenco e legado, foco em Lucas, pausa editorial de Velkar/Renshar com retorno futuro. Pares, nome e calendário são propostas; nenhuma promoção de cânone, escolha ou alteração de motor.
