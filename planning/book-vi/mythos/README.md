@@ -94,3 +94,7 @@ Autor: “Aprovado. Me entregue agora o prompt para retomada e continuar a histo
 
 ## 16. Manto do Primeiro Mundo — correção de escala e estética (03/12/2026)
 Consultar [07-MANTO-PRIMEIRO-MUNDO-DESIGN-ESCALA-V1.md](07-MANTO-PRIMEIRO-MUNDO-DESIGN-ESCALA-V1.md). Arte anterior aprovada esteticamente, dimensões em km incorretas descartadas. Referências V3: Torre 145 m, Fenrir inicial 180 m ombros/420 m comprimento. Fenrir evoluído 300/700 m e Manto colossal 360 m são novas propostas, não cânone ou teto. Lucas pode manifestar o Manto após evolução causal da calamidade e proteção urbana, NÓX independente; preservar feitos dos aliados, escolhas e desfecho aberto.
+
+
+## 17. Direção autoral — Fenrir vive e aliança (03/12/2026)
+Autor determina que Fenrir não seja morto e deseja tê-lo como aliado. Consultar [08-Pacto-Lobo-Primordial-V1.md](08-Pacto-Lobo-Primordial-V1.md): hipótese Descompasso Primordial, evolução por ressonância, solução de GÊNESE não coercitiva, pacto voluntário e convivência. A morte de Fenrir deixa de ser opção editorial; demais resultados e métodos continuam a desenvolver. Causa, nomes, tratamento e formas menores são propostas, não fatos. Preservar combate, cidade protegida, vitórias dos aliados e mistérios anteriores. Sem novo episódio ou alteração de motor/cânone.
