@@ -74,3 +74,7 @@ Consultar também [02-CALAMIDADE-FENRIR-V3.md](02-CALAMIDADE-FENRIR-V3.md), dire
 
 ## 11. Continuidade aprovada — MYTHOS V4 (03/12/2026)
 Ler [03-ASCENSAO-DOS-GUARDIOES-V4.md](03-ASCENSAO-DOS-GUARDIOES-V4.md) como refinamento mais recente da campanha de cinco partes V3, mantendo V2/V3. Autor determina despertar natural das 2.000 Valquírias com armaduras e de outros criados conforme afinidades; Káiron com força, saltos e voo em escala extraordinária; Varo, dez capitães dos 300 e Círan em protagonismo; NÓX guardião e Lucas protegendo a cidade antes de entrar em combate apenas no final. Anatomia arcana de Fenrir, referências externas e coreografia detalhadas. Direção de pré-produção, sem episódio novo, sem alteração de motor/cânone; preservar autonomia, evidência individual e escolha legítima.
+
+
+## 12. Continuidade aprovada — MYTHOS V5 (03/12/2026)
+Ler [04-HORIZON-GUARDIAN-CAMPANHA-V5.md](04-HORIZON-GUARDIAN-CAMPANHA-V5.md). Autor aprovou V4 e determinou que Fenrir seja o próximo grande arco após satélite, Horizon Watch, distribuição civil, comunicação remota e centro de comando em funcionamento. Integra Horizon Guardian, Nexus, STARHORIZON e os responsáveis Kael, Lysa, Miren, Astra, Brannik, Naira e demais à campanha V2–V4. Janela candidata C15 após C13–C14 tecnológicos, preservando Além dos Horizontes e demais tramas como continuidade C16+ ou em paralelo. Nenhuma renumeração canônica ou alteração de escolhas, preparação e motor. Confirmar pré-requisitos por cenas e evidência, sem cobertura global presumida, sem vigilância compulsória.
