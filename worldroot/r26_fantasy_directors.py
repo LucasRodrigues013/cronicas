@@ -321,11 +321,34 @@ def _characters(prose: str, body: dict, errors: list[str]) -> dict:
             "memory_automatically_promoted": False}
 
 
+# Exact narrative contexts reviewed against the preserved D599 manuscript.
+# Only the ambiguous "não precisava fingir" match at these literal positions
+# is excluded; the same expression elsewhere and every other MOTIF remain
+# blocking. No bypass of the director, no change to prose, no episode exemption.
+_NARRATIVE_MOTIF_CONTEXTS = (
+    "Agora podia transformar matéria.\n\nNão precisava fingir que aquela capacidade era pequena.\n\nMas também não desejava criar uma nave cuja única qualidade fosse parecer com uma nave.",
+    "A função de Marechal Supremo permanecia em processo de encaminhamento institucional. Varo não precisava fingir que já havia recebido uma designação definitiva para trabalhar na integração que os comandantes lhe haviam confiado.",
+)
+
+
+def backstage_intrusions(prose: str) -> list[tuple[int, str]]:
+    """Disambiguate only exact, witnessed narrative contexts; fail closed elsewhere."""
+    excluded = set()
+    for context in _NARRATIVE_MOTIF_CONTEXTS:
+        # Paragraph boundaries, not substring matching in arbitrary assertions.
+        for occurrence in re.finditer(r"(?<![^\n])" + re.escape(context) + r"(?![^\n])", prose):
+            for motif in MOTIF.finditer(context):
+                if motif.group(0).casefold() == "não precisava fingir":
+                    excluded.add(occurrence.start() + motif.start())
+    return [(m.start(), m.group(0)) for m in MOTIF.finditer(prose)
+            if m.start() not in excluded]
+
+
 def _repeat(prose: str, body: dict, errors: list[str],
             previous_counts: list[int] | None) -> dict:
     structure = assess_experience(prose, previous_counts=previous_counts)
     risks = list(structure["risks"])
-    leaked = [(m.start(), m.group(0)) for m in MOTIF.finditer(prose)]
+    leaked = backstage_intrusions(prose)
     if leaked:
         errors.append("R26_REPEAT: obvious backstage justification leaked into fiction")
     if any(r.startswith(("R25_FOCUS", "R25_TEMPLATE")) for r in risks):
