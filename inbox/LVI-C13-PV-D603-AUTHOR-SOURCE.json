@@ -2700,6 +2700,20 @@
           }
         },
         {
+          "entity_id": "rumo",
+          "kind": "ATTRIBUTE",
+          "day": 603,
+          "clock": "19h06",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 2281,
+          "anchor": "Rumo recebeu a resposta que Lucas enviou através da pulseira e acrescentou outra mensagem: gostaria de assistir a uma das próximas disputas presencialmente, se conseguisse organizar sua participação sem abandonar a atividade que desejava acompanhar no complexo.",
+          "value": {
+            "field": "festival_d603_interesse",
+            "value": "Recebe resposta por Horizon Watch e deseja acompanhar futura disputa presencialmente, conforme sua disponibilidade."
+          }
+        },
+        {
           "entity_id": "lucas",
           "kind": "APPEARANCE",
           "day": 603,
@@ -2816,6 +2830,18 @@
           "line": 2325,
           "anchor": "**PROFISSIONAL -** Podemos convidá-los para conversar alguns minutos durante a programação?",
           "reason": "Profissional anônima do Estúdio."
+        },
+        {
+          "name": "HOMEM",
+          "line": 2307,
+          "anchor": "**HOMEM -** O comandante perdeu!",
+          "reason": "Interlocutor anônimo do público do Third Arc, sem identidade individual estabelecida."
+        },
+        {
+          "name": "HOMEM DA MESA AO LADO",
+          "line": 2311,
+          "anchor": "**HOMEM DA MESA AO LADO -** E o espadachim ganhou!",
+          "reason": "Interlocutor anônimo do público do Third Arc, sem identidade individual estabelecida."
         }
       ]
     },
@@ -3288,7 +3314,8 @@
             57,
             58,
             59,
-            60
+            60,
+            61
           ],
           "mentions": [
             {
@@ -3340,6 +3367,12 @@
               "disposition": "IDENTIFIED"
             },
             {
+              "id": "rumo",
+              "line": 2281,
+              "anchor": "Rumo recebeu a resposta que Lucas enviou através da pulseira e acrescentou outra mensagem: gostaria de assistir a uma das próximas disputas presencialmente, se conseguisse organizar sua participação sem abandonar a atividade que desejava acompanhar no complexo.",
+              "disposition": "IDENTIFIED"
+            },
+            {
               "id": "lucas",
               "line": 2299,
               "anchor": "O retorno à cidade encontrou as ruas ainda cheias de gente.",
@@ -3385,6 +3418,18 @@
               "name": "PROFISSIONAL",
               "line": 2325,
               "anchor": "**PROFISSIONAL -** Podemos convidá-los para conversar alguns minutos durante a programação?",
+              "disposition": "UNRESOLVED"
+            },
+            {
+              "name": "HOMEM",
+              "line": 2307,
+              "anchor": "**HOMEM -** O comandante perdeu!",
+              "disposition": "UNRESOLVED"
+            },
+            {
+              "name": "HOMEM DA MESA AO LADO",
+              "line": 2311,
+              "anchor": "**HOMEM DA MESA AO LADO -** E o espadachim ganhou!",
               "disposition": "UNRESOLVED"
             }
           ],
