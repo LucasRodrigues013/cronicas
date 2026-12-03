@@ -1,0 +1,2401 @@
+{
+  "schema": "worldroot-r33-request-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "delivery_id": "LVI-C13-PV-D603-AUTHOR-SOURCE",
+  "head": {
+    "book": "Livro VI",
+    "book_closed": false,
+    "chapter": 13,
+    "closure_sha256": "4fb2b0d4de49e327d38a1385187e3044b7943769a4e68c7dd4b9291ec6464545",
+    "day": 602,
+    "drive_head_status": "NAO_SINCRONIZADO",
+    "engine_mode": "GITHUB_PRIVADO_SEM_OIDC",
+    "episode_id": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+    "hour": "22h18",
+    "location": "Base Aurora; Complexo Espacial Primeiro Horizonte; Três Arcos",
+    "part": "IV",
+    "previous_head_sha256": "b7b50231c42c6a07a3c24ae97a72e29b55daa3a2363b1e21c323a74cfce837d1",
+    "schema": "worldroot-git-canon-v1",
+    "sequence": 73,
+    "source_sha256": "0c9746b3f15e35a16c55d0fbe790bffb3467b7139ae9653fb900f0b275228986"
+  },
+  "choice_sha256": "b32d24589a4ef2d63671f5f463f5dfffebb84c9650cf80db6040a46aa04a4cba",
+  "requirements": [
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "cadence",
+      "query": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente."
+    },
+    {
+      "critical": true,
+      "domain": "relationship",
+      "id": "couple",
+      "query": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre."
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "mirenlook",
+      "query": "Miren cabelos escuros e humor doméstico com Lucas."
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "adultpair",
+      "query": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas."
+    },
+    {
+      "critical": true,
+      "design_field": "age",
+      "domain": "identity",
+      "entity": "miren",
+      "id": "miren-design-age",
+      "query": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia.",
+      "role": "AuthorDesign"
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "d581nox",
+      "query": "NÓX conversa com Lucas como companheiro, sem submissão."
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "d594-companions",
+      "query": "Káiron, Rumo, Lucas observam céu; NÓX fala privadamente.",
+      "role": "Response"
+    },
+    {
+      "critical": true,
+      "domain": "event",
+      "id": "d595-legacy",
+      "query": "Varo encaminha convites voluntários e Tavren, Círan e Rhem oferecem ajuda conforme suas próprias escolhas.",
+      "role": "Response"
+    },
+    {
+      "critical": true,
+      "domain": "event",
+      "id": "first-victory",
+      "query": "Primeira vitória dos Trezentos, chefe orc capturado vivo, Legião intacta e ameaça além das colinas; referência histórica de consequência e mundo independente, não de limites atuais.",
+      "role": "Response"
+    },
+    {
+      "critical": true,
+      "domain": "relationship",
+      "id": "first-future",
+      "query": "Lucas expressa ideal de nação com povos distintos e disposição voluntária; histórico, não estado demográfico atual.",
+      "role": "Response"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "lived",
+      "query": "Vida vivida e lazer sem quotas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "appearance",
+      "query": "Aparência concreta contextual sem traços não comprovados.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "relationships",
+      "query": "Vínculos autônomos, afeto e não presumir pares.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "cast",
+      "query": "Recuperar elenco e localização por fontes.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "wonder",
+      "query": "Maravilhamento, culturas e GÊNESE plena.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "rhythm",
+      "query": "Ritmo, consequências e cinco escolhas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "design",
+      "query": "Design narrativo e escolhas versionadas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "d585-varo",
+      "query": "Varo comanda a Legião na recepção de honra e distingue segurança e cerimonial; presença D585 não prova presença atual."
+    },
+    {
+      "critical": true,
+      "domain": "power",
+      "id": "genese",
+      "query": "GÊNESE plena e criação material de ponte e corredor, energia independente."
+    },
+    {
+      "critical": true,
+      "domain": "power",
+      "id": "d595-genesis",
+      "query": "GÊNESE material forma colunas, pedra e painéis; efeito observado sem criação consciente.",
+      "role": "Response"
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "aerunleadership",
+      "query": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação."
+    },
+    {
+      "id": "d598-health",
+      "domain": "event",
+      "critical": true,
+      "query": "Lucas acordou com fadiga reduzida, mas recuperação ainda em curso."
+    },
+    {
+      "id": "d598-rumo",
+      "domain": "promise",
+      "critical": true,
+      "query": "Rumo quer participar voluntariamente do desenvolvimento e Lucas promete construir um caminho digno."
+    },
+    {
+      "id": "d598-varo",
+      "domain": "event",
+      "critical": true,
+      "query": "Varo abandona futura presidência judicial e conduz integração; nomeação definitiva não concluída."
+    },
+    {
+      "id": "d598-bastiao",
+      "domain": "power",
+      "critical": true,
+      "query": "Bastião Primordial e Primeiro Juramento ensaiados com cooperação voluntária, escudo histórico preservado."
+    },
+    {
+      "id": "d599-varo-custody",
+      "domain": "inventory",
+      "query": "Varo recebe Bastião Primordial antes do exercício; escudo anterior preservado, sem inferir propriedade nova.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d599-defense",
+      "domain": "power",
+      "query": "O Primeiro Juramento conserva configuração menor quando participante sai; nenhum controle sobre vontade.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d565-epic",
+      "domain": "event",
+      "query": "A manifestação de Níraven foi vivida por escala crescente, testemunhas, textura, luz e proteção da vida existente; referência formal, não repetir nascimento.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d566-wonder",
+      "domain": "event",
+      "query": "Virandor manifesta presença geográfica; escala percebida antes da explicação e reações autônomas dos habitantes.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d591-life",
+      "domain": "relationship",
+      "query": "Humor e vínculo de Lucas com Miren e amigos em experiência compartilhada na praia; referência de ritmo e voz.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d600-wings",
+      "domain": "power",
+      "query": "Aurelith usa Asas da Aurora brevemente e coopera com Seraphyne em exercício de proteção; não comprova poder coletivo ou voo.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d601-life",
+      "domain": "relationship",
+      "query": "Lucas e Miren vivem humor conjugal e planos independentes.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d601-nox",
+      "domain": "identity",
+      "query": "NÓX participa do humor entre companheiros.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d601-rumo",
+      "domain": "identity",
+      "query": "Rumo quer ser voz de retorno e Káiron deseja conhecer o espaço.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d598-census",
+      "domain": "world",
+      "query": "286 decisões residenciais confirmadas e 10312 origens mínimas; projeção 21007 não medida.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d598-divisions",
+      "domain": "world",
+      "query": "Oito ordens, primeiras insígnias e protótipos; patentes e armas futuras não automáticas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d598-ciran",
+      "domain": "identity",
+      "query": "Círan orienta Seraphyne e Theryon; novos escolhem equipamentos.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d598-new",
+      "domain": "identity",
+      "query": "Kharvon, Dravenn, Isolde, Nyssara, Lyrielle e Vaelkor exploram aptidões.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d597-tavren",
+      "domain": "identity",
+      "query": "Tavren reconcilia as dez mil presenças; não adesões militares.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d597-maelis",
+      "domain": "relationship",
+      "query": "Maelis cuida de Varo e ele reconhece o trabalho conjunto.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d551-founders",
+      "domain": "event",
+      "query": "Reunião real dos 300 fundadores.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d551-legacy",
+      "domain": "identity",
+      "query": "Tavren, Darius, Malrek, Edric, Toran, Rhem e Varo cooperam na proteção e substituição de postos.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d552-toran",
+      "domain": "identity",
+      "query": "Toran socorre civis; Darius e Malrek recebem missões de saída e proteção.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d552-rhem",
+      "domain": "identity",
+      "query": "Rhem e Varo sustentam a frente, Tavren comunica, Sael acompanha estrutura.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-base",
+      "domain": "location",
+      "query": "Base Aurora possui áreas destinadas ao treinamento e comando.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d599-varodef",
+      "domain": "power",
+      "query": "Primeiro Juramento cooperativo, escudo Bastião Primordial observado, defesa móvel.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-festival",
+      "domain": "event",
+      "query": "Varo anuncia as provas intergeracionais, sem vencedor definido e com desafio misto futuro.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-varodef",
+      "domain": "power",
+      "query": "Varo com Bastião Primordial, Rhem e Dravenn defendem em formação; Lyrielle e Vaelkor trabalham geometria e orientação.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-ciran",
+      "domain": "identity",
+      "query": "Círan usa espada de treinamento, Seraphyne lança; adapta ritmo e demonstra precisão sem definir campeão.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-theryon",
+      "domain": "power",
+      "query": "Káiron demonstra golpe e Theryon melhora a movimentação e impacto.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-arena",
+      "domain": "location",
+      "query": "Lucas adaptou arena existente com plataformas, suportes, barreiras e mecanismos móveis; Kharvon melhorou suporte.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-aurelith",
+      "domain": "power",
+      "query": "Aurelith manifesta Asas da Aurora em exercício, Seraphyne conduz retirada; sem despertar coletivo.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-elyssara",
+      "domain": "identity",
+      "query": "Elyssara e Nyssara encontram marcas, Kaelthar comunica rotas; afinidade inicial com vento, sem domínio presumido.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-nexus",
+      "domain": "world",
+      "query": "Nexus e Guardian integrados com vias locais; Watch voluntário e defesas preservadas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-relay",
+      "domain": "world",
+      "query": "Retorno de ambos os estágios após reutilização e três plataformas em órbita; dados ATLAS e RELAY.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-culture",
+      "domain": "world",
+      "query": "Rádio Horizonte opera no Third Arc e Rumo recebe sinal; primeiro trecho visual.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-friends",
+      "domain": "relationship",
+      "query": "Lucas e Varo amigos, encerramento com Miren em Três Arcos; Varo quer confirmar participantes.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-insignia",
+      "domain": "world",
+      "query": "Oito estandartes e identidades das formações já erguidos.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-choices",
+      "domain": "world",
+      "query": "Origens e escolhas civis distintas; 286 decisões residenciais referidas ao D598, sem total militar.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d551-veterans",
+      "domain": "identity",
+      "query": "Fundadores Darius, Malrek, Edric, Toran, Rhem, Círan e Tavren distribuem ações de defesa e resgate.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d553-legacy",
+      "domain": "identity",
+      "query": "Toran permanece com resgate; atuação própria dos veteranos.",
+      "critical": true,
+      "role": "Response"
+    }
+  ],
+  "reviewed": {
+    "adultpair": {
+      "anchor_sha": "99cc3ef57e772c88525a0656e2691befd72eca1cfee618115118ab2c122ecc9b",
+      "claim": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas.",
+      "line_end": 707,
+      "line_start": 694,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "aerunleadership": {
+      "anchor_sha": "9cd0f71fe7173e2765d5466f5599342340c447049a9821e472ab5d0af3e087a1",
+      "claim": "D529: Astra coordena revisão científica na ausência de Miren e distingue atribuições exclusivas da Diretora-Geral. Autor confirma diretora Miren e vice-diretora Astra no D582; não inferir data de nomeação.",
+      "line_end": 1629,
+      "line_start": 1601,
+      "source": "LV-C15-PII-D529-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "appearance": {
+      "anchor_sha": "6d93fef05f2c43c3b78f6f4db38d09f30af31ed8e8910639055fca19f6b8ff9b",
+      "claim": "Aparência concreta contextual sem traços não comprovados.",
+      "line_end": 2191,
+      "line_start": 2189,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "cadence": {
+      "anchor_sha": "5829a036738211ca7ff56231e714d1a8554dd35a3ba67eb4b8e98130ce87c1e8",
+      "claim": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente.",
+      "line_end": 204,
+      "line_start": 44,
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "cast": {
+      "anchor_sha": "55df5f7e06584baf518a039d8f02c186975a18afd73f4e3d51a58898095b991d",
+      "claim": "Recuperar elenco e localização por fontes.",
+      "line_end": 2231,
+      "line_start": 2229,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "couple": {
+      "anchor_sha": "575285fa22f34dfd1b889370e1fd5a8130f38e92215a87f93a898893f0a86af9",
+      "claim": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre.",
+      "line_end": 710,
+      "line_start": 679,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d581nox": {
+      "anchor_sha": "407a19d1b5d774ea8dd104eb7f6ecef3b14c0bac22dff15d63eefccb26b6dff2",
+      "claim": "NÓX conversa com Lucas como companheiro, sem submissão.",
+      "line_end": 1461,
+      "line_start": 1447,
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d585-varo": {
+      "anchor_sha": "6eac85a6482a05a96166cff5629b6f3b0e11fd61192bc4b68d203abd403e1edd",
+      "claim": "Varo comanda a Legião na recepção de honra e distingue segurança e cerimonial; presença D585 não prova presença atual.",
+      "line_end": 375,
+      "line_start": 335,
+      "source": "LVI-C10-PII-D585-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d594-companions": {
+      "anchor_sha": "0b530c3462cc3e3adc45bcc0a2ddea0df857b9d10889dde0d7561a3302b8d88f",
+      "claim": "Káiron, Rumo, Lucas observam céu; NÓX fala privadamente.",
+      "line_end": 2054,
+      "line_start": 2033,
+      "source": "LVI-C12-PI-D594-R2-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d595-genesis": {
+      "anchor_sha": "b5d4842592829548d2780992c4c65ded705361cd442671ce2588af4464651130",
+      "claim": "GÊNESE material forma colunas, pedra e painéis; efeito observado sem criação consciente.",
+      "line_end": 1085,
+      "line_start": 1015,
+      "source": "LVI-C12-PII-D595-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d595-legacy": {
+      "anchor_sha": "06b8017c607f32c458a411c160b38cb9efd50d9540e42e69d4c30b32a6466eed",
+      "claim": "Varo encaminha convites voluntários e Tavren, Círan e Rhem oferecem ajuda conforme suas próprias escolhas.",
+      "line_end": 665,
+      "line_start": 603,
+      "source": "LVI-C12-PII-D595-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "design": {
+      "anchor_sha": "695484c8c65b85c2a9856cb73a48056efb23a164b48236b970c797fd82601bde",
+      "claim": "Design narrativo e escolhas versionadas.",
+      "line_end": 2339,
+      "line_start": 2337,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "first-future": {
+      "anchor_sha": "71b9c635f40ea68e50d12b5441bdf8517099e2eddad0ac23b2fc78af58a7405b",
+      "claim": "Lucas expressa ideal de nação com povos distintos e disposição voluntária; histórico, não estado demográfico atual.",
+      "line_end": 1321,
+      "line_start": 1319,
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "first-victory": {
+      "anchor_sha": "998e1bd7708c3b9646a73550939fae4ecab1a5be92fb6ae40ac7325fa9caa481",
+      "claim": "Primeira vitória dos Trezentos, chefe orc capturado vivo, Legião intacta e ameaça além das colinas; referência histórica de consequência e mundo independente, não de limites atuais.",
+      "line_end": 394,
+      "line_start": 394,
+      "source": "01_DIA_001_A_383_FONTE_LITERAL.txt",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "genese": {
+      "anchor_sha": "378db5104dade1d40538bd265f68db60c6a705d255f58dc8287f44bfd9f378f0",
+      "claim": "GÊNESE plena e criação material de ponte e corredor, energia independente.",
+      "line_end": 249,
+      "line_start": 201,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "lived": {
+      "anchor_sha": "83e26d8188c306aef1c43332729303fce8e11cedc6fecd251e63701a5bc0a3c3",
+      "claim": "Vida vivida e lazer sem quotas.",
+      "line_end": 2173,
+      "line_start": 2171,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "miren-design-age": {
+      "anchor_sha": "dbc195d3434f6a504809b8cb8051919c9b5a562983fcfec688f1df7929a909c5",
+      "claim": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia.",
+      "line_end": 5,
+      "line_start": 1,
+      "source": "AUTHOR_DESIGN:miren:age",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "mirenlook": {
+      "anchor_sha": "af1f67663685ef97e641eb3ac9bff33c8c9c8cfd188a6a492df9cc3c67439b29",
+      "claim": "Miren cabelos escuros e humor doméstico com Lucas.",
+      "line_end": 65,
+      "line_start": 31,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "relationships": {
+      "anchor_sha": "fea75d43f2e62d114cd69d4f308cba8ad21b24454c88d4eecd17727bf121a71a",
+      "claim": "Vínculos autônomos, afeto e não presumir pares.",
+      "line_end": 2211,
+      "line_start": 2209,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "rhythm": {
+      "anchor_sha": "455798275a816e8f9b605df38ce5f0dfa0d8813cc0d467c990c8c5385893873f",
+      "claim": "Ritmo, consequências e cinco escolhas.",
+      "line_end": 2267,
+      "line_start": 2265,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "wonder": {
+      "anchor_sha": "0c9cc23c8d8d988108073e78516f727755d10245b652533b29991d80220728ba",
+      "claim": "Maravilhamento, culturas e GÊNESE plena.",
+      "line_end": 2249,
+      "line_start": 2247,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d598-health": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 45,
+      "line_end": 45,
+      "anchor_sha": "4386a2e03b798df324c79402ed40ed8d4136a9716d5ee1426276c18a73917ae2",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Lucas acordou com fadiga reduzida, mas recuperação ainda em curso."
+    },
+    "d598-rumo": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 1938,
+      "line_end": 1950,
+      "anchor_sha": "122a91053341163c7b69684abcb4d95b25cb3a5da87e29a088b3bc853ec3402f",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Rumo quer participar voluntariamente do desenvolvimento e Lucas promete construir um caminho digno."
+    },
+    "d598-varo": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 935,
+      "line_end": 937,
+      "anchor_sha": "712f6784d61c37180b93c3e87b1efd57e7b1b6233908e703d8de5b335886baa2",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Varo abandona futura presidência judicial e conduz integração; nomeação definitiva não concluída."
+    },
+    "d598-bastiao": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 1079,
+      "line_end": 1127,
+      "anchor_sha": "3091a059e61963f01658a0e17ab03daaf7cfc12567008c40cdd754b6fada4a5b",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Bastião Primordial e Primeiro Juramento ensaiados com cooperação voluntária, escudo histórico preservado."
+    },
+    "d599-varo-custody": {
+      "source": "LVI-C13-PI-D599-R2-AUTHOR-SOURCE",
+      "line_start": 1206,
+      "line_end": 1208,
+      "anchor_sha": "168f1b0723bf5682e0cc1853c526a201d5be319560278985b0f15beaedc44137",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Varo recebe Bastião Primordial antes do exercício; escudo anterior preservado, sem inferir propriedade nova."
+    },
+    "d599-defense": {
+      "source": "LVI-C13-PI-D599-R2-AUTHOR-SOURCE",
+      "line_start": 1274,
+      "line_end": 1282,
+      "anchor_sha": "9824d8eb1810d3beb37680d29ce83dbdd8c8a94d0ac2eb3b23a35cae4126d86e",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "O Primeiro Juramento conserva configuração menor quando participante sai; nenhum controle sobre vontade."
+    },
+    "d565-epic": {
+      "source": "LVI-C06-PII-D565-AUTHOR-SOURCE",
+      "line_start": 1051,
+      "line_end": 1109,
+      "anchor_sha": "4e3e828ed524e5b2deffbb5a7dcf338eaafa58516d3d31a8ef1a3afb13f0bf50",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "A manifestação de Níraven foi vivida por escala crescente, testemunhas, textura, luz e proteção da vida existente; referência formal, não repetir nascimento."
+    },
+    "d566-wonder": {
+      "source": "LVI-C06-PIII-D566-AUTHOR-SOURCE",
+      "line_start": 564,
+      "line_end": 606,
+      "anchor_sha": "af4ea28923e5671d827eeac8c04b6963cfad71845222941864d64b879694e263",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Virandor manifesta presença geográfica; escala percebida antes da explicação e reações autônomas dos habitantes."
+    },
+    "d591-life": {
+      "source": "LVI-C11-PIII-D591-R2-AUTHOR-SOURCE",
+      "line_start": 1402,
+      "line_end": 1452,
+      "anchor_sha": "2b1b4875695f90a72c6ba01f9972ab26f7471b90e6b1c9f6715d82310999be86",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Humor e vínculo de Lucas com Miren e amigos em experiência compartilhada na praia; referência de ritmo e voz."
+    },
+    "d600-wings": {
+      "source": "LVI-C13-PII-D600-AUTHOR-SOURCE",
+      "line_start": 1035,
+      "line_end": 1145,
+      "anchor_sha": "2612ba8fa194ca5d5d4106657b611cefc3dabcb214752f7b253a36b99fee9e56",
+      "claim": "Aurelith usa Asas da Aurora brevemente e coopera com Seraphyne em exercício de proteção; não comprova poder coletivo ou voo.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d601-life": {
+      "source": "LVI-C13-PIII-D601-AUTHOR-SOURCE",
+      "line_start": 33,
+      "line_end": 85,
+      "anchor_sha": "0f5cfb2ee46af0c1db2e74e6667993a810954841b1465b0f2e6212ea214130dc",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Lucas e Miren vivem humor conjugal e planos independentes."
+    },
+    "d601-nox": {
+      "source": "LVI-C13-PIII-D601-AUTHOR-SOURCE",
+      "line_start": 183,
+      "line_end": 195,
+      "anchor_sha": "5b9a82c6dd22ca6faf58964596a3c297cc3785a687368e779de1bdb7d80adf0d",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "NÓX participa do humor entre companheiros."
+    },
+    "d601-rumo": {
+      "source": "LVI-C13-PIII-D601-AUTHOR-SOURCE",
+      "line_start": 137,
+      "line_end": 179,
+      "anchor_sha": "2686e57ed43c9e354da57fae131ae79421a6b73cf7b4f814d4e3dbd66f5e25e3",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Rumo quer ser voz de retorno e Káiron deseja conhecer o espaço."
+    },
+    "d598-census": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 489,
+      "line_end": 547,
+      "anchor_sha": "45e3de7b0c6fd4d384c2aff901f1acd177bbe83d57aa36db3e5e136b26082d18",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "286 decisões residenciais confirmadas e 10312 origens mínimas; projeção 21007 não medida."
+    },
+    "d598-divisions": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 970,
+      "line_end": 1030,
+      "anchor_sha": "2823ca242c9e6a9faf34563048ca0789c25478eef2b7e944a2942a79205fd532",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Oito ordens, primeiras insígnias e protótipos; patentes e armas futuras não automáticas."
+    },
+    "d598-ciran": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 989,
+      "line_end": 1007,
+      "anchor_sha": "f98fb4630887fca9e23f461d74410f95809dd5959e6c45fc2783cd19f7def613",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Círan orienta Seraphyne e Theryon; novos escolhem equipamentos."
+    },
+    "d598-new": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 970,
+      "line_end": 1015,
+      "anchor_sha": "08add08dd947175a808bcba5e41f7988120a7e30006a44c9c5fbe1a62b51cb28",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Kharvon, Dravenn, Isolde, Nyssara, Lyrielle e Vaelkor exploram aptidões."
+    },
+    "d597-tavren": {
+      "source": "LVI-C12-PIV-D597-R2-AUTHOR-SOURCE",
+      "line_start": 487,
+      "line_end": 503,
+      "anchor_sha": "f2f68c920064ba39e023216cd117b2ffa1a4eaf4e59215d00ddd1c0895786a2e",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Tavren reconcilia as dez mil presenças; não adesões militares."
+    },
+    "d597-maelis": {
+      "source": "LVI-C12-PIV-D597-R2-AUTHOR-SOURCE",
+      "line_start": 505,
+      "line_end": 533,
+      "anchor_sha": "2d8c240cd5fb07440c08dcd1e9ec8593724fc1e1be22fdc00ab3b62f9ca9ef4b",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Maelis cuida de Varo e ele reconhece o trabalho conjunto."
+    },
+    "d551-founders": {
+      "source": "LVI-C03-PIII-D551-AUTHOR-SOURCE",
+      "line_start": 1891,
+      "line_end": 1899,
+      "anchor_sha": "9f6dd05fe6619b39c2bc2633ed0f61c42cbea2f04c777642fdd92e54568ac742",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Reunião real dos 300 fundadores."
+    },
+    "d551-legacy": {
+      "source": "LVI-C03-PIII-D551-AUTHOR-SOURCE",
+      "line_start": 223,
+      "line_end": 265,
+      "anchor_sha": "dc98dc303a4ba2044f477bdf942c113c1e920a0495223b5b9e6d7864a7cce52d",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Tavren, Darius, Malrek, Edric, Toran, Rhem e Varo cooperam na proteção e substituição de postos."
+    },
+    "d552-toran": {
+      "source": "LVI-C03-PIV-D552-AUTHOR-SOURCE",
+      "line_start": 505,
+      "line_end": 557,
+      "anchor_sha": "7c4f55f61ecfa73995239fe276e4e74b5c57af06f48d682a5b8502391d0c1361",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Toran socorre civis; Darius e Malrek recebem missões de saída e proteção."
+    },
+    "d552-rhem": {
+      "source": "LVI-C03-PIV-D552-AUTHOR-SOURCE",
+      "line_start": 603,
+      "line_end": 647,
+      "anchor_sha": "fe443472026c00e1818a90a1e2a11a0b1db5278c13ad3126154ac05187213867",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Rhem e Varo sustentam a frente, Tavren comunica, Sael acompanha estrutura."
+    },
+    "d555-base": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 346,
+      "line_end": 478,
+      "anchor_sha": "8f37dad927bb623d01671a7b007df98fc9fa4aba9a1866028d58e66f460977dd",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Base Aurora possui áreas destinadas ao treinamento e comando."
+    },
+    "d599-varodef": {
+      "source": "LVI-C13-PI-D599-R2-AUTHOR-SOURCE",
+      "line_start": 1202,
+      "line_end": 1292,
+      "anchor_sha": "9e541fcb630b51b1b8cd65a6e679f15fd3acdd0d7a47bc62391de0a8985be550",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Primeiro Juramento cooperativo, escudo Bastião Primordial observado, defesa móvel."
+    },
+    "d602-festival": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1551,
+      "line_end": 1577,
+      "anchor_sha": "9852c0b3985926c198263caa6132bc92710ff917807c7585ce592ef087fda6a1",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Varo anuncia as provas intergeracionais, sem vencedor definido e com desafio misto futuro."
+    },
+    "d602-varodef": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 943,
+      "line_end": 1019,
+      "anchor_sha": "9feb5b2dd4b0d9bab352a416459dac8f0fe22938d7edafee596200ed1c7db3b7",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Varo com Bastião Primordial, Rhem e Dravenn defendem em formação; Lyrielle e Vaelkor trabalham geometria e orientação."
+    },
+    "d602-ciran": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1155,
+      "line_end": 1259,
+      "anchor_sha": "0432ec5f7559421fc27ec312d35dee9c7bac556b569934e3389a3062ac0e3d6a",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Círan usa espada de treinamento, Seraphyne lança; adapta ritmo e demonstra precisão sem definir campeão."
+    },
+    "d602-theryon": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1273,
+      "line_end": 1343,
+      "anchor_sha": "3a2a9ec79fba57cfe27be9c40cec7b8d0695cb15ee418fd54504c5ee2ed6e5e9",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Káiron demonstra golpe e Theryon melhora a movimentação e impacto."
+    },
+    "d602-arena": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 859,
+      "line_end": 931,
+      "anchor_sha": "a6976e788da8eb07f30843ac534e1badf8fb296dc6e213b35272a5d856df1b75",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Lucas adaptou arena existente com plataformas, suportes, barreiras e mecanismos móveis; Kharvon melhorou suporte."
+    },
+    "d602-aurelith": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1429,
+      "line_end": 1477,
+      "anchor_sha": "4459399a19a06f39c22ff303bb54a155436ebc32a1d9ff8438280042b7a457f8",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Aurelith manifesta Asas da Aurora em exercício, Seraphyne conduz retirada; sem despertar coletivo."
+    },
+    "d602-elyssara": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1351,
+      "line_end": 1401,
+      "anchor_sha": "ca17499aa48322b0574797aeba01cbc60a84b3333a8be064265d94ddd7badba7",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Elyssara e Nyssara encontram marcas, Kaelthar comunica rotas; afinidade inicial com vento, sem domínio presumido."
+    },
+    "d602-nexus": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 659,
+      "line_end": 741,
+      "anchor_sha": "116223c061aab138cb084548576b86f7da9366d39197b2d9bb2d745e351d7c28",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Nexus e Guardian integrados com vias locais; Watch voluntário e defesas preservadas."
+    },
+    "d602-relay": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1115,
+      "line_end": 1137,
+      "anchor_sha": "c7c6350776ea0cef3a922ad4a0a0a0760f773536e82572c7f1af78d39bf99b6e",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Retorno de ambos os estágios após reutilização e três plataformas em órbita; dados ATLAS e RELAY."
+    },
+    "d602-culture": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1701,
+      "line_end": 1795,
+      "anchor_sha": "930c11c23338a0577bc04212b4919a939652cbbe873bfa26f32fac3769026d92",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Rádio Horizonte opera no Third Arc e Rumo recebe sinal; primeiro trecho visual."
+    },
+    "d602-friends": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 1857,
+      "line_end": 1900,
+      "anchor_sha": "a54d9a437c5b08f16da5dd6cfb958a5caa05e413bf7a80e310484d98812e2dd9",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Lucas e Varo amigos, encerramento com Miren em Três Arcos; Varo quer confirmar participantes."
+    },
+    "d602-insignia": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 817,
+      "line_end": 841,
+      "anchor_sha": "7e5008de6f8e1b445300652b4f567cea0bef6aa0d2788e8eda8e6106627b814d",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Oito estandartes e identidades das formações já erguidos."
+    },
+    "d602-choices": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 595,
+      "line_end": 651,
+      "anchor_sha": "635a19f9010441d9e489e94b70366d3ddc6bc2937632591acc5a59ef0eccddf1",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Origens e escolhas civis distintas; 286 decisões residenciais referidas ao D598, sem total militar."
+    },
+    "d551-veterans": {
+      "source": "LVI-C03-PIII-D551-AUTHOR-SOURCE",
+      "line_start": 1335,
+      "line_end": 1345,
+      "anchor_sha": "107ed4ab44b8715319adfa29913b53c5a75b543a529bdb5cd362aeb01d593e7f",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Fundadores Darius, Malrek, Edric, Toran, Rhem, Círan e Tavren distribuem ações de defesa e resgate."
+    },
+    "d553-legacy": {
+      "source": "LVI-C03-PV-D553-AUTHOR-SOURCE",
+      "line_start": 1356,
+      "line_end": 1364,
+      "anchor_sha": "d374f1c5d27fb6ab6e1edbc790eb5057414ae12b1feac2cfd92d88440e0deaaa",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Toran permanece com resgate; atuação própria dos veteranos."
+    }
+  },
+  "domain_review": {
+    "author_rule": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "event": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "identity": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "inventory": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "knowledge": {
+      "applicable": false,
+      "reason": "Sem requisito material específico deste domínio na Parte V."
+    },
+    "location": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "power": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "promise": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "relationship": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    },
+    "world": {
+      "applicable": true,
+      "reason": "Fontes históricas literais vinculadas às oportunidades da Parte V."
+    }
+  },
+  "scene_plan": [
+    {
+      "scene": 1,
+      "purpose": "Manhã em Três Arcos e abertura da competição em Aurora: Lucas e Miren, reencontro dos veteranos, Varo delega arbitragem; Aurelith assume a condução, bandeiras e população festejam; Tavren e Kaelthar iniciam prova de orientação.",
+      "ids": [
+        "cadence",
+        "couple",
+        "mirenlook",
+        "adultpair",
+        "miren-design-age",
+        "d581nox",
+        "d594-companions",
+        "d598-health",
+        "d601-life",
+        "d601-nox",
+        "d602-friends",
+        "d602-festival",
+        "d602-insignia",
+        "d597-tavren",
+        "d602-nexus",
+        "d602-relay",
+        "d551-founders",
+        "d598-census",
+        "d602-choices",
+        "d591-life",
+        "appearance",
+        "cast",
+        "lived",
+        "design",
+        "relationships",
+        "rhythm",
+        "wonder"
+      ]
+    },
+    {
+      "scene": 2,
+      "purpose": "Varo e Lyrielle disputam estratégia com equipes mistas, arena variável e proteção de objetivos; Aurelith arbitra, soluções próprias e resultado narrado.",
+      "ids": [
+        "d585-varo",
+        "d598-varo",
+        "d598-bastiao",
+        "d599-varo-custody",
+        "d599-defense",
+        "d599-varodef",
+        "d602-varodef",
+        "d602-arena",
+        "d602-festival",
+        "d595-legacy",
+        "first-victory",
+        "d552-rhem",
+        "cast",
+        "relationships",
+        "rhythm",
+        "wonder"
+      ]
+    },
+    {
+      "scene": 3,
+      "purpose": "Círan e Seraphyne vivem prova de precisão, espada e lança; evolução genuína de movimento e luz, reação do público, desfecho sem reduzir o veterano ou dar domínio automático à candidata.",
+      "ids": [
+        "d598-ciran",
+        "d602-ciran",
+        "d602-aurelith",
+        "d600-wings",
+        "d565-epic",
+        "d566-wonder",
+        "d598-new",
+        "d551-legacy",
+        "appearance",
+        "cast",
+        "rhythm",
+        "wonder"
+      ]
+    },
+    {
+      "scene": 4,
+      "purpose": "Rhem e Dravenn disputam defesa dinâmica; proteção não letal, decisão e resistência, cooperação posterior; Maelis e Aurelith observam.",
+      "ids": [
+        "d552-rhem",
+        "d599-varodef",
+        "d602-varodef",
+        "d602-arena",
+        "d598-bastiao",
+        "d597-maelis",
+        "d602-aurelith",
+        "d555-base",
+        "cast",
+        "relationships",
+        "rhythm",
+        "wonder"
+      ]
+    },
+    {
+      "scene": 5,
+      "purpose": "Malrek e Theryon disputam impacto e controle em arena, Káiron participa como convidado e amigo, sem ranking absoluto ou título automático; experiências intensas.",
+      "ids": [
+        "d551-veterans",
+        "d551-legacy",
+        "d552-toran",
+        "d602-theryon",
+        "d598-ciran",
+        "d598-new",
+        "genese",
+        "d595-genesis",
+        "d602-arena",
+        "d565-epic",
+        "cast",
+        "rhythm",
+        "wonder"
+      ]
+    },
+    {
+      "scene": 6,
+      "purpose": "Fim de tarde e noite de celebração: resultados efetivos preservados, cinco provas futuras e desafio misto abertos, avanço independente Horizon e descoberta observada sem Fenrir; música, amigos, Miren e Lucas; fechamento de capítulo e cinco portas.",
+      "ids": [
+        "d602-culture",
+        "d602-relay",
+        "d602-friends",
+        "d602-festival",
+        "d602-elyssara",
+        "d602-nexus",
+        "d597-maelis",
+        "d598-divisions",
+        "d553-legacy",
+        "d601-rumo",
+        "d598-rumo",
+        "first-future",
+        "aerunleadership",
+        "d591-life",
+        "appearance",
+        "cast",
+        "lived",
+        "design",
+        "relationships",
+        "rhythm",
+        "wonder"
+      ]
+    }
+  ],
+  "r34_intent": {
+    "schema": "worldroot-r34-intent-v1",
+    "dimensions": {
+      "appearance": {
+        "reason": "Traços conhecidos e equipamento contextual em movimento.",
+        "requirement_id": "appearance",
+        "rule": "P111",
+        "scenes": [
+          1,
+          3,
+          6
+        ],
+        "status": "planned"
+      },
+      "cast": {
+        "reason": "Recuperar veteranos e novos com voz própria e presença causal.",
+        "requirement_id": "cast",
+        "rule": "P113",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "daily_life": {
+        "reason": "Amanhecer, reencontro, refeições, festa e romance vividos.",
+        "requirement_id": "lived",
+        "rule": "P110",
+        "scenes": [
+          1,
+          6
+        ],
+        "status": "planned"
+      },
+      "design": {
+        "reason": "Abertura premium, calendário, cenas, checkpoint e cinco escolhas.",
+        "requirement_id": "design",
+        "rule": "P119",
+        "scenes": [
+          1,
+          6
+        ],
+        "status": "planned"
+      },
+      "relationships": {
+        "reason": "Afeto, amizade, rivalidade respeitosa e cooperação entre gerações.",
+        "requirement_id": "relationships",
+        "rule": "P112",
+        "scenes": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "status": "planned"
+      },
+      "rhythm": {
+        "reason": "Alternar ação, surpresa, celebração e afeto, sem relatórios repetitivos.",
+        "requirement_id": "rhythm",
+        "rule": "P115",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "wonder": {
+        "reason": "Provas com magia, força e estratégia extraordinárias em ação.",
+        "requirement_id": "wonder",
+        "rule": "P114",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      }
+    },
+    "characters": [
+      {
+        "name": "Lucas",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "reason": "D578 confirma ambos adultos; idade numérica de Lucas não inferida.",
+            "requirement_ids": [
+              "adultpair"
+            ],
+            "status": "sourced"
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Miren",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "reason": "Design atual adulto aprovado, separado de idade biográfica histórica.",
+            "requirement_ids": [
+              "miren-design-age"
+            ],
+            "status": "sourced"
+          },
+          "appearance": {
+            "reason": "Cabelos escuros confirmados na fonte narrativa recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ],
+            "status": "sourced"
+          },
+          "voice": {
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ],
+            "status": "sourced"
+          },
+          "relationship": {
+            "reason": "Afeto e vínculos demonstrados na narrativa histórica.",
+            "requirement_ids": [
+              "couple"
+            ],
+            "status": "sourced"
+          }
+        }
+      },
+      {
+        "name": "Varo",
+        "scenes": [
+          1,
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "reason": "Comando e autonomia evidenciados na recepção histórica do D585.",
+            "requirement_ids": [
+              "d585-varo"
+            ],
+            "status": "sourced"
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "NÓX",
+        "scenes": [
+          1,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Sistema",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Aurelith Vaelora",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Tavren",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Kaelthar Orivenn",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Lyrielle Noctaris",
+        "scenes": [
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Círan",
+        "scenes": [
+          1,
+          3,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Seraphyne Asteris",
+        "scenes": [
+          3,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Rhem",
+        "scenes": [
+          1,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Dravenn Tharion",
+        "scenes": [
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Malrek",
+        "scenes": [
+          1,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Theryon Valcrest",
+        "scenes": [
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Káiron",
+        "scenes": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Maelis",
+        "scenes": [
+          1,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Rumo",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Sael",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Kharvon Emberthal",
+        "scenes": [
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Elyssara Aerith",
+        "scenes": [
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Nyssara Vesperis",
+        "scenes": [
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Seron",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Darius",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Edric",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Toran",
+        "scenes": [
+          1,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Isolde Lumevera",
+        "scenes": [
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Vaelkor Draxen",
+        "scenes": [
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Brannik",
+        "scenes": [
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "requirement_id": "d565-epic",
+      "reason": "Recuperar escala sensorial e reação pública; aplicar aos confrontos com causalidade e agência."
+    }
+  },
+  "r35_plan": {
+    "schema": "worldroot-r35-plan-v1",
+    "part": "V",
+    "profile": "finale",
+    "scene_cards": [
+      {
+        "scene": 1,
+        "word_budget": 2200,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "rhythm",
+          "wonder"
+        ],
+        "experience": "Manhã em Três Arcos e abertura da competição em Aurora: Lucas e Miren, reencontro dos veteranos, Varo delega arbitragem; Aurelith assume a condução, bandeiras e população festejam; Tavren e Kaelthar iniciam prova de orientação.",
+        "reaction": "Reencontro, humor, surpresa na prova de comunicação.",
+        "payoff": "Abertura efetiva e primeira prova concluída."
+      },
+      {
+        "scene": 2,
+        "word_budget": 2300,
+        "focus": [
+          "cast",
+          "wonder",
+          "rhythm",
+          "relationships"
+        ],
+        "experience": "Varo e Lyrielle disputam estratégia com equipes mistas, arena variável e proteção de objetivos; Aurelith arbitra, soluções próprias e resultado narrado.",
+        "reaction": "Os adversários percebem escolhas táticas e adaptam-se.",
+        "payoff": "Resultado real na prova estratégica."
+      },
+      {
+        "scene": 3,
+        "word_budget": 2400,
+        "focus": [
+          "appearance",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Círan e Seraphyne vivem prova de precisão, espada e lança; evolução genuína de movimento e luz, reação do público, desfecho sem reduzir o veterano ou dar domínio automático à candidata.",
+        "reaction": "Público acompanha mudanças de ritmo e técnicas.",
+        "payoff": "Resultado real na prova de precisão."
+      },
+      {
+        "scene": 4,
+        "word_budget": 2200,
+        "focus": [
+          "cast",
+          "wonder",
+          "rhythm",
+          "relationships"
+        ],
+        "experience": "Rhem e Dravenn disputam defesa dinâmica; proteção não letal, decisão e resistência, cooperação posterior; Maelis e Aurelith observam.",
+        "reaction": "Defensores reorganizam proteção e descobrem força.",
+        "payoff": "Resultado real na prova defensiva."
+      },
+      {
+        "scene": 5,
+        "word_budget": 2200,
+        "focus": [
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Malrek e Theryon disputam impacto e controle em arena, Káiron participa como convidado e amigo, sem ranking absoluto ou título automático; experiências intensas.",
+        "reaction": "Impacto e precisão surpreendem o público.",
+        "payoff": "Resultado real na prova de impacto."
+      },
+      {
+        "scene": 6,
+        "word_budget": 1900,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Fim de tarde e noite de celebração: resultados efetivos preservados, cinco provas futuras e desafio misto abertos, avanço independente Horizon e descoberta observada sem Fenrir; música, amigos, Miren e Lucas; fechamento de capítulo e cinco portas.",
+        "reaction": "Celebração, amizade e expectativa pela continuidade.",
+        "payoff": "Fechamento de capítulo, próximos caminhos e cinco provas ainda abertas."
+      }
+    ],
+    "references": [
+      "cadence",
+      "couple",
+      "d565-epic",
+      "d566-wonder",
+      "d591-life",
+      "d602-friends",
+      "d602-arena",
+      "d602-ciran",
+      "d602-varodef",
+      "d602-theryon",
+      "d551-legacy",
+      "d602-festival"
+    ],
+    "cadence_intent": "Provas completas com reversões e consequências, reencontro e vida vivida, sem preparação repetitiva.",
+    "adult_opportunity": "Afeto recíproco e conversa entre Lucas e Miren ao abrir e fechar o dia.",
+    "epic_payoff": "Cinco provas completas, com magia, estratégia, força e técnicas em evolução; próximos cinco desafios e prova coletiva permanecem.",
+    "adult_focus": {
+      "adult_conversation": {
+        "adulthood_reviewed": true,
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "reason": "Diálogo adulto recíproco e decisões independentes.",
+        "scenes": [
+          1,
+          6
+        ],
+        "status": "planned"
+      },
+      "reciprocal_attraction": {
+        "adulthood_reviewed": true,
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "reason": "Carinho e atração contextual sem cena forçada.",
+        "scenes": [
+          1,
+          6
+        ],
+        "status": "planned"
+      },
+      "body_identity": {
+        "characters": [],
+        "reason": "Não introduzir exposição corporal ou traços não comprovados.",
+        "scenes": [],
+        "status": "held"
+      }
+    },
+    "refinement": {
+      "schema": "worldroot-r35-refinement-v1",
+      "axes": {
+        "cadence": {
+          "reference_id": "d591-life",
+          "scenes": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "aim": "Alternar diálogo, tensão e ação, sem repetição de protocolos."
+        },
+        "voice_identity": {
+          "reference_id": "d551-legacy",
+          "scenes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "aim": "Dar agência e voz próprias aos veteranos e candidatos."
+        },
+        "emotion_adult": {
+          "reference_id": "couple",
+          "scenes": [
+            1,
+            6
+          ],
+          "aim": "Preservar intimidade e amizade adulta com agendas livres."
+        },
+        "wonder_payoff": {
+          "reference_id": "d565-epic",
+          "scenes": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "aim": "Coreografar magia e força extraordinárias com reações e consequências."
+        },
+        "exposition": {
+          "reference_id": "d602-arena",
+          "scenes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "aim": "Fazer da arena e do Horizon instrumentos de ação e espetáculo, não relatórios."
+        }
+      },
+      "identity_recovery": [
+        {
+          "character": "Lucas",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Miren",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Varo",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "NÓX",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Sistema",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Aurelith Vaelora",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Tavren",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Kaelthar Orivenn",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Lyrielle Noctaris",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Círan",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Seraphyne Asteris",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Rhem",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Dravenn Tharion",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Malrek",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Theryon Valcrest",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Káiron",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Maelis",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Rumo",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Sael",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Kharvon Emberthal",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Elyssara Aerith",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Nyssara Vesperis",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Seron",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Darius",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Edric",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Toran",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Isolde Lumevera",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Vaelkor Draxen",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        },
+        {
+          "character": "Brannik",
+          "source_review": "D602, D551–553, dossiê MYTHOS 05 e encontro 10 consultados; vínculo nativo de cada personagem será recuperado na preparação.",
+          "trait_gaps": "Não presumir saúde atual, patente, equipamento histórico, domínio de afinidades ou presença sem demonstração.",
+          "voice_direction": "Preservar autonomia e especialidades, voz própria e decisões de cada participante."
+        }
+      ]
+    }
+  },
+  "r36_editorial_feedback": {
+    "mode": "APPROVED_POLICY_ONLY",
+    "policy_sha256": "1db3fde0f18fade1fc1414dbc99867c8a2e9649b75fc0da721816797140adb7f"
+  },
+  "author_direction_source": {
+    "path": "choices/LVI-C13-PIV-D602-AUTHOR-SOURCE/option-4.json",
+    "git_blob": "beb5f3a75397baa49b4788eb0dee5a0ea1352354",
+    "role": "USER_MESSAGE",
+    "status": "VERIFIED_DIRECTION_NOT_CANON",
+    "planning_sources": [
+      {
+        "path": "planning/book-vi/era-dos-horizontes-v5-AUTHOR-APPROVED.json",
+        "blob": "6f513c99808fb98a24601cb7fc25a40ca57c4ab1"
+      },
+      {
+        "path": "planning/book-vi/projeto-aurora-segunda-genese-legiao-v2.json",
+        "blob": "c53016a368d9b80a444228b10ffa902a42a7526c"
+      },
+      {
+        "path": "planning/book-vi/projeto-aurora-segunda-genese-legiao-v3-delta.json",
+        "blob": "b0eaed133b10f90f5cf0734de65054947337aa85"
+      },
+      {
+        "path": "planning/book-vi/mythos/README.md",
+        "blob": "070625d92f82cf3e193809fc3e4353c4b9366513"
+      },
+      {
+        "path": "planning/book-vi/mythos/02-CALAMIDADE-FENRIR-V3.md",
+        "blob": "562d5ba76d73fb7b482f1b14f447d14e6f55886a"
+      },
+      {
+        "path": "planning/book-vi/mythos/03-ASCENSAO-DOS-GUARDIOES-V4.md",
+        "blob": "7bd403b95478443702b8cea36588413308bc0f96"
+      },
+      {
+        "path": "planning/book-vi/mythos/04-HORIZON-GUARDIAN-CAMPANHA-V5.md",
+        "blob": "b07ab403de166c0185fecb083886094d8b7dfd17"
+      },
+      {
+        "path": "planning/book-vi/mythos/05-DOSSIES-PREPARACAO-CAMPANHA-V1.md",
+        "blob": "d67005fd70bbc89cd0f85c9959175b6e83811674"
+      },
+      {
+        "path": "planning/book-vi/mythos/06-GUERRA-DOS-DEUSES-ESCALA-E-COMBAT-V6.md",
+        "blob": "e3f6afff553b6020e5145ce9d0ba5057ce14f50e"
+      },
+      {
+        "path": "planning/book-vi/mythos/07-MANTO-PRIMEIRO-MUNDO-DESIGN-ESCALA-V1.md",
+        "blob": "bdb54a0a8551e57d444f03d52c222ae1da9cff57"
+      },
+      {
+        "path": "planning/book-vi/mythos/08-Pacto-Lobo-Primordial-V1.md",
+        "blob": "dc2b76bd69703d7fec3194878ad6e5d4256201cb"
+      },
+      {
+        "path": "planning/book-vi/mythos/09-FENRIR-CONSCIENCIA-E-CONVIVENCIA-V1.md",
+        "blob": "fae0607963138fb8bef5f1607ad3fd10ae6c2f2c"
+      },
+      {
+        "path": "planning/book-vi/mythos/10-PRIMEIRO-GRANDE-ENCONTRO-LEGIAO-V1.md",
+        "blob": "1cee92060a9db7aa56a20ecbe9b7e5eac3e14e8f"
+      }
+    ],
+    "author_intent": "Escolha real 4 do D602: O encontro dos vinte campeões. Iniciar competição com provas completas, sem vencedores fixados; preservar vitória orbital, autonomia, vida cotidiana, Renshar fora de cena e Fenrir futuro. Cinco provas iniciais hoje, demais e desafio coletivo em capítulo posterior conforme a profundidade necessária. GÊNESE plena; Parte V com piso 11000 palavras."
+  }
+}
