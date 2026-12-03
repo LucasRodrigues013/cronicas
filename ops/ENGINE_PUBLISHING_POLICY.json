@@ -4,8 +4,8 @@
   "status": "APROVADO_PELO_AUTOR",
   "approved_at": "2026-11-27",
   "policy_revision": "R36",
-  "engine_code_branch": "main",
-  "engine_code_commit": "4a9b56af2dc72ef70dad9be6019c10555f87b956",
+  "engine_code_branch": "worldroot/repair-r26-d599-context",
+  "engine_code_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
   "canonical_head_rule": "canon/HEAD.json is a historical narrative checkpoint, never a dumping ground for engine policy; update only after real next author choice and canonical validation.",
   "source_of_truth": "story-archive/episodes/<ID>/draft/narrativa_integral.md plus immutable manifest + inbox + review + reader_receipt",
   "before_new_episode": {
@@ -125,7 +125,7 @@
   "r36_convergence": {
     "mode": "CONTROLLED_EDITORIAL_ADVISORY",
     "author_authorization": "USER_MESSAGE_2026-11-28: skip separate reviewer chats; internal semantic review and operational activation without canon change",
-    "engine_commit": "4a9b56af2dc72ef70dad9be6019c10555f87b956",
+    "engine_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
     "omega_export_commit": "9f7ef4adc1b73c576e8d5394de1c19772cb592e7",
     "baseline_archive": "9dd632fb0bcd84dfce5b631013fdc67d7492ac5d",
     "pack_sha256": "cccd3800494dbfa669a5113ef868e084106d97708a32393ff50c689a6d3254e5",
@@ -150,7 +150,7 @@
   },
   "r36_maturity": {
     "status": "AUTHOR_AUTHORIZED_SELECTIVE_CONTROLLED_RELEASE",
-    "engine_commit": "4a9b56af2dc72ef70dad9be6019c10555f87b956",
+    "engine_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
     "source_candidate": "9e69fda44bd329a7ef6a29c1b105834baa6285f6",
     "source_base": "148bdfd848c94f4026300a8ef261cc14a731f81a",
     "authorization": "USER_MESSAGE_2026-11-28_SELECTIVE_MATURITY_ONLY",
@@ -183,7 +183,7 @@
   },
   "world_simulation": {
     "status": "STAGED_OPERATIONAL_ACTIVATION_ON_GENUINE_D580_CLOSURE",
-    "engine_commit": "4a9b56af2dc72ef70dad9be6019c10555f87b956",
+    "engine_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
     "author_authorization": "USER_MESSAGE_2026-11-29_WORLD_SIMULATION_AND_FINALIZATION",
     "activation_path": "ops/WORLD_SIMULATION_ACTIVATION.json",
     "activation_git_blob_sha1": "41bc08976ea709b2df9e874b90acf2551077ef0e",
@@ -226,7 +226,7 @@
   "unified_runtime": {
     "schema": "worldroot-unified-operational-authority-v1",
     "entrypoint": "worldroot.unified_runtime",
-    "engine_commit": "4a9b56af2dc72ef70dad9be6019c10555f87b956",
+    "engine_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
     "status": "AUTHOR_AUTHORIZED_ACTIVATION",
     "scope": "R36 normal Livro VI lifecycle; existing exceptional bootstrap/book contracts remain",
     "previous_engine_commit": "3fd09258c449275e667c38b909bad24a1021f022",
@@ -278,5 +278,21 @@
     "supersedes": "Legacy descriptions of private repository visibility only; immutable checkpoint labels retained as historical identifiers.",
     "engine_activation_authorized": false,
     "canon_change_authorized": false
+  },
+  "r26_d599_context_repair": {
+    "status": "AUTHOR_AUTHORIZED_NARROW_CONTEXT_REPAIR",
+    "author_source": "USER_MESSAGE_2026-12-03",
+    "previous_engine_commit": "4a9b56af2dc72ef70dad9be6019c10555f87b956",
+    "engine_commit": "2425e2a4dd5de6548f18db0782de40a218c0e7f1",
+    "scope": "Two exact literal D599 in-world contexts only; preserve all other MOTIF matches, other validators, narrative and choices.",
+    "validation": {
+      "workflow_run": 47087956834,
+      "job": 144188979317,
+      "conclusion": "success",
+      "new_tests": "test_r26_d599_context.py"
+    },
+    "canon_change_authorized": false,
+    "manuscript_change_authorized": false,
+    "rollback": "Forward config-only restore previous pin; no history rewrite."
   }
 }
