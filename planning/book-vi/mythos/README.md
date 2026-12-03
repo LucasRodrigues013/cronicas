@@ -98,3 +98,7 @@ Consultar [07-MANTO-PRIMEIRO-MUNDO-DESIGN-ESCALA-V1.md](07-MANTO-PRIMEIRO-MUNDO-
 
 ## 17. Direção autoral — Fenrir vive e aliança (03/12/2026)
 Autor determina que Fenrir não seja morto e deseja tê-lo como aliado. Consultar [08-Pacto-Lobo-Primordial-V1.md](08-Pacto-Lobo-Primordial-V1.md): hipótese Descompasso Primordial, evolução por ressonância, solução de GÊNESE não coercitiva, pacto voluntário e convivência. A morte de Fenrir deixa de ser opção editorial; demais resultados e métodos continuam a desenvolver. Causa, nomes, tratamento e formas menores são propostas, não fatos. Preservar combate, cidade protegida, vitórias dos aliados e mistérios anteriores. Sem novo episódio ou alteração de motor/cânone.
+
+
+## 18. Fenrir inteligente e convivência — direção autoral (03/12/2026)
+Consultar [09-FENRIR-CONSCIENCIA-E-CONVIVENCIA-V1.md](09-FENRIR-CONSCIENCIA-E-CONVIVENCIA-V1.md). Autor determina Fenrir inteligente após calamidade, com referência à convivência de Campfire Cooking. Instinto/descompasso pode obscurecer lucidez no confronto; após estabilização, desenvolver comunicação e personalidade próprias, orgulho, humor, preferências e aventuras voluntárias. Não reduzir inteligência à forma física, não impor submissão nem copiar Fel. Preservar 08 e demais planejamentos; mecanismos específicos prospectivos, nenhum episódio ou motor alterado.
