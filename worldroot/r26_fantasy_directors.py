@@ -331,14 +331,21 @@ _NARRATIVE_MOTIF_CONTEXTS = (
 )
 
 
+# Candidate D601: exact observed in-world contexts; no generic motif relaxation.
+_D601_MOTIF_CONTEXTS = (
+    ("Havia certa verdade nisso. O corpo de Lucas ainda lhe oferecia sensações que não deveria confundir com a extensão de sua Autoridade. Sentia-se melhor, animado, capaz de aproveitar a caminhada; não precisava fingir uma recuperação clínica que ninguém lhe havia confirmado. Sua GÊNESE, porém, não estava à espera de que a fisiologia humana alcançasse o mesmo entusiasmo que ele sentia.", "não precisava fingir"),
+    ("A peça incompleta não parecia destinada a encostar naquela parede. De determinada posição, suas marcas se alinhavam visualmente com partes da estrutura mais distante.\n\nNão era uma prova de funcionamento.\n\nMas era uma relação que podia ser observada novamente.", "não era uma prova"),
+)
+
+
 def backstage_intrusions(prose: str) -> list[tuple[int, str]]:
     """Disambiguate only exact, witnessed narrative contexts; fail closed elsewhere."""
     excluded = set()
-    for context in _NARRATIVE_MOTIF_CONTEXTS:
+    for context, allowed_motif in ((*((c, "não precisava fingir") for c in _NARRATIVE_MOTIF_CONTEXTS), *_D601_MOTIF_CONTEXTS)):
         # Paragraph boundaries, not substring matching in arbitrary assertions.
         for occurrence in re.finditer(r"(?<![^\n])" + re.escape(context) + r"(?![^\n])", prose):
             for motif in MOTIF.finditer(context):
-                if motif.group(0).casefold() == "não precisava fingir":
+                if motif.group(0).casefold() == allowed_motif:
                     excluded.add(occurrence.start() + motif.start())
     return [(m.start(), m.group(0)) for m in MOTIF.finditer(prose)
             if m.start() not in excluded]
