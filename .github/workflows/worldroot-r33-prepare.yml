@@ -100,15 +100,44 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
+          import subprocess,sys
           from worldroot.turn_continuity import audit_turn_handoff
-          root=Path("archive")
+          from worldroot import unified_runtime as runtime
+          from worldroot.rejected_draft import validate,reconcile
+          root=Path("archive").resolve()
           head=json.loads((root/"canon/HEAD.json").read_text())
           resume=json.loads((root/"ops/RESUME.json").read_text())
           pending=resume.get("latest_unclosed_draft") or resume["canon_head"]
-          result=audit_turn_handoff(root,pending["episode_id"],expected_head_id=head["episode_id"])
-          if not result["ready"]:
-              raise RuntimeError("Unverified live handoff")
-          print("Live archive verified; no new choice or story written.")
+          rejection=root/"editorial/rejections"/(pending["episode_id"]+".json")
+          if rejection.is_file():
+              requests=[p for p in sorted((root/"requests").glob("*.json")) if not (root/"preparations"/p.name).is_file()]
+              if len(requests)!=1:
+                  raise RuntimeError("Exactly one persisted replacement request required")
+              replacement=requests[0].stem
+              request=json.loads(requests[0].read_text())
+              if request.get("head")!=head or request.get("delivery_id")!=replacement:
+                  raise RuntimeError("Replacement request stale or mismatched")
+              if validate(root,head,resume,replacement) is None:
+                  raise RuntimeError("Rejected draft authority not verified")
+              pin=subprocess.check_output(["git","-C","engine","rev-parse","HEAD"],text=True).strip()
+              runtime.verify_base(root,head["episode_id"],head["sequence"],pin)
+              sys.path.insert(0,str(root/"tools"))
+              from worldroot_memory_delta import resume as regenerate_resume
+              # Read-only runner checkout: native reconciliation is ephemeral.
+              # The writer job repeats it and publishes only after preparation.
+              target=root/"ops/RESUME.json"
+              original=target.read_bytes()
+              try:
+                  reconcile(root,head,resume,replacement,regenerate_resume)
+                  runtime.verify(root,head["episode_id"],head["sequence"],pin)
+              finally:
+                  target.write_bytes(original)
+              print("Rejected immutable draft and replacement handoff verified in isolated checkout.")
+          else:
+              result=audit_turn_handoff(root,pending["episode_id"],expected_head_id=head["episode_id"])
+              if not result["ready"]:
+                  raise RuntimeError("Unverified live handoff")
+              print("Live archive verified; no new choice or story written.")
           PY
   prepare:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/story-archive' && github.actor == 'LucasRodrigues013'
