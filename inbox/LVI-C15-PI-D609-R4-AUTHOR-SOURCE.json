@@ -1922,6 +1922,34 @@
       "prose_sha256": "9fafe4f056b6655da34963630cb2c4a352b18a4508b587ef61fd51325487f3e9",
       "events": [
         {
+          "entity_id": "sael",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "00h00",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 113,
+          "anchor": "Sael examinou a guarda e o fio. A Primeira Luz havia sido experimentada por Círan em combate muito antes daquela noite. A espada conservava a identidade e o equilíbrio de sua fabricação, e o espadachim sabia exatamente o que pretendia fazer com ela. Os ajustes arcanos que haviam sido estudados no passado não receberiam uma solução apressada antes da entrega. Sael confirmou seu estado físico e preparou o acondicionamento junto ao restante do material.",
+          "value": {
+            "field": "equipment_observation",
+            "value": "Conferiu espada histórica sem aplicar ajustes arcanos."
+          }
+        },
+        {
+          "entity_id": "naira",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "03h28",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 131,
+          "anchor": "As caixas chegaram pela rota que Naira havia confirmado. Os dois amigos reconheceram o pessoal do posto e ajudaram a retirar o material do veículo, sob a luz de um abrigo que tremia a cada perturbação mais forte do terreno.",
+          "value": {
+            "field": "transport_observation",
+            "value": "Rota de entrega confirmada."
+          }
+        },
+        {
           "entity_id": "kairon",
           "kind": "ATTRIBUTE",
           "day": 609,
@@ -1961,6 +1989,62 @@
           "value": {
             "field": "field_sword_custody",
             "value": "Espada de campo guardada no posto identificado."
+          }
+        },
+        {
+          "entity_id": "horizon-prime",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "04h12",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 229,
+          "anchor": "Astra, inclinada sobre o relevo luminoso, chamou-os. Uma imagem datada do ATLAS, encaminhada pelo RELAY e conservada pelo Horizon Nexus, permitia reconhecer o desenho do vale. O STARHORIZON PRIME permanecia em serviço; para acompanhar a movimentação presente da criatura, porém, as imagens que chegavam dos postos e da Watch de Círan eram mais úteis naquele momento.",
+          "value": {
+            "field": "orbital_observation",
+            "value": "ATLAS datado encaminhado por RELAY; PRIME em serviço."
+          }
+        },
+        {
+          "entity_id": "astra",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "04h12",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 229,
+          "anchor": "Astra, inclinada sobre o relevo luminoso, chamou-os. Uma imagem datada do ATLAS, encaminhada pelo RELAY e conservada pelo Horizon Nexus, permitia reconhecer o desenho do vale. O STARHORIZON PRIME permanecia em serviço; para acompanhar a movimentação presente da criatura, porém, as imagens que chegavam dos postos e da Watch de Círan eram mais úteis naquele momento.",
+          "value": {
+            "field": "research_observation",
+            "value": "Imagem ATLAS e observação atual distinguem fontes."
+          }
+        },
+        {
+          "entity_id": "rumo",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "04h12",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 267,
+          "anchor": "Lucas e NÓX encontraram Rumo no corredor, depois de receberem a solicitação pelo Nexus Civil. O Criador ajoelhou-se diante da mulher.",
+          "value": {
+            "field": "civil_support_observation",
+            "value": "Recebe solicitação do Nexus Civil e encontra Lucas e NÓX."
+          }
+        },
+        {
+          "entity_id": "lucas",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "04h12",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 277,
+          "anchor": "A luz branco-ouro surgiu entre suas mãos e correu pela estrutura que já existia. Fios luminosos desenharam um novo quebra-vento de matéria clara, encaixado na cobertura; o ar passou a circular pelas aberturas superiores sem atravessar diretamente a área de espera. Lucas acrescentou uma superfície acolchoada junto ao banco, sob a orientação da profissional, e um pequeno apoio que permitia à mulher acomodar os pés.",
+          "value": {
+            "field": "protection_observation",
+            "value": "GÊNESE manifesta quebra-vento e apoios em abrigo existente."
           }
         },
         {
@@ -2076,6 +2160,20 @@
           }
         },
         {
+          "entity_id": "tavren",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "05h44",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 909,
+          "anchor": "**TAVREN -** Círan tem contato com Káiron. Ele se levantou.",
+          "value": {
+            "field": "communication_observation",
+            "value": "Confirma contato de Círan com Káiron em pé."
+          }
+        },
+        {
           "entity_id": "raizes-pedra",
           "kind": "ATTRIBUTE",
           "day": 609,
@@ -2090,17 +2188,45 @@
           }
         },
         {
-          "entity_id": "horizon-prime",
+          "entity_id": "aurel",
           "kind": "ATTRIBUTE",
           "day": 609,
-          "clock": "04h12",
+          "clock": "05h44",
           "location_id": null,
           "scope": "WORLD",
-          "line": 229,
-          "anchor": "Astra, inclinada sobre o relevo luminoso, chamou-os. Uma imagem datada do ATLAS, encaminhada pelo RELAY e conservada pelo Horizon Nexus, permitia reconhecer o desenho do vale. O STARHORIZON PRIME permanecia em serviço; para acompanhar a movimentação presente da criatura, porém, as imagens que chegavam dos postos e da Watch de Círan eram mais úteis naquele momento.",
+          "line": 981,
+          "anchor": "Na Forja, uma das projeções mostrava a superfície da primeira Égide antes da ruptura. Sael acompanhava o registro do contato. Aurel recebeu os sinais dos Corações de Reserva e verificou que as linhas independentes da proteção interior continuavam alimentadas.",
           "value": {
-            "field": "orbital_observation",
-            "value": "ATLAS datado encaminhado por RELAY; PRIME em serviço."
+            "field": "reserve_observation",
+            "value": "Verifica alimentação independente da proteção interna."
+          }
+        },
+        {
+          "entity_id": "brannik",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "05h44",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 989,
+          "anchor": "**BRANNIK -** A PROTEÇÃO CONSEGUIU MANDAR AQUELA MALDITA COISA PARA FORA!",
+          "value": {
+            "field": "defense_reaction",
+            "value": "Reconhece redirecionamento da descarga."
+          }
+        },
+        {
+          "entity_id": "dorek",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "05h44",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 991,
+          "anchor": "Dorek apontou para o registro das fraturas. A superfície havia dissipado parte da manifestação e conduzido o restante pela curvatura antes de perder continuidade. Brannik apoiou as mãos na bancada. Conhecia o trabalho que existia por trás das defesas. Conhecia as pessoas que haviam ajudado a construí-las, testá-las e compreendê-las.",
+          "value": {
+            "field": "defense_observation",
+            "value": "Examina fraturas e redirecionamento."
           }
         },
         {
@@ -2118,6 +2244,20 @@
           }
         },
         {
+          "entity_id": "seron",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "05h44",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 1009,
+          "anchor": "Seron e Darius haviam confirmado a transformação da crista. A nuvem se espalhava sobre o vale distante, longe dos acessos utilizados para socorro. O comandante olhou para a imagem da criatura, depois para a extensão de território que ela havia atravessado desde o avistamento.",
+          "value": {
+            "field": "recognition_observation",
+            "value": "Confirma transformação da crista."
+          }
+        },
+        {
           "entity_id": "varo",
           "kind": "ATTRIBUTE",
           "day": 609,
@@ -2129,6 +2269,34 @@
           "value": {
             "field": "threat_observation",
             "value": "Potencial continental por mobilidade e repetição de devastação."
+          }
+        },
+        {
+          "entity_id": "rhem",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "05h44",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 1029,
+          "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
+          "value": {
+            "field": "route_observation",
+            "value": "Confirma passagens disponíveis."
+          }
+        },
+        {
+          "entity_id": "maelis",
+          "kind": "ATTRIBUTE",
+          "day": 609,
+          "clock": "05h44",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 1029,
+          "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
+          "value": {
+            "field": "rescue_observation",
+            "value": "Mantém atendimento preparado."
           }
         },
         {
@@ -2256,118 +2424,6 @@
             "field": "combat_adaptation",
             "value": "Coordena ataque de articulação com Círan."
           }
-        },
-        {
-          "entity_id": "brannik",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "05h44",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 989,
-          "anchor": "**BRANNIK -** A PROTEÇÃO CONSEGUIU MANDAR AQUELA MALDITA COISA PARA FORA!",
-          "value": {
-            "field": "defense_reaction",
-            "value": "Reconhece redirecionamento da descarga."
-          }
-        },
-        {
-          "entity_id": "sael",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "00h00",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 113,
-          "anchor": "Sael examinou a guarda e o fio. A Primeira Luz havia sido experimentada por Círan em combate muito antes daquela noite. A espada conservava a identidade e o equilíbrio de sua fabricação, e o espadachim sabia exatamente o que pretendia fazer com ela. Os ajustes arcanos que haviam sido estudados no passado não receberiam uma solução apressada antes da entrega. Sael confirmou seu estado físico e preparou o acondicionamento junto ao restante do material.",
-          "value": {
-            "field": "equipment_observation",
-            "value": "Conferiu espada histórica sem aplicar ajustes arcanos."
-          }
-        },
-        {
-          "entity_id": "naira",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "03h28",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 131,
-          "anchor": "As caixas chegaram pela rota que Naira havia confirmado. Os dois amigos reconheceram o pessoal do posto e ajudaram a retirar o material do veículo, sob a luz de um abrigo que tremia a cada perturbação mais forte do terreno.",
-          "value": {
-            "field": "transport_observation",
-            "value": "Rota de entrega confirmada."
-          }
-        },
-        {
-          "entity_id": "aurel",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "05h44",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 981,
-          "anchor": "Na Forja, uma das projeções mostrava a superfície da primeira Égide antes da ruptura. Sael acompanhava o registro do contato. Aurel recebeu os sinais dos Corações de Reserva e verificou que as linhas independentes da proteção interior continuavam alimentadas.",
-          "value": {
-            "field": "reserve_observation",
-            "value": "Verifica alimentação independente da proteção interna."
-          }
-        },
-        {
-          "entity_id": "dorek",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "05h44",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 991,
-          "anchor": "Dorek apontou para o registro das fraturas. A superfície havia dissipado parte da manifestação e conduzido o restante pela curvatura antes de perder continuidade. Brannik apoiou as mãos na bancada. Conhecia o trabalho que existia por trás das defesas. Conhecia as pessoas que haviam ajudado a construí-las, testá-las e compreendê-las.",
-          "value": {
-            "field": "defense_observation",
-            "value": "Examina fraturas e redirecionamento."
-          }
-        },
-        {
-          "entity_id": "rhem",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "05h44",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 1029,
-          "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
-          "value": {
-            "field": "route_observation",
-            "value": "Confirma passagens disponíveis."
-          }
-        },
-        {
-          "entity_id": "maelis",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "05h44",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 1029,
-          "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
-          "value": {
-            "field": "rescue_observation",
-            "value": "Mantém atendimento preparado."
-          }
-        },
-        {
-          "entity_id": "tavren",
-          "kind": "ATTRIBUTE",
-          "day": 609,
-          "clock": "05h44",
-          "location_id": null,
-          "scope": "WORLD",
-          "line": 909,
-          "anchor": "**TAVREN -** Círan tem contato com Káiron. Ele se levantou.",
-          "value": {
-            "field": "communication_observation",
-            "value": "Confirma contato de Círan com Káiron em pé."
-          }
         }
       ],
       "new_entities": [],
@@ -2419,6 +2475,66 @@
           "line": 735,
           "anchor": "A luminosidade subiu em uma coluna branco-azulada, envolvida por eletricidade e matéria lançada ao céu. O flanco externo da formação cedeu em ondas sucessivas. Uma porção monumental do maciço foi obliterada, deixando no lugar do cume uma cavidade irregular que começou a se encher de poeira.",
           "reason": "Sem topônimo ou ID geográfico comprovado."
+        },
+        {
+          "name": "Sistema",
+          "line": 289,
+          "anchor": "**NÓX -** Posso verificar a próxima passagem com a equipe. Você deveria voltar à Central.",
+          "reason": "Focal recuperado, não fala nem aparece nesta parte; NÓX realiza a comunicação."
+        },
+        {
+          "name": "Kael",
+          "line": 1029,
+          "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
+          "reason": "Focal recuperado, não aparece individualmente nesta parte; funções coletivas não lhe são imputadas."
+        },
+        {
+          "name": "Lysa",
+          "line": 267,
+          "anchor": "Lucas e NÓX encontraram Rumo no corredor, depois de receberem a solicitação pelo Nexus Civil. O Criador ajoelhou-se diante da mulher.",
+          "reason": "Focal recuperado; equipe civil mencionada sem ação individual direta; sem nova localização presumida."
+        },
+        {
+          "name": "Edric",
+          "line": 1029,
+          "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
+          "reason": "Focal recuperado, não aparece individualmente nesta parte; sem novo fato imputado."
+        },
+        {
+          "name": "MENINA",
+          "line": 259,
+          "anchor": "**MENINA -** Ele é maior que a nossa casa.",
+          "reason": "Designação contextual de voz sem identificação individual comprovada; sem novo ID atribuído."
+        },
+        {
+          "name": "SENHORA",
+          "line": 281,
+          "anchor": "**SENHORA -** Muito melhor.",
+          "reason": "Designação contextual de voz sem identificação individual comprovada; sem novo ID atribuído."
+        },
+        {
+          "name": "VETERANO",
+          "line": 933,
+          "anchor": "**VETERANO -** Ele acertou a cabeça.",
+          "reason": "Designação contextual de voz sem identificação individual comprovada; sem novo ID atribuído."
+        },
+        {
+          "name": "MULHER",
+          "line": 949,
+          "anchor": "**MULHER -** A outra proteção ainda está ali?",
+          "reason": "Designação contextual de voz sem identificação individual comprovada; sem novo ID atribuído."
+        },
+        {
+          "name": "RÁDIO HORIZONTE",
+          "line": 953,
+          "anchor": "**RÁDIO HORIZONTE -** A primeira Égide desviou a manifestação para a região exterior. A proteção interna continua íntegra. Os responsáveis pelos centros de acolhimento estão disponíveis. Permaneçam nas áreas indicadas.",
+          "reason": "Designação contextual de voz sem identificação individual comprovada; sem novo ID atribuído."
+        },
+        {
+          "name": "RAPAZ",
+          "line": 965,
+          "anchor": "**RAPAZ -** Ele fez aquilo com a mão?",
+          "reason": "Designação contextual de voz sem identificação individual comprovada; sem novo ID atribuído."
         }
       ]
     },
@@ -2430,13 +2546,25 @@
           "start_line": 1,
           "end_line": 182,
           "event_ordinals": [
+            0,
             1,
             2,
             3,
-            26,
-            27
+            4
           ],
           "mentions": [
+            {
+              "id": "sael",
+              "line": 113,
+              "anchor": "Sael examinou a guarda e o fio. A Primeira Luz havia sido experimentada por Círan em combate muito antes daquela noite. A espada conservava a identidade e o equilíbrio de sua fabricação, e o espadachim sabia exatamente o que pretendia fazer com ela. Os ajustes arcanos que haviam sido estudados no passado não receberiam uma solução apressada antes da entrega. Sael confirmou seu estado físico e preparou o acondicionamento junto ao restante do material.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "naira",
+              "line": 131,
+              "anchor": "As caixas chegaram pela rota que Naira havia confirmado. Os dois amigos reconheceram o pessoal do posto e ajudaram a retirar o material do veículo, sob a luz de um abrigo que tremia a cada perturbação mais forte do terreno.",
+              "disposition": "IDENTIFIED"
+            },
             {
               "id": "kairon",
               "line": 135,
@@ -2454,18 +2582,6 @@
               "line": 155,
               "anchor": "O responsável pelo posto recebeu a espada de campo de Círan para guardá-la, identificada, até o retorno. Círan agradeceu e prendeu a Primeira Luz em sua cintura.",
               "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "sael",
-              "line": 113,
-              "anchor": "Sael examinou a guarda e o fio. A Primeira Luz havia sido experimentada por Círan em combate muito antes daquela noite. A espada conservava a identidade e o equilíbrio de sua fabricação, e o espadachim sabia exatamente o que pretendia fazer com ela. Os ajustes arcanos que haviam sido estudados no passado não receberiam uma solução apressada antes da entrega. Sael confirmou seu estado físico e preparou o acondicionamento junto ao restante do material.",
-              "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "naira",
-              "line": 131,
-              "anchor": "As caixas chegaram pela rota que Naira havia confirmado. Os dois amigos reconheceram o pessoal do posto e ajudaram a retirar o material do veículo, sob a luz de um abrigo que tremia a cada perturbação mais forte do terreno.",
-              "disposition": "IDENTIFIED"
             }
           ],
           "hooks": [],
@@ -2481,20 +2597,41 @@
           "start_line": 183,
           "end_line": 338,
           "event_ordinals": [
-            4,
-            13
+            5,
+            6,
+            7,
+            8,
+            9
           ],
           "mentions": [
-            {
-              "id": "fenrir-d607",
-              "line": 313,
-              "anchor": "Fenrir passou entre as duas colinas de uma forma que Círan jamais imaginara ver numa criatura tão gigantesca. A musculatura de suas patas traseiras comprimiu-se, a coluna ondulou e as patas dianteiras encontraram terreno já distante do lugar onde o corpo estivera um instante antes. Uma extensão de vegetação foi arrancada pela passagem de sua cauda.",
-              "disposition": "IDENTIFIED"
-            },
             {
               "id": "horizon-prime",
               "line": 229,
               "anchor": "Astra, inclinada sobre o relevo luminoso, chamou-os. Uma imagem datada do ATLAS, encaminhada pelo RELAY e conservada pelo Horizon Nexus, permitia reconhecer o desenho do vale. O STARHORIZON PRIME permanecia em serviço; para acompanhar a movimentação presente da criatura, porém, as imagens que chegavam dos postos e da Watch de Círan eram mais úteis naquele momento.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "astra",
+              "line": 229,
+              "anchor": "Astra, inclinada sobre o relevo luminoso, chamou-os. Uma imagem datada do ATLAS, encaminhada pelo RELAY e conservada pelo Horizon Nexus, permitia reconhecer o desenho do vale. O STARHORIZON PRIME permanecia em serviço; para acompanhar a movimentação presente da criatura, porém, as imagens que chegavam dos postos e da Watch de Círan eram mais úteis naquele momento.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "rumo",
+              "line": 267,
+              "anchor": "Lucas e NÓX encontraram Rumo no corredor, depois de receberem a solicitação pelo Nexus Civil. O Criador ajoelhou-se diante da mulher.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "lucas",
+              "line": 277,
+              "anchor": "A luz branco-ouro surgiu entre suas mãos e correu pela estrutura que já existia. Fios luminosos desenharam um novo quebra-vento de matéria clara, encaixado na cobertura; o ar passou a circular pelas aberturas superiores sem atravessar diretamente a área de espera. Lucas acrescentou uma superfície acolchoada junto ao banco, sob a orientação da profissional, e um pequeno apoio que permitia à mulher acomodar os pés.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "fenrir-d607",
+              "line": 313,
+              "anchor": "Fenrir passou entre as duas colinas de uma forma que Círan jamais imaginara ver numa criatura tão gigantesca. A musculatura de suas patas traseiras comprimiu-se, a coluna ondulou e as patas dianteiras encontraram terreno já distante do lugar onde o corpo estivera um instante antes. Uma extensão de vegetação foi arrancada pela passagem de sua cauda.",
               "disposition": "IDENTIFIED"
             }
           ],
@@ -2511,7 +2648,7 @@
           "start_line": 339,
           "end_line": 548,
           "event_ordinals": [
-            5
+            10
           ],
           "mentions": [
             {
@@ -2534,12 +2671,12 @@
           "start_line": 549,
           "end_line": 850,
           "event_ordinals": [
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
           ],
           "mentions": [
             {
@@ -2592,25 +2729,50 @@
           "start_line": 851,
           "end_line": 1112,
           "event_ordinals": [
-            12,
-            14,
-            15,
-            16,
             17,
             18,
             19,
+            20,
+            21,
+            22,
+            23,
+            24,
             25,
+            26,
+            27,
             28,
             29,
-            30,
-            31,
-            32
+            30
           ],
           "mentions": [
+            {
+              "id": "tavren",
+              "line": 909,
+              "anchor": "**TAVREN -** Círan tem contato com Káiron. Ele se levantou.",
+              "disposition": "IDENTIFIED"
+            },
             {
               "id": "raizes-pedra",
               "line": 945,
               "anchor": "Sob as ruas, as Raízes de Pedra registraram a vibração. As estruturas reforçadas receberam a perturbação amortecida; as luzes da praça permaneceram acesas. A superfície da Égide Interna apareceu acima das construções em linhas douradas tênues, depois tornou-se novamente transparente.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "aurel",
+              "line": 981,
+              "anchor": "Na Forja, uma das projeções mostrava a superfície da primeira Égide antes da ruptura. Sael acompanhava o registro do contato. Aurel recebeu os sinais dos Corações de Reserva e verificou que as linhas independentes da proteção interior continuavam alimentadas.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "brannik",
+              "line": 989,
+              "anchor": "**BRANNIK -** A PROTEÇÃO CONSEGUIU MANDAR AQUELA MALDITA COISA PARA FORA!",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "dorek",
+              "line": 991,
+              "anchor": "Dorek apontou para o registro das fraturas. A superfície havia dissipado parte da manifestação e conduzido o restante pela curvatura antes de perder continuidade. Brannik apoiou as mãos na bancada. Conhecia o trabalho que existia por trás das defesas. Conhecia as pessoas que haviam ajudado a construí-las, testá-las e compreendê-las.",
               "disposition": "IDENTIFIED"
             },
             {
@@ -2620,9 +2782,27 @@
               "disposition": "IDENTIFIED"
             },
             {
+              "id": "seron",
+              "line": 1009,
+              "anchor": "Seron e Darius haviam confirmado a transformação da crista. A nuvem se espalhava sobre o vale distante, longe dos acessos utilizados para socorro. O comandante olhou para a imagem da criatura, depois para a extensão de território que ela havia atravessado desde o avistamento.",
+              "disposition": "IDENTIFIED"
+            },
+            {
               "id": "varo",
               "line": 1021,
               "anchor": "**VARO -** Uma criatura assim pode ameaçar sucessivas regiões. Precisamos tratá-la como uma calamidade de alcance potencialmente continental.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "rhem",
+              "line": 1029,
+              "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
+              "disposition": "IDENTIFIED"
+            },
+            {
+              "id": "maelis",
+              "line": 1029,
+              "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
               "disposition": "IDENTIFIED"
             },
             {
@@ -2648,42 +2828,6 @@
               "line": 1089,
               "anchor": "Miren encaminhou a observação aos guerreiros: a concentração dos filamentos sobre a mandíbula havia precedido a descarga. Nenhuma certeza sobre a origem da energia. Apenas uma pista que poderia salvar vidas.",
               "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "brannik",
-              "line": 989,
-              "anchor": "**BRANNIK -** A PROTEÇÃO CONSEGUIU MANDAR AQUELA MALDITA COISA PARA FORA!",
-              "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "aurel",
-              "line": 981,
-              "anchor": "Na Forja, uma das projeções mostrava a superfície da primeira Égide antes da ruptura. Sael acompanhava o registro do contato. Aurel recebeu os sinais dos Corações de Reserva e verificou que as linhas independentes da proteção interior continuavam alimentadas.",
-              "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "dorek",
-              "line": 991,
-              "anchor": "Dorek apontou para o registro das fraturas. A superfície havia dissipado parte da manifestação e conduzido o restante pela curvatura antes de perder continuidade. Brannik apoiou as mãos na bancada. Conhecia o trabalho que existia por trás das defesas. Conhecia as pessoas que haviam ajudado a construí-las, testá-las e compreendê-las.",
-              "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "rhem",
-              "line": 1029,
-              "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
-              "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "maelis",
-              "line": 1029,
-              "anchor": "Rhem confirmou as passagens disponíveis. Naira redistribuiu o percurso de apoio; Maelis e Toran mantiveram o atendimento preparado. As equipes utilizaram os corredores que ainda ofereciam proteção e as referências que o Oráculo ajudava a organizar, confrontando-as com os relatos vindos do terreno.",
-              "disposition": "IDENTIFIED"
-            },
-            {
-              "id": "tavren",
-              "line": 909,
-              "anchor": "**TAVREN -** Círan tem contato com Káiron. Ele se levantou.",
-              "disposition": "IDENTIFIED"
             }
           ],
           "hooks": [],
@@ -2697,13 +2841,13 @@
         {
           "scene": 6,
           "start_line": 1113,
-          "end_line": 1554,
+          "end_line": 1553,
           "event_ordinals": [
-            20,
-            21,
-            22,
-            23,
-            24
+            31,
+            32,
+            33,
+            34,
+            35
           ],
           "mentions": [
             {
