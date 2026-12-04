@@ -3,7 +3,7 @@
   <caption>CRÔNICAS DE UM NOVO MUNDO · WORLDROOT R35</caption>
   <title size="lg" textAlign="center">Livro VI — AS COROAS PARTIDAS</title>
   <title size="lg" textAlign="center">CAPÍTULO 14 — A FORÇA DE MUITAS MÃOS</title>
-  <caption>PARTE IV DE V · DIA 607 · R2</caption>
+  <caption>PARTE IV DE V · DIA 607</caption>
   <title size="xl" textAlign="center">A SOMBRA SOB AS AURORAS</title>
   <text italic textAlign="center" color="secondary">O céu lhes ensinara a olhar para longe. Naquele dia, a terra lhes ensinaria o significado de distância.</text>
 </box>
