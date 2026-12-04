@@ -1,0 +1,14 @@
+# Direção autoral D607 — opção 3
+
+Fonte: USER_MESSAGE, escolha real do D606. MYTHOS V11.2 aprovado, sem antecipação de evento.
+
+1. Recuperar essência da fantasia; evitar cautela/explicação excessiva, repetição manhã Torre, instituições, apresentações e Third Arc; verificações nos bastidores. Surpreender pela experiência, não por agenda.
+2. Káiron e Círan protagonistas autônomos; recuperar histórias, poderes, inventário, personalidade, vínculos e evoluções comprovadas. Investigação nasce de D604–606; mérito Seron, Darius, Elyssara, Nyssara, Kaelthar e Miren. Expedição verdadeira, amizade, humor, humanidade de Káiron, experiência e decisões de Círan.
+3. Fauna/flora, paisagens, geografia, clima, criaturas mágicas, ecossistemas, mistérios ancestrais, perigos e descobertas independentes; combate, caverna, ruína ou materiais se organicamente cabíveis, não obrigatórios. Nem tudo aponta para Fenrir.
+4. Lucas central sem monopolizar; entusiasmo, criatividade, humor, inteligência, carisma, amor, feitos impossíveis; GÊNESE plena, sem obstáculos artificiais, Sistema não repetitivo. Companheiros podem surpreendê-lo.
+5. Horizon/STARHORIZON/Atlas/Nexus/Guardian e Watch em ação real conforme alcance já demonstrado, sem reiniciar desenvolvimento, cobertura global ou novos relatórios.
+6. AERÚN, Forja, Legião, Valquírias, Casa Cívica, Renshar, Talis, Arquitetos, Calderva e outras frentes seguem autônomas; não incluir todas compulsoriamente. Mudanças de perspectiva só quando interessantes.
+7. Aves, vento e diferenças ambientais: novas evidências e mistério progressivo; não atribuir automaticamente a Fenrir nem forçar avistamento. Parte IV investigação/exploração; possível avistamento V se organicamente sustentado.
+8. MYTHOS futuro preservado: Káiron não vence Fenrir sozinho, resistência extraordinária e ferimentos/exaustão com consequências, Valquírias primeiros reforços quando no limite, Varo/Círan/campeões/Legião protagonismo, primeira Égide cumpre função antes de romper, segunda íntegra e cidade protegida, Lucas prioriza cidade, NÓX guardião autônomo, sem limitação artificial de GÊNESE; Lucas poderá descobrir no clímax que destruição não resolve com segurança; ciência/magia/engenharia/tecnologia/GÊNESE convergem para compreender e ajudar Fenrir, não conquistá-la; Fenrir sobrevive livre, personalidade e possibilidade de aliança. Não executar antecipadamente.
+9. Qualidade perceptivelmente superior: cenas completas, tensão, emoção, magia, aventura, maravilhamento, humor inteligente, consequências vividas, sem preenchimento. Buscar >9,5 com crítica real, sem nota automática. Design e extensão obrigatórios.
+10. LOAD, CHOICE, PREPARE, GENERATE, SAVE, VERIFY, PLAY, apenas D607 C14 IV, quatro opções + ação livre, checkpoint, leitura completa no chat; não iniciar V ou calamidade.
