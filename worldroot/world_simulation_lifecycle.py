@@ -122,8 +122,11 @@ def preflight(root,head,payload):
            and review.get("snapshot_sha256")==bound["snapshot_sha256"],
            "World simulation review not bound to preparation and narrative")
     target=dict(w.head_ref(head),episode_id=eid,sequence=head["sequence"]+1,day=meta["day"],hour=meta["hour"])
+    from .aurora_simulation import draft_binding, append_event
+    draft_binding(prep,payload,review)
     ext=w.source_interventions(c,s,target,review,lines)
     nxt,events=w.advance(c,s,target,ext)
+    events=append_event(s,target,review,lines,events)
     from .world_simulation_revisions import revise
     c,nxt,revision=revise(root,c,nxt,target,review,lines)
     w.validate_claims(c,s,nxt,target,review,lines,events,revision)

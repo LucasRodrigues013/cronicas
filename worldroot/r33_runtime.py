@@ -161,6 +161,9 @@ def prepare_from_request(root,request):
     from .world_simulation_lifecycle import brief
     simulation=brief(Path(root),request["head"])
     if simulation is not None:packet["world_simulation"]=simulation
+    from .aurora_manifestation import bind_request as bind_aurora
+    aurora=bind_aurora(root,request)
+    if aurora is not None:packet["aurora_manifestation"]=aurora
     packet.pop("preparation_sha256")
     packet["request_sha256"]=digest(request)
     packet["preparation_sha256"]=digest(packet)
@@ -209,6 +212,9 @@ def verify_submission(root,head,payload):
     design=verify_binding(root,request,packet)
     r=release_review(root,head,payload)
     extra={}
+    from .aurora_manifestation import verify_submission as verify_aurora
+    aurora=verify_aurora(root,request,packet,payload)
+    if aurora is not None:extra["aurora_manifestation"]=aurora
     if feedback_sha is not None:extra["editorial_feedback_sha256"]=feedback_sha
     if component_sha is not None:extra["component_review_sha256"]=component_sha
     from .live_codex import validate_submission as validate_codex_submission
@@ -254,6 +260,10 @@ def verify_history(root):
         if "character_design" in prep and receipt.get("character_design_sha256")!=prep["character_design"]["sha256"]:raise ValueError("Historic character design binding mismatch")
         if "editorial_feedback" in prep and receipt.get("editorial_feedback_sha256")!=prep["editorial_feedback"]["brief_sha256"]:raise ValueError("Historic editorial brief binding mismatch")
         if "component_review" in prep and receipt.get("component_review_sha256")!=prep["component_review"]["component_review_sha256"]:raise ValueError("Historic component review binding mismatch")
+        if "aurora_manifestation" in prep:
+            from .aurora_native import verify_archive
+            events=read(root/"episodes"/ident/"review/eventos_revisados.json")["events"]
+            verify_archive(root,ident,prep["head"],draft,events)
         count+=1
     return {"verified_r33_receipts":count,"canon_changed":False}
 

@@ -221,6 +221,8 @@ def replay(root,head,*,verify_snapshot=True):
         if c.get("require_bound_preparation"):need(review.get("snapshot_sha256")==digest(prior),"Review snapshot differs from replay")
         ext=source_interventions(c,prior,h,review,lines)
         s,events=advance(c,prior,h,ext)
+        from .aurora_simulation import append_event
+        events=append_event(prior,h,review,lines,events)
         from .world_simulation_revisions import revise
         c,s,revision=revise(root,c,s,h,review,lines)
         need(j.get("revision")==revision and j["events"]==events and j["state_sha256"]==digest(s),"Replay divergence")
@@ -249,6 +251,8 @@ def load_review(root,target,closure):
         need(seal==digest(copy_prep) and prep.get("delivery_id")==target["episode_id"] and
              manifest.get("world_simulation_review_sha256")==digest(r) and
              r.get("snapshot_sha256")==prep.get("world_simulation",{}).get("snapshot_sha256"),"Review not sealed and bound to preparation")
+    from .aurora_simulation import closed_binding
+    closed_binding(root,target,closure,r)
     return r,lines
 def anchor_ok(lines,i,a):
     return integer(i) and 0<i<=len(lines) and isinstance(a,str) and bool(a.strip()) and a in lines[i-1]
@@ -318,6 +322,8 @@ def prepare_close(root,head,new_head,closure):
     if c.get("require_bound_preparation"):need(packet.get("snapshot_sha256")==digest(s),"Review snapshot differs from current state")
     ext=source_interventions(c,s,h,packet,lines)
     nxt,events=advance(c,s,h,ext)
+    from .aurora_simulation import append_event
+    events=append_event(s,h,packet,lines,events)
     from .world_simulation_revisions import revise
     c,nxt,revision=revise(root,c,nxt,h,packet,lines)
     review=validate_claims(c,s,nxt,h,packet,lines,events,revision)
@@ -353,8 +359,8 @@ def census(root,entity):
     baseline_record=s["population_baselines"][entity]
     baseline=baseline_record["value"]
     flows={"births":0,"deaths":0,"immigration":0,"emigration":0}
-    for p in sorted((root/BASE/"journal").glob("*.json")):
-        entry=read(p)
+    entries=[read(p) for p in sorted((root/BASE/"journal").glob("*.json"))]
+    for entry in entries:
         if entry["target"]["sequence"]<=baseline_record["head"]["sequence"]:continue
         for ev in entry["events"]:
             if ev["status"]!="APPLIED": continue
@@ -367,7 +373,7 @@ def census(root,entity):
     if baseline is not None:
         need(current==baseline+flows["births"]-flows["deaths"]+flows["immigration"]-flows["emigration"],"Population balance mismatch")
     limits=c["entities"][entity]["metrics"]["population"]["limits"]
-    return dict(status="UNKNOWN_BASELINE" if baseline is None else "MODEL_PROJECTION",
+    result=dict(status="UNKNOWN_BASELINE" if baseline is None else "MODEL_PROJECTION",
         entity=entity,head=s["head"],baseline_head=baseline_record["head"],baseline_population=baseline,
         population=current,recorded_model_flows=flows if baseline is not None else None,
         incoming_in_transit=sum(r["people"] for r in s.get("transit",{}).values() if r["destination"]==entity),
@@ -375,6 +381,10 @@ def census(root,entity):
         capacity={k:s["metrics"][entity][k] for k in limits},model_sha256=s["config_sha256"],
         baseline_evidence=baseline_record["evidence"],
         note="Model flows since baseline, not independently measured vital statistics.")
+    from .aurora_census import observations
+    aurora=observations(entries,entity)
+    if aurora is not None:result["aurora_historical_observations"]=aurora
+    return result
 
 def verify_state(root,head):
     if not (root/BASE/"config.json").exists():

@@ -100,14 +100,21 @@ def spelled_number(value):
 def quantity_present(anchor,value):
     return any(parse_number(m.group(0))==value for m in re.finditer(NUMBER,anchor,re.I)) or any(
         spelled_number(m.group(0))==value for m in re.finditer(r"\b"+WORD_NUM,anchor,re.I))
-def population_candidates(lines):
+def population_candidates(lines, *, aurora_grammar=False):
+    # New Aurora grammar is scoped to the new sealed review; replay of older
+    # immutable reviews retains its historical lexical coverage rules.
+    # Match population nouns as words, not prefixes of unrelated adjectives
+    # (e.g. "criações pessoais intermediárias identificadas 12").
+    bounded=r"\b"+TERMS+r"\b"
+    near=re.compile(NEAR.pattern.replace(TERMS,bounded),re.I) if aurora_grammar else NEAR
+    word_near=re.compile(WORD_NEAR.pattern.replace("novos?","nov[oa]s?").replace(TERMS,bounded),re.I) if aurora_grammar else WORD_NEAR
     out=[]
     for i,line in enumerate(lines,1):
-        for m in NEAR.finditer(line):
+        for m in near.finditer(line):
             number=m.group("after") or m.group("before")
             val=parse_number(number)
             if val is not None: out.append({"line":i,"value":val,"match":m.group(0)})
-        for m in WORD_NEAR.finditer(line):
+        for m in word_near.finditer(line):
             group="after" if m.group("after") is not None else "before"
             if re.search(r"\d[ \t]*$",line[:m.start(group)]):continue
             val=spelled_number(m.group(group))
@@ -136,10 +143,23 @@ def check_population_review(lines,review,need):
     """Lexical coverage floor, not semantic completeness or autonomous fact extraction."""
     claims=review["claims"]; exclusions=review.get("population_non_state_mentions",[])
     need(isinstance(exclusions,list),"Invalid non-state review")
-    for x in population_candidates(lines):
+    for x in population_candidates(lines,aurora_grammar=any(k in review for k in ("genesis_manifestation","aurora_welcome","aurora_residence"))):
         matches=[c for c in claims if c.get("line")==x["line"] and c.get("value")==x["value"]
                  and (c.get("metric")=="population" or c.get("claim_type")=="CAPACITY")]
         skip=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
               and c.get("match")==x["match"] and c.get("classification") in ("HISTORICAL","HYPOTHETICAL","ESTIMATE","NOT_POPULATION")
               and isinstance(c.get("reason"),str) and c["reason"].strip() and exclusion_supported(x,c,lines)]
-        need(bool(matches or skip),"Unreviewed numeric population mention at line "+str(x["line"]))
+        from .aurora_simulation import origin_exclusion
+        origins=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
+                 and c.get("match")==x["match"] and c.get("classification")=="GENESIS_ORIGIN"
+                 and isinstance(c.get("reason"),str) and c["reason"].strip()
+                 and origin_exclusion(x,c,lines,review)]
+        from .aurora_welcome import non_population_exclusion
+        welcome=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
+                 and c.get("match")==x["match"] and isinstance(c.get("reason"),str) and c["reason"].strip()
+                 and non_population_exclusion(x,c,lines,review)]
+        from .aurora_residence import exclusion as residence_exclusion
+        residence=[c for c in exclusions if c.get("line")==x["line"] and c.get("value")==x["value"]
+                   and c.get("match")==x["match"] and isinstance(c.get("reason"),str) and c["reason"].strip()
+                   and residence_exclusion(x,c,lines,review)]
+        need(bool(matches or skip or origins or welcome or residence),"Unreviewed numeric population mention at line "+str(x["line"]))

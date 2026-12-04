@@ -71,6 +71,30 @@ class UnifiedRuntimeTests(unittest.TestCase):
                 u.prepare(self.root,"LVI-C11-PIII-D591-R2-AUTHOR-SOURCE","D590",61,PIN)
             prepare.assert_not_called()
 
+    def test_author_rejection_reconciles_before_normal_reader_gate(self):
+        eid="LVI-C11-PIII-D591-R2-AUTHOR-SOURCE"
+        old={"canon_head":HEAD,"latest_unclosed_draft":{"episode_id":"rejected"}}
+        self.put("ops/RESUME.json",old)
+        new={"canon_head":HEAD,"latest_unclosed_draft":None}
+        def reconcile(root,head,resume,replacement,regenerate):
+            self.assertEqual(resume,old)
+            self.put("ops/RESUME.json",new)
+            return new
+        def verified(*args):
+            self.assertEqual(u.g.load(self.root/"ops/RESUME.json"),new)
+            raise GateError("AFTER_RECONCILIATION")
+        import types,sys
+        helper=types.ModuleType("worldroot_memory_delta")
+        helper.resume=lambda *args,**kw:new
+        with patch("worldroot.rejected_draft.validate",return_value={"rejected_episode":"rejected"}), patch(
+            "worldroot.rejected_draft.reconcile",side_effect=reconcile), patch.object(
+            u,"verify_base"), patch.object(u,"_prepare_verified",side_effect=verified), patch.dict(
+            sys.modules,{"worldroot_memory_delta":helper}):
+            with self.assertRaisesRegex(GateError,"AFTER_RECONCILIATION"):
+                u.prepare(self.root,eid,"D590",61,PIN)
+        self.assertEqual(u.g.load(self.root/"ops/RESUME.json"),old)
+        self.assertEqual(u.g.load(self.root/"canon/HEAD.json"),HEAD)
+
     def test_close_does_not_create_choice(self):
         eid="LVI-C11-PIII-D591-R2-AUTHOR-SOURCE"
         with patch.object(u,"verify",return_value={"head":HEAD,"resume":{
