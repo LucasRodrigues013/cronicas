@@ -2450,6 +2450,90 @@
             "field": "current_scene_observation",
             "value": "Lucas chega ao campo e dirige-se a Fenrir com ironia e propósito de compreender."
           }
+        },
+        {
+          "kind": "ATTRIBUTE",
+          "entity_id": "kael",
+          "day": 610,
+          "clock": "08h55",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 1557,
+          "anchor": "Kael e Lysa receberam a atualização pelo canal de coordenação civil. As equipes de defesa e acolhimento continuariam trabalhando com os recursos existentes, e NÓX permaneceu em comunicação com os responsáveis pelos acessos. Miren voltou a orientar os registros de observação junto de Astra e Alíria.",
+          "value": {
+            "field": "current_scene_observation",
+            "value": "Kael recebe atualização pelo canal de coordenação civil."
+          }
+        },
+        {
+          "kind": "ATTRIBUTE",
+          "entity_id": "lysa",
+          "day": 610,
+          "clock": "08h55",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 1557,
+          "anchor": "Kael e Lysa receberam a atualização pelo canal de coordenação civil. As equipes de defesa e acolhimento continuariam trabalhando com os recursos existentes, e NÓX permaneceu em comunicação com os responsáveis pelos acessos. Miren voltou a orientar os registros de observação junto de Astra e Alíria.",
+          "value": {
+            "field": "current_scene_observation",
+            "value": "Lysa recebe atualização pelo canal de coordenação civil."
+          }
+        },
+        {
+          "kind": "ATTRIBUTE",
+          "entity_id": "naira",
+          "day": 610,
+          "clock": "06h52",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 103,
+          "anchor": "As gargalhadas foram breves. Havia uma segunda peça para conferir, conjuntos de energia para isolar e uma decisão a tomar sobre o que ainda podia ser utilizado com segurança. Naira acompanhava a situação pelo canal de apoio, preservando a disponibilidade das rotas que as formações de Horizonte haviam estabelecido.",
+          "value": {
+            "field": "current_scene_observation",
+            "value": "Naira acompanha situação pelo canal de apoio e preserva rotas."
+          }
+        },
+        {
+          "kind": "ATTRIBUTE",
+          "entity_id": "edric",
+          "day": 610,
+          "clock": "07h11",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 205,
+          "anchor": "Tavren encaminhou a orientação. Elyssara confirmou que havia grupos em deslocamento pelas passagens verificadas. Kaelthar acompanhava a separação entre os veículos de socorro e o material pesado que ainda precisava ser retirado de algumas posições. Edric mantinha a proteção dos acessos que levavam às áreas habitadas.",
+          "value": {
+            "field": "current_scene_observation",
+            "value": "Edric mantém proteção dos acessos às áreas habitadas."
+          }
+        },
+        {
+          "kind": "ATTRIBUTE",
+          "entity_id": "aurora-g2-05701",
+          "day": 610,
+          "clock": "07h11",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 205,
+          "anchor": "Tavren encaminhou a orientação. Elyssara confirmou que havia grupos em deslocamento pelas passagens verificadas. Kaelthar acompanhava a separação entre os veículos de socorro e o material pesado que ainda precisava ser retirado de algumas posições. Edric mantinha a proteção dos acessos que levavam às áreas habitadas.",
+          "value": {
+            "field": "current_scene_observation",
+            "value": "Elyssara confirma deslocamento dos grupos pelas passagens verificadas."
+          }
+        },
+        {
+          "kind": "ATTRIBUTE",
+          "entity_id": "aurora-g2-06101",
+          "day": 610,
+          "clock": "07h11",
+          "location_id": null,
+          "scope": "WORLD",
+          "line": 205,
+          "anchor": "Tavren encaminhou a orientação. Elyssara confirmou que havia grupos em deslocamento pelas passagens verificadas. Kaelthar acompanhava a separação entre os veículos de socorro e o material pesado que ainda precisava ser retirado de algumas posições. Edric mantinha a proteção dos acessos que levavam às áreas habitadas.",
+          "value": {
+            "field": "current_scene_observation",
+            "value": "Kaelthar acompanha separação de veículos de socorro e material pesado."
+          }
         }
       ],
       "new_entities": [],
@@ -2543,6 +2627,18 @@
           "line": 141,
           "anchor": "As Asas da Aurora recolhiam e abriam seus planos luminosos conforme a comandante acompanhava as mudanças de direção. Dovara mantinha contato com as companheiras que regressavam ao campo de apoio. As mulheres que já não tinham condições de permanecer no céu estavam sendo recebidas pelas equipes em terra; não precisavam provar nada a ninguém.",
           "reason": "Menção literal preservada; identidade canônica inequívoca ou novo registro material ainda requer reconciliação, sem atribuir ID ou presença não confirmada."
+        },
+        {
+          "name": "Sistema",
+          "line": 539,
+          "anchor": "Lucas havia colocado uma caneca sobre a mesa.",
+          "reason": "Focal preparado e explicitamente revisto, mas sem menção ou participação literal na Parte IV. Âncora contextual da cena de Guardian, não evidência de presença; nenhuma localização, fala ou alteração imputada."
+        },
+        {
+          "name": "Rumo",
+          "line": 539,
+          "anchor": "Lucas havia colocado uma caneca sobre a mesa.",
+          "reason": "Focal preparado e explicitamente revisto, mas sem menção ou participação literal na Parte IV. Âncora contextual da cena de Guardian, não evidência de presença; nenhuma localização, fala ou alteração imputada."
         }
       ]
     },
@@ -2561,7 +2657,11 @@
             4,
             5,
             6,
-            7
+            7,
+            39,
+            40,
+            41,
+            42
           ],
           "mentions": [
             {
@@ -2844,6 +2944,18 @@
               "line": 645,
               "anchor": "**RESPONSÁVEL -** Quer me ajudar a levar estes copos até a sua família?",
               "disposition": "UNRESOLVED"
+            },
+            {
+              "name": "Sistema",
+              "line": 539,
+              "anchor": "Lucas havia colocado uma caneca sobre a mesa.",
+              "disposition": "UNRESOLVED"
+            },
+            {
+              "name": "Rumo",
+              "line": 539,
+              "anchor": "Lucas havia colocado uma caneca sobre a mesa.",
+              "disposition": "UNRESOLVED"
             }
           ],
           "hooks": [],
@@ -2964,7 +3076,9 @@
             33,
             34,
             35,
-            36
+            36,
+            37,
+            38
           ],
           "mentions": [
             {
@@ -3020,6 +3134,12 @@
               "line": 1593,
               "anchor": "Primeiro, uma superfície de sustentação suficientemente ampla para receber seu corpo. Depois, elementos de metal escuro e luz branco-ouro estabeleceram-se ao redor dela. Arcos geométricos se encontraram, desenhando uma pequena plataforma de deslocamento arcano. Não era um veículo retirado de algum hangar, nem uma criatura que acabara de receber consciência.",
               "disposition": "UNRESOLVED"
+            },
+            {
+              "id": "kael",
+              "line": 1557,
+              "anchor": "Kael e Lysa receberam a atualização pelo canal de coordenação civil. As equipes de defesa e acolhimento continuariam trabalhando com os recursos existentes, e NÓX permaneceu em comunicação com os responsáveis pelos acessos. Miren voltou a orientar os registros de observação junto de Astra e Alíria.",
+              "disposition": "IDENTIFIED"
             }
           ],
           "hooks": [],
