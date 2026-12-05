@@ -1,0 +1,105 @@
+{
+  "schema": "worldroot-visual-recovery-audit-v1",
+  "episode_id": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+  "authorization": {
+    "source": "USER_MESSAGE",
+    "literal": "Autorizo uma recuperação exclusivamente visual da abertura da Parte IV D610, preservando os seis segmentos originais, todas as palavras da narrativa e as escolhas. Utilize uma revisão rastreável compatível com a política vigente, valide o recibo e reproduza a narrativa integral aqui. Não altere o motor sem autorização específica."
+  },
+  "original": {
+    "branch": "recovery/d610-piv-original-visual-r0",
+    "commit": "40254a856a6ab516427feefd3f15993cc6be8f55",
+    "reader_blob": "6e9600ecddfdbbae2568bd2bb5cfd64ffef5b57f",
+    "inbox_blob": "1900359e9662c245ddb8f803cb4b2a0cfeba3906",
+    "prose_sha256": "e8d79d669af1c3049f47ab4cfaabf4fef7dab928fc2c86222b8bbca12859c438",
+    "source_sha256": "8ecb76e0dba8f1d58a2c11af61fe10c7569901f2397170c5d533beb36bca84e4",
+    "segments": [
+      {
+        "path": "production/LVI-C15-PIV-D610-AUTHOR-SOURCE/segments/01.md",
+        "blob": "6ece3c0afa81cf712b17076be297edac9a051555",
+        "sha256": "5759a37354d475cd24cec412e71c0c6875468b0d1852cbf244d145bea7bc05c1"
+      },
+      {
+        "path": "production/LVI-C15-PIV-D610-AUTHOR-SOURCE/segments/02.md",
+        "blob": "466b459f5a6d7912fcc02e5ba5b80e03bdfe967a",
+        "sha256": "3a73146e181b6f36ab169904727a5396d97d4d4231590c38f5695ae814b50eda"
+      },
+      {
+        "path": "production/LVI-C15-PIV-D610-AUTHOR-SOURCE/segments/03.md",
+        "blob": "04a5e4cc1fbc1044e6db70b1f75fdb3e36f1bb97",
+        "sha256": "7b2692674aa08a6ec362f4dc532cc8ab887db3941d55e5a4fcfd6e277830f6d4"
+      },
+      {
+        "path": "production/LVI-C15-PIV-D610-AUTHOR-SOURCE/segments/04.md",
+        "blob": "bc558dbddcf8515f84e0e0d28f38dcdc3a606ff7",
+        "sha256": "748e45e47a99649af4bd87be03c932f6d1b1b6bdb79563f3c8fcd3b4fb53a68b"
+      },
+      {
+        "path": "production/LVI-C15-PIV-D610-AUTHOR-SOURCE/segments/05.md",
+        "blob": "79fec514e7d824bcf9f1079a198523009ff0c9e2",
+        "sha256": "33bf2f868a7c7629ee898768641df9a8e1203d9b6824eda72a009ca1c7f2bd6c"
+      },
+      {
+        "path": "production/LVI-C15-PIV-D610-AUTHOR-SOURCE/segments/06.md",
+        "blob": "fb15dea5d00890d9d9c7a7922075ffcf4077a180",
+        "sha256": "a9881c43e3c56d5560ae084810fbed6c756be5e181471cc92974cc049652a084"
+      }
+    ]
+  },
+  "revision": {
+    "reason": "R34 rendered opening differs: deterministic fourth progress bar color.",
+    "line_before": "    <box flex={1} height={5} radius=\"full\" background=\"#B69B62\"/>",
+    "line_after": "    <box flex={1} height={5} radius=\"full\" background=\"#64748B\"/>",
+    "prose_sha256": "bdd77c52e6ac5af05025bc4206d655259540f9ca86e66077856f95382db23fb1",
+    "source_sha256": "3a8c63c8b3918c54ac4ed627550954226c9fe15b9fb25ccaa304ae7dfa9a5824",
+    "segment01_sha256": "4c8182d90b853684447ef6349b5405ca6d25a3f0a5b82a243928a2b9e6dcbe49",
+    "rebound_hash_fields": [
+      "inbox.longform_segments[0].sha256",
+      "inbox.r32_review.prose_sha256",
+      "inbox.r33_review.codex_delta.prose_sha256",
+      "inbox.reviewed_events[0].source.sha256",
+      "inbox.reviewed_events[1].source.sha256",
+      "inbox.reviewed_events[2].source.sha256",
+      "inbox.reviewed_events[3].source.sha256",
+      "inbox.reviewed_events[4].source.sha256",
+      "inbox.reviewed_events[5].source.sha256",
+      "inbox.reviewed_events[6].source.sha256",
+      "inbox.reviewed_events[7].source.sha256",
+      "inbox.reviewed_events[8].source.sha256",
+      "inbox.reviewed_events[9].source.sha256",
+      "inbox.reviewed_events[10].source.sha256",
+      "inbox.reviewed_events[11].source.sha256",
+      "inbox.reviewed_events[12].source.sha256",
+      "inbox.reviewed_events[13].source.sha256",
+      "inbox.reviewed_events[14].source.sha256",
+      "inbox.reviewed_events[15].source.sha256",
+      "inbox.reviewed_events[16].source.sha256",
+      "inbox.reviewed_events[17].source.sha256",
+      "inbox.reviewed_events[18].source.sha256",
+      "inbox.reviewed_events[19].source.sha256",
+      "inbox.reviewed_events[20].source.sha256",
+      "inbox.reviewed_events[21].source.sha256",
+      "inbox.reviewed_events[22].source.sha256",
+      "inbox.reviewed_events[23].source.sha256",
+      "inbox.reviewed_events[24].source.sha256",
+      "inbox.reviewed_events[25].source.sha256",
+      "inbox.reviewed_events[26].source.sha256",
+      "inbox.reviewed_events[27].source.sha256",
+      "inbox.reviewed_events[28].source.sha256",
+      "inbox.reviewed_events[29].source.sha256",
+      "inbox.reviewed_events[30].source.sha256",
+      "inbox.reviewed_events[31].source.sha256",
+      "inbox.reviewed_events[32].source.sha256",
+      "inbox.reviewed_events[33].source.sha256",
+      "inbox.reviewed_events[34].source.sha256",
+      "inbox.reviewed_events[35].source.sha256",
+      "inbox.reviewed_events[36].source.sha256",
+      "inbox.world_simulation_review.source_sha256",
+      "inbox.active_continuity_review.prose_sha256",
+      "inbox.active_continuity_review.source_sha256"
+    ],
+    "story_bytes_after_scene_heading_identical": true,
+    "choices_identical": true,
+    "engine_pin_unchanged": "b2c13585af78b975e3849aee409865c7243dab3e",
+    "status": "AUTHORIZED_VISUAL_REVISION_PENDING_NATIVE_RECEIPT"
+  }
+}
