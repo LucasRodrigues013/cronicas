@@ -1,0 +1,2864 @@
+{
+  "schema": "worldroot-r33-request-v1",
+  "project": "CRONICAS_DE_UM_NOVO_MUNDO",
+  "delivery_id": "LVI-C15-PV-D610-AUTHOR-SOURCE",
+  "head": {
+    "book": "Livro VI",
+    "book_closed": false,
+    "chapter": 15,
+    "closure_sha256": "05de545c5ba83aac2a5a6aa001826c72c5c5e2b393c791fbd4466db4a9519d0a",
+    "day": 610,
+    "drive_head_status": "NAO_SINCRONIZADO",
+    "engine_mode": "GITHUB_PRIVADO_SEM_OIDC",
+    "episode_id": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+    "hour": "09h23",
+    "location": "Terras exteriores; setor rompido da Égide do Horizonte; vale da crista destruída; setor exterior de impacto; Três Arcos; Guardian; frente da Legião",
+    "part": "IV",
+    "previous_head_sha256": "422f14e96f1ba7c2998e6740c4a18942872e34434a694c0cd1b5325c88ae0995",
+    "schema": "worldroot-git-canon-v1",
+    "sequence": 83,
+    "source_sha256": "3a8c63c8b3918c54ac4ed627550954226c9fe15b9fb25ccaa304ae7dfa9a5824"
+  },
+  "choice_sha256": "13c2649d9610b1f270c77d3be9055468a0043b278928ba75e12a42da214dc091",
+  "requirements": [
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "cadence",
+      "query": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente."
+    },
+    {
+      "critical": true,
+      "domain": "relationship",
+      "id": "couple",
+      "query": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre."
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "mirenlook",
+      "query": "Miren cabelos escuros e humor doméstico com Lucas."
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "adultpair",
+      "query": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas."
+    },
+    {
+      "critical": true,
+      "design_field": "age",
+      "domain": "identity",
+      "entity": "miren",
+      "id": "miren-design-age",
+      "query": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia.",
+      "role": "AuthorDesign"
+    },
+    {
+      "critical": true,
+      "domain": "identity",
+      "id": "d581nox",
+      "query": "NÓX conversa com Lucas como companheiro, sem submissão."
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "lived",
+      "query": "Vida vivida e lazer sem quotas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "appearance",
+      "query": "Aparência concreta contextual sem traços não comprovados.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "relationships",
+      "query": "Vínculos autônomos, afeto e não presumir pares.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "cast",
+      "query": "Recuperar elenco e localização por fontes.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "wonder",
+      "query": "Maravilhamento, culturas e GÊNESE plena.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "rhythm",
+      "query": "Ritmo, consequências e cinco escolhas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "author_rule",
+      "id": "design",
+      "query": "Design narrativo e escolhas versionadas.",
+      "role": "AuthorPolicy"
+    },
+    {
+      "critical": true,
+      "domain": "power",
+      "id": "genese",
+      "query": "GÊNESE plena e criação material de ponte e corredor, energia independente."
+    },
+    {
+      "id": "d565-epic",
+      "domain": "event",
+      "query": "A manifestação de Níraven foi vivida por escala crescente, testemunhas, textura, luz e proteção da vida existente; referência formal, não repetir nascimento.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d566-wonder",
+      "domain": "event",
+      "query": "Virandor manifesta presença geográfica; escala percebida antes da explicação e reações autônomas dos habitantes.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d591-life",
+      "domain": "relationship",
+      "query": "Humor e vínculo de Lucas com Miren e amigos em experiência compartilhada na praia; referência de ritmo e voz.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d598-new",
+      "domain": "identity",
+      "query": "Kharvon, Dravenn, Isolde, Nyssara, Lyrielle e Vaelkor exploram aptidões.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d551-legacy",
+      "domain": "identity",
+      "query": "Tavren, Darius, Malrek, Edric, Toran, Rhem e Varo cooperam na proteção e substituição de postos.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d551-veterans",
+      "domain": "identity",
+      "query": "Fundadores Darius, Malrek, Edric, Toran, Rhem, Círan e Tavren distribuem ações de defesa e resgate.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "tower-nox",
+      "domain": "identity",
+      "query": "NÓX é companheiro existente, vínculo voluntário reversível com a Torre, distinto do Sistema.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d583-leaders",
+      "domain": "identity",
+      "query": "Miren diretora-geral e Astra vice-diretora exercem pesquisa autônoma.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d537-specialists",
+      "domain": "identity",
+      "query": "Naira operação, Rumo apoio, Aurel energia, Dorek segurança e fixações, Alíria fontes, Brannik Forja, Kael/Lysa e Varo preservam cidade.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-orbit",
+      "domain": "world",
+      "query": "ASCENDENTE X em operação, RELAY e ATLAS liberados e sinais recebidos; contato variável.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-guardian",
+      "domain": "world",
+      "query": "Guardian integra defesas existentes, posto local sem Watch, NÓX consulta avisos permitidos voluntariamente.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d605-guardian",
+      "domain": "world",
+      "query": "Guardian integrado em salas existentes, projeção territorial datada, canal alternativo, NÓX voluntário.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d605-horizon",
+      "domain": "world",
+      "query": "Horizon integra funções locais e regionais; RELAY encaminha ATLAS e cópia local persiste.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-egides",
+      "domain": "world",
+      "query": "Égide Interna operacional; reserva anterior mantida; Égide Horizonte cobre território conhecido e corredores, circulação e ambiente preservados.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-defenses",
+      "domain": "world",
+      "query": "Muralha Viva, Tridente Rúnico, Malha de Dissipação e Sol Feérico em defesa perimetral; operador humano confirma ameaça.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-rescue",
+      "domain": "world",
+      "query": "Círculos de Socorro ligam Base e atendimento da cidade, destinos conhecidos e testados.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-sensors",
+      "domain": "world",
+      "query": "Vaga-lumes, Raízes de Pedra, Âncoras do Limiar, Véu de Mil Horizontes, Corações de Reserva, Portões da Verdade e Céu Respirante em funções distintas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-oracle",
+      "domain": "world",
+      "query": "Oráculo fornece hipóteses contestáveis, contramedidas seletivas, controle de ameaça e passagem de resgate livre.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-sentinels",
+      "domain": "world",
+      "query": "Sentinelas de Ébano não sencientes, apoio resgate e suprimentos, sem decisão clínica.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d555-geography",
+      "domain": "location",
+      "query": "Base Aurora expansão Campo/aeroporto, 24 km linha reta e 33,2 km estrada; defesas operacionais e Último Horizonte adiado.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d607-fenrir",
+      "domain": "event",
+      "query": "Primeiro avistamento lupino colossal, pelagem branca/prateada, relâmpagos azuis, olhos aurora, vibração e vegetação.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d608-alert",
+      "domain": "event",
+      "query": "Varo confirma ameaça territorial e Lucas declara SINAL VERMELHO; cadeias legítimas ativadas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d608-public",
+      "domain": "world",
+      "query": "Mercado, Watch, trem, rádio, TV e meios civis difundem orientação e imagem geral; Maelis e demais responsáveis em ação.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d608-towers",
+      "domain": "world",
+      "query": "Torres de imagens novas efetivamente integradas a canal público e utilizadas para orientação.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d608-science",
+      "domain": "knowledge",
+      "query": "Miren e Astra distinguem frio, luz, névoa e alterações observadas, sem diagnóstico.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "r4-soco",
+      "domain": "event",
+      "query": "Káiron salta fisicamente, desfere soco que desvia Fauce; manopla direita deformada e dor no punho e ombro.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "r4-egides",
+      "domain": "world",
+      "query": "Égide do Horizonte redireciona Fauce e rompe no setor; montanha parcialmente obliterada; Égide Interna íntegra.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "r4-wounds",
+      "domain": "event",
+      "query": "Círan sofre corte no ombro e contato elétrico; adaptação defensiva de Fenrir.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "r4-fatigue",
+      "domain": "identity",
+      "query": "Lesões e fadiga acumuladas afetam Káiron e Círan, sem recuperação.",
+      "role": "Response",
+      "critical": true
+    },
+    {
+      "id": "d610-battle",
+      "domain": "event",
+      "query": "Resgate de Káiron e Círan, Fenrir ferida e adaptativa, Ordem de duas mil Valquírias, Catedral limitada e técnicas ainda não executadas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d610-line",
+      "domain": "identity",
+      "query": "Dravenn e Theryon têm manifestações iniciais de estabilidade e impulso; Rhem, Malrek, Seron, Darius, Nyssara, Elyssara, Kaelthar, Edric, Toran, Isolde, Sael, Kharvon e Brannik têm funções distintas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d610-trust",
+      "domain": "relationship",
+      "query": "Varo pede que Lucas proteja a casa, Lucas aceita e pede que o chamem quando precisarem; Miren e NÓX mantêm agência.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d610-end",
+      "domain": "location",
+      "query": "Linha de apoio terrestre e Valquírias em combate, observação da cidade, Fenrir ainda móvel, transição 02h08.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d610-status",
+      "domain": "world",
+      "query": "Legião e equipes de apoio distribuídas; primeira Égide rompida, segunda íntegra, GÊNESE e Guardian mantidos.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "d602-flags",
+      "domain": "world",
+      "query": "Oito estandartes com identidades escolhidas: Guardiões de Aurora, Valquírias, Arcanos, Horizonte, Forjados, Escudos da Vida, Vigias, Academia e Alto-Comando.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-legion",
+      "domain": "identity",
+      "query": "Oito estandartes e funções em cooperação; posições e autonomia demonstradas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-forja",
+      "domain": "inventory",
+      "query": "Duas peças históricas transportadas e inspecionadas, artilharia arcana em operação e reservas não presumidas infinitas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-firmamento",
+      "domain": "power",
+      "query": "Firmamento das Duas Mil Estrelas, cooperação local, fadiga e substituição.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-feridos",
+      "domain": "event",
+      "query": "Káiron e Círan em atendimento, amizade preservada e sem retorno ao combate.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-casal",
+      "domain": "relationship",
+      "query": "Lucas e Miren preservam afeto e autonomia, cuidado e confiança em amigos.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-guardian",
+      "domain": "world",
+      "query": "Miren, Astra e Alíria investigam, NÓX confirma segunda Égide e Guardian acompanha.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-aurora",
+      "domain": "event",
+      "query": "Aurora Soberana abre o céu local e Legião e Valquírias conquistam retirada real.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-ruptura",
+      "domain": "location",
+      "query": "Fenrir segue à ruptura exterior, morde e suga energia dispersa.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-evolucao",
+      "domain": "event",
+      "query": "Absorção de efeitos de CREATION, não autoridade; regeneração integral e transformação inicial.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p3-final",
+      "domain": "world",
+      "query": "D610 06h52, Égide Interna intacta, Lucas no Guardian, observação da transformação.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-scale",
+      "domain": "event",
+      "query": "Fenrir conclui transformação com ~300 m nos ombros, ~700 m comprimento, crista prateada e filamentos azul-dourados.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-fauce",
+      "domain": "event",
+      "query": "Fenrir demonstra Fauce superior contra Legião e companheiros mantêm proteção.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-bastioes",
+      "domain": "power",
+      "query": "Lucas concebe Bastiões do Firmamento materiais, três estruturas e desvio da Fauce, sem absorção de autoridade.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-impacto",
+      "domain": "event",
+      "query": "Desvio causa impacto exterior distinto; comparação de pressão aproximadamente dupla e cidade protegida.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-amigos",
+      "domain": "relationship",
+      "query": "Lucas, Káiron e Círan preservam vínculo e cuidado; NÓX acompanha defesa voluntária, feridos permanecem em atendimento.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-cidade",
+      "domain": "world",
+      "query": "Miren, Astra, Alíria, NÓX e coordenação civil mantêm autonomia, transmissão e deslocamento físico.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-manto",
+      "domain": "power",
+      "query": "Manto material não consciente, seis lâminas locais, corpo humano no núcleo, ~360 m no elmo, não NÓX; sem primeiro golpe.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p4-final",
+      "domain": "world",
+      "query": "D610 09h23, Lucas e Fenrir frente a frente, cidade protegida, efeitos e feridos persistem.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "niraven-sonho",
+      "domain": "event",
+      "query": "Sonho de Lucas com raiz e possibilidade de nova vida; não há voz externa confirmada, não atribuir emissor.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "niraven-misterio",
+      "domain": "knowledge",
+      "query": "Elyrien e Miren distinguem experiência vivida de hipóteses de origem; mistério permanece.",
+      "critical": true,
+      "role": "Response"
+    }
+  ],
+  "reviewed": {
+    "cadence": {
+      "anchor_sha": "5829a036738211ca7ff56231e714d1a8554dd35a3ba67eb4b8e98130ce87c1e8",
+      "claim": "Referência histórica de diálogo cotidiano, Lucas expansivo e Miren independente.",
+      "line_end": 204,
+      "line_start": 44,
+      "source": "LVI-C06-PV-D568-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "couple": {
+      "anchor_sha": "575285fa22f34dfd1b889370e1fd5a8130f38e92215a87f93a898893f0a86af9",
+      "claim": "Lucas e Miren mantêm afeto, humor, confiança e vida privada na Torre.",
+      "line_end": 710,
+      "line_start": 679,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "mirenlook": {
+      "anchor_sha": "af1f67663685ef97e641eb3ac9bff33c8c9c8cfd188a6a492df9cc3c67439b29",
+      "claim": "Miren cabelos escuros e humor doméstico com Lucas.",
+      "line_end": 65,
+      "line_start": 31,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "adultpair": {
+      "anchor_sha": "99cc3ef57e772c88525a0656e2691befd72eca1cfee618115118ab2c122ecc9b",
+      "claim": "Lucas e Miren explicitamente dois adultos em relação afetiva recíproca; não inferir idade numérica de Lucas.",
+      "line_end": 707,
+      "line_start": 694,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "miren-design-age": {
+      "anchor_sha": "dbc195d3434f6a504809b8cb8051919c9b5a562983fcfec688f1df7929a909c5",
+      "claim": "Idade de design atual expressamente aprovada pelo autor; não retroagir para biografia.",
+      "line_end": 5,
+      "line_start": 1,
+      "source": "AUTHOR_DESIGN:miren:age",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d581nox": {
+      "anchor_sha": "407a19d1b5d774ea8dd104eb7f6ecef3b14c0bac22dff15d63eefccb26b6dff2",
+      "claim": "NÓX conversa com Lucas como companheiro, sem submissão.",
+      "line_end": 1461,
+      "line_start": 1447,
+      "source": "LVI-C09-PIII-D581-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "lived": {
+      "anchor_sha": "83e26d8188c306aef1c43332729303fce8e11cedc6fecd251e63701a5bc0a3c3",
+      "claim": "Vida vivida e lazer sem quotas.",
+      "line_end": 2173,
+      "line_start": 2171,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "appearance": {
+      "anchor_sha": "6d93fef05f2c43c3b78f6f4db38d09f30af31ed8e8910639055fca19f6b8ff9b",
+      "claim": "Aparência concreta contextual sem traços não comprovados.",
+      "line_end": 2191,
+      "line_start": 2189,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "relationships": {
+      "anchor_sha": "fea75d43f2e62d114cd69d4f308cba8ad21b24454c88d4eecd17727bf121a71a",
+      "claim": "Vínculos autônomos, afeto e não presumir pares.",
+      "line_end": 2211,
+      "line_start": 2209,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "cast": {
+      "anchor_sha": "55df5f7e06584baf518a039d8f02c186975a18afd73f4e3d51a58898095b991d",
+      "claim": "Recuperar elenco e localização por fontes.",
+      "line_end": 2231,
+      "line_start": 2229,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "wonder": {
+      "anchor_sha": "0c9cc23c8d8d988108073e78516f727755d10245b652533b29991d80220728ba",
+      "claim": "Maravilhamento, culturas e GÊNESE plena.",
+      "line_end": 2249,
+      "line_start": 2247,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "rhythm": {
+      "anchor_sha": "455798275a816e8f9b605df38ce5f0dfa0d8813cc0d467c990c8c5385893873f",
+      "claim": "Ritmo, consequências e cinco escolhas.",
+      "line_end": 2267,
+      "line_start": 2265,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "design": {
+      "anchor_sha": "695484c8c65b85c2a9856cb73a48056efb23a164b48236b970c797fd82601bde",
+      "claim": "Design narrativo e escolhas versionadas.",
+      "line_end": 2339,
+      "line_start": 2337,
+      "source": "AUTHOR_POLICY",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "genese": {
+      "anchor_sha": "378db5104dade1d40538bd265f68db60c6a705d255f58dc8287f44bfd9f378f0",
+      "claim": "GÊNESE plena e criação material de ponte e corredor, energia independente.",
+      "line_end": 249,
+      "line_start": 201,
+      "source": "LVI-C08-PV-D578-AUTHOR-SOURCE",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d565-epic": {
+      "source": "LVI-C06-PII-D565-AUTHOR-SOURCE",
+      "line_start": 1051,
+      "line_end": 1109,
+      "anchor_sha": "4e3e828ed524e5b2deffbb5a7dcf338eaafa58516d3d31a8ef1a3afb13f0bf50",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "A manifestação de Níraven foi vivida por escala crescente, testemunhas, textura, luz e proteção da vida existente; referência formal, não repetir nascimento."
+    },
+    "d566-wonder": {
+      "source": "LVI-C06-PIII-D566-AUTHOR-SOURCE",
+      "line_start": 564,
+      "line_end": 606,
+      "anchor_sha": "af4ea28923e5671d827eeac8c04b6963cfad71845222941864d64b879694e263",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Virandor manifesta presença geográfica; escala percebida antes da explicação e reações autônomas dos habitantes."
+    },
+    "d591-life": {
+      "source": "LVI-C11-PIII-D591-R2-AUTHOR-SOURCE",
+      "line_start": 1402,
+      "line_end": 1452,
+      "anchor_sha": "2b1b4875695f90a72c6ba01f9972ab26f7471b90e6b1c9f6715d82310999be86",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Humor e vínculo de Lucas com Miren e amigos em experiência compartilhada na praia; referência de ritmo e voz."
+    },
+    "d598-new": {
+      "source": "LVI-C12-PV-D598-AUTHOR-SOURCE",
+      "line_start": 970,
+      "line_end": 1015,
+      "anchor_sha": "08add08dd947175a808bcba5e41f7988120a7e30006a44c9c5fbe1a62b51cb28",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Kharvon, Dravenn, Isolde, Nyssara, Lyrielle e Vaelkor exploram aptidões."
+    },
+    "d551-legacy": {
+      "source": "LVI-C03-PIII-D551-AUTHOR-SOURCE",
+      "line_start": 223,
+      "line_end": 265,
+      "anchor_sha": "dc98dc303a4ba2044f477bdf942c113c1e920a0495223b5b9e6d7864a7cce52d",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Tavren, Darius, Malrek, Edric, Toran, Rhem e Varo cooperam na proteção e substituição de postos."
+    },
+    "d551-veterans": {
+      "source": "LVI-C03-PIII-D551-AUTHOR-SOURCE",
+      "line_start": 1335,
+      "line_end": 1345,
+      "anchor_sha": "107ed4ab44b8715319adfa29913b53c5a75b543a529bdb5cd362aeb01d593e7f",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Fundadores Darius, Malrek, Edric, Toran, Rhem, Círan e Tavren distribuem ações de defesa e resgate."
+    },
+    "tower-nox": {
+      "source": "LVI-C01-PV-D541-AUTHOR-SOURCE",
+      "line_start": 353,
+      "line_end": 371,
+      "anchor_sha": "5f662062b1c37eb48846cdde67170d0ba9e3b784d18721203f3c0553a17b203d",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "NÓX é companheiro existente, vínculo voluntário reversível com a Torre, distinto do Sistema."
+    },
+    "d583-leaders": {
+      "source": "LVI-C09-PV-D583-R2-AUTHOR-SOURCE",
+      "line_start": 331,
+      "line_end": 373,
+      "anchor_sha": "5aa05c54e85eb035fc2fffe3c4250697b0f885a4d9028af095145e6268575662",
+      "claim": "Miren diretora-geral e Astra vice-diretora exercem pesquisa autônoma.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d537-specialists": {
+      "source": "LV-C16-PIV-D537-AUTHOR-SOURCE",
+      "line_start": 493,
+      "line_end": 536,
+      "anchor_sha": "5d4e65a8b802b914607f90c0d617a6e6c6bc289c330332cccd8ff6ebcbe11063",
+      "claim": "Naira operação, Rumo apoio, Aurel energia, Dorek segurança e fixações, Alíria fontes, Brannik Forja, Kael/Lysa e Varo preservam cidade.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d602-orbit": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 503,
+      "line_end": 545,
+      "anchor_sha": "d748149dd24be873c7551593dfcece384bb71a32e6dfe5b9279b7dfb68b7f78c",
+      "claim": "ASCENDENTE X em operação, RELAY e ATLAS liberados e sinais recebidos; contato variável.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d602-guardian": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 699,
+      "line_end": 741,
+      "anchor_sha": "547783ec407208522482fb80f9fe57133f95958c4eb014340a3a1527fd0dcc8c",
+      "claim": "Guardian integra defesas existentes, posto local sem Watch, NÓX consulta avisos permitidos voluntariamente.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d605-guardian": {
+      "source": "LVI-C14-PII-D605-AUTHOR-SOURCE",
+      "line_start": 951,
+      "line_end": 1049,
+      "anchor_sha": "ff02410a05d29cf6ca8bcc380be49919060b7a5c6b04e2bf0bdfbb7860109866",
+      "claim": "Guardian integrado em salas existentes, projeção territorial datada, canal alternativo, NÓX voluntário.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d605-horizon": {
+      "source": "LVI-C14-PII-D605-AUTHOR-SOURCE",
+      "line_start": 1061,
+      "line_end": 1093,
+      "anchor_sha": "1b72872ba2f4d0a1acb7e7a6ec58b94b1f7bd7737bb891614fe13d4060dfd2df",
+      "claim": "Horizon integra funções locais e regionais; RELAY encaminha ATLAS e cópia local persiste.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d555-egides": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 510,
+      "line_end": 564,
+      "anchor_sha": "b63a9e8ed1fc41ae121e8eaf9740659e5033f5c1ba9170b543cfd0b8bea0e780",
+      "claim": "Égide Interna operacional; reserva anterior mantida; Égide Horizonte cobre território conhecido e corredores, circulação e ambiente preservados.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d555-defenses": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 578,
+      "line_end": 604,
+      "anchor_sha": "2720eb61bb833a9a6e1a2423d19caf4aed8de5e9acac715d4c8721ff369cc2b6",
+      "claim": "Muralha Viva, Tridente Rúnico, Malha de Dissipação e Sol Feérico em defesa perimetral; operador humano confirma ameaça.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d555-rescue": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 727,
+      "line_end": 756,
+      "anchor_sha": "556e452736cf2d39f26673174ce21809697dd98d9d2e74cf8e05f15c2e9ee720",
+      "claim": "Círculos de Socorro ligam Base e atendimento da cidade, destinos conhecidos e testados.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d555-sensors": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 798,
+      "line_end": 822,
+      "anchor_sha": "cd8376306228d328a5a2c4065c27293184ecd61865476b9082195d70bfd1fefb",
+      "claim": "Vaga-lumes, Raízes de Pedra, Âncoras do Limiar, Véu de Mil Horizontes, Corações de Reserva, Portões da Verdade e Céu Respirante em funções distintas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d555-oracle": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 850,
+      "line_end": 882,
+      "anchor_sha": "74791b44395c654d9e1a1a3d4e2f8272d2140ab120ebc4f3d4e914e767ff2448",
+      "claim": "Oráculo fornece hipóteses contestáveis, contramedidas seletivas, controle de ameaça e passagem de resgate livre.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d555-sentinels": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 920,
+      "line_end": 947,
+      "anchor_sha": "7f625bf77ae6839e4dab50fbedbf214f50a5f9cf4b9c4b382003c5578a1f57c2",
+      "claim": "Sentinelas de Ébano não sencientes, apoio resgate e suprimentos, sem decisão clínica.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d555-geography": {
+      "source": "LVI-C04-PII-D555-AUTHOR-SOURCE",
+      "line_start": 1372,
+      "line_end": 1372,
+      "anchor_sha": "5718efab20cbd0b09eac36ec635836513ac8788169cc04c9708236a3cb08a254",
+      "claim": "Base Aurora expansão Campo/aeroporto, 24 km linha reta e 33,2 km estrada; defesas operacionais e Último Horizonte adiado.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d607-fenrir": {
+      "source": "LVI-C14-PIV-D607-R2-AUTHOR-SOURCE",
+      "line_start": 1025,
+      "line_end": 1121,
+      "anchor_sha": "696a4c5514a753d8644aab4ee5b7db39af391b57a9894c954dbece6d67e80296",
+      "claim": "Primeiro avistamento lupino colossal, pelagem branca/prateada, relâmpagos azuis, olhos aurora, vibração e vegetação.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d608-alert": {
+      "source": "LVI-C14-PV-D608-AUTHOR-SOURCE",
+      "line_start": 265,
+      "line_end": 307,
+      "anchor_sha": "4c6e4dca1bb5c97f01a14c81ed40a55142745d4761d10e8e0c2e20c15e22108f",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Varo confirma ameaça territorial e Lucas declara SINAL VERMELHO; cadeias legítimas ativadas."
+    },
+    "d608-public": {
+      "source": "LVI-C14-PV-D608-AUTHOR-SOURCE",
+      "line_start": 313,
+      "line_end": 451,
+      "anchor_sha": "ef55afbc7f2115810b119cdba0a18ad6b9a93c2eb0906b94aebf2b842bc7e6c1",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Mercado, Watch, trem, rádio, TV e meios civis difundem orientação e imagem geral; Maelis e demais responsáveis em ação."
+    },
+    "d608-towers": {
+      "source": "LVI-C14-PV-D608-AUTHOR-SOURCE",
+      "line_start": 715,
+      "line_end": 833,
+      "anchor_sha": "ad623bc09291de576c93140b790c88cc4235c694b72d99a92fb564e6f3b303ac",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Torres de imagens novas efetivamente integradas a canal público e utilizadas para orientação."
+    },
+    "d608-science": {
+      "source": "LVI-C14-PV-D608-AUTHOR-SOURCE",
+      "line_start": 1217,
+      "line_end": 1285,
+      "anchor_sha": "f2a896bf65f9721ab2f8f183bab58102b7162365f42401844e73102bf3da81cc",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Miren e Astra distinguem frio, luz, névoa e alterações observadas, sem diagnóstico."
+    },
+    "r4-soco": {
+      "source": "LVI-C15-PI-D609-R4-AUTHOR-SOURCE",
+      "line_start": 595,
+      "line_end": 653,
+      "anchor_sha": "8f3e1c2aa0520501ac83ae50e7e613cbcd3d6f058bd35d99e13ca0e795732ffa",
+      "claim": "Káiron salta fisicamente, desfere soco que desvia Fauce; manopla direita deformada e dor no punho e ombro.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "r4-egides": {
+      "source": "LVI-C15-PI-D609-R4-AUTHOR-SOURCE",
+      "line_start": 665,
+      "line_end": 765,
+      "anchor_sha": "235f4622314c75e7f3c99cbe410dcff939402f513d3f35cfd0860baeb631ea71",
+      "claim": "Égide do Horizonte redireciona Fauce e rompe no setor; montanha parcialmente obliterada; Égide Interna íntegra.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "r4-wounds": {
+      "source": "LVI-C15-PI-D609-R4-AUTHOR-SOURCE",
+      "line_start": 1307,
+      "line_end": 1355,
+      "anchor_sha": "14dc994e464c73b1edb25b3d87e34de3c85310cca050f73f51a41fedab45e01b",
+      "claim": "Círan sofre corte no ombro e contato elétrico; adaptação defensiva de Fenrir.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "r4-fatigue": {
+      "source": "LVI-C15-PI-D609-R4-AUTHOR-SOURCE",
+      "line_start": 1403,
+      "line_end": 1421,
+      "anchor_sha": "e6ca2e263d8727f8d51888969136f9109596d32b6789106fed73cf1ea7aa4d4a",
+      "claim": "Lesões e fadiga acumuladas afetam Káiron e Círan, sem recuperação.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d610-battle": {
+      "source": "LVI-C15-PII-D610-AUTHOR-SOURCE",
+      "line_start": 1969,
+      "line_end": 1979,
+      "anchor_sha": "e2edd665edde12cda2e6c9056e4d56840704d31b67852eb95a7c4003afa1c0ff",
+      "claim": "Resgate de Káiron e Círan, Fenrir ferida e adaptativa, Ordem de duas mil Valquírias, Catedral limitada e técnicas ainda não executadas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d610-line": {
+      "source": "LVI-C15-PII-D610-AUTHOR-SOURCE",
+      "line_start": 1240,
+      "line_end": 1358,
+      "anchor_sha": "78a0835302ab24429b8051be9ee918137acb4fe35d66b016f2febe6e51cfc982",
+      "claim": "Dravenn e Theryon têm manifestações iniciais de estabilidade e impulso; Rhem, Malrek, Seron, Darius, Nyssara, Elyssara, Kaelthar, Edric, Toran, Isolde, Sael, Kharvon e Brannik têm funções distintas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d610-trust": {
+      "source": "LVI-C15-PII-D610-AUTHOR-SOURCE",
+      "line_start": 1361,
+      "line_end": 1462,
+      "anchor_sha": "9e31e26b3ee5becf341e811873a0a90755d2d91660d902a6080168bcb5e6a950",
+      "claim": "Varo pede que Lucas proteja a casa, Lucas aceita e pede que o chamem quando precisarem; Miren e NÓX mantêm agência.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d610-end": {
+      "source": "LVI-C15-PII-D610-AUTHOR-SOURCE",
+      "line_start": 1910,
+      "line_end": 1964,
+      "anchor_sha": "47003dd5085939e3a945b8e434dea3b01602b9d89b2b47f84e867f595a655148",
+      "claim": "Linha de apoio terrestre e Valquírias em combate, observação da cidade, Fenrir ainda móvel, transição 02h08.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d610-status": {
+      "source": "LVI-C15-PII-D610-AUTHOR-SOURCE",
+      "line_start": 1981,
+      "line_end": 1985,
+      "anchor_sha": "2b318c8064be770a45cbb68ba26fa345175bab242703d7d8826684783bf30ce9",
+      "claim": "Legião e equipes de apoio distribuídas; primeira Égide rompida, segunda íntegra, GÊNESE e Guardian mantidos.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "d602-flags": {
+      "source": "LVI-C13-PIV-D602-AUTHOR-SOURCE",
+      "line_start": 817,
+      "line_end": 821,
+      "anchor_sha": "1cf18c156c3764dab01ba9cd67899ecf4db35da7313bd16716baaa177daf57ef",
+      "claim": "Oito estandartes com identidades escolhidas: Guardiões de Aurora, Valquírias, Arcanos, Horizonte, Forjados, Escudos da Vida, Vigias, Academia e Alto-Comando.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-legion": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 505,
+      "line_end": 653,
+      "anchor_sha": "e6b331fbb84b169855ce24614bcf041432849ba646d1b8d3fa9d5025bf71941c",
+      "claim": "Oito estandartes e funções em cooperação; posições e autonomia demonstradas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-forja": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 903,
+      "line_end": 1028,
+      "anchor_sha": "e80b135fcc77f7211933339a919a4a5ef383773e1da0df9bde16c8e3735fc7d3",
+      "claim": "Duas peças históricas transportadas e inspecionadas, artilharia arcana em operação e reservas não presumidas infinitas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-firmamento": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 1395,
+      "line_end": 1485,
+      "anchor_sha": "fe0247364a9ac68bfa9b86e77d846e8ca3251526190930b38fb62014122d78b9",
+      "claim": "Firmamento das Duas Mil Estrelas, cooperação local, fadiga e substituição.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-feridos": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 1609,
+      "line_end": 1790,
+      "anchor_sha": "1ce8961132e2b7d2d50cb510a8ba7769eb7ca30f8c16fe6fd8862ac968ed20a7",
+      "claim": "Káiron e Círan em atendimento, amizade preservada e sem retorno ao combate.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-casal": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 1791,
+      "line_end": 1835,
+      "anchor_sha": "df46122f372404935c555d3cb30567cdf4750b7db2fa0ce7c02d3aaeb093d8dd",
+      "claim": "Lucas e Miren preservam afeto e autonomia, cuidado e confiança em amigos.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-guardian": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 1837,
+      "line_end": 1895,
+      "anchor_sha": "59cf1cdad6225cdf6ef7b1431c4f37718e36a3568a81b82dfae260b54d65fe8a",
+      "claim": "Miren, Astra e Alíria investigam, NÓX confirma segunda Égide e Guardian acompanha.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-aurora": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 2033,
+      "line_end": 2249,
+      "anchor_sha": "af4b57d1e6ac72e3bf278c90c676bbb8f0d646cdbb4edad61336135c7485861e",
+      "claim": "Aurora Soberana abre o céu local e Legião e Valquírias conquistam retirada real.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-ruptura": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 2251,
+      "line_end": 2365,
+      "anchor_sha": "68deee02b6debddb1fd9b77be4f96042a141aca8c3d8258eb913c561526e9343",
+      "claim": "Fenrir segue à ruptura exterior, morde e suga energia dispersa.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-evolucao": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 2367,
+      "line_end": 2503,
+      "anchor_sha": "92194c994fdd8c14e5c587ccc5925f4b6511c204cd2916f60b4febb688676396",
+      "claim": "Absorção de efeitos de CREATION, não autoridade; regeneração integral e transformação inicial.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p3-final": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 2505,
+      "line_end": 2557,
+      "anchor_sha": "24e5860ecdb472bbe4b32c78b07ed051727599c6f7cb364d3db0b3395c48acfc",
+      "claim": "D610 06h52, Égide Interna intacta, Lucas no Guardian, observação da transformação.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-scale": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 885,
+      "line_end": 953,
+      "anchor_sha": "b026b845ed2390c8f3885959555a674bb7d331789c2c3778c48ae68f969b6a91",
+      "claim": "Fenrir conclui transformação com ~300 m nos ombros, ~700 m comprimento, crista prateada e filamentos azul-dourados.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-fauce": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 1040,
+      "line_end": 1147,
+      "anchor_sha": "a5f62a1aa748b93b56070390bd0f1c7210a1afbde224fe54151e933e9b303621",
+      "claim": "Fenrir demonstra Fauce superior contra Legião e companheiros mantêm proteção.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-bastioes": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 1148,
+      "line_end": 1281,
+      "anchor_sha": "45e4ebe67b959a9bb29a633531e44d2067fa0cb486a91ed477e1b78b95bd0906",
+      "claim": "Lucas concebe Bastiões do Firmamento materiais, três estruturas e desvio da Fauce, sem absorção de autoridade.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-impacto": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 1283,
+      "line_end": 1433,
+      "anchor_sha": "5efbbac1839ba37274f99eabfe4f44881464ca3008b9bb5861239542f9873644",
+      "claim": "Desvio causa impacto exterior distinto; comparação de pressão aproximadamente dupla e cidade protegida.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-amigos": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 640,
+      "line_end": 799,
+      "anchor_sha": "b3f4ad6e532893d8115f765d1c8e0bb5261330277e35af67b337c8128decb2e2",
+      "claim": "Lucas, Káiron e Círan preservam vínculo e cuidado; NÓX acompanha defesa voluntária, feridos permanecem em atendimento.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-cidade": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 1510,
+      "line_end": 1644,
+      "anchor_sha": "d288abf701135564920fc5053c450e2ecfeb585da385e4bcaad8ff4376e4f384",
+      "claim": "Miren, Astra, Alíria, NÓX e coordenação civil mantêm autonomia, transmissão e deslocamento físico.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-manto": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 1799,
+      "line_end": 1898,
+      "anchor_sha": "2b822e91772ecd5e2a973edfb6c24f89bc398f016ee2bab7a9c2cbd9aa78ebe9",
+      "claim": "Manto material não consciente, seis lâminas locais, corpo humano no núcleo, ~360 m no elmo, não NÓX; sem primeiro golpe.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p4-final": {
+      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
+      "line_start": 1899,
+      "line_end": 1931,
+      "anchor_sha": "f9537a4ca037bf5d3270c3e6845b61d25e76a4326a0db397072a7af7c1106c72",
+      "claim": "D610 09h23, Lucas e Fenrir frente a frente, cidade protegida, efeitos e feridos persistem.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "niraven-sonho": {
+      "source": "LVI-C06-PII-D565-AUTHOR-SOURCE",
+      "line_start": 20,
+      "line_end": 106,
+      "anchor_sha": "580f6ae4508b8be151d2660462c87fbaa3752b81e4164c41cd53c23dbc93cf10",
+      "claim": "Sonho de Lucas com raiz e possibilidade de nova vida; não há voz externa confirmada, não atribuir emissor.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "niraven-misterio": {
+      "source": "LVI-C06-PII-D565-AUTHOR-SOURCE",
+      "line_start": 1880,
+      "line_end": 1926,
+      "anchor_sha": "7fd8e76b56958997603c215716ed59656ec0d41ec112641c925b9a44e4e191dc",
+      "claim": "Elyrien e Miren distinguem experiência vivida de hipóteses de origem; mistério permanece.",
+      "status": "REVIEWED_SUPPORTED"
+    }
+  },
+  "domain_review": {
+    "author_rule": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "event": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "identity": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "inventory": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "knowledge": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "location": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "power": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "promise": {
+      "applicable": false,
+      "reason": "Não imputar pacto, domesticação ou escolha futura; preservar objetivo autoral de aliança."
+    },
+    "relationship": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    },
+    "world": {
+      "applicable": true,
+      "reason": "Parte IV fechada e evidências históricas vinculadas à conclusão autoral, respeitando geografia, identidade e mistério."
+    }
+  },
+  "scene_plan": [
+    {
+      "scene": 1,
+      "purpose": "Retomar D610 às 09h23 frente a frente. Lucas chama Fenrir de Totó; primeiro combate físico vivido e magia criativa em escala monumental. Varo, Aurelith, Guardian e observadores verificam região exterior e rotas, Lucas conduz luta para longe de áreas habitadas sem teletransporte.",
+      "ids": [
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "design",
+        "p4-scale",
+        "p4-manto",
+        "p4-final",
+        "d555-geography",
+        "p3-legion",
+        "d610-line",
+        "p4-bastioes",
+        "d605-guardian",
+        "d605-horizon",
+        "d602-flags",
+        "genese",
+        "cadence",
+        "mirenlook",
+        "adultpair",
+        "miren-design-age",
+        "d581nox",
+        "d591-life",
+        "d598-new",
+        "d551-legacy",
+        "d551-veterans",
+        "tower-nox",
+        "d583-leaders",
+        "d537-specialists",
+        "d602-orbit",
+        "d602-guardian",
+        "d555-defenses",
+        "d555-rescue",
+        "d555-sensors",
+        "d555-oracle",
+        "d555-sentinels",
+        "d607-fenrir",
+        "d608-alert",
+        "d608-science",
+        "r4-soco",
+        "r4-wounds",
+        "r4-fatigue",
+        "d610-battle",
+        "d610-trust",
+        "d610-end",
+        "d610-status",
+        "p3-firmamento",
+        "p3-casal",
+        "p3-guardian",
+        "p3-ruptura",
+        "p3-final"
+      ]
+    },
+    {
+      "scene": 2,
+      "purpose": "Combate cinematográfico variado, socos, garras, mordidas, saltos, seis lâminas, proteção, manifestações de GÊNESE e terreno alterado por consequências reais. Lucas inventa nomes absurdos para golpes, sem perder seriedade diante dos riscos.",
+      "ids": [
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "design",
+        "p4-scale",
+        "p4-manto",
+        "p4-fauce",
+        "p3-aurora",
+        "d565-epic",
+        "d566-wonder",
+        "genese",
+        "cadence",
+        "d608-public",
+        "d608-towers",
+        "p4-amigos",
+        "p4-cidade",
+        "p3-forja"
+      ]
+    },
+    {
+      "scene": 3,
+      "purpose": "Lucas reconhece que prosseguir na escalada pode matar Fenrir ou expor seu corpo humano à morte; decide conter, não matar. Manifesta coleira colossal não coercitiva de contenção física e observação, sem dor deliberada, e ouve voz misteriosa pedindo ajuda e indicando energia desregulada, sem identificar origem.",
+      "ids": [
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "design",
+        "p4-manto",
+        "p4-scale",
+        "niraven-sonho",
+        "niraven-misterio",
+        "genese",
+        "d565-epic",
+        "p4-cidade",
+        "cadence",
+        "p4-amigos",
+        "couple"
+      ]
+    },
+    {
+      "scene": 4,
+      "purpose": "Fenrir emprega toda a energia disponível na Fauce de potência dez vezes a última. Lucas concebe formação com as espadas do Manto, repele descarga ao céu e diz literalmente Totó, hoje não. Explosão abre todas as nuvens da região visível e faz território tremer até Três Arcos; proteção e efeitos reais.",
+      "ids": [
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "design",
+        "p4-fauce",
+        "p4-impacto",
+        "p4-bastioes",
+        "p4-manto",
+        "r4-egides",
+        "p4-cidade",
+        "d555-egides",
+        "d605-guardian",
+        "d605-horizon",
+        "d608-public",
+        "p3-feridos",
+        "genese"
+      ]
+    },
+    {
+      "scene": 5,
+      "purpose": "Lucas segue pista da voz e regula energia com GÊNESE, observação e auxílio da equipe quando pertinente. Coleira pode se transformar em estrutura reguladora, sem manipular alma ou vontade; fenômeno extraordinário vivido, Fenrir assume pequena e bela forma lupina preservando identidade.",
+      "ids": [
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "design",
+        "niraven-sonho",
+        "niraven-misterio",
+        "p3-evolucao",
+        "p4-scale",
+        "p4-cidade",
+        "genese",
+        "d565-epic",
+        "d566-wonder",
+        "p4-impacto",
+        "couple"
+      ]
+    },
+    {
+      "scene": 6,
+      "purpose": "Após o silêncio e reações, Lucas remodela Manto para tamanho humano sem vestir NÓX nem mudar corpo biológico. Aproxima-se de Fenrir pequena respeitando agência; encerra com fala sobre ter de criar um canil bem grande, não construir o canil agora.",
+      "ids": [
+        "lived",
+        "appearance",
+        "relationships",
+        "cast",
+        "wonder",
+        "rhythm",
+        "design",
+        "p4-manto",
+        "p4-amigos",
+        "p4-cidade",
+        "p4-final",
+        "p3-legion",
+        "p3-feridos",
+        "p4-impacto",
+        "p4-scale",
+        "genese",
+        "cadence",
+        "couple",
+        "niraven-misterio"
+      ]
+    }
+  ],
+  "r34_intent": {
+    "schema": "worldroot-r34-intent-v1",
+    "dimensions": {
+      "appearance": {
+        "reason": "Aplicação contextual no combate, reações, contenção, clímax celestial, mistério e resolução; sem forçar presença ou exposição.",
+        "requirement_id": "appearance",
+        "rule": "P111",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "cast": {
+        "reason": "Aplicação contextual no combate, reações, contenção, clímax celestial, mistério e resolução; sem forçar presença ou exposição.",
+        "requirement_id": "cast",
+        "rule": "P113",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "daily_life": {
+        "reason": "Aplicação contextual no combate, reações, contenção, clímax celestial, mistério e resolução; sem forçar presença ou exposição.",
+        "requirement_id": "lived",
+        "rule": "P110",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "design": {
+        "reason": "Aplicação contextual no combate, reações, contenção, clímax celestial, mistério e resolução; sem forçar presença ou exposição.",
+        "requirement_id": "design",
+        "rule": "P119",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "relationships": {
+        "reason": "Aplicação contextual no combate, reações, contenção, clímax celestial, mistério e resolução; sem forçar presença ou exposição.",
+        "requirement_id": "relationships",
+        "rule": "P112",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "rhythm": {
+        "reason": "Aplicação contextual no combate, reações, contenção, clímax celestial, mistério e resolução; sem forçar presença ou exposição.",
+        "requirement_id": "rhythm",
+        "rule": "P115",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      },
+      "wonder": {
+        "reason": "Aplicação contextual no combate, reações, contenção, clímax celestial, mistério e resolução; sem forçar presença ou exposição.",
+        "requirement_id": "wonder",
+        "rule": "P114",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "planned"
+      }
+    },
+    "characters": [
+      {
+        "name": "Lucas",
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "reason": "D578 confirma ambos adultos; idade numérica de Lucas não inferida.",
+            "requirement_ids": [
+              "adultpair"
+            ],
+            "status": "sourced"
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente traços comprovados ou manifestados na cena, sem inferir idade, patente ou equipamento."
+          }
+        }
+      },
+      {
+        "name": "Miren",
+        "scenes": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "reason": "Design atual adulto aprovado, separado de idade biográfica histórica.",
+            "requirement_ids": [
+              "miren-design-age"
+            ],
+            "status": "sourced"
+          },
+          "appearance": {
+            "reason": "Cabelos escuros confirmados na fonte narrativa recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ],
+            "status": "sourced"
+          },
+          "voice": {
+            "reason": "Preservar voz demonstrada pela referência histórica recuperada.",
+            "requirement_ids": [
+              "mirenlook"
+            ],
+            "status": "sourced"
+          },
+          "relationship": {
+            "reason": "Afeto e vínculos demonstrados na narrativa histórica.",
+            "requirement_ids": [
+              "couple"
+            ],
+            "status": "sourced"
+          }
+        }
+      },
+      {
+        "name": "Astra",
+        "scenes": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "NÓX",
+        "scenes": [
+          1,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "Sistema",
+        "scenes": [
+          3,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "Varo",
+        "scenes": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "Tavren",
+        "scenes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "Círan",
+        "scenes": [
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Atributo não confirmado no recorte atual, preservar apenas o que é demonstrado em fonte."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "Káiron",
+        "scenes": [
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Somente características comprovadas ou escolhas vividas, sem atribuir idade, cargo ou habilidade por inferência."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Atributo não confirmado no recorte atual, preservar apenas o que é demonstrado em fonte."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Atributo não confirmado no recorte atual, preservar apenas o que é demonstrado em fonte."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Somente características comprovadas ou escolhas vividas, sem atribuir idade, cargo ou habilidade por inferência."
+          }
+        }
+      },
+      {
+        "name": "Seron",
+        "scenes": [
+          1,
+          2,
+          4
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "Darius",
+        "scenes": [
+          1,
+          2,
+          4
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Manter traços comprovados e localização narrada; não inferir idade, poder ou cargo."
+          }
+        }
+      },
+      {
+        "name": "Kael",
+        "scenes": [
+          1,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Lysa",
+        "scenes": [
+          1,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Brannik",
+        "scenes": [
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Rumo",
+        "scenes": [
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Naira",
+        "scenes": [
+          1,
+          2,
+          4
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Alíria",
+        "scenes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Aurelith",
+        "scenes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Seraphyne",
+        "scenes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Maelis",
+        "scenes": [
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Toran",
+        "scenes": [
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Edric",
+        "scenes": [
+          1,
+          4
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Rhem",
+        "scenes": [
+          1,
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Sael",
+        "scenes": [
+          1,
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar identidade, atribuição e estado comprovados; sem medida, título, posse ou vínculo presumido."
+          }
+        }
+      },
+      {
+        "name": "Malrek",
+        "scenes": [
+          1,
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Dravenn",
+        "scenes": [
+          1,
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Theryon",
+        "scenes": [
+          1,
+          2,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Lyrielle",
+        "scenes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Vaelkor",
+        "scenes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Elyssara",
+        "scenes": [
+          1,
+          4
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Kaelthar",
+        "scenes": [
+          1,
+          4
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Kharvon",
+        "scenes": [
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Isolde",
+        "scenes": [
+          2,
+          4,
+          6
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      },
+      {
+        "name": "Nyssara",
+        "scenes": [
+          1,
+          2,
+          4
+        ],
+        "fields": {
+          "age": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "appearance": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "voice": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          },
+          "relationship": {
+            "status": "unknown",
+            "reason": "Recuperar dossiê e estado atual, descrever somente evidência ou manifestação legítima em cena, sem pressupor poder adquirido."
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "requirement_id": "niraven-misterio",
+      "reason": "Retomar o precedente da experiência misteriosa de Níraven sem identificar a voz e sem repetir nascimento; fantasia grandiosa em resolução não letal."
+    }
+  },
+  "r35_plan": {
+    "schema": "worldroot-r35-plan-v1",
+    "part": "V",
+    "profile": "finale",
+    "scene_cards": [
+      {
+        "scene": 1,
+        "word_budget": 2000,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Retomar D610 às 09h23 frente a frente. Lucas chama Fenrir de Totó; primeiro combate físico vivido e magia criativa em escala monumental. Varo, Aurelith, Guardian e observadores verificam região exterior e rotas, Lucas conduz luta para longe de áreas habitadas sem teletransporte.",
+        "reaction": "Amigos reagem com espanto, preocupação e humor; Fenrir percebe movimentos e responde autonomamente, sem reduzir a inteligência a animal irracional.",
+        "payoff": "Confronto alcança região exterior verificada, cidade protegida e conquistas da Legião preservadas."
+      },
+      {
+        "scene": 2,
+        "word_budget": 2600,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Combate cinematográfico variado, socos, garras, mordidas, saltos, seis lâminas, proteção, manifestações de GÊNESE e terreno alterado por consequências reais. Lucas inventa nomes absurdos para golpes, sem perder seriedade diante dos riscos.",
+        "reaction": "Brannik, Varo, Aurelith, Seraphyne, Miren, Astra e amigos reagem de maneiras próprias por câmeras e comunicação; Káiron e Círan somente conforme condições de atendimento.",
+        "payoff": "Fenrir adapta a resposta e Lucas descobre o risco de escalada; tensão e humor coexistem, não declarar vencedor prematuro."
+      },
+      {
+        "scene": 3,
+        "word_budget": 2100,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Lucas reconhece que prosseguir na escalada pode matar Fenrir ou expor seu corpo humano à morte; decide conter, não matar. Manifesta coleira colossal não coercitiva de contenção física e observação, sem dor deliberada, e ouve voz misteriosa pedindo ajuda e indicando energia desregulada, sem identificar origem.",
+        "reaction": "Lucas reage à experiência e recorda o mistério de Níraven sem afirmar emissor comum; Miren e Astra mantêm distinção entre hipótese e evidência.",
+        "payoff": "Coleira abre oportunidade de compreensão, mas não encerra combate nem impede ofensiva final."
+      },
+      {
+        "scene": 4,
+        "word_budget": 2900,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Fenrir emprega toda a energia disponível na Fauce de potência dez vezes a última. Lucas concebe formação com as espadas do Manto, repele descarga ao céu e diz literalmente Totó, hoje não. Explosão abre todas as nuvens da região visível e faz território tremer até Três Arcos; proteção e efeitos reais.",
+        "reaction": "Guardian e amigos acompanham com assombro; NÓX e equipes mantêm defesa urbana e socorro, sem apagar risco nem fingir pane.",
+        "payoff": "Descarga extrema redirecionada verticalmente, céu aberto e tremor alcança cidade sem devastá-la; Fenrir permanece viva."
+      },
+      {
+        "scene": 5,
+        "word_budget": 2500,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Lucas segue pista da voz e regula energia com GÊNESE, observação e auxílio da equipe quando pertinente. Coleira pode se transformar em estrutura reguladora, sem manipular alma ou vontade; fenômeno extraordinário vivido, Fenrir assume pequena e bela forma lupina preservando identidade.",
+        "reaction": "Companheiros e cidade reagem à descoberta; Fenrir demonstra lucidez e vontade própria de maneira gradual, sem exigir fala imediata, aliança futura voluntária.",
+        "payoff": "Batalha termina de fato; energia estabilizada em cena, mistério de origem e emissor permanece, efeitos geográficos e cuidados persistem."
+      },
+      {
+        "scene": 6,
+        "word_budget": 1900,
+        "focus": [
+          "daily_life",
+          "appearance",
+          "relationships",
+          "cast",
+          "wonder",
+          "rhythm"
+        ],
+        "experience": "Após o silêncio e reações, Lucas remodela Manto para tamanho humano sem vestir NÓX nem mudar corpo biológico. Aproxima-se de Fenrir pequena respeitando agência; encerra com fala sobre ter de criar um canil bem grande, não construir o canil agora.",
+        "reaction": "Amigos celebram, ironizam e reconhecem a resolução não letal, população continua vida e cuidado; não forçar pacto imediato.",
+        "payoff": "Fechar C15, não Livro VI, manter perguntas abertas e menu futuro sem escolher pelo autor."
+      }
+    ],
+    "references": [
+      "p4-final",
+      "p4-manto",
+      "p4-impacto",
+      "p4-cidade",
+      "niraven-sonho",
+      "niraven-misterio",
+      "d565-epic",
+      "cadence",
+      "couple",
+      "genese",
+      "p4-amigos"
+    ],
+    "cadence_intent": "Grande final vivido, ação variada, humor ácido, risco físico, clímax celestial, mistério e resolução não letal sem compressão.",
+    "adult_opportunity": "Diálogo adulto de confiança e responsabilidade entre Lucas e Miren por comunicação, afeto sem forçar presença ou exposição.",
+    "epic_payoff": "Fauce dez vezes a potência anterior repelida ao céu, Totó hoje não, regulação energética, Fenrir pequena e Manto humano, última fala sobre canil.",
+    "adult_focus": {
+      "adult_conversation": {
+        "adulthood_reviewed": true,
+        "characters": [
+          "Lucas",
+          "Miren"
+        ],
+        "reason": "Conversa adulta de confiança, responsabilidade e decisões independentes sob ameaça.",
+        "scenes": [
+          3,
+          5
+        ],
+        "status": "planned"
+      },
+      "reciprocal_attraction": {
+        "status": "held",
+        "characters": [],
+        "scenes": [],
+        "reason": "Crise de proteção exige foco; carinho espontâneo não deve ser forçado nem transformado em cena de atração."
+      },
+      "body_identity": {
+        "characters": [],
+        "reason": "Não introduzir exposição ou medidas não comprovadas.",
+        "scenes": [],
+        "status": "held"
+      }
+    },
+    "refinement": {
+      "schema": "worldroot-r35-refinement-v1",
+      "axes": {
+        "cadence": {
+          "reference_id": "p4-final",
+          "scenes": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "aim": "Retomada imediata, luta completa e resolução vivida, sem salto artificial nem repetição."
+        },
+        "voice_identity": {
+          "reference_id": "cadence",
+          "scenes": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "aim": "Lucas irreverente, carismático, criativo e sério, amigos com reações próprias."
+        },
+        "emotion_adult": {
+          "reference_id": "p4-amigos",
+          "scenes": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "aim": "Risco e afeto demonstrados em decisões e reações dos amigos, sem romance forçado."
+        },
+        "wonder_payoff": {
+          "reference_id": "d565-epic",
+          "scenes": [
+            2,
+            4,
+            5
+          ],
+          "aim": "Magia monumental e alteração geográfica, seguida de transformação extraordinária não letal."
+        },
+        "exposition": {
+          "reference_id": "niraven-misterio",
+          "scenes": [
+            3,
+            5,
+            6
+          ],
+          "aim": "Experiência da voz distinta de prova da origem; compreensão parcial, sem explicação excessiva."
+        }
+      },
+      "identity_recovery": [
+        {
+          "character": "Lucas",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Miren",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Astra",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "NÓX",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Sistema",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Varo",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Tavren",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Círan",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Káiron",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Seron",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Darius",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Kael",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Lysa",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Brannik",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Rumo",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Naira",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Alíria",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Aurelith",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Seraphyne",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Maelis",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Toran",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Edric",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Rhem",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Sael",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Malrek",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Dravenn",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Theryon",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Lyrielle",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Vaelkor",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Elyssara",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Kaelthar",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Kharvon",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Isolde",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        },
+        {
+          "character": "Nyssara",
+          "source_review": "Parte IV fechada, fontes históricas e dossiês recuperados; conferir presença, custódia e conhecimento na preparação.",
+          "voice_direction": "Voz individual, autonomia, humor contextual, reação e efeito real; não presumir presença nem graduação.",
+          "trait_gaps": "Não inferir idade, medidas, equipamento ou poderes sem fonte; ausência e incerteza explícitas."
+        }
+      ]
+    }
+  },
+  "r36_editorial_feedback": {
+    "mode": "APPROVED_POLICY_ONLY",
+    "policy_sha256": "1db3fde0f18fade1fc1414dbc99867c8a2e9649b75fc0da721816797140adb7f"
+  },
+  "author_direction_source": {
+    "path": "choices/LVI-C15-PIV-D610-AUTHOR-SOURCE/option-4.json",
+    "git_blob": "e58d5e84af91904f4e590547287020b659f7a471",
+    "role": "USER_MESSAGE",
+    "status": "VERIFIED_DIRECTION_NOT_CANON",
+    "author_intent": "Vamos agora planejar a opção 4, pra fechar em grande estilo esse episódio final do capítulo.\n\nO Criador e a calamidade\n\nQuero também que Lucas chame fenrir de totó, tenha uma luta digna de filmes e lendas, magias incríveis, soco, pode levar ela longe de uma área habitada de três arcos e todos o resto acompanhar pelas câmeras oque tá havendo, e também ser uma batalha monumental de destruição e ação e detalhes, usando tudo que temos.\n\nCom isso também, Lucas e fenrir se veem batalhando, e Lucas sabe que se avançar muito poderá matar ela, ou morrer pra ela, precisaria selar…\n\nE então ele faz a criação mais sem noção… já que está batalhando com um cachorro gigante, faz uma coleira pra prender ele, com isso ele recebe uma voz do além… igual com niraven… pedindo pra ajudar o fenrir, e que a energia dele está desregulada e isso que precisa pra ele voltar ao normal…\n\nLucas segue a dica e a acontece algo fora do normal e do censo comun.\n\nMas antes disso, fenrir vai usar toda sua energia pra atirar um fauce com 10x a potência do último, e o criador irá repelir ao céu esse fauce usando as espadas do manto e falando pro totó, hoje não. E o céu acima dele explode em uma onda de energia que abre todas as nuvens e faz tudo tremes até a cidade de três arcos…\n\nE finalmente a batalha tem um fim… mas o mistério fica ainda maior… fenrir aparece pequeno, lindo…. Lucas faz a armadura ficar ao tamanho humano dele e terminamos com ele olhando pra fenrir e dizendo que vai ter que criar um canil bem grande.\n\nQuero o humor de Lucas n a batalha ao máximo, batalhando dando nomes estranhos e esquisitos aos golpes e quero os amigos reagindo de forma cômica e irônica as falas dele e a batalha e os movimentos e também se espantando.\n\nO drama, o humor e a fantansia é a luta em seu auge.",
+    "literal_option": "ESPECIAL — O Criador e a calamidade",
+    "planning_sources": [
+      {
+        "path": "planning/book-vi/mythos/02-CALAMIDADE-FENRIR-V3.md",
+        "blob": "562d5ba76d73fb7b482f1b14f447d14e6f55886a"
+      },
+      {
+        "path": "planning/book-vi/mythos/03-ASCENSAO-DOS-GUARDIOES-V4.md",
+        "blob": "7bd403b95478443702b8cea36588413308bc0f96"
+      },
+      {
+        "path": "planning/book-vi/mythos/04-HORIZON-GUARDIAN-CAMPANHA-V5.md",
+        "blob": "b07ab403de166c0185fecb083886094d8b7dfd17"
+      },
+      {
+        "path": "planning/book-vi/mythos/05-DOSSIES-PREPARACAO-CAMPANHA-V1.md",
+        "blob": "d67005fd70bbc89cd0f85c9959175b6e83811674"
+      },
+      {
+        "path": "planning/book-vi/mythos/06-GUERRA-DOS-DEUSES-ESCALA-E-COMBAT-V6.md",
+        "blob": "e3f6afff553b6020e5145ce9d0ba5057ce14f50e"
+      },
+      {
+        "path": "planning/book-vi/mythos/07-MANTO-PRIMEIRO-MUNDO-DESIGN-ESCALA-V1.md",
+        "blob": "bdb54a0a8551e57d444f03d52c222ae1da9cff57"
+      },
+      {
+        "path": "planning/book-vi/mythos/08-Pacto-Lobo-Primordial-V1.md",
+        "blob": "dc2b76bd69703d7fec3194878ad6e5d4256201cb"
+      },
+      {
+        "path": "planning/book-vi/mythos/09-FENRIR-CONSCIENCIA-E-CONVIVENCIA-V1.md",
+        "blob": "fae0607963138fb8bef5f1607ad3fd10ae6c2f2c"
+      },
+      {
+        "path": "planning/book-vi/mythos/10-PRIMEIRO-GRANDE-ENCONTRO-LEGIAO-V1.md",
+        "blob": "1cee92060a9db7aa56a20ecbe9b7e5eac3e14e8f"
+      },
+      {
+        "path": "planning/book-vi/mythos/11-CONVERGENCIA-HORIZON-AERUN-FENRIR-V1.md",
+        "blob": "d2a7b5490bdf123a881a69082870c0e277c5a02a"
+      },
+      {
+        "path": "planning/book-vi/mythos/12-ARTE-DA-GUERRA-DOS-DEUSES-V1.md",
+        "blob": "b836f4156669be0a31596ae9de065787b34715a6"
+      },
+      {
+        "path": "planning/book-vi/mythos/README.md",
+        "blob": "0d14b22cc5800c2b86a156a230e72bf302b26d33"
+      },
+      {
+        "path": "planning/book-vi/mythos/13-D610-C15-PV-O-CRIADOR-E-A-CALAMIDADE.md",
+        "blob": "239d592f6dfb1a63b9e7baf6c4c9268e4670c47b"
+      }
+    ],
+    "mythos_approval_commit": "37103fb3043005f967adab001ee3d07f55af904d",
+    "scope": "Planejamento da Parte V D610, início 09h23; desfecho da batalha e do capítulo XV, sem avançar o próximo capítulo."
+  },
+  "active_continuity": {
+    "rule_id": "ACTIVE-CONTINUITY-01",
+    "authority_path": "ops/ENGINE_PUBLISHING_POLICY.json",
+    "feedback_path": "editorial/feedback/2026-12-03-d607-active-continuity-and-mythos-r2.json",
+    "feedback_blob": "ca6500078bfa939a6167584730cd6820c64577a2",
+    "source_rule_verified": true,
+    "capability_matrix": [
+      {
+        "system": "Manto, GÊNESE e Bastiões",
+        "sources": [
+          "p4-manto",
+          "p4-bastioes",
+          "genese",
+          "p4-final"
+        ],
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "effect": "Usar seis lâminas existentes, manifestação e combate físico, contenção e regulação, redirecionamento celestial; sem mana, teto, consciência nova ou fusão NÓX."
+      },
+      {
+        "system": "Fenrir, Fauce, regulação e mistério",
+        "sources": [
+          "p4-scale",
+          "p4-fauce",
+          "p4-impacto",
+          "p3-evolucao",
+          "niraven-sonho",
+          "niraven-misterio"
+        ],
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "effect": "Fenrir viva, risco real sem morte consumada, Fauce 10x potência última sem confundir pressão, energia desregulada e forma menor; preservar identidade, inteligência e aliança futura voluntária; voz não identificada."
+      },
+      {
+        "system": "Legião e Valquírias",
+        "sources": [
+          "p3-legion",
+          "p3-aurora",
+          "p3-forja",
+          "p4-amigos",
+          "p3-feridos"
+        ],
+        "scenes": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "effect": "Proteção, retirada, socorro, fadiga e vitórias reais; reações e agência sem disparo arbitrário ou espectadores compulsórios."
+      },
+      {
+        "system": "Guardian, Horizon, NÓX e cidade",
+        "sources": [
+          "p4-cidade",
+          "p4-impacto",
+          "d555-geography",
+          "d605-guardian",
+          "d605-horizon",
+          "d608-public",
+          "d555-egides"
+        ],
+        "scenes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "effect": "Observação e comunicação efetivas, imagens públicas selecionadas, arena externa confirmada, tremor sentido sem devastar cidade, ciência e defesa autônomas."
+      }
+    ],
+    "arc_direction": [
+      "Retomar D610 às 09h23 frente a frente. Lucas chama Fenrir de Totó; primeiro combate físico vivido e magia criativa em escala monumental. Varo, Aurelith, Guardian e observadores verificam região exterior e rotas, Lucas conduz luta para longe de áreas habitadas sem teletransporte.",
+      "Combate cinematográfico variado, socos, garras, mordidas, saltos, seis lâminas, proteção, manifestações de GÊNESE e terreno alterado por consequências reais. Lucas inventa nomes absurdos para golpes, sem perder seriedade diante dos riscos.",
+      "Lucas reconhece que prosseguir na escalada pode matar Fenrir ou expor seu corpo humano à morte; decide conter, não matar. Manifesta coleira colossal não coercitiva de contenção física e observação, sem dor deliberada, e ouve voz misteriosa pedindo ajuda e indicando energia desregulada, sem identificar origem.",
+      "Fenrir emprega toda a energia disponível na Fauce de potência dez vezes a última. Lucas concebe formação com as espadas do Manto, repele descarga ao céu e diz literalmente Totó, hoje não. Explosão abre todas as nuvens da região visível e faz território tremer até Três Arcos; proteção e efeitos reais.",
+      "Lucas segue pista da voz e regula energia com GÊNESE, observação e auxílio da equipe quando pertinente. Coleira pode se transformar em estrutura reguladora, sem manipular alma ou vontade; fenômeno extraordinário vivido, Fenrir assume pequena e bela forma lupina preservando identidade.",
+      "Após o silêncio e reações, Lucas remodela Manto para tamanho humano sem vestir NÓX nem mudar corpo biológico. Aproxima-se de Fenrir pequena respeitando agência; encerra com fala sobre ter de criar um canil bem grande, não construir o canil agora."
+    ],
+    "review_required_before_play": true,
+    "semantic_gate": "OPERATOR_REQUIRED_NOT_AUTOMATED"
+  }
+}
