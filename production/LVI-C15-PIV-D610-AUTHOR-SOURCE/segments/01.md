@@ -13,7 +13,7 @@
     <box flex={1} height={5} radius="full" background="#64748B"/>
     <box flex={1} height={5} radius="full" background="#64748B"/>
     <box flex={1} height={5} radius="full" background="#64748B"/>
-    <box flex={1} height={5} radius="full" background="#B69B62"/>
+    <box flex={1} height={5} radius="full" background="#64748B"/>
     <box flex={1} height={5} radius="full" background="surface-tertiary"/>
   </row>
   <grid columns={2} gap={2}>
