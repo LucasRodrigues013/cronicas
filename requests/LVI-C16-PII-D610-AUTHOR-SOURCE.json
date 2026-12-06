@@ -291,13 +291,6 @@
       "role": "Response"
     },
     {
-      "id": "r4-soco",
-      "domain": "event",
-      "query": "Káiron salta fisicamente, desfere soco que desvia Fauce; manopla direita deformada e dor no punho e ombro.",
-      "role": "Response",
-      "critical": true
-    },
-    {
       "id": "r4-egides",
       "domain": "world",
       "query": "Égide do Horizonte redireciona Fauce e rompe no setor; montanha parcialmente obliterada; Égide Interna íntegra.",
@@ -310,20 +303,6 @@
       "query": "Círan sofre corte no ombro e contato elétrico; adaptação defensiva de Fenrir.",
       "role": "Response",
       "critical": true
-    },
-    {
-      "id": "r4-fatigue",
-      "domain": "identity",
-      "query": "Lesões e fadiga acumuladas afetam Káiron e Círan, sem recuperação.",
-      "role": "Response",
-      "critical": true
-    },
-    {
-      "id": "d610-battle",
-      "domain": "event",
-      "query": "Resgate de Káiron e Círan, Fenrir ferida e adaptativa, Ordem de duas mil Valquírias, Catedral limitada e técnicas ainda não executadas.",
-      "critical": true,
-      "role": "Response"
     },
     {
       "id": "d610-line",
@@ -375,13 +354,6 @@
       "role": "Response"
     },
     {
-      "id": "p3-firmamento",
-      "domain": "power",
-      "query": "Firmamento das Duas Mil Estrelas, cooperação local, fadiga e substituição.",
-      "critical": true,
-      "role": "Response"
-    },
-    {
       "id": "p3-feridos",
       "domain": "event",
       "query": "Káiron e Círan em atendimento, amizade preservada e sem retorno ao combate.",
@@ -403,13 +375,6 @@
       "role": "Response"
     },
     {
-      "id": "p3-aurora",
-      "domain": "event",
-      "query": "Aurora Soberana abre o céu local e Legião e Valquírias conquistam retirada real.",
-      "critical": true,
-      "role": "Response"
-    },
-    {
       "id": "p3-ruptura",
       "domain": "location",
       "query": "Fenrir segue à ruptura exterior, morde e suga energia dispersa.",
@@ -424,37 +389,9 @@
       "role": "Response"
     },
     {
-      "id": "p3-final",
-      "domain": "world",
-      "query": "D610 06h52, Égide Interna intacta, Lucas no Guardian, observação da transformação.",
-      "critical": true,
-      "role": "Response"
-    },
-    {
       "id": "p4-scale",
       "domain": "event",
       "query": "Fenrir conclui transformação com ~300 m nos ombros, ~700 m comprimento, crista prateada e filamentos azul-dourados.",
-      "critical": true,
-      "role": "Response"
-    },
-    {
-      "id": "p4-fauce",
-      "domain": "event",
-      "query": "Fenrir demonstra Fauce superior contra Legião e companheiros mantêm proteção.",
-      "critical": true,
-      "role": "Response"
-    },
-    {
-      "id": "p4-bastioes",
-      "domain": "power",
-      "query": "Lucas concebe Bastiões do Firmamento materiais, três estruturas e desvio da Fauce, sem absorção de autoridade.",
-      "critical": true,
-      "role": "Response"
-    },
-    {
-      "id": "p4-impacto",
-      "domain": "event",
-      "query": "Desvio causa impacto exterior distinto; comparação de pressão aproximadamente dupla e cidade protegida.",
       "critical": true,
       "role": "Response"
     },
@@ -476,13 +413,6 @@
       "id": "p4-manto",
       "domain": "power",
       "query": "Manto material não consciente, seis lâminas locais, corpo humano no núcleo, ~360 m no elmo, não NÓX; sem primeiro golpe.",
-      "critical": true,
-      "role": "Response"
-    },
-    {
-      "id": "p4-final",
-      "domain": "world",
-      "query": "D610 09h23, Lucas e Fenrir frente a frente, cidade protegida, efeitos e feridos persistem.",
       "critical": true,
       "role": "Response"
     },
@@ -919,14 +849,6 @@
       "status": "REVIEWED_SUPPORTED",
       "claim": "Miren e Astra distinguem frio, luz, névoa e alterações observadas, sem diagnóstico."
     },
-    "r4-soco": {
-      "source": "LVI-C15-PI-D609-R4-AUTHOR-SOURCE",
-      "line_start": 595,
-      "line_end": 653,
-      "anchor_sha": "8f3e1c2aa0520501ac83ae50e7e613cbcd3d6f058bd35d99e13ca0e795732ffa",
-      "claim": "Káiron salta fisicamente, desfere soco que desvia Fauce; manopla direita deformada e dor no punho e ombro.",
-      "status": "REVIEWED_SUPPORTED"
-    },
     "r4-egides": {
       "source": "LVI-C15-PI-D609-R4-AUTHOR-SOURCE",
       "line_start": 665,
@@ -941,22 +863,6 @@
       "line_end": 1355,
       "anchor_sha": "14dc994e464c73b1edb25b3d87e34de3c85310cca050f73f51a41fedab45e01b",
       "claim": "Círan sofre corte no ombro e contato elétrico; adaptação defensiva de Fenrir.",
-      "status": "REVIEWED_SUPPORTED"
-    },
-    "r4-fatigue": {
-      "source": "LVI-C15-PI-D609-R4-AUTHOR-SOURCE",
-      "line_start": 1403,
-      "line_end": 1421,
-      "anchor_sha": "e6ca2e263d8727f8d51888969136f9109596d32b6789106fed73cf1ea7aa4d4a",
-      "claim": "Lesões e fadiga acumuladas afetam Káiron e Círan, sem recuperação.",
-      "status": "REVIEWED_SUPPORTED"
-    },
-    "d610-battle": {
-      "source": "LVI-C15-PII-D610-AUTHOR-SOURCE",
-      "line_start": 1969,
-      "line_end": 1979,
-      "anchor_sha": "e2edd665edde12cda2e6c9056e4d56840704d31b67852eb95a7c4003afa1c0ff",
-      "claim": "Resgate de Káiron e Círan, Fenrir ferida e adaptativa, Ordem de duas mil Valquírias, Catedral limitada e técnicas ainda não executadas.",
       "status": "REVIEWED_SUPPORTED"
     },
     "d610-line": {
@@ -1015,14 +921,6 @@
       "claim": "Duas peças históricas transportadas e inspecionadas, artilharia arcana em operação e reservas não presumidas infinitas.",
       "status": "REVIEWED_SUPPORTED"
     },
-    "p3-firmamento": {
-      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
-      "line_start": 1395,
-      "line_end": 1485,
-      "anchor_sha": "fe0247364a9ac68bfa9b86e77d846e8ca3251526190930b38fb62014122d78b9",
-      "claim": "Firmamento das Duas Mil Estrelas, cooperação local, fadiga e substituição.",
-      "status": "REVIEWED_SUPPORTED"
-    },
     "p3-feridos": {
       "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
       "line_start": 1609,
@@ -1047,14 +945,6 @@
       "claim": "Miren, Astra e Alíria investigam, NÓX confirma segunda Égide e Guardian acompanha.",
       "status": "REVIEWED_SUPPORTED"
     },
-    "p3-aurora": {
-      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
-      "line_start": 2033,
-      "line_end": 2249,
-      "anchor_sha": "af4b57d1e6ac72e3bf278c90c676bbb8f0d646cdbb4edad61336135c7485861e",
-      "claim": "Aurora Soberana abre o céu local e Legião e Valquírias conquistam retirada real.",
-      "status": "REVIEWED_SUPPORTED"
-    },
     "p3-ruptura": {
       "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
       "line_start": 2251,
@@ -1071,44 +961,12 @@
       "claim": "Absorção de efeitos de CREATION, não autoridade; regeneração integral e transformação inicial.",
       "status": "REVIEWED_SUPPORTED"
     },
-    "p3-final": {
-      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
-      "line_start": 2505,
-      "line_end": 2557,
-      "anchor_sha": "24e5860ecdb472bbe4b32c78b07ed051727599c6f7cb364d3db0b3395c48acfc",
-      "claim": "D610 06h52, Égide Interna intacta, Lucas no Guardian, observação da transformação.",
-      "status": "REVIEWED_SUPPORTED"
-    },
     "p4-scale": {
       "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
       "line_start": 885,
       "line_end": 953,
       "anchor_sha": "b026b845ed2390c8f3885959555a674bb7d331789c2c3778c48ae68f969b6a91",
       "claim": "Fenrir conclui transformação com ~300 m nos ombros, ~700 m comprimento, crista prateada e filamentos azul-dourados.",
-      "status": "REVIEWED_SUPPORTED"
-    },
-    "p4-fauce": {
-      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
-      "line_start": 1040,
-      "line_end": 1147,
-      "anchor_sha": "a5f62a1aa748b93b56070390bd0f1c7210a1afbde224fe54151e933e9b303621",
-      "claim": "Fenrir demonstra Fauce superior contra Legião e companheiros mantêm proteção.",
-      "status": "REVIEWED_SUPPORTED"
-    },
-    "p4-bastioes": {
-      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
-      "line_start": 1148,
-      "line_end": 1281,
-      "anchor_sha": "45e4ebe67b959a9bb29a633531e44d2067fa0cb486a91ed477e1b78b95bd0906",
-      "claim": "Lucas concebe Bastiões do Firmamento materiais, três estruturas e desvio da Fauce, sem absorção de autoridade.",
-      "status": "REVIEWED_SUPPORTED"
-    },
-    "p4-impacto": {
-      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
-      "line_start": 1283,
-      "line_end": 1433,
-      "anchor_sha": "5efbbac1839ba37274f99eabfe4f44881464ca3008b9bb5861239542f9873644",
-      "claim": "Desvio causa impacto exterior distinto; comparação de pressão aproximadamente dupla e cidade protegida.",
       "status": "REVIEWED_SUPPORTED"
     },
     "p4-amigos": {
@@ -1133,14 +991,6 @@
       "line_end": 1898,
       "anchor_sha": "2b822e91772ecd5e2a973edfb6c24f89bc398f016ee2bab7a9c2cbd9aa78ebe9",
       "claim": "Manto material não consciente, seis lâminas locais, corpo humano no núcleo, ~360 m no elmo, não NÓX; sem primeiro golpe.",
-      "status": "REVIEWED_SUPPORTED"
-    },
-    "p4-final": {
-      "source": "LVI-C15-PIV-D610-AUTHOR-SOURCE",
-      "line_start": 1899,
-      "line_end": 1931,
-      "anchor_sha": "f9537a4ca037bf5d3270c3e6845b61d25e76a4326a0db397072a7af7c1106c72",
-      "claim": "D610 09h23, Lucas e Fenrir frente a frente, cidade protegida, efeitos e feridos persistem.",
       "status": "REVIEWED_SUPPORTED"
     },
     "niraven-sonho": {
@@ -1366,11 +1216,8 @@
         "d608-public",
         "d608-towers",
         "d608-science",
-        "r4-soco",
         "r4-egides",
         "r4-wounds",
-        "r4-fatigue",
-        "d610-battle",
         "d610-line",
         "d610-trust",
         "d610-end",
@@ -1378,22 +1225,15 @@
         "d602-flags",
         "p3-legion",
         "p3-forja",
-        "p3-firmamento",
         "p3-feridos",
         "p3-casal",
         "p3-guardian",
-        "p3-aurora",
         "p3-ruptura",
         "p3-evolucao",
-        "p3-final",
         "p4-scale",
-        "p4-fauce",
-        "p4-bastioes",
-        "p4-impacto",
         "p4-amigos",
         "p4-cidade",
         "p4-manto",
-        "p4-final",
         "niraven-sonho",
         "niraven-misterio",
         "p5-last",
@@ -1456,11 +1296,8 @@
         "d608-public",
         "d608-towers",
         "d608-science",
-        "r4-soco",
         "r4-egides",
         "r4-wounds",
-        "r4-fatigue",
-        "d610-battle",
         "d610-line",
         "d610-trust",
         "d610-end",
@@ -1468,22 +1305,15 @@
         "d602-flags",
         "p3-legion",
         "p3-forja",
-        "p3-firmamento",
         "p3-feridos",
         "p3-casal",
         "p3-guardian",
-        "p3-aurora",
         "p3-ruptura",
         "p3-evolucao",
-        "p3-final",
         "p4-scale",
-        "p4-fauce",
-        "p4-bastioes",
-        "p4-impacto",
         "p4-amigos",
         "p4-cidade",
         "p4-manto",
-        "p4-final",
         "niraven-sonho",
         "niraven-misterio",
         "p5-last",
@@ -1546,11 +1376,8 @@
         "d608-public",
         "d608-towers",
         "d608-science",
-        "r4-soco",
         "r4-egides",
         "r4-wounds",
-        "r4-fatigue",
-        "d610-battle",
         "d610-line",
         "d610-trust",
         "d610-end",
@@ -1558,22 +1385,15 @@
         "d602-flags",
         "p3-legion",
         "p3-forja",
-        "p3-firmamento",
         "p3-feridos",
         "p3-casal",
         "p3-guardian",
-        "p3-aurora",
         "p3-ruptura",
         "p3-evolucao",
-        "p3-final",
         "p4-scale",
-        "p4-fauce",
-        "p4-bastioes",
-        "p4-impacto",
         "p4-amigos",
         "p4-cidade",
         "p4-manto",
-        "p4-final",
         "niraven-sonho",
         "niraven-misterio",
         "p5-last",
@@ -1636,11 +1456,8 @@
         "d608-public",
         "d608-towers",
         "d608-science",
-        "r4-soco",
         "r4-egides",
         "r4-wounds",
-        "r4-fatigue",
-        "d610-battle",
         "d610-line",
         "d610-trust",
         "d610-end",
@@ -1648,22 +1465,15 @@
         "d602-flags",
         "p3-legion",
         "p3-forja",
-        "p3-firmamento",
         "p3-feridos",
         "p3-casal",
         "p3-guardian",
-        "p3-aurora",
         "p3-ruptura",
         "p3-evolucao",
-        "p3-final",
         "p4-scale",
-        "p4-fauce",
-        "p4-bastioes",
-        "p4-impacto",
         "p4-amigos",
         "p4-cidade",
         "p4-manto",
-        "p4-final",
         "niraven-sonho",
         "niraven-misterio",
         "p5-last",
@@ -1726,11 +1536,8 @@
         "d608-public",
         "d608-towers",
         "d608-science",
-        "r4-soco",
         "r4-egides",
         "r4-wounds",
-        "r4-fatigue",
-        "d610-battle",
         "d610-line",
         "d610-trust",
         "d610-end",
@@ -1738,22 +1545,15 @@
         "d602-flags",
         "p3-legion",
         "p3-forja",
-        "p3-firmamento",
         "p3-feridos",
         "p3-casal",
         "p3-guardian",
-        "p3-aurora",
         "p3-ruptura",
         "p3-evolucao",
-        "p3-final",
         "p4-scale",
-        "p4-fauce",
-        "p4-bastioes",
-        "p4-impacto",
         "p4-amigos",
         "p4-cidade",
         "p4-manto",
-        "p4-final",
         "niraven-sonho",
         "niraven-misterio",
         "p5-last",
@@ -1816,11 +1616,8 @@
         "d608-public",
         "d608-towers",
         "d608-science",
-        "r4-soco",
         "r4-egides",
         "r4-wounds",
-        "r4-fatigue",
-        "d610-battle",
         "d610-line",
         "d610-trust",
         "d610-end",
@@ -1828,22 +1625,15 @@
         "d602-flags",
         "p3-legion",
         "p3-forja",
-        "p3-firmamento",
         "p3-feridos",
         "p3-casal",
         "p3-guardian",
-        "p3-aurora",
         "p3-ruptura",
         "p3-evolucao",
-        "p3-final",
         "p4-scale",
-        "p4-fauce",
-        "p4-bastioes",
-        "p4-impacto",
         "p4-amigos",
         "p4-cidade",
         "p4-manto",
-        "p4-final",
         "niraven-sonho",
         "niraven-misterio",
         "p5-last",
