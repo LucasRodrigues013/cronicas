@@ -2488,25 +2488,22 @@
         "fields": {
           "age": {
             "status": "unknown",
-            "reason": "Não inferir idade."
+            "reason": "Não inferir idade numérica sem documentação histórica suficiente."
           },
           "appearance": {
             "status": "unknown",
-            "reason": "Somente detalhes demonstrados."
+            "reason": "Preservar aparência sem atribuir traços não comprovados."
           },
           "voice": {
-            "status": "sourced",
-            "requirement_ids": [
-              "lira-pai"
-            ],
-            "reason": "Vínculo e humor."
+            "status": "unknown",
+            "reason": "A voz deve preservar diálogo histórico de despedida e curiosidade."
           },
           "relationship": {
             "status": "sourced",
             "requirement_ids": [
               "lira-pai"
             ],
-            "reason": "Vínculo familiar."
+            "reason": "D594 R2 confirma vínculo familiar afetivo com Lucas e Miren."
           }
         }
       }
@@ -2533,7 +2530,7 @@
           "rhythm"
         ],
         "experience": "Cidade volta a viver: repouso, recuperação efetiva, especialistas e GÊNESE.",
-        "reaction": "Agência individual, humor, afeto e consequências.",
+        "reaction": "Reações individuais, respeito à agência de cada pessoa, humor e afeto contextual.",
         "payoff": "Cidade volta a viver: repouso, recuperação efetiva, especialistas e GÊNESE."
       },
       {
@@ -2548,7 +2545,7 @@
           "rhythm"
         ],
         "experience": "Rei dos Lobos: convivência, alimentação, orgulho, reações populares, identidade.",
-        "reaction": "Agência individual, humor, afeto e consequências.",
+        "reaction": "Reações individuais, respeito à agência de cada pessoa, humor e afeto contextual.",
         "payoff": "Rei dos Lobos: convivência, alimentação, orgulho, reações populares, identidade."
       },
       {
@@ -2563,7 +2560,7 @@
           "rhythm"
         ],
         "experience": "Energia familiar: manifestação legítima, percepção voluntária, comparação D596 e marcha, avanço real, outras criaturas.",
-        "reaction": "Agência individual, humor, afeto e consequências.",
+        "reaction": "Reações individuais, respeito à agência de cada pessoa, humor e afeto contextual.",
         "payoff": "Energia familiar: manifestação legítima, percepção voluntária, comparação D596 e marcha, avanço real, outras criaturas."
       },
       {
@@ -2578,7 +2575,7 @@
           "rhythm"
         ],
         "experience": "Distância de Lira: notícia causal, tentativa de contato legítima, emoção e autonomia familiar.",
-        "reaction": "Agência individual, humor, afeto e consequências.",
+        "reaction": "Reações individuais, respeito à agência de cada pessoa, humor e afeto contextual.",
         "payoff": "Distância de Lira: notícia causal, tentativa de contato legítima, emoção e autonomia familiar."
       },
       {
@@ -2593,7 +2590,7 @@
           "rhythm"
         ],
         "experience": "Mundo maior: notícias por meios reais, Velkar independente, escalonar regiões.",
-        "reaction": "Agência individual, humor, afeto e consequências.",
+        "reaction": "Reações individuais, respeito à agência de cada pessoa, humor e afeto contextual.",
         "payoff": "Mundo maior: notícias por meios reais, Velkar independente, escalonar regiões."
       },
       {
@@ -2608,7 +2605,7 @@
           "rhythm"
         ],
         "experience": "Guardiões da Existência: AERÚN/Virandor, surpresa, cosmologia parcial e investigação futura.",
-        "reaction": "Agência individual, humor, afeto e consequências.",
+        "reaction": "Reações individuais, respeito à agência de cada pessoa, humor e afeto contextual.",
         "payoff": "Guardiões da Existência: AERÚN/Virandor, surpresa, cosmologia parcial e investigação futura."
       }
     ],
@@ -2871,15 +2868,15 @@
         },
         {
           "character": "Fenrir",
-          "source_review": "D610 R2, MYTHOS 5, 8, 9, 14; separar fonte e planejamento.",
+          "source_review": "D610 R2 e MYTHOS 5, 8, 9, 14; separar fonte histórica e planejamento autoral.",
           "voice_direction": "Orgulhoso, inteligente, direto, irônico, gratidão e desculpa sem submissão; memória incompleta.",
           "trait_gaps": "Idade, medidas da forma reduzida e origem continuam desconhecidas."
         },
         {
           "character": "Lira",
           "source_review": "D594 R2, vínculo familiar, Calderva, filha de Aeldric e Serenna.",
-          "voice_direction": "Curiosa, independente, afeto e humor.",
-          "trait_gaps": "Enlace bilateral não comprovado."
+          "voice_direction": "Curiosa e independente; preservar carinho, preocupação e humor da despedida.",
+          "trait_gaps": "O enlace bilateral atual ainda não foi demonstrado."
         }
       ]
     }
