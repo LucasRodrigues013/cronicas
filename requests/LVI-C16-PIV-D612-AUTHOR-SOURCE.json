@@ -457,6 +457,20 @@
       "query": "Notícias verificadas em Calderva e vias comerciais; Renshar investigação independente.",
       "critical": true,
       "role": "Response"
+    },
+    {
+      "id": "p3-forja",
+      "domain": "inventory",
+      "query": "Duas peças históricas transportadas e inspecionadas, artilharia arcana em operação e reservas não presumidas infinitas.",
+      "critical": true,
+      "role": "Response"
+    },
+    {
+      "id": "p5-manto",
+      "domain": "inventory",
+      "query": "Manto humano, seis lâminas recolhidas, espada principal desfeita e dor lateral.",
+      "critical": true,
+      "role": "Response"
     }
   ],
   "reviewed": {
@@ -963,48 +977,64 @@
       "anchor_sha": "1b1e1290ea5307be6602720fe582b73b6f9156a657db059d81210641f3706313",
       "status": "REVIEWED_SUPPORTED",
       "claim": "Notícias verificadas em Calderva e vias comerciais; Renshar investigação independente."
+    },
+    "p3-forja": {
+      "source": "LVI-C15-PIII-D610-AUTHOR-SOURCE",
+      "line_start": 903,
+      "line_end": 1028,
+      "anchor_sha": "e80b135fcc77f7211933339a919a4a5ef383773e1da0df9bde16c8e3735fc7d3",
+      "claim": "Duas peças históricas transportadas e inspecionadas, artilharia arcana em operação e reservas não presumidas infinitas.",
+      "status": "REVIEWED_SUPPORTED"
+    },
+    "p5-manto": {
+      "source": "LVI-C15-PV-D610-AUTHOR-SOURCE",
+      "line_start": 2707,
+      "line_end": 2760,
+      "anchor_sha": "62582721b837e702ac4cc77daa5586f9fc0d4bfb601da2ce5c71ad6366648942",
+      "status": "REVIEWED_SUPPORTED",
+      "claim": "Manto humano, seis lâminas recolhidas, espada principal desfeita e dor lateral."
     }
   },
   "domain_review": {
     "author_rule": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "event": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "identity": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "inventory": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "knowledge": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "location": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "power": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "promise": {
       "applicable": false,
-      "reason": "Não presumir pacto, promessa ou decisão futura sem ação autoral."
+      "reason": "Nenhuma promessa ou pacto novo presumido sem acontecimento narrado."
     },
     "relationship": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     },
     "world": {
       "applicable": true,
-      "reason": "Fontes históricas e fechamento Parte II revistos; aplicação causal e continuidade ativa na Parte III."
+      "reason": "Fontes históricas e fechamento da Parte III revisados; continuidade causal no D612."
     }
   },
   "scene_plan": [
@@ -1074,7 +1104,9 @@
         "d611-fenrir",
         "d611-family",
         "d611-close",
-        "d611-world"
+        "d611-world",
+        "p3-forja",
+        "p5-manto"
       ]
     },
     {
@@ -1143,7 +1175,9 @@
         "d611-fenrir",
         "d611-family",
         "d611-close",
-        "d611-world"
+        "d611-world",
+        "p3-forja",
+        "p5-manto"
       ]
     },
     {
@@ -1212,7 +1246,9 @@
         "d611-fenrir",
         "d611-family",
         "d611-close",
-        "d611-world"
+        "d611-world",
+        "p3-forja",
+        "p5-manto"
       ]
     },
     {
@@ -1281,7 +1317,9 @@
         "d611-fenrir",
         "d611-family",
         "d611-close",
-        "d611-world"
+        "d611-world",
+        "p3-forja",
+        "p5-manto"
       ]
     },
     {
@@ -1350,7 +1388,9 @@
         "d611-fenrir",
         "d611-family",
         "d611-close",
-        "d611-world"
+        "d611-world",
+        "p3-forja",
+        "p5-manto"
       ]
     },
     {
@@ -1419,7 +1459,9 @@
         "d611-fenrir",
         "d611-family",
         "d611-close",
-        "d611-world"
+        "d611-world",
+        "p3-forja",
+        "p5-manto"
       ]
     }
   ],
